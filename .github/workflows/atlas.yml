@@ -1,0 +1,36 @@
+name: Publish Atlas
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: atlas-main
+  cancel-in-progress: true
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main' && github.repository_id == '1511587821'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compile Markdown and validate website package
+        run: python -B -X utf8 JS/sync/sync.py --zip atlas.zip
+      - name: Publish versioned package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag="atlas-$GITHUB_SHA"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" atlas.zip --clobber
+          else
+            gh release create "$tag" atlas.zip --target "$GITHUB_SHA" --prerelease --title "Atlas ${GITHUB_SHA:0:10}" --notes "Website package built from $GITHUB_SHA"
+          fi
+
