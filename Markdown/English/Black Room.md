@@ -4,6 +4,104 @@
 
 Entries with incomplete data, built-in parts or no known survival source. Missing textures and exports do not prove an item is unobtainable.
 
+<!-- vehicle-archive:start -->
+## Vehicles absent from 5.11.23
+
+These packs are absent from this build. Archived models are for reference only.
+
+| Vehicle | Pack | Archived model |
+|---|---|---|
+| <a id="k-archive-mtsofficialcombatpack-apc-mtlb"></a>**apc mtlb**<br>`mtsofficialcombatpack:apc_mtlb` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-ifv-bmp2"></a>**ifv bmp2**<br>`mtsofficialcombatpack:ifv_bmp2` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-ifv-bmp3"></a>**ifv bmp3**<br>`mtsofficialcombatpack:ifv_bmp3` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-ifv-bradley"></a>**ifv bradley**<br>`mtsofficialcombatpack:ifv_bradley` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-imv-tigr-m"></a>**imv tigr m**<br>`mtsofficialcombatpack:imv_tigr_m` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-imv-varta"></a>**imv varta**<br>`mtsofficialcombatpack:imv_varta` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-spaag-2s38"></a>**spaag 2s38**<br>`mtsofficialcombatpack:spaag_2s38` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-tank-leo2a7"></a>**tank leo2a7**<br>`mtsofficialcombatpack:tank_leo2a7` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-tank-t72"></a>**tank t72**<br>`mtsofficialcombatpack:tank_t72` | MTS Official Combat Pack | No model |
+| <a id="k-archive-mtsofficialcombatpack-truck-ural"></a>**truck ural**<br>`mtsofficialcombatpack:truck_ural` | MTS Official Combat Pack | No model |
+| <a id="k-archive-qmp-n-2s17-2"></a>**2s17 2**<br>`qmp_n:2s17_2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3A2s17_2?skin=0) |
+| <a id="k-archive-qmp-n-bmd1p"></a>**bmd1p**<br>`qmp_n:bmd1p` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd1p?skin=0) |
+| <a id="k-archive-qmp-n-bredly"></a>**bredly**<br>`qmp_n:bredly` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Abredly1?skin=0) |
+| <a id="k-archive-qmp-n-bredly1"></a>**bredly1**<br>`qmp_n:bredly1` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Abredly1?skin=0) |
+| <a id="k-archive-qmp-n-bredly3"></a>**bredly3**<br>`qmp_n:bredly3` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Abredly3?skin=0) |
+| <a id="k-archive-qmp-n-bredly-geen"></a>**bredly geen**<br>`qmp_n:bredly_geen` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Abredly?skin=1) |
+| <a id="k-archive-qmp-n-cv9035"></a>**cv9035**<br>`qmp_n:cv9035` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Acv9035?skin=0) |
+| <a id="k-archive-qmp-n-gaz-tiger-m"></a>**gaz tiger m**<br>`qmp_n:gaz_tiger_m` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Agaz_tiger_m1?skin=0) |
+| <a id="k-archive-qmp-n-humvee"></a>**humvee**<br>`qmp_n:humvee` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee?skin=0) |
+| <a id="k-archive-qmp-n-humvee4"></a>**humvee4**<br>`qmp_n:humvee4` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee4?skin=0) |
+| <a id="k-archive-qmp-n-humvee4-4"></a>**humvee4 4**<br>`qmp_n:humvee4_4` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee4_4?skin=0) |
+| <a id="k-archive-qmp-n-humvee-4"></a>**humvee 4**<br>`qmp_n:humvee_4` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee_4?skin=0) |
+| <a id="k-archive-qmp-n-leopard2a5"></a>**leopard2a5**<br>`qmp_n:leopard2a5` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Aleopard2a5?skin=0) |
+| <a id="k-archive-qmp-n-leopard2a6"></a>**leopard2a6**<br>`qmp_n:leopard2a6` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Aleopard2a6?skin=0) |
+| <a id="k-archive-qmp-n-leopard2a7"></a>**leopard2a7**<br>`qmp_n:leopard2a7` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Aleopard2a7?skin=0) |
+| <a id="k-archive-qmp-n-leopard2a7hu"></a>**leopard2a7hu**<br>`qmp_n:leopard2a7hu` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Aleopard2a7hu?skin=0) |
+| <a id="k-archive-qmp-n-m60a1"></a>**m60a1**<br>`qmp_n:m60a1` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Am60a1?skin=0) |
+| <a id="k-archive-qmp-n-m60tts"></a>**m60tts**<br>`qmp_n:m60tts` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Am60tts?skin=0) |
+| <a id="k-archive-qmp-n-maxxpro"></a>**maxxpro**<br>`qmp_n:maxxpro` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Amaxxpro?skin=0) |
+| <a id="k-archive-qmp-n-sprutb-base"></a>**sprutb base**<br>`qmp_n:sprutb_base` | Q.M.P | No model |
+| <a id="k-archive-qmp-n-ural4320"></a>**ural4320**<br>`qmp_n:ural4320` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Aural4320?skin=0) |
+| <a id="k-archive-qmp-n-varta2"></a>**varta2**<br>`qmp_n:varta2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Avarta2?skin=0) |
+| <a id="k-archive-qmp-s-bmd1"></a>**bmd1**<br>`qmp_s:bmd1` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd1?skin=0) |
+| <a id="k-archive-qmp-s-bmd1-sanz"></a>**bmd1 sanz**<br>`qmp_s:bmd1_sanz` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd1p?skin=0) |
+| <a id="k-archive-qmp-s-bmd1cobra"></a>**bmd1cobra**<br>`qmp_s:bmd1cobra` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd1cobra?skin=0) |
+| <a id="k-archive-qmp-s-bmd2"></a>**bmd2**<br>`qmp_s:bmd2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd2?skin=0) |
+| <a id="k-archive-qmp-s-bmd2m"></a>**bmd2m**<br>`qmp_s:bmd2m` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd2m?skin=0) |
+| <a id="k-archive-qmp-s-bmd3"></a>**bmd3**<br>`qmp_s:bmd3` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd3?skin=0) |
+| <a id="k-archive-qmp-s-bmd4"></a>**bmd4**<br>`qmp_s:bmd4` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd4?skin=0) |
+| <a id="k-archive-qmp-s-bmd4m"></a>**bmd4m**<br>`qmp_s:bmd4m` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmd4m?skin=0) |
+| <a id="k-archive-qmp-s-bmp2"></a>**bmp2**<br>`qmp_s:bmp2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmp2?skin=0) |
+| <a id="k-archive-qmp-s-bmp2-140"></a>**bmp2 140**<br>`qmp_s:bmp2_140` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmp2_140?skin=0) |
+| <a id="k-archive-qmp-s-bmp2d"></a>**bmp2d**<br>`qmp_s:bmp2d` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmp2d?skin=0) |
+| <a id="k-archive-qmp-s-bmp2m"></a>**bmp2m**<br>`qmp_s:bmp2m` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmp2m?skin=0) |
+| <a id="k-archive-qmp-s-bmp2m2"></a>**bmp2m2**<br>`qmp_s:bmp2m2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abmp2m2?skin=0) |
+| <a id="k-archive-qmp-s-brdm2"></a>**brdm2**<br>`qmp_s:brdm2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abrdm2?skin=0) |
+| <a id="k-archive-qmp-s-brdm2-3"></a>**brdm2 3**<br>`qmp_s:brdm2_3` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abrdm2_3?skin=0) |
+| <a id="k-archive-qmp-s-brdm2-4"></a>**brdm2 4**<br>`qmp_s:brdm2_4` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abrdm2_4?skin=0) |
+| <a id="k-archive-qmp-s-brdm2rhb"></a>**brdm2rhb**<br>`qmp_s:brdm2rhb` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abrdm2rhb?skin=0) |
+| <a id="k-archive-qmp-s-btr80"></a>**btr80**<br>`qmp_s:btr80` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80?skin=0) |
+| <a id="k-archive-qmp-s-btr80-1"></a>**btr80 1**<br>`qmp_s:btr80_1` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_1?skin=0) |
+| <a id="k-archive-qmp-s-btr80-2"></a>**btr80 2**<br>`qmp_s:btr80_2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_2?skin=0) |
+| <a id="k-archive-qmp-s-btr80-3"></a>**btr80 3**<br>`qmp_s:btr80_3` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_3?skin=0) |
+| <a id="k-archive-qmp-s-btr80-4"></a>**btr80 4**<br>`qmp_s:btr80_4` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_4?skin=0) |
+| <a id="k-archive-qmp-s-btr80-5"></a>**btr80 5**<br>`qmp_s:btr80_5` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_5?skin=0) |
+| <a id="k-archive-qmp-s-btr80-6"></a>**btr80 6**<br>`qmp_s:btr80_6` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_6?skin=0) |
+| <a id="k-archive-qmp-s-btr80-7"></a>**btr80 7**<br>`qmp_s:btr80_7` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_7?skin=0) |
+| <a id="k-archive-qmp-s-btr80-8-green2"></a>**btr80 8 green2**<br>`qmp_s:btr80_8_green2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_8?skin=7) |
+| <a id="k-archive-qmp-s-btr80-9"></a>**btr80 9**<br>`qmp_s:btr80_9` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtr80_9?skin=0) |
+| <a id="k-archive-qmp-s-btrd"></a>**btrd**<br>`qmp_s:btrd` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtrd?skin=0) |
+| <a id="k-archive-qmp-s-btrd-1"></a>**btrd 1**<br>`qmp_s:btrd_1` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtrd_1?skin=0) |
+| <a id="k-archive-qmp-s-btrd-2"></a>**btrd 2**<br>`qmp_s:btrd_2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abtrd_2?skin=0) |
+| <a id="k-archive-qmp-s-nonas"></a>**nonas**<br>`qmp_s:nonas` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Anonas?skin=0) |
+| <a id="k-archive-qmp-s-t72-1974"></a>**t72 1974**<br>`qmp_s:t72_1974` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72_1974?skin=0) |
+| <a id="k-archive-qmp-s-t72-1975"></a>**t72 1975**<br>`qmp_s:t72_1975` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72_1975?skin=0) |
+| <a id="k-archive-qmp-s-t72-1980"></a>**t72 1980**<br>`qmp_s:t72_1980` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72_1980?skin=0) |
+| <a id="k-archive-qmp-s-t72-1983"></a>**t72 1983**<br>`qmp_s:t72_1983` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72_1983?skin=0) |
+| <a id="k-archive-qmp-s-t72amt"></a>**t72amt**<br>`qmp_s:t72amt` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72amt?skin=0) |
+| <a id="k-archive-qmp-s-t72av"></a>**t72av**<br>`qmp_s:t72av` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72av?skin=0) |
+| <a id="k-archive-qmp-s-t72b"></a>**t72b**<br>`qmp_s:t72b` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72b?skin=0) |
+| <a id="k-archive-qmp-s-t72b3-2011"></a>**t72b3 2011**<br>`qmp_s:t72b3_2011` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72b3_2011?skin=0) |
+| <a id="k-archive-qmp-s-t72b3-2014"></a>**t72b3 2014**<br>`qmp_s:t72b3_2014` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72b3_2014?skin=0) |
+| <a id="k-archive-qmp-s-t72b3-2016"></a>**t72b3 2016**<br>`qmp_s:t72b3_2016` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72b3_2016?skin=0) |
+| <a id="k-archive-qmp-s-t72b-2"></a>**t72b 2**<br>`qmp_s:t72b_2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3At72b_2?skin=0) |
+| <a id="k-archive-qmp-n-humvee4-1"></a>**humvee4 1**<br>`qmp_n:humvee4_1` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee4_1?skin=0) |
+| <a id="k-archive-qmp-n-humvee4-2"></a>**humvee4 2**<br>`qmp_n:humvee4_2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee4_2?skin=0) |
+| <a id="k-archive-qmp-n-humvee4-3"></a>**humvee4 3**<br>`qmp_n:humvee4_3` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee4_3?skin=0) |
+| <a id="k-archive-qmp-n-humvee-1"></a>**humvee 1**<br>`qmp_n:humvee_1` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee_1?skin=0) |
+| <a id="k-archive-qmp-n-humvee-2"></a>**humvee 2**<br>`qmp_n:humvee_2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee_2?skin=0) |
+| <a id="k-archive-qmp-n-humvee-3"></a>**humvee 3**<br>`qmp_n:humvee_3` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Ahumvee_3?skin=0) |
+| <a id="k-archive-qmp-n-maxxpro-dshk"></a>**maxxpro dshk**<br>`qmp_n:maxxpro_dshk` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Amaxxpro_dshk?skin=0) |
+| <a id="k-archive-qmp-n-maxxpro-m2"></a>**maxxpro m2**<br>`qmp_n:maxxpro_m2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Amaxxpro_m2?skin=0) |
+| <a id="k-archive-qmp-n-maxxpro-mk19"></a>**maxxpro mk19**<br>`qmp_n:maxxpro_mk19` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_n%3Amaxxpro_mk19?skin=0) |
+| <a id="k-archive-qmp-s-brdm2-1"></a>**brdm2 1**<br>`qmp_s:brdm2_1` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abrdm2_1?skin=0) |
+| <a id="k-archive-qmp-s-brdm2-2"></a>**brdm2 2**<br>`qmp_s:brdm2_2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Abrdm2_2?skin=0) |
+| <a id="k-archive-qmp-s-gaz-tiger-m"></a>**gaz tiger m**<br>`qmp_s:gaz_tiger_m` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Agaz_tiger_m?skin=0) |
+| <a id="k-archive-qmp-s-sprutb-base"></a>**sprutb base**<br>`qmp_s:sprutb_base` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Asprutb_base?skin=0) |
+| <a id="k-archive-qmp-s-varta2-dshk"></a>**varta2 dshk**<br>`qmp_s:varta2_dshk` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Avarta2_dshk?skin=0) |
+| <a id="k-archive-qmp-s-varta2-m2"></a>**varta2 m2**<br>`qmp_s:varta2_m2` | Q.M.P | [View 3D](../../HTML/index.html#/world/garage/qmp_s%3Avarta2_m2?skin=0) |
+<!-- vehicle-archive:end -->
+
 ## Creative or commands only (10)
 
 ### minecraft (10)

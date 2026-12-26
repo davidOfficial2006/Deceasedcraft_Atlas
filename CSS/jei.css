@@ -1,0 +1,18 @@
+.craft-card .jei{margin:12px 0 6px;padding:9px 8px 6px;background:#665750;border:3px solid #564943;box-shadow:inset 2px 2px #837269,inset -2px -2px #443b39;min-width:0}
+.jei .jei-board{position:relative;width:100%;margin:auto;image-rendering:pixelated}
+.jei .jei-board>:is(i,button,div){display:grid;place-items:center;position:absolute;box-sizing:border-box;padding:0;margin:0;min-width:0;min-height:0;border:none;background-color:transparent;background-size:100% 100%;background-repeat:no-repeat;box-shadow:none;border-radius:0}
+.jei .jei-board :is(button,.jei-result)>:is(img,div,span){width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;border:0!important;object-fit:contain;image-rendering:pixelated;background-color:transparent!important;box-shadow:none!important;padding:0!important}
+.jei .jei-board i{pointer-events:none}
+.jei .jei-board button:is(:hover,:focus-visible,.craft-match){outline:2px solid #ffda75;z-index:1;transform:none;filter:brightness(1.2)}
+.jei .jei-number{filter:drop-shadow(1px 2px #18131f);z-index:2}
+.jei output{display:block;color:#ffeedb;font-size:12px;line-height:1.5;text-align:center;margin-top:6px;overflow-wrap:anywhere}
+.jei-fluids{display:flex;justify-content:center;gap:5px;flex-wrap:wrap;color:#eafaff}
+.jei-fluids span{padding:4px 8px;background:#253d4a}
+.jei-uses summary{cursor:pointer;padding:12px;color:var(--text,inherit);border:1px solid #897746}
+.craft-card .craft-output,.craft-card .recipe-note,.craft-card .process-steps,.craft-card .recipe-station{overflow-wrap:anywhere;white-space:normal}
+.craft-card .recipe-head{flex-wrap:wrap;gap:6px}
+.craft-card .recipe-note{line-height:1.65}
+.craft-card .mat-main,.craft-card .mat-row{min-width:0}
+.craft-card .mat-id{overflow-wrap:anywhere}
+.item-hero .id{overflow-wrap:anywhere}
+@media(max-width:700px){.craft-section .piece-recipes{grid-template-columns:minmax(0,1fr)}.craft-section .craft-card{min-width:0;max-width:100%}}

@@ -2,7 +2,11 @@
    for the model on screen. file:// builds use classic scripts, not fetch. */
 const arg=(()=>{try{return JSON.parse(window.name||'{}')||{}}catch{return {}}})();
 const vehicleKey=arg.id||new URLSearchParams(location.hash.slice(1)).get('id');
-const startCar=Math.max(0,cars.findIndex(c=>c.id===vehicleKey));
+// Keep the original indices: textures, thumbnails and driving data use them.
+const archivedIds=new Set((window.WZGarage?.archived||[]).map(m=>m.id));
+const inArchive=archivedIds.has(vehicleKey);
+const visibleCars=cars.map((c,i)=>i).filter(i=>archivedIds.has(cars[i].id)===inArchive);
+const startCar=visibleCars.find(i=>cars[i].id===vehicleKey)??visibleCars[0];
 const startSkin=cars[startCar].skins[arg.skin]?Number(arg.skin):0;
 const embedded=document.URL==='about:srcdoc'||location.protocol==='about:';
 const storeDoc=embedded?parent.document:document;
@@ -48,7 +52,7 @@ try{gl=renderCanvas.getContext('webgl2',{alpha:true,antialias:true,preserveDrawi
 function selected(i,s){
  const c=cars[i];
  document.documentElement.dataset.scene=c.group==='船只'?'teal':c.group.endsWith('飞机')?'sky':'orange';
- const legacy=c.id.startsWith('qmp_');
+ const legacy=archivedIds.has(c.id);
  document.body.classList.toggle('archived',legacy);
  if(!c.slots?.length&&!dom('toolbox').hidden)dom('close').click();
  dom('edit').hidden=dom('edit').disabled=!c.slots?.length;
@@ -84,13 +88,13 @@ function staticLibrary(){
  }
  function filter(){
   const q=dom('q').value.trim().toLowerCase();
-  ids=cars.map((_,i)=>i).filter(i=>(!dom('cat').value||dom('cat').value===cars[i].group)&&(cars[i].title+' '+cars[i].id).toLowerCase().includes(q));
+  ids=visibleCars.filter(i=>(!dom('cat').value||dom('cat').value===cars[i].group)&&(cars[i].title+' '+cars[i].id).toLowerCase().includes(q));
   dom('navsel').replaceChildren(...ids.map(i=>new Option(cars[i].title,i)));
   dom('list').replaceChildren(...ids.map(i=>{let b=document.createElement('button');b.textContent=cars[i].title;b.onclick=()=>choose(i);return b}));
-  dom('num').textContent=ids.length+' / '+cars.length+' 个配置';
+  dom('num').textContent=ids.length+' / '+visibleCars.length+' 个配置';
   if(ids.length)choose(ids.includes(cur)?cur:ids[0])
  }
- for(let group of new Set(cars.map(c=>c.group)))dom('cat').add(new Option(group,group));
+ for(let group of new Set(visibleCars.map(i=>cars[i].group)))dom('cat').add(new Option(group,group));
  dom('cat').onchange=dom('q').oninput=filter;dom('navsel').onchange=e=>choose(+e.target.value);
  for(let dir of [-1,1])dom(dir<0?'prev':'next').onclick=()=>{if(ids.length)choose(ids[(ids.indexOf(cur)+dir+ids.length)%ids.length])};
  filter()
@@ -152,7 +156,7 @@ If you are not sure about what you are allowed to do or not, PM Chocapic13 on ht
 Not respecting these rules can and will result in a request of thread/download shutdown to the host/administrator, with or without warning. Intellectual property stealing is punished by law.
 
 */
-window.WZ_BLISS = Object.freeze({
+const atlasOrbit={value:false}; window.WZ_BLISS = Object.freeze({
   "pack": "Bliss_v2.1.2_(Chocapic13_Shaders_edit) + Clrwl_1.0.5",
   "samples": 12,
   "distance": 96.0,
@@ -188,12 +192,12 @@ window.WZ_BLISS = Object.freeze({
             shadow = 0.0;
             vec2 stepUV = vec2(shadowRadius) / shadowMapSize;
             for (int i=0; i<${n}; ++i) {
-              vec2 tap = CleanSample(i, ${n-1}.0, jitter);
+              if(atlasMoving && i>=3)break; vec2 tap=CleanSample(i,atlasMoving?2.0:${n-1}.0,jitter);
               shadow += texture2DCompare(shadowMap,shadowCoord.xy + stepUV*tap,shadowCoord.z);
             }
-            shadow /= ${n}.0;
+            shadow /= (atlasMoving?3.0:${n}.0);
           #elif defined( SHADOWMAP_TYPE_PCF )`);
-        shader.uniforms.wzExposure = exposure;
+        shader.uniforms.wzExposure = exposure; shader.uniforms.atlasMoving=atlasOrbit;
         if(blocks){
           shader.uniforms.wzWind=breeze;
           shader.uniforms.wzNight=night;
@@ -244,7 +248,7 @@ window.WZ_BLISS = Object.freeze({
               #include <tonemapping_fragment>`);
         }
         shader.fragmentShader = shader.fragmentShader
-          .replace('#include <common>', '#include <common>\nuniform float wzExposure;\n'+profile.transforms+'\n'+profile.sampling+'\n')
+          .replace('#include <common>', '#include <common>\nuniform bool atlasMoving; uniform float wzExposure;\n'+profile.transforms+'\n'+profile.sampling+'\n')
           .replace('#include <shadowmap_pars_fragment>',shadows)
           .replace('#include <tonemapping_fragment>',
             'if(wzExposure > 0.0) gl_FragColor.rgb = ToneMap_AgX_minimal(gl_FragColor.rgb * wzExposure);');
@@ -867,7 +871,7 @@ const weather=(()=>{
  const time={value:0},depth={value:0},cutWidth={value:1},scaleByScene=new Map([[bay,4],[air,9],[sea,5]]);
  const neutral=new T.Vector3(),ruler=new T.Vector3();
  const originals=new WeakMap(),patched=new WeakSet();
- let last=0,acc=0,reflection=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let nextAmbient=0,last=0,acc=0,reflection=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
  let breezePole=null,heldPoint=null;
  const button=document.createElement('button');
  button.id='windBtn';V.append(button);
@@ -1040,7 +1044,13 @@ const weather=(()=>{
   }
   if(!root||!inBay||!playing)return;
   acc+=dt;
-  if(acc+.0006<1/(smallScreen?30:40))return;
+    if(cameraMoving)nextAmbient=0;
+  else {
+   const interval=1000/45;
+   if(now+.25<nextAmbient)return;
+   if(now-nextAmbient>=interval)nextAmbient=now;
+   nextAmbient+=interval;
+  }
   time.value+=acc;reflection+=acc;acc=0;
   wind();
   if(mode===sea){
@@ -1049,13 +1059,96 @@ const weather=(()=>{
   }
   dirty=true
  }
- return {fit,prepare,cut,camera,scene,step,track,dimensions,travel,wave:level,particles:show=>{debris.visible=show&&inBay},clock:time,setPole:o=>{breezePole=o}}
+ return {debris,get playing(){return playing},fit,prepare,cut,camera,scene,step,track,dimensions,travel,wave:level,particles:show=>{debris.visible=show&&inBay},clock:time,setPole:o=>{breezePole=o}}
 })();
+
+// Reuse the cinema color/depth target. Layer 0 remains the complete scene for
+// mirrors, shadows and driving. Layer 1 contains the vehicle and moving objects.
+function garageBackdrop(buffer) {
+    const screen = new T.Scene(), camera = new T.OrthographicCamera(-1,1,1,-1,0,1);
+    const material = new T.ShaderMaterial({
+        uniforms:{colorMap:{value:buffer.texture}, depthMap:{value:buffer.depthTexture}},
+        depthFunc:T.AlwaysDepth,
+        vertexShader:`varying vec2 uv0;
+            void main(){uv0=uv;gl_Position=vec4(position.xy,0.,1.);}`,
+        fragmentShader:`varying vec2 uv0;
+            uniform sampler2D colorMap,depthMap;
+            void main(){
+                gl_FragColor=texture2D(colorMap,uv0);
+                gl_FragDepth=texture2D(depthMap,uv0).r;
+            }`
+    });
+    screen.add(new T.Mesh(new T.PlaneGeometry(2,2),material));
+    const view = new T.Matrix4(), projection = new T.Matrix4(), size = new T.Vector2();
+    const hidden = [];
+    let modelId = -1, expires = 0;
+    function hide(object) {
+        if (!object?.visible) return;
+        hidden.push(object);
+        object.visible=false;
+    }
+    return function drawGarageLayers() {
+        // Let Three build shadow maps with the complete set of casters.
+        if (R.shadowMap.needsUpdate) {
+            expires=0;
+            R.render(S,C);
+            return;
+        }
+        if (modelId!==root.id) {
+            modelId=root.id;
+            root.traverse(object=>object.layers.enable(1));
+            for (const object of S.children) if (object.isLight) object.layers.enable(1);
+            for (const object of [weather.debris,surface,shadeWater]) object.layers.enable(1);
+            expires=0;
+        }
+        if (mark) mark.layers.enable(1);
+        C.updateMatrixWorld();
+        R.getDrawingBufferSize(size);
+        const quality=garageQuality[tier];
+        const ratio=quality.scene/quality.car;
+        const w=Math.max(1,Math.round(size.x*ratio)), h=Math.max(1,Math.round(size.y*ratio));
+        const now=performance.now();
+        if (cameraMoving || now>=expires || buffer.width!==w || buffer.height!==h ||
+            !view.equals(C.matrixWorld) || !projection.equals(C.projectionMatrix)) {
+            buffer.setSize(w,h);
+            view.copy(C.matrixWorld);
+            projection.copy(C.projectionMatrix);
+            hide(root);
+            hide(mark);
+            hide(weather.debris);
+            hide(surface);
+            hide(shadeWater);
+            try {
+                R.setRenderTarget(buffer);
+                R.render(S,C);
+            } finally {
+                R.setRenderTarget(null);
+                for (const object of hidden) object.visible=true;
+                hidden.length=0;
+            }
+            expires=now+quality.refresh;
+        }
+        // Restore depth too, so foreground objects still pass behind scenery.
+        R.render(screen,camera);
+        const mask=C.layers.mask, clear=R.autoClear, light=atlasOrbit.value;
+        try {
+            C.layers.set(1);
+            R.autoClear=false;
+            // Keep the original soft self-shadows on a stationary full-size car.
+            if (!cameraMoving && quality.car===1) atlasOrbit.value=false;
+            R.render(S,C);
+        } finally {
+            atlasOrbit.value=light;
+            C.layers.mask=mask;
+            R.autoClear=clear;
+        }
+    };
+}
 
 const cinema=(()=>{
  let buffer,screen=new T.Scene(),cam=new T.OrthographicCamera(-1,1,1,-1,0,1)
  const available=R.capabilities.isWebGL2
- const uniforms={src:{value:null},depthBuffer:{value:null},px:{value:new T.Vector2()},planes:{value:new T.Vector3()},amber}
+ const uniforms={atlasMoving:atlasOrbit,src:{value:null},depthBuffer:{value:null},px:{value:new T.Vector2()},planes:{value:new T.Vector3()},amber}
  if(available){
   buffer=new T.WebGLRenderTarget(2,2,{minFilter:T.LinearFilter,magFilter:T.LinearFilter,depthBuffer:true})
   buffer.texture.encoding=T.sRGBEncoding
@@ -1064,7 +1157,7 @@ const cinema=(()=>{
   let finish=new T.ShaderMaterial({depthWrite:false,depthTest:false,uniforms,
   vertexShader:`varying vec2 coord;void main(){coord=uv;gl_Position=vec4(position.xy,0.,1.);}`,
   fragmentShader:`varying vec2 coord;
-  uniform sampler2D src,depthBuffer;uniform vec2 px;uniform vec3 planes;uniform float amber;
+  uniform bool atlasMoving; uniform sampler2D src,depthBuffer;uniform vec2 px;uniform vec3 planes;uniform float amber;
   float depthAt(vec2 v){float z=texture2D(depthBuffer,v).x;return planes.x*planes.y/((1.-z)*planes.y+planes.x*z);}
   float shade(float z){return smoothstep(.008,.066,z)*(1.-smoothstep(.068,.34,z));}
   void main(){
@@ -1074,7 +1167,7 @@ const cinema=(()=>{
    vec2 ray=vec2(.924,.383);
    vec2 screen=vec2(px.x/px.y,1.);
    for(int i=0;i<10;i++){
-    float r=(float(i)+.5)*.1;
+    if(atlasMoving)break; float r=(float(i)+.5)*.1;
     vec2 off=screen*ray*r;
     vec3 c=texture2D(src,coord+off*.053).rgb;
     float br=dot(c,vec3(.29,.63,.08));
@@ -1095,8 +1188,10 @@ const cinema=(()=>{
   }`})
   screen.add(new T.Mesh(new T.PlaneGeometry(2,2),finish))
  }
+ const backdrop=available?garageBackdrop(buffer):null;
  const size=new T.Vector2()
  return function(){
+  if(available && tier>0 && inBay && root && mode.visible){backdrop();return}
   if(!available||!inBay||!root||!mode.visible||smallScreen){R.render(S,C);return}
   R.getDrawingBufferSize(size)
   if(!size.x||!size.y)return
@@ -1170,7 +1265,7 @@ const occlusion=(()=>{
 function draw(){
  road.camera();weather.camera();
  if(sea.visible&&reflectDirty&&root){
-  let scale=road.driving?(smallScreen?272:480):smallScreen?480:896,w=Math.min(scale,Math.ceil(scale*C.aspect)),h=Math.min(scale,Math.ceil(scale/C.aspect))
+  let scale=garageReflection(road.driving),w=Math.min(scale,Math.ceil(scale*C.aspect)),h=Math.min(scale,Math.ceil(scale/C.aspect))
   if(w>0&&h>0)rt.setSize(w,h)
   waves.uniforms.unit.value=sea.scale.x
   C.updateMatrixWorld()
@@ -1192,7 +1287,7 @@ function draw(){
   sky.position.copy(C.position);reflectDirty=false
  }
  if(road.driving)R.render(S,C);else cinema()
- mountGuide?.draw()
+ mountGuide?.draw();if(fpsTimer)fpsFrames++
 }
 
 let inBay=true,wasActive=false
@@ -1214,6 +1309,102 @@ function setLight(){
 $('photoTime').onchange=()=>{setLight();setBay()}
 
 /*drive-start*/
+const garageQuality=[
+    {id:'high',   name:'高', car:1,   scene:1,   drive:1,   driveShadow:1,   refresh:0,   reflection:1},
+    {id:'medium', name:'中', car:1,   scene:.4,  drive:.72, driveShadow:.75, refresh:125, reflection:.55},
+    {id:'low',    name:'低', car:.6,  scene:.22, drive:.45, driveShadow:.5,  refresh:250, reflection:.35}
+];
+// Hardware is a starting hint only. Keep the renderer name on the device.
+const gpuInfo=gl.getExtension('WEBGL_debug_renderer_info');
+const softwareGPU=gpuInfo && /swiftshader|llvmpipe|softpipe|basic render driver|software rasterizer/i.test(gl.getParameter(gpuInfo.UNMASKED_RENDERER_WEBGL));
+function initialGarageTier(){
+    const cores=navigator.hardwareConcurrency, memory=navigator.deviceMemory;
+    if(softwareGPU || cores<=2 || memory<=2 || R.capabilities.maxTextureSize<=4096)return 2;
+    if(!smallScreen && cores>=8 && !(memory<8) && R.capabilities.maxTextureSize>=8192)return 0;
+    return 1;
+}
+let cameraMoving=false, tier=initialGarageTier(), qualityMode='auto';
+let sampleSince=0, frames=0, goodSamples=0, slowSamples=0;
+const retryAfter=[0,0,0];
+function garageRatio(w,h,driving){
+    const pixels=driving?1296000:2073600;
+    const scale=driving?garageQuality[tier].drive:garageQuality[tier].car;
+    return Math.min(devicePixelRatio||1,smallScreen?1.5:2,Math.sqrt(pixels/Math.max(1,w*h)))*scale;
+}
+function garageReflection(driving){
+    const base=driving?(smallScreen?272:480):(smallScreen?384:640);
+    return Math.round(base*garageQuality[tier].reflection);
+}
+const garageShadow=bliss.sun.shadow, bayShadowSize=garageShadow.mapSize.x;
+function applyGarageQuality(driving){
+    const handheld=matchMedia('(max-width:780px), (pointer:coarse)').matches;
+    const size=driving?(handheld?768:1024)*garageQuality[tier].driveShadow:bayShadowSize;
+    if(garageShadow.mapSize.x!==size){
+        garageShadow.map?.dispose();
+        garageShadow.map=null;
+        garageShadow.mapSize.set(size,size);
+        garageShadow.bias=-.24/size;
+        bliss.dirty();
+    }
+    const ratio=garageRatio(V.clientWidth,V.clientHeight,driving);
+    if(R.getPixelRatio()!==ratio)R.setPixelRatio(ratio);
+    reflectDirty=dirty=true;
+}
+function resetGarageSample(){
+    sampleSince=frames=goodSamples=slowSamples=0;
+}
+document.addEventListener('visibilitychange',resetGarageSample);
+window.addEventListener('garage-rendered',()=>{
+    resetGarageSample();
+    retryAfter.fill(0);
+});
+function setGarageTier(next){
+    tier=next;
+    resetGarageSample();
+    applyGarageQuality(road.driving);
+}
+function chooseGarageQuality(value){
+    const selected=garageQuality.findIndex(q=>q.id===value);
+    if(selected<0 && value!=='auto')return false;
+    qualityMode=value;
+    retryAfter.fill(0);
+    setGarageTier(value==='auto'?initialGarageTier():selected);
+    return true;
+}
+function adaptGarage(now,moving){
+    if(qualityMode!=='auto')return;
+    if(window.readyModel<0 || (!moving && (!inBay || !weather.playing))){
+        resetGarageSample();
+        return;
+    }
+    // Only frames about to be drawn count. Ignore loading, tab switches and long stalls.
+    if(!dirty)return;
+    if(!sampleSince || now-sampleSince>2000){
+        resetGarageSample();
+        sampleSince=now;
+        return;
+    }
+    frames++;
+    const elapsed=now-sampleSince;
+    if(elapsed<1000)return;
+    const fps=frames*1000/elapsed;
+    frames=0;
+    sampleSince=now;
+    // Treat a 29.97 Hz display as 30 Hz. Ignore an isolated small dip.
+    if(fps<29.95){
+        goodSamples=0;
+        slowSamples++;
+        if(tier===2 || (fps>=24 && slowSamples<2))return;
+        retryAfter[tier]=now+45000;
+        setGarageTier(tier+1);
+    }else{
+        slowSamples=0;
+        if(tier===0 || now<retryAfter[tier-1])return;
+        // Probe one level at a time, then verify it with real frames.
+        if(++goodSamples<3)return;
+        setGarageTier(tier-1);
+    }
+}
 const road=(()=>{
  const seats={"qmp_n:leopard2a6": [-0.72053, 0.86166, 1.85677], "qmp_s:2s17_2": [0.90525, 1.31604, 2.45836], "qmp_s:nonas": [0.00783, 0.65984, 1.99738], "qmp_s:bmd1": [0.0, 0.8, 1.20404], "qmp_s:bmd1cobra": [0.0, 0.8, 1.20404], "qmp_s:bmd2": [0.0, 0.8, 1.20404], "qmp_s:bmd2m": [0.0, 0.8, 1.20404], "qmp_s:bmd3": [0.03484, 0.89607, 1.5726], "qmp_s:bmd4": [0.03484, 0.89607, 1.5726], "qmp_s:bmd4m": [0.03484, 0.89607, 1.5726], "qmp_s:bmp2_140": [0.90525, 1.31604, 2.45836], "qmp_s:bmp2": [0.90525, 1.31604, 2.45836], "qmp_s:bmp2d": [0.90525, 1.31604, 2.45836], "qmp_s:bmp2m2": [0.90525, 1.31604, 2.45836], "qmp_s:bmp2m": [0.90525, 1.31604, 2.45836], "qmp_s:brdm2": [0.32339, 0.45574, 1.61109], "qmp_s:brdm2_3": [0.32339, 0.45574, 1.61109], "qmp_s:brdm2rhb": [0.32339, 0.45574, 1.61109], "qmp_s:brdm2_4": [0.32339, 0.45574, 1.61109], "qmp_s:btrd_2": [0.00783, 0.65984, 1.99738], "qmp_s:btr80": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_1": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_3": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_2": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_7": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_4": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_5": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_6": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_9": [0.4569, -0.48879, 1.38744], "qmp_s:btr80_8": [0.4569, -0.48879, 1.38744], "qmp_s:btrd": [0.00783, 0.65984, 1.99738], "qmp_s:bmd1p": [0.0, 0.8, 1.20404], "qmp_s:brdm2_1": [0.32339, 0.45574, 1.61109], "qmp_s:brdm2_2": [0.32339, 0.45574, 1.61109], "qmp_n:cv9035": [0.7661, 0.45539, 1.74596], "qmp_s:gaz_tiger_m": [0.70216, 1.39488, 0.16907], "qmp_s:gaz_tiger_m1": [0.70216, 1.39488, 0.16907], "qmp_n:humvee4": [0.88543, 0.92165, 0.29104], "qmp_n:humvee4_2": [0.88543, 0.92165, 0.29104], "qmp_n:humvee4_1": [0.88543, 0.92165, 0.29104], "qmp_n:humvee4_4": [0.88543, 0.92165, 0.29104], "qmp_n:humvee4_3": [0.88543, 0.92165, 0.29104], "qmp_n:humvee": [0.88543, 0.92165, 0.29104], "qmp_n:humvee_2": [0.88543, 0.92165, 0.29104], "qmp_n:humvee_1": [0.88543, 0.92165, 0.29104], "qmp_n:humvee_4": [0.88543, 0.92165, 0.29104], "qmp_n:humvee_3": [0.88543, 0.92165, 0.29104], "qmp_n:bredly1": [1.19559, 1.3655, 2.28665], "qmp_n:bredly": [1.19559, 1.3655, 2.28665], "qmp_n:m60a1": [0.07973, 0.37152, 1.75033], "qmp_n:m60tts": [0.07973, 0.37152, 1.75033], "qmp_n:bredly3": [1.19559, 1.3655, 2.28665], "qmp_s:btrd_1": [0.00783, 0.65984, 1.99738], "qmp_s:sprutb_base": [0.63179, 0.5783, 0.98919], "qmp_s:t72_1974": [0.0, 0.72502, 1.50001], "qmp_s:t72_1975": [0.0, 0.72502, 1.50001], "qmp_s:t72_1980": [0.0, 0.72502, 1.50001], "qmp_s:t72_1983": [0.0, 0.72502, 1.50001], "qmp_s:t72amt": [0.0, 0.72502, 1.50001], "qmp_s:t72av": [0.0, 0.72502, 1.50001], "qmp_s:t72b": [0.0, 0.72502, 1.50001], "qmp_s:t72b_2": [0.0, 0.72502, 1.50001], "qmp_s:t72b3_2011": [0.0, 0.72502, 1.50001], "qmp_s:t72b3_2014": [0.0, 0.72502, 1.50001], "qmp_s:t72b3_2016": [0.0, 0.72502, 1.50001], "qmp_s:ural4320": [0.58971, 1.41906, 1.37538], "qmp_s:varta2": [0.78235, 1.09367, 0.96647], "qmp_s:varta2_dshk": [0.78235, 1.09367, 0.96647], "qmp_s:varta2_m2": [0.78235, 1.09367, 0.96647], "qmp_n:maxxpro": [0.60289, 1.58633, 0.93322], "qmp_n:maxxpro_dshk": [0.60289, 1.58633, 0.93322], "qmp_n:maxxpro_m2": [0.60289, 1.58633, 0.93322], "qmp_n:maxxpro_mk19": [0.60289, 1.58633, 0.93322], "qmp_n:leopard2a5": [-0.72053, 0.86166, 1.85677], "qmp_n:leopard2a7hu": [-0.72053, 0.86166, 1.85677], "qmp_n:leopard2a7": [-0.72053, 0.86166, 1.85677], "mtsofficialpack:ft17": [0.0, 0.29, 1.5], "oamp:ecoline": [0.5, 0.55, 2.7], "mtsofficialpack:gmcbrig": [0.45, 0.7, 2.4375], "mtsofficialpack:scout": [0.54, 0.43, 0.97715625], "oamp:highwayman": [0.4383, 0.1094, 1.0], "oamp:luxorama": [0.5, 0.22, 1.75], "oamp:cagouille": [0.407, 0.1938, 1.90625], "belroftmotors:keeper_fire_chief": [0.44, 0.65, 1.0], "belroftmotors:keeper_police": [0.44, 0.65, 1.0], "belroftmotors:keeper": [0.44, 0.65, 1.0], "belroftmotors:harpy": [0.55, 0.9, 3.9], "mtsofficialpack:quad": [0.0, 0.65, 0.3], "belroftmotors:brotchen": [0.44, 0.37, 1.15], "belroftmotors:horizon": [0.54, 0.2875, 1.46], "oamp:escargot": [0.5, 0.25, 1.7], "belroftmotors:citadel": [0.7, 1.4, 4.2], "oamp:vwbus": [0.46875, 0.6875, 2.9375], "belroftmotors:emperor_fire_chief": [0.6, 0.28, 1.52], "belroftmotors:emperor_police": [0.6, 0.28, 1.52], "belroftmotors:emperor": [0.6, 0.28, 1.52], "belroftmotors:conquest": [0.5806, 0.55, 1.9], "belroftmotors:conquest_police": [0.5806, 0.55, 1.9], "belroftmotors:adventure": [0.5625, 0.92150625, 3.27971875], "belroftmotors:adventure_ambulance": [0.5625, 0.92150625, 3.27971875], "belroftmotors:adventure_police": [0.5625, 0.92150625, 3.27971875], "oamp:stationmerc": [0.5, 0.1875, 1.5], "mtsofficialpack:merc230": [0.5, 0.1875, 1.5], "mtsofficialpack:firetruck": [0.6, 0.85, 5.9], "belroftmotors:bullfrog": [0.5, 0.2875, 1.6], "mtsofficialpack:fordmustang69": [0.5635, 0.37, 1.25], "oamp:camaro": [0.46875, 0.0937, 1.5], "belroftmotors:nugget": [0.36, 0.29, 1.0015625], "belroftmotors:nugget_police": [0.36, 0.29, 1.0015625], "belroftmotors:silver": [0.0, 0.55, 0.6]},segments=[],span=64,viewer=$('driveBar'),v=new T.Vector3(),eye=new T.Vector3(),axis=new T.Vector3(1,0,0);
  let first=false,running=false,speed=0,last=0,delta=0,offset=0,yaw=0,pitch=0,fov=36;
@@ -2643,19 +2834,11 @@ powerDialog.addEventListener('click',e=>{
  }
   // The live camera, vehicle and world consume exactly the same time.
  // Never discard a fractional display interval to implement a frame cap.
- const fullRatio=R.getPixelRatio(),fullMap=bliss.sun.shadow.mapSize.x;
- let frameAverage=0,carry=0,busyFrames=0,settle=0;
+ let frameAverage=0,carry=0;
  function travelQuality(active){
-  const handheld=matchMedia('(max-width:780px), (pointer:coarse)').matches;
-  const map=active?(handheld?768:1024):fullMap;
-  const shadow=bliss.sun.shadow;
-  if(shadow.mapSize.x!==map){
-   shadow.map?.dispose();shadow.map=null;shadow.mapSize.set(map,map);
-   shadow.bias=-.24/map;bliss.dirty()
-  }
-  const ratio=active?Math.min(fullRatio,handheld?1.25:1.5,Math.sqrt(1620000/Math.max(1,V.clientWidth*V.clientHeight))):fullRatio;
-  if(R.getPixelRatio()!==ratio)R.setPixelRatio(ratio);
-  frameAverage=carry=busyFrames=settle=0
+  frameAverage=carry=0;
+  resetGarageSample();
+  applyGarageQuality(active);
  }
  function frameTime(raw){
   if(!raw)return 0;
@@ -2664,12 +2847,7 @@ powerDialog.addEventListener('click',e=>{
   if(!frameAverage)frameAverage=raw;
   const typical=frameAverage;
   frameAverage+=(raw-frameAverage)*.11;
-  if(++settle>40){
-   if(frameAverage>.023)busyFrames++;else busyFrames=Math.max(0,busyFrames-2);
-   if(busyFrames>42&&R.getPixelRatio()>.86){
-    R.setPixelRatio(Math.max(.84,R.getPixelRatio()*.8));settle=busyFrames=0
-   }
-  }
+
   const elapsed=Math.min(.125,raw+carry);
   const dt=Math.min(elapsed,Math.max(.012,typical*1.55),raw+typical*.16);
   carry=Math.min(.075,elapsed-dt);return dt
@@ -2739,7 +2917,7 @@ powerDialog.addEventListener('click',e=>{
   if(!first||drag?.id!==e.pointerId)return;
   yaw=T.MathUtils.clamp(yaw-(e.clientX-drag.x)*.005,-.94,.94);
   pitch=T.MathUtils.clamp(pitch+(e.clientY-drag.y)*.004,-.34,.45);
-  drag.x=e.clientX;drag.y=e.clientY;dirty=true
+  drag.x=e.clientX;drag.y=e.clientY;orbitUntil=performance.now()+150;dirty=true
  });
  for(const n of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(n,e=>{if(e.pointerId===drag?.id)drag=null});
  function prepare(car,box){
@@ -2827,10 +3005,146 @@ function park(y,box){
  weather.scene(inBay);setBay()
 }
 $('bayBtn').onclick=()=>{inBay=!inBay;setBay();dirty=true}
-O.addEventListener('change',setBay)
+function setupGarageQuality() {
+    const controls = document.createElement('div');
+    controls.id = 'garage-settings';
+    const picker = document.createElement('select');
+    picker.id = 'garage-quality';
+    picker.setAttribute('aria-label','画质');
+    picker.title = '自动根据帧率调节，手动选择后固定画质';
+    picker.add(new Option('画质：自动','auto'));
+    for (const quality of [...garageQuality].reverse()) {
+        picker.add(new Option('画质：' + quality.name,quality.id));
+    }
+    const style = document.createElement('style');
+    style.textContent = `
+        #garage-settings{position:absolute;top:10px;right:10px;z-index:2;display:grid;grid-auto-flow:column;gap:7px;pointer-events:none}
+        #garage-settings > *{position:static;pointer-events:auto;min-height:30px}
+        #garage-settings #garage-quality{font-size:12px;padding:5px 6px;border:1px solid #fff4;background:var(--dusk,#172121db);color:var(--beam,#fff6df)}
+        #garage-settings #garage-quality option{background:#18242c;color:#fff6df}
+        #garage-settings #garage-quality:focus-visible{outline:2px solid var(--tone,#ffb970)}
+        body.working #garage-quality{display:none}
+        #viewer[data-travel=on] #garage-settings{grid-template-columns:auto;grid-auto-flow:row;justify-items:end}
+        #viewer[data-travel=on] #garage-quality{grid-row:2;grid-column:1}
+        @media (max-width:850px){
+            #garage-settings{top:7px;right:7px;gap:5px}
+            #garage-settings #garage-quality{font-size:11px;padding:5px 2px}
+        }
+        @media (max-width:540px),(min-width:851px) and (max-width:910px){
+            #garage-settings{grid-auto-flow:row;grid-template-columns:auto auto}
+            #garage-settings #garage-quality{grid-row:2;grid-column:2}
+        }`;
+    document.head.append(style);
+    controls.append(picker,$('photoTime'),$('bayBtn'));
+    V.append(controls);
+
+    const key='atlas-garage-quality';
+    try {
+        const saved=localStorage.getItem(key);
+        if(saved && chooseGarageQuality(saved)) picker.value=saved;
+    } catch {}
+    picker.addEventListener('change',()=>{
+        try { localStorage.setItem(key,picker.value); } catch {}
+    });
+    // A delayed response must not overwrite a selection the player already made.
+    function restore(e) {
+        if (e.source !== parent || e.data?.kind !== 'atlas-quality-saved') return;
+        window.removeEventListener('message',restore);
+        if (chooseGarageQuality(e.data.value)) picker.value = e.data.value;
+    }
+    picker.addEventListener('change',()=>{
+        window.removeEventListener('message',restore);
+        if (chooseGarageQuality(picker.value)) parent.postMessage({kind:'atlas-quality-set',value:picker.value},'*');
+        // Driving hotkeys ignore focused form fields.
+        if (road.driving) picker.blur();
+    });
+    window.addEventListener('message',restore);
+    parent.postMessage({kind:'atlas-quality-get'},'*');
+}
+
+// Optional local readout. Do not run a second animation loop or query the GPU.
+let fpsTimer = 0, fpsFrames = 0;
+{
+    const badge = document.createElement('span');
+    badge.id = 'atlas-fps';
+    badge.style.cssText = 'position:absolute;left:10px;bottom:54px;z-index:5;pointer-events:none;padding:4px 7px;background:#09111ddb;color:#baf8c6;font-size:12px;line-height:1.3;white-space:nowrap';
+    const version = new URLSearchParams(location.search).get('atlasf')?.slice(0,6) || 'local';
+    let since;
+    function resetMeter() {
+        clearInterval(fpsTimer);
+        fpsTimer = fpsFrames = 0;
+        if (!badge.isConnected || document.hidden) return;
+        badge.textContent = 'FPS … · ' + version;
+        since = performance.now();
+        fpsTimer = setInterval(() => {
+            const now = performance.now();
+            const rate = (fpsFrames * 1000 / (now - since)).toFixed(1);
+            const quality = garageQuality[tier];
+            const car = Math.round(100*(road.driving?quality.drive:quality.car));
+            const scene = inBay && !road.driving ? Math.round(100*quality.scene) : car;
+            badge.textContent = 'FPS ' + rate + ' · ' + quality.name + ' · ' + car + '% / ' + scene + '% · ' + version + (softwareGPU ? ' · SW' : '');
+            since = now;
+            fpsFrames = 0;
+        },1000);
+    }
+    function toggleMeter() {
+        if (badge.isConnected) badge.remove();
+        else V.append(badge);
+        resetMeter();
+    }
+    document.addEventListener('visibilitychange',resetMeter);
+    window.addEventListener('garage-rendered',resetMeter);
+    window.addEventListener('keydown',e => {
+        if (e.code === 'KeyP' && e.shiftKey && !e.ctrlKey && !e.metaKey && !e.altKey && !e.repeat
+            && !e.target.isContentEditable && !/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) toggleMeter();
+    });
+    // The status panel passes pointer events through to the orbit controls.
+    let taps = 0, firstTap = 0;
+    V.addEventListener('pointerdown',e => {
+        if (!e.isPrimary || e.button !== 0) return;
+        // Orbit controls suppress native focus in the nested garage frame.
+        if (e.target === renderCanvas) window.focus();
+        const r = $('status').getBoundingClientRect();
+        if (e.clientX < r.left || e.clientX >= r.right || e.clientY < r.top || e.clientY >= r.bottom) {
+            taps = 0;
+            return;
+        }
+        if (e.timeStamp - firstTap > 1000) taps = 0;
+        if (!taps) firstTap = e.timeStamp;
+        if (++taps === 3) {
+            taps = 0;
+            toggleMeter();
+        }
+    },{capture:true,passive:true});
+}
+
+setupGarageQuality();
+let orbitActive=false, orbitUntil=0;
+O.addEventListener('start',()=>{orbitActive=true});
+O.addEventListener('end',()=>{orbitActive=false});
+O.addEventListener('change',()=>{
+    if(orbitActive)orbitUntil=performance.now()+150;
+    // Updating the entire toolbar on every pointer event forces unnecessary layout.
+    if(inBay && root && C.position.y<mode.position.y+.08){
+        C.position.y=mode.position.y+.08;
+        C.lookAt(O.target);
+    }
+    sky.position.copy(C.position);
+    reflectDirty=true;
+});
+function updateOrbitQuality(now){
+    const moving=road.driving || auto || now<orbitUntil;
+    cameraMoving=moving;
+    adaptGarage(now,moving);
+    const light=moving || tier>0;
+    if(light===atlasOrbit.value)return;
+    atlasOrbit.value=light;
+    dirty=true;
+    reflectDirty=true;
+}
 
 let points=[];function view(x=1.18,y=.409,z=1.34){road.exit();let v=new T.Vector3(x,y,z);C.position.copy(v.normalize().multiplyScalar(rad*1.15/Math.sin(Math.atan(Math.tan(C.fov*Math.PI/360)*Math.min(1,C.aspect)))));O.target.set(0,0,0);O.maxDistance=rad*15;O.minDistance=rad*.1;O.update();if(points.length){let u=new T.Vector3(1,0,0).applyQuaternion(C.quaternion),w=new T.Vector3(0,1,0).applyQuaternion(C.quaternion),f=C.position.clone().normalize(),tan=Math.tan(C.fov*Math.PI/360),d=0;for(let p of points)d=Math.max(d,p.dot(f)+(innerWidth<850?1.066:1.19)*Math.max(Math.abs(p.dot(u))/C.aspect,Math.abs(p.dot(w)))/tan);if(inBay&&mode===bay)d=Math.max(d,Math.max(1.78,2.16/C.aspect)/tan);C.position.copy(f.multiplyScalar(d));O.update()}dirty=true}
-function size(){let w=Math.max(1,V.clientWidth),h=Math.max(1,V.clientHeight);const old=C.aspect;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();
+function size(){let w=Math.max(1,V.clientWidth),h=Math.max(1,V.clientHeight);const old=C.aspect;R.setDrawingBufferSize(w,h,garageRatio(w,h,road.driving));C.aspect=w/h;C.updateProjectionMatrix();
  if(road.first){dirty=true;return}
  if(!root)view();
  else{
@@ -2850,7 +3164,7 @@ function loop(now){
  requestAnimationFrame(loop);
  if(document.hidden||document.querySelector('#carBook[open]'))return;
  if(mountGuide?.animate(now)!==false)road.step(now);/*synchronized travel*/
- if(auto)O.update();
+ if(auto)O.update(); updateOrbitQuality(now);
  if(dirty){draw();dirty=false}
 }
 requestAnimationFrame(loop)
@@ -3052,21 +3366,21 @@ async function load(i,s=0,preserve=false){
  let center=box.getCenter(new T.Vector3());root.position.copy(center).multiplyScalar(-1);S.add(root)
  points=[];model.traverse(x=>{if(x.isMesh&&!x.isInstancedMesh&&!x.userData.mountOnly){let b=x.geometry.boundingBox; for(let j=0;j<8;j++)points.push(new T.Vector3(...[0,1,2].map(k=>(j&(1<<k)?b.max:b.min).getComponent(k))).applyMatrix4(x.matrixWorld).sub(center))}});rad=box.getSize(new T.Vector3()).length()*.47
  ring=new T.GridHelper(rad*5,36,0x859399,0x809397);ring.material.transparent=true;ring.material.opacity=.09;ring.position.y=box.min.y-center.y-.03;S.add(ring);park(box.min.y-center.y-(c.group==="船只"?.006*rad:0),box)
- $('status').textContent=String(i+1).padStart(3,'0')+' / '+cars.length+'　·　'+c.skins.length+' 种外观';$('status').append(document.createElement('br'),weather.dimensions());$('status').title='当前模型外接尺寸，含显示中的配件，单位为方块'
+ $('status').textContent=String(visibleCars.indexOf(i)+1).padStart(3,'0')+' / '+visibleCars.length+'　·　'+c.skins.length+' 种外观';$('status').append(document.createElement('br'),weather.dimensions());$('status').title='当前模型外接尺寸，含显示中的配件，单位为方块'
  $('info').textContent=v[1].replace(/bbmodel\d+$/,'bbmodel')+'　｜　'+(c.slots?'可组装':'独立飞行器')+' · 共 '+(c.parts.length+mounted.length)+' 个附加组件'
  if(c.id==='oamp:ecoline')$('info').textContent='Ecoline · 模组原贴图包含未上色的彩色分区'
  if(!stay&&!road.first)view();setBay();draw();dirty=false;window.readyModel=i;window.dispatchEvent(new Event("garage-rendered"));$('fallback').hidden=true;return rad
  }catch(err){clear(model);if(no!==seq)return -1;showFallback(i,'模型加载失败，显示预览图');console.error(err);return -1}}
 function filter(initial=false){
- ids=cars.map((x,i)=>i).filter(i=>{let c=cars[i];return (!$('cat').value||c.group===$('cat').value)&&[c.title,c.id,...c.skins.map(a=>a[0])].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase())})
- $('num').textContent=ids.length+' / '+cars.length+' 个载具配置'
+ ids=visibleCars.filter(i=>{let c=cars[i];return (!$('cat').value||c.group===$('cat').value)&&[c.title,c.id,...c.skins.map(a=>a[0])].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase())})
+ $('num').textContent=ids.length+' / '+visibleCars.length+' 个载具配置'
  $('list').replaceChildren(...ids.map(i=>{let c=cars[i],b=document.createElement('button');b.value=i;b.textContent=c.title;let icon=new Image();icon.loading='lazy';icon.src=asset(thumbs[i]);b.prepend(icon);let sub=document.createElement('small');sub.textContent=c.id.split(':')[1]+'  /  '+c.skins.length+' 款';b.append(sub);b.onclick=()=>load(i);return b}))
  $('navsel').replaceChildren(...ids.map(i=>new Option(cars[i].title+' · '+cars[i].id.split(':')[1],i)));if(ids.length){
   const n=initial===true&&ids.includes(startCar)?startCar:ids[0];load(n,initial===true?startSkin:0)
   if(initial===true)$('list').querySelector('.on')?.scrollIntoView({block:'nearest'})
  }else $('status').textContent='没有匹配项 · 仍显示上一辆' 
 }
-for(let v of new Set(cars.map(c=>c.group)))$('cat').add(new Option(v,v))
+for(let v of new Set(visibleCars.map(i=>cars[i].group)))$('cat').add(new Option(v,v))
 $('cat').onchange=$('q').oninput=filter;$('navsel').onchange=e=>load(+e.target.value);$('skin').onchange=e=>load(cur,+e.target.value,true)
 for(let a of [-1,1])$(a<0?'prev':'next').onclick=()=>{if(!ids.length)return;load(ids[(ids.indexOf(cur)+a+ids.length)%ids.length]);$('list').querySelector('.on')?.scrollIntoView({block:'nearest'})}
 $('home').onclick=()=>view();$('side').onclick=()=>view(1,0,0);$('topv').onclick=()=>view(0,1,.00001);$('part').onclick=()=>{attached=!attached;if(group)group.visible=attached;load(cur,currentSkin,true);$('part').classList.toggle('on',attached);dirty=true}

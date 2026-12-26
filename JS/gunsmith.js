@@ -537,7 +537,7 @@
           (slots.length ? '<div class="gs-slots">' + slots.map(function (s) { return slotCard(gs || {}, s, attData(state.attachments[s])); }).join("") + '</div>' : '<div class="guide-note">' + icon("info", 18) + '<div>这把枪没有可选配件。</div></div>') +
         (slots.some(k=>window.WZ_CRAFT?.recipes[state.attachments[k]])?'<div class="craft-tabs">'+slots.map(k=>{
            const id=state.attachments[k];
-           return window.WZ_CRAFT.recipes[id]?'<button data-go="#/me/recipes/'+encodeURIComponent(id)+'">'+esc(SLOT_NAMES[k]||k)+'配方</button>':'';
+           return window.WZ_CRAFT.recipes[window.WZ_CRAFT.aliases[id]||id]?'<button data-go="#/item/'+encodeURIComponent(id)+'">'+esc(SLOT_NAMES[k]||k)+'配方</button>':'';
          }).join('')+'</div>':'')+
         '</div></div>' +
         '<div class="gs-bench-col"><div class="section"><div class="section-head"><div class="section-title">枪械数值</div><div class="gs-legend"><span class="good">绿=改善</span><span class="bad">红=变差</span></div></div>' +

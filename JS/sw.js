@@ -1,6 +1,6 @@
 /* 亡者世界 · 仅处理本图鉴的静态资源，不缓存 API、用户信息和其他站点。 */
 const PREFIX = "wz-field:" + self.registration.scope + ":";
-const CACHE = PREFIX + "guide-organized-5-11-23-853a5fa155c4-eec0efbda3";
+const CACHE = PREFIX + "guide-md-08f0bda16a8b1ace";
 const CORE = ["../Models/garage-index.js","../JS/manual/art.js","../JS/manual/reader.js","../CSS/reader.css","../JS/pages/02bb4ade710f3e.js","../JS/pages/090c1050c839e4.js","../JS/pages/16cd0a703e453d.js","../JS/pages/170c6789f43217.js","../JS/pages/3c1b88b4f63a54.js","../JS/pages/5ecb4a40583186.js","../JS/pages/7dd53987d719df.js","../JS/pages/9274bbcec8d961.js","../JS/pages/a8725b2c04f41e.js","../JS/pages/ace50609d7fe2a.js","../JS/pages/b840162baddc70.js","../JS/pages/f581aaa9979cd3.js","../JS/pages/garage.js","../JS/pages/workshop-7b50a2ae15c7.js","../CSS/pages-08c6ffd1e3dd02.css","../CSS/pages-5bbd495652b84f.css","../CSS/pages-5dea349f64dd43.css","../CSS/pages-72be365b349ea9.css","../CSS/pages-764dce425ad470.css","../CSS/pages-773414de1d3bce.css","../CSS/pages-839d3af1d75608.css","../CSS/pages-b1c993473b2235.css","../CSS/pages-c92ab6a9d7d7f7.css","../CSS/pages-d332cd6db564fe.css","../CSS/pages-d59810547b590f.css","../CSS/pages-e83d32f80406fd.css"].concat([
   "../Images/web/ui/story-echo_shard.png",
   "../Images/web/ui/story-written_book.png",

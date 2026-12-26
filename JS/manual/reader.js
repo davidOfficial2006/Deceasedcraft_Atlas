@@ -16,6 +16,7 @@
   const short={中文版:'cn',English:'en',网页版资料:'old'};
   window.WZManual={
     catalog:d=>{docs=d},
+    openArchive:lang=>open({dataset:{language:lang},hasAttribute:k=>k==='data-archive'}).catch(problem),
     index:(group,rows)=>{indexes[group]=rows},
     page:(i,s)=>{data.set(i,s)}
   };
@@ -174,6 +175,14 @@
     if(a){
       e.preventDefault();
       const href=a.getAttribute('href');
+      if(href.startsWith('../../HTML/index.html#/world/garage/')){
+        const route=href.slice(href.indexOf('#'));
+        if(/^#\/world\/garage\/[\w.-]+%3A[\w.-]+\?skin=\d+$/i.test(route)){
+          dialog.close();
+          location.hash=route;
+        }
+        return;
+      }
       if(/^https?:\/\//i.test(href)){window.open(href,'_blank','noopener,noreferrer');return}
       const url=new URL(href,'https://manual.invalid/'+path(current));
       const index=docs.findIndex(([p])=>p===decodeURIComponent(url.pathname.slice(1)));
