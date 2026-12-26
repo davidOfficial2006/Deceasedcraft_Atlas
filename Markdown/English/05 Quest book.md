@@ -1,0 +1,4941 @@
+# Quest book
+
+[← Back to contents](00%20Contents.md)
+
+## Story Quests
+
+### The First Days
+
+- **Talents and Specialization** (requires: Welcome to DeceasedCraft!)
+  - Pressing [F10] will open up your skill tree. Once enough EXP is earned in a skill, it will provide a perk point that can be used to enhance your abilities. Skills can be levelled up by doing their respective actions: Combat: Killing enemies with melee weapons Precision: Killing enemies with ranged weapons Defense: Taking damage from enemies Vitality: Recovering health Athlethics: Running, jumping and swimming Endurance: Taking damage, athletics Spelunker: Mining ores
+  - Tasks: Tick to complete
+  - Rewards: [Leather Boots](Items/05%20Armor.md#k-minecraft-leather-boots) ×1
+- **Craft - Nature's Compass** (requires: Suburb Residential District)
+  - Districts are limited to generating in a specific set of biomes, which can be located using the Nature's Compass. The full list of biomes for each District can be found in the main quest their respective District Chapter. The Nature's Compass needs to be charged, which can be done by crafting it with a Battery. Locating a biome costs EXP. NOTE: The compass will always guide you to the closest biome of that type within 10000 blocks, so travel in the opposite direction if the biome you find doesn't end up suitable for you!
+  - Tasks: Tick to complete; Hand in [Nature's Compass](Items/11%20Materials%20and%20misc.md#k-naturescompass-naturescompass) ×1
+  - Rewards: 300 XP
+- **Welcome to DeceasedCraft!**
+  - IMPORTANT NOTES WHEN STARTING: If you've just started a new world, you will have one day of relative safety where no zombies will spawn. Use it to familiarize yourself with the guidebook! WARNING: While world generation will try to place you in the Suburb Residential District, the district may still be too small to sucessfully survive in. If that is the case, you may want to consider re-generating a new world.
+  - Tasks: Tick to complete
+  - Rewards: [Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-baseball-bat) ×1
+- **The Nether and the End** (requires: Welcome to DeceasedCraft!)
+  - The Nether and the End do not exist in this modpack. Instead, you will have to loot their resources from the city.
+  - Tasks: Tick to complete
+  - Rewards: [Leather Pants](Items/05%20Armor.md#k-minecraft-leather-leggings) ×1
+- **Craft or Loot - Backpack** (requires: Suburb Residential District)
+  - Consider obtaining a backpack as soon as possible to store your items. They can be found in suburban houses, or crafted manually. NOTE: You are limited to only having one backpack at a time. Carrying more backpacks in your inventory will slow you down!
+  - Tasks: Hand in [Backpack](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-backpack) ×1
+  - Rewards: [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple) ×1
+- **Unavoidable Infection** (requires: Welcome to DeceasedCraft!)
+  - All zombies have a chance to infect their victims upon making contact during an attack. The infection progresses slowly through 5 stages. Letting it take over will result in your character becoming a zombie. Stronger zombies have higher infection chances. Higher tiers of armor can reduce this chance.
+  - Tasks: Tick to complete
+  - Rewards: [Leather Tunic](Items/05%20Armor.md#k-minecraft-leather-chestplate) ×1
+- **Loot - Golden Apples** (requires: Unavoidable Infection)
+  - The only cure for the infection is by eating golden apples. As they cannot be crafted yet, you will have to loot them from medical buildings. In your starting district, this is the Polyclinic — but beware, it is heavily guarded.
+  - Tasks: Tick to complete
+  - Rewards: [Apple Juice](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-apple-juice) ×1
+- **The First Days** (requires: Welcome to DeceasedCraft!)
+  - This modpack is split into 6 districts, each with increasing difficulty and more extreme temperatures. Your starting district is the Suburb Residential district, which is relatively peaceful. As you visit new buildings in the district, they will be shown in their respective District Chapter. You can browse to the relevant District Chapter by clicking the book icon beside the district quest in this chapter, or by clicking on the linked quest icon on the upper left of the respective quest. We recommend gearing up in your starting district before trying to move onwards.
+  - Tasks: Tick to complete
+  - Rewards: [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage) ×1
+- **Craft or Loot - Canteen** (requires: Suburb Residential District)
+  - Canteens can be looted from suburban houses, or crafted. An added benefit is that water stored in it will be automatically purified. However, looted drinks will usually be a more effective way of restoring thirst. Information on how to obtain and purify water can be found in the Survival chapter.
+  - Tasks: Hand in [Empty Canteen](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-canteen) ×1
+  - Rewards: [Porpsi](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-porpsi) ×1
+- **Craft or Loot - Healing Items** (requires: Suburb Residential District)
+  - Looted string and wool can be crafted into bandages, which provide a small amount of healing. You should aim to have a healthy supply of these, as they are the main way of restoring health. Information on the body part health system in this mod, as well as how to craft and use medical items, can be found in the Survival chapter.
+  - Tasks: Tick to complete
+  - Rewards: [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage) ×1
+- **Loot - Supplies and Weapons** (requires: Suburb Residential District)
+  - Most buildings contain food and water, as well as weapons and armor. Once you have discovered a building, it will show up in its District Chapter along with a list of potential loot types. It is recommended you check the chapter often, as buildings may have a chance to spawn rare loot that you may otherwise miss!
+  - Tasks: Tick to complete
+  - Rewards: [Vegetable Sandwich](Items/11%20Materials%20and%20misc.md#k-bakery-vegetable-sandwich) ×1
+- **Moving Onwards: Hot Biomes** (requires: Craft - Nature's Compass)
+  - Insulate your armor with common cooling coats before travelling to the Highrise Office District. WARNING: It is recommended to insulate all 4 pieces of your armor — while you can travel with less, you may still freeze or overheat depending on time of day and season! Refer to the Temperature chapter for more information on temperature management and insulation.
+  - Tasks: Hand in [Common Cooling Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cooling-coat-1) ×3
+  - Rewards: One random: [String](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string), [Cold String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cold-string), [Warm String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-warm-string), [Cloth](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-cloth)
+- **Loot - Iron**
+  - Tier 2 districts contain iron, which can be used to craft the second tier of weapons and armor. Refer to the Armor Sets and Melee Weapons chapters for a list of all craftable weapons and armor.
+  - Tasks: Tick to complete; Hand in [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×1
+  - Rewards: [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×2
+- **Loot - Steel**
+  - If you did not automate it, steel can be looted in Tier 3 districts. Consider setting up iron and steel production! Steps to producing steel can be found in the Immersive Engineering and Advanced Materials chapters.
+  - Tasks: Tick to complete; Hand in [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) ×1
+  - Rewards: [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) ×2
+- **Loot - Basic Armor Components**
+  - Basic Armor Components are required to make and repair iron gear. It is recommended to save armor components for repairs, as iron gear can be easily looted in the city. A list of Tier 2 armor sets can be found in the Armor Sets chapter.
+  - Tasks: Hand in [Basic Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-armor-component) ×1; Tick to complete
+  - Rewards: [Basic Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-armor-component) ×1
+- **Tech | Loot - Refined Storage** (requires: Highrise Office District)
+  - Office buildings in Tier 2 districts contain an abundance of Refined Storage components. If you haven't already, we recommend setting up a Refined Storage system for easier storage and management of all your items. For more information, please consult the Refined Storage chapter.
+  - Tasks: Tick to complete
+  - Rewards: [Storage Housing](Items/11%20Materials%20and%20misc.md#k-refinedstorage-storage-housing) ×1
+- **Loot - Intermediate Armor Components**
+  - Intermediate Armor Components are required to make and repair steel gear. Steel gear is quite rare, and it is likely you will need to manually craft a set. A list of Tier 3 armor sets can be found in the Armor Sets chapter.
+  - Tasks: Hand in [Intermediate Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-armor-component) ×1; Tick to complete
+  - Rewards: [Intermediate Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-armor-component) ×1
+- **Tech | Craft - Vehicles** (requires: The Subway)
+  - It is likely some districts will be located a considerable distance away from your starting location. This is because districts are tied to vanilla world generation. Consider making or finding a car, train or plane to shorten the travel time! WARNING: Complex vehicles like planes and helicopters will require blueprints that must be looted from higher tier districts! Consider repairing damaged vehicles in the city instead. Consult the Transportation tab in the questbook for more information.
+  - Tasks: Hand in [Advanced Engine](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-engine) ×1; Hand in [Diesel Engine](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-diesel-engine) ×1; Tick to complete
+  - Rewards: [Advanced Engine](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-engine) ×1; [Modular Diesel Engine](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-large-diesel-engine) ×1
+- **Rediscovering the Cure** (requires: The Wasteland)
+  - You may have learned to survive, but rebuilding civilization will take more than just skill and perseverance. To truly escape the infection, you must learn to conquer it, a process which starts by rediscovering the methods used to craft the cure. The real story begins now.
+  - Tasks: Tick to complete
+  - Rewards: [Apple Pie](Items/07%20Food%20and%20medical.md#k-bakery-apple-pie) ×1
+- **Basic Combat Guide** (requires: Talents and Specialization)
+  - Skill books provide a fixed amount of experience towards the skill, with higher tiers providing more experience. They can be found in Tier 2 districts and onwards. Be sure to check the loot tables for each building in the Districts chapter, once you have discovered them!
+  - Tasks: Hand in [Basic Combat Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-combat-guide) ×1
+  - Rewards: [Intermediate Combat Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-combat-guide) ×1
+- **Basic Precision Guide** (requires: Talents and Specialization)
+  - Skill books provide a fixed amount of experience towards the skill, with higher tiers providing more experience. They can be found in Tier 2 districts and onwards. Be sure to check the loot tables for each building in the Districts chapter, once you have discovered them!
+  - Tasks: Hand in [Basic Precision Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-precision-guide) ×1
+  - Rewards: [Intermediate Precision Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-precision-guide) ×1
+- **Basic Defense Guide** (requires: Talents and Specialization)
+  - Skill books provide a fixed amount of experience towards the skill, with higher tiers providing more experience. They can be found in Tier 2 districts and onwards. Be sure to check the loot tables for each building in the Districts chapter, once you have discovered them!
+  - Tasks: Hand in [Basic Defense Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-defense-guide) ×1
+  - Rewards: [Intermediate Defense Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-defense-guide) ×1
+- **Basic Vitality Guide** (requires: Talents and Specialization)
+  - Skill books provide a fixed amount of experience towards the skill, with higher tiers providing more experience. They can be found in Tier 2 districts and onwards. Be sure to check the loot tables for each building in the Districts chapter, once you have discovered them!
+  - Tasks: Hand in [Basic Vitality Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-vitality-guide) ×1
+  - Rewards: [Intermediate Vitality Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-vitality-guide) ×1
+- **Basic Athlete Guide** (requires: Talents and Specialization)
+  - Skill books provide a fixed amount of experience towards the skill, with higher tiers providing more experience. They can be found in Tier 2 districts and onwards. Be sure to check the loot tables for each building in the Districts chapter, once you have discovered them!
+  - Tasks: Hand in [Basic Athlete Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-athlete-guide) ×1
+  - Rewards: [Intermediate Athlete Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-athlete-guide) ×1
+- **Basic Endurance Guide** (requires: Talents and Specialization)
+  - Skill books provide a fixed amount of experience towards the skill, with higher tiers providing more experience. They can be found in Tier 2 districts and onwards. Be sure to check the loot tables for each building in the Districts chapter, once you have discovered them!
+  - Tasks: Hand in [Basic Endurance Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-endurance-guide) ×1
+  - Rewards: [Intermediate Endurance Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-endurance-guide) ×1
+- **Stack Upgrade Starter Tier** (requires: Backpack Upgrades)
+  - Stack Upgrades allow your backpack to store larger stacks of items, exceeding the normal 64 item limit. The tier of stack upgrade acts as a multiplier to the base stack size. NOTE: Multiple tiers of stack upgrades can be combined for even larger stacks!
+  - Tasks: Hand in [Stack Upgrade Starter Tier](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-stack-upgrade-starter-tier) ×1
+- **Backpack Upgrades** (requires: Craft or Loot - Backpack)
+  - Backpacks can be further upgraded to expand their inventory capacity, or to add useful features. A selection of useful upgrades are listed, but there are many more. Experiment to see what works for you! All backpack upgrades use an Upgrade Base.
+  - Tasks: Hand in [Upgrade Base](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-upgrade-base) ×1
+  - Rewards: [Upgrade Base](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-upgrade-base) ×1
+- **Battery Upgrade** (requires: Backpack Upgrades)
+  - The Battery Upgrade allows your backpack to be charged in a Charger to store RF. The stored RF can then be used to power other equipment like Portable Grids, which are an alternative to backpacks. More information on Portable Grids and Refined Storage can be found in the Refined Storage chapter.
+  - Tasks: Hand in [Battery Upgrade](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-battery-upgrade) ×1
+- **Feeding Upgrade** (requires: Backpack Upgrades)
+  - The Feeding Upgrade allows you to automatically consume food from your backpack, saving your hotbar slots. WARNING: The feeding upgrade will attempt to consume any food item starting from the top left inventory slot of the backpack, regardless of what it is!
+  - Tasks: Hand in [Feeding Upgrade](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-feeding-upgrade) ×1
+- **Kitchen 101** (requires: Loot - Supplies and Weapons)
+  - If you have the resources, consider preparing your food instead of eating it raw, as cooked meals restore more hunger. You will need a Pot on top of a Stove in order to cook meals. Both of these can be looted from houses.
+  - Tasks: Hand in [Stove](Items/12%20Blocks%20and%20decoration/farmersdelight.md#k-farmersdelight-stove) ×1; Hand in [Cooking Pot](Items/12%20Blocks%20and%20decoration/farmersdelight.md#k-farmersdelight-cooking-pot) ×1
+  - Rewards: [Cabbage](Items/07%20Food%20and%20medical.md#k-farmersdelight-cabbage) ×4; [Potato](Items/07%20Food%20and%20medical.md#k-minecraft-potato) ×4
+- **Cabbage Rolls** (requires: Kitchen 101)
+  - Use potatoes and cabbages to craft cabbage rolls in the stove. Eating a wide variety of food will increase your maximum health, as well as provide other benefits, a list of which can be found in the Survival chapter. A list of other cooking recipes can be found by typing #eaten into JEI.
+  - Tasks: Hand in [Cabbage Rolls](Items/07%20Food%20and%20medical.md#k-farmersdelight-cabbage-rolls) ×1
+  - Rewards: [Cabbage Rolls](Items/07%20Food%20and%20medical.md#k-farmersdelight-cabbage-rolls) ×5
+- **Moving Onwards: Cold Biomes** (requires: Craft - Nature's Compass)
+  - Insulate your armor with common warming coats before travelling to the Highrise Residential District. WARNING: It is recommended to insulate all 4 pieces of your armor — while you can travel with less, you may still freeze or overheat depending on time of day and season! Refer to the Temperature chapter for more information on temperature management and insulation.
+  - Tasks: Hand in [Common Warming Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heating-coat-1) ×3
+  - Rewards: One random: [String](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string), [Cold String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cold-string), [Warm String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-warm-string), [Cloth](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-cloth)
+- **Moving Onwards: Hotter Biomes** (requires: Moving Onwards: Hot Biomes)
+  - Insulate your armor with rare cooling coats before travelling to the Highrise Hotel District. WARNING: It is recommended to insulate all 4 pieces of your armor — while you can travel with less, you may still freeze or overheat depending on time of day and season! Refer to the Temperature chapter for more information on temperature management and insulation.
+  - Tasks: Hand in [Rare Cooling Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cooling-coat-2) ×3
+  - Rewards: One random: [String](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string), [Cold String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cold-string), [Warm String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-warm-string), [Cloth](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-cloth)
+- **Moving Onwards: Colder Biomes** (requires: Moving Onwards: Cold Biomes)
+  - Insulate your armor with rare warming coats before travelling to the Retail District. WARNING: It is recommended to insulate all 4 pieces of your armor — while you can travel with less, you may still freeze or overheat depending on time of day and season! Refer to the Temperature chapter for more information on temperature management and insulation.
+  - Tasks: Hand in [Rare Warming Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heating-coat-2) ×3
+  - Rewards: One random: [String](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string), [Cold String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cold-string), [Warm String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-warm-string), [Cloth](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-cloth)
+- **District Loot** (requires: Highrise Office District)
+  - The Highrise Office District contains an abundance of Refined Storage components, as well as general redstone related items. It also is a decent source of blaze rods and brewing ingredients. A rough outline of the loot table for each building can be found in the Districts chapter, once you have discovered the building.
+  - Tasks: Tick to complete
+  - Rewards: [Blaze Powder](Items/11%20Materials%20and%20misc.md#k-minecraft-blaze-powder) ×1
+- **District Loot** (requires: Highrise Residential District)
+  - The Highrise Residential District contains backpack upgrades, protection upgrade parts, and T2 resources. It also is a decent source of armor components, ammo, and weapons. A rough outline of the loot table for each building can be found in the Districts chapter, once you have discovered the building.
+  - Tasks: Tick to complete
+  - Rewards: [Diamond](Items/11%20Materials%20and%20misc.md#k-minecraft-diamond) ×1
+- **The Subway** (requires: Craft - Nature's Compass)
+  - Subway tunnels are ideal for travelling long distances between cities. While it would be best to bring a car or build a train, simply running through them can be a safe way to navigate the world. Locate a subway station, or dig down to the tunnels.
+  - Tasks: Tick to complete
+  - Rewards: [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion) ×1
+- **Dealing with Radiation** (requires: Retail District, Highrise Hotel District)
+  - Travelling to the Wasteland or dealing with radioactive blocks such as Uranium will slowly irradiate you, which will cause negative effects and eventually, death. WARNING: It is highly recommended to familarize yourself with the Radiation chapter of the guidebook before you proceed further.
+  - Tasks: Hand in [Gas Mask](Items/08%20Tools.md#k-hazardous-gasmask) ×1
+  - Rewards: [Pills](Items/07%20Food%20and%20medical.md#k-hazardous-pills) ×1
+- **Loot - Advanced Armor Components** (requires: The Wasteland)
+  - Advanced Armor Components are required to make and repair netherite gear. A list of Tier 4 armor sets can be found in the Armor Sets chapter.
+  - Tasks: Hand in [Advanced Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-advanced-armor-component) ×1; Tick to complete
+  - Rewards: [Advanced Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-advanced-armor-component) ×1
+- **(untitled)** (requires: Highrise Hotel District)
+  - The Hotel District is an excellent source of money, which can be used to trade with NPCs once you have completed their story quests. It also is the best place to loot rifles and their ammuntion. A rough outline of the loot table for each building can be found in the Districts chapter, once you have discovered the building.
+  - Tasks: Tick to complete
+  - Rewards: [High Value Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-highvaluemoneyblock) ×1
+- **District Loot** (requires: Retail District)
+  - The Retail District contains the Gunstore, as well as Pills to combat radiation and Gas Masks in the Terrace Plaza Mall. Shops containing loot for Immersive Engineering and Create components can also be found here. A rough outline of the loot table for each building can be found in the Districts chapter, once you have discovered the building.
+  - Tasks: Tick to complete
+  - Rewards: [MRE](Items/07%20Food%20and%20medical.md#k-apocalypsenow-mre) ×1
+- **District Loot** (requires: The Wasteland)
+  - The Wasteland District contains the C-07 Laboratory, as well as the Military Base. It is rich in Netherite and advanced materials. High-tier weapons and ammunition can also be found. A rough outline of the loot table for each building can be found in the Districts chapter, once you have discovered the building.
+  - Tasks: Tick to complete
+  - Rewards: [Filter](Items/11%20Materials%20and%20misc.md#k-hazardous-filter) ×1
+- **Loot - Netherite** (requires: The Wasteland)
+  - The Wasteland is the primary source of Ancient Debris. Processing it into Netherite will require the use of an Arc Furnace. Steps to producing steel can be found in the Immersive Engineering chapter.
+  - Tasks: Tick to complete; Hand in [Ancient Debris](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-ancient-debris) ×1
+  - Rewards: [Netherite Scrap](Items/11%20Materials%20and%20misc.md#k-minecraft-netherite-scrap) ×1
+- **Basic Spelunker Guide** (requires: Talents and Specialization)
+  - Skill books provide a fixed amount of experience towards the skill, with higher tiers providing more experience. They can be found in Tier 2 districts and onwards. Be sure to check the loot tables for each building in the Districts chapter, once you have discovered them!
+  - Tasks: Hand in [Basic Spelunker Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-spelunker-guide) ×1
+  - Rewards: [Intermediate Spelunker Guide](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-spelunker-guide) ×1
+- **Stack Upgrade Tier 1** (requires: Stack Upgrade Starter Tier)
+  - Tasks: Hand in [Stack Upgrade Tier 1](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-stack-upgrade-tier-1) ×1
+- **Stack Upgrade Tier 2** (requires: Stack Upgrade Tier 1)
+  - Tasks: Hand in [Stack Upgrade Tier 2](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-stack-upgrade-tier-2) ×1
+- **Stack Upgrade Tier 3** (requires: Stack Upgrade Tier 2)
+  - Tasks: Hand in [Stack Upgrade Tier 3](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-stack-upgrade-tier-3) ×1
+- **Stack Upgrade Tier 4** (requires: Stack Upgrade Tier 3)
+  - Tasks: Hand in [Stack Upgrade Tier 4](Items/11%20Materials%20and%20misc.md#k-sophisticatedbackpacks-stack-upgrade-tier-4) ×1
+- **Not for the faint hearted.** (requires: Welcome to DeceasedCraft!)
+  - A secret modifier can be accessed by running /apocalypseMode. It is an addition on top of your current difficulty. OP permissions are required to run this command. Notable changes include: - Miner zombies have a chance to spawn, and block breaking speed is doubled - Zombies can spawn with armor and weapons according to district tier - Zombies have a chance to spawn with ender pearls - Zombie animals can spawn WARNING: This mode is tailored for players looking for a challenge on top of the designed difficulty — playing it on hard may not be beatable!
+  - Tasks: Tick to complete
+
+### Seeking the Cure
+
+- **The Cure** (requires: The Precursor)
+  - Combine Formula X with an ordinary apple to make a golden apple. If you've successfully automated things up to this point, congratulations — humanity has regained its ability to make a cure for the infection! However… without access to the dimension the reagent originates from, the timer has merely been delayed. Perhaps... perhaps we need to go deeper. END OF CURRENT CONTENT
+  - Tasks: Hand in [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple) ×1
+  - Rewards: 500 XP
+- **The X Factor** (requires: The Wasteland)
+  - After the cure was created, many laboratories banded together in hopes of finding a way to speed up the painfully slow production process — or subsitute the alien materials used entirely. Though their efforts came too late to save themselves, it seems their work was not in vain. While the method of making more of this reagent is now locked behind a deactivated portal, there should be enough of it left here to finish the cure — if you have the proper knowledge.
+  - Tasks: Hand in [X Factor](Items/08%20Tools.md#k-deceasedcraft-x-factor) ×1
+  - Rewards: 30 levels
+- **The Wasteland** (requires: Seeking the Source)
+  - The source of the apocalypse, the Wasteland is all that remains after both being overrun by infected and the catastrophic meltdown of its many nuclear reactors. Find the laboratory at the heart of it all, and uncover its secrets...
+  - Tasks: biome
+  - Rewards: 300 XP
+- **Seeking the Source** (requires: Understanding the Basics)
+  - Rumors say that the outbreak came from another world, the portal to which is hidden in a lab deep in what is now a radioactive wasteland… but a long journey lies ahead. In order to survive the radiation, you'll need to find or purchase a Gas Mask. WARNING: It is highly recommended to familarize yourself with the Radiation chapter of the guidebook before you proceed further.
+  - Tasks: Hand in [Gas Mask](Items/08%20Tools.md#k-hazardous-gasmask) ×1
+  - Rewards: 100 XP
+- **Seeking the Cure**
+  - The cure seemingly only treats the infection. It does nothing to prevent it. What remains in the ruined hospitals and polyclinics dwindles day by day. Without a means to make more, eventually, some day, it will run out. And if it does, the last hope of restoring civilization dies with it. Perhaps you've learned of this truth through hard-fought survival. Perhaps you simply wish to change the course of fate. All you need is to rediscover the cure's method of manufacture.
+  - Tasks: Tick to complete
+  - Rewards: [Apple](Items/07%20Food%20and%20medical.md#k-minecraft-apple) ×1
+- **Gather Research - Highrise Office District** (requires: Understanding the Basics)
+  - The Courtyard Office towers above even the skyscrapers of the highrise office district. Intel suggests a high-ranking office worker staying there has come into possession of research on the cure.
+  - Tasks: Hand in [Research Paper 1](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-research-paper-1) ×1
+- **Gather Research - Highrise Hotel District** (requires: Understanding the Basics)
+  - Rumors suggest a key piece of the cure research is up for for sale at the Casino, every gambler's favorite place. Take it for yourself, or find someone who knows where it is.
+  - Tasks: Hand in [Research Paper 4](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-research-paper-4) ×1
+- **Gather Research - Wasteland** (requires: The Wasteland)
+  - Visit the C-07 Laboratory and uncover the secrets behind the outbreak. Rumors claim that one of the key ingredients for the cure was produced here. If there is any research on the cure at all, it will definitely be found in there.
+  - Tasks: Hand in [Research Paper 5](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-research-paper-5) ×1
+- **Gather Research - Retail District** (requires: Understanding the Basics)
+  - There are rumors that some scientists managed to take refuge in the Terrace Plaza Mall, one of the largest malls in the city. You may be able to get information on the cure from them... or loot it from where they died.
+  - Tasks: Hand in [Research Paper 3](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-research-paper-3) ×1
+- **Gather Research - Highrise Residential District** (requires: Understanding the Basics)
+  - A group of students claim to have rediscovered the method for recreating the cure, but contact with them was lost soon after. If what they say is true, the research papers should be in the Vertical School.
+  - Tasks: Hand in [Research Paper 2](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-research-paper-2) ×1
+- **The Catalog** (requires: Gather Research - Highrise Residential District, Gather Research - Retail District, Gather Research - Highrise Office District, Gather Research - Highrise Hotel District, Gather Research - Wasteland)
+  - Collecting the papers only further reinforces your suspicions — a cure was made, but it was incomplete, only treating the symptons and doing nothing to prevent re-infection. Nonetheless, it can be re-made with the help of a reagent called the X Factor, which the papers say contains materials that do not originate from this dimension. While the stock of that reagent seems to be limited, there should be enough to make as many apples as you desire — assuming you can find it.
+  - Tasks: Hand in [Research Book](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-research-book) ×1
+  - Rewards: 30 levels
+- **The Precursor** (requires: The Catalog, The X Factor)
+  - With both the research book and the X Factor, you are finally ready to take on the challenge of manufacturing the cure. Automate it if you wish, or just make one trial run — the choice is yours.
+  - Tasks: Hand in [Formula X](Black%20Room.md#k-deceasedcraft-formula-x) ×1
+  - Rewards: 30 levels
+- **Understanding the Basics** (requires: Seeking the Cure)
+  - The facts are simple: Despite society's rapid collapse, a cure had been made and was being distributed. Of course, that doesn't mean you can make more right now, but it wouldn't hurt to have a good stockpile in case of the worst. At the moment, your best shot of getting your hands on a large quantity would be by looting medical facilities.
+  - Tasks: Hand in [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple) ×10
+  - Rewards: 100 XP
+
+## Districts
+
+### Introduction To Districts
+
+- **Craft - Animal Pens** (requires: Settling Down)
+  - You can craft animal pens to compact large herds of animals into a single block. Not only is this better for performance, it also allows for easier interaction and harvesting.
+  - Tasks: Tick to complete; Hand in [Animal Pen](Items/12%20Blocks%20and%20decoration/animal_pen.md#k-animal-pen-animal-pen-oak) ×1
+  - Rewards: [Guide Book](Items/11%20Materials%20and%20misc.md#k-patchouli-guide-book) ×1
+- **Locating Survivors** (requires: Craft - Nature's Compass)
+  - NPCs can be found with the Survivor Radar, a lootable item found in the Suburban Residential District. Completing their quests will allow you to trade with them, allowing for a renewable source of some important resources. Active quests can be tracked using [F8]. NOTE: The Survivor Radar only shows NPCs in generated chunks - you may have to explore more if no signals are found! For more information on where NPCs can be found, consult the respective District Chapter.
+  - Tasks: Hand in [Survivor Radar](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-survivor-radar) ×1
+  - Rewards: [Leather Cap](Items/05%20Armor.md#k-minecraft-leather-helmet) ×1
+- **Settling Down** (requires: Craft - Nature's Compass)
+  - Consider locating a suitable place to establish a permanent base. Popular choices are tall buildings, or easily defendable open fields. You can find specific buildings to live in using the Building Radar.
+  - Tasks: Tick to complete
+  - Rewards: [Iron Pickaxe](Items/08%20Tools.md#k-minecraft-iron-pickaxe) ×1
+- **Tech | Loot - Power** (requires: Settling Down)
+  - Many components needed to set up both Create and Immersive Engineering's power generation can be looted in the city. For now, the simplest power sources would be Water Wheels for Create, and Thermoelectric Generators for Immersive Engineering. For more information, consult the Create and Immersive Engineering chapters.
+  - Tasks: Tick to complete; Hand in [Thermoelectric Generator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-thermoelectric-generator) ×1
+  - Rewards: [Thermoelectric Generator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-thermoelectric-generator) ×1
+- **Moving Survivors** (requires: Locating Survivors)
+  - NPCs can be picked up and moved around by sneak-right clicking them with an empty hand. For best results, aim down at their feet. You can then place them in a train, or carry them while driving to move them to safer locations. For more information on where NPCs can be found, consult the respective District Chapter.
+  - Tasks: Tick to complete
+  - Rewards: 100 XP
+- **Tech - Early Steel** (requires: Settling Down)
+  - Immersive Engineering allows for the production of steel from iron, a Tier 3 material. If you have an established base, setting up steel production will make exploring further much easier. For more information, consult the Create and Immersive Engineering chapters.
+  - Tasks: Tick to complete; Hand in [Blast Brick](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-blastbrick) ×1
+  - Rewards: 100 XP
+- **Building Radar** (requires: Craft - Nature's Compass)
+  - Not sure what building you're at? Want to find a specific building? Craft or find a Building Radar and charge it. You can charge it by crafting it with a Battery, or a charging station. You can loot various flyers which will allow you to search for specific buildings. WARNING: Be aware that searching for buildings may cause lag as new chunks are generated! Information on where to find flyers can be found by looking at the building loot tables in their respective District Chapter.
+  - Tasks: Hand in [Radar](Items/08%20Tools.md#k-lostradar-radar) ×1
+- **Building Catalog** (requires: Building Radar)
+  - The Building Catalogue is used to register buildings you find into the Questbook. Use it by heading inside a building and [Right-Clicking]. Once registered, the Questbook will show a list of potential lootable items for that building, and the building's loot table will be visible in JEI.
+  - Tasks: Hand in [Building Catalog](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-building-catalog) ×1
+
+### T1 | Suburb Residential District
+
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/suburb_residential/building_residentiala`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Guns and Ammunition; Notable Loot: Insulation; Notable Loot: Valuables; Notable Loot: Armor Sets; Notable Loot: Advanced Materials; Notable Loot: Lore; Notable Loot: Upgrade Parts; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/suburb_residential/building_residentialb`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Guns and Ammunition; Notable Loot: Insulation; Notable Loot: Valuables; Notable Loot: Lore; Notable Loot: Advanced Materials; Notable Loot: Armor Sets; Notable Loot: Upgrade Parts; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/suburb_residential/building_residentialc`
+  - Rewards: Notable Loot: Insulation; Notable Loot: Medical Items; Notable Loot: Create Components; Notable Loot: Valuables; Notable Loot: Lore; Notable Loot: Advanced Materials; Notable Loot: Armor Sets; Notable Loot: Upgrade Parts; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/suburb_residential/building_residentiald`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Insulation; Notable Loot: Armor Sets; Notable Loot: Lore; Notable Loot: Advanced Materials; Notable Loot: Flyers; Notable Loot: Upgrade Parts
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/suburb_residential/multi_residentiale`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Insulation; Notable Loot: Meat; Notable Loot: Upgrade Parts; Notable Loot: Armor Sets; Notable Loot: Lore; Notable Loot: Advanced Materials; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/suburb_residential/multi_residentialf`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Insulation; Notable Loot: Meat; Notable Loot: Upgrade Parts; Notable Loot: Armor Sets; Notable Loot: Lore; Notable Loot: Blueprints; Notable Loot: Advanced Materials; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/suburb_residential/multi_residentialsurvivor`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Insulation; Notable Loot: Meat; Notable Loot: Upgrade Parts; Notable Loot: Create Components; Notable Loot: Armor Sets; Notable Loot: Advanced Materials
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/suburb_residential/building_gasstation`
+  - Rewards: Notable Loot: Insulation; Notable Loot: Valuables; Notable Loot: Immersive Engineering Components; Notable Loot: Guns and Ammunition; Notable Loot: Advanced Materials; Notable Loot: Upgrade Parts; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/suburb_residential/multi_polyclinic`
+  - Rewards: Notable Loot: Insulation; Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Golden Apples; Notable Loot: Lore; Notable Loot: Armor Sets; Notable Loot: Heart Containers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/suburb_residential/multi_communitycenter`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: End Materials; Notable Loot: Insulation; Notable Loot: Nether Materials; Notable Loot: Meat; Notable Loot: Valuables; Notable Loot: Upgrade Parts; Notable Loot: Trinkets
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/suburb_residential/multi_policestation`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Medical Items; Notable Loot: Casing Molds; Notable Loot: Lore; Notable Loot: Armor Sets; Notable Loot: Weapon Components; Notable Loot: Blueprints
+- **Suburb Residential District** (requires: The First Days)
+  - A peaceful neighbourhood comprised of small suburban houses. Danger: ☠ Temperature: 🔥 Biomes: Use a Nature's Compass to locate this district in the following biomes: Shrubland Grassland Overgrown Greens Craft a Building Catalog to register buildings into this questbook!
+  - Tasks: biome
+  - Rewards: One random: [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Lead Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead), [Leather](Items/11%20Materials%20and%20misc.md#k-minecraft-leather), [White Wool](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-white-wool); One random: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster), [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion)
+- **(untitled)**
+  - An old grandpa, camped out in a fortified safehouse. Found in: Suburban Survivor House Notable Trades: Pistol Assembly Parts Pistol Assembly Parts Blueprint NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/gramps`
+  - Rewards: 200 XP
+- **(untitled)**
+  - One of the last remaining members of law and order. Her transmissions can be heard by anyone with a functioning radio. Found in: Police Substation Notable Trades: Pistol Ammunition Shotgun Ammunition Pistol Assembly Blueprint Shotgun Assembly Blueprint Lead Ingot Gunpowder NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/emily`
+  - Rewards: 200 XP
+
+### T2 | Highrise Office District
+
+- **Highrise Office District** (requires: Moving Onwards: Hot Biomes)
+  - A crowded district full of medium to highrise offices. Danger: ☠☠ Temperature: 🔥🔥 Heat protection recommended: Common Cooling Coat or better! For more information, check the Temperature chapter! Biomes: Use a Nature's Compass to locate this district in the following biomes: Plains Sunflower Plains Orchard Pasture Prarie Lavender Field Mediterranean Forest Woodland Old Growth Woodland Craft a Building Catalog to register buildings into this questbook!
+  - Tasks: biome
+  - Rewards: One random: [Basic Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-armor-component), [Intermediate Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-armor-component), [Advanced Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-advanced-armor-component); One random: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster), [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion)
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office1a`
+  - Rewards: Notable Loot: Immersive Engineering Components; Notable Loot: Advanced Materials; Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Skill Books; Notable Loot: Upgrade Parts; Notable Loot: Flyers; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office1b`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Advanced Materials; Notable Loot: Insulation; Notable Loot: Immersive Engineering Components; Notable Loot: Upgrade Parts; Notable Loot: Skill Books; Notable Loot: Flyers; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office2a`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Immersive Engineering Components; Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Advanced Materials; Notable Loot: Skill Books; Notable Loot: Insulation; Notable Loot: Upgrade Parts; Notable Loot: Lore; Notable Loot: Weapon Components; Notable Loot: Flyers; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office2b`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Immersive Engineering Components; Notable Loot: Advanced Materials; Notable Loot: Valuables; Notable Loot: Skill Books; Notable Loot: Insulation; Notable Loot: Upgrade Parts; Notable Loot: Lore; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office3a`
+  - Rewards: Notable Loot: Advanced Materials; Notable Loot: Medical Items; Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Insulation; Notable Loot: Brewing Materials; Notable Loot: Skill Books; Notable Loot: Weapon Components; Notable Loot: Lore; Notable Loot: Armor Components; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_officebank`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Advanced Materials; Notable Loot: Insulation; Notable Loot: Armor Components; Notable Loot: Weapon Components; Notable Loot: Skill Books; Notable Loot: Trinkets; Notable Loot: Blueprints
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_office/multi_courtyardofficetower`
+  - Rewards: Notable Loot: Refined Storage Components; Notable Loot: Guns and Ammunition; Notable Loot: Weapon Components; Notable Loot: Upgrade Parts; Notable Loot: Valuables; Notable Loot: Skill Books; Notable Loot: Medical Items; Notable Loot: Immersive Engineering Components; Notable Loot: Nether Materials; Notable Loot: Armor Components; Notable Loot: Advanced Materials; Notable Loot: Insulation; Notable Loot: Trinkets; Notable Loot: Research Papers; Notable Loot: Casing Molds
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_office/multi_filmworkstower`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Refined Storage Components; Notable Loot: Skill Books; Notable Loot: Meat; Notable Loot: Advanced Materials; Notable Loot: Brewing Materials; Notable Loot: End Materials; Notable Loot: Weapon Components; Notable Loot: Armor Components; Notable Loot: Casing Molds; Notable Loot: Trinkets; Notable Loot: Blueprints; Notable Loot: Create Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_office/multi_timbertower`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Refined Storage Components; Notable Loot: Upgrade Parts; Notable Loot: Meat; Notable Loot: Medical Items; Notable Loot: Armor Sets; Notable Loot: Advanced Materials; Notable Loot: Skill Books; Notable Loot: Weapon Components; Notable Loot: Armor Components; Notable Loot: Trinkets
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_office/multi_officethefirst`
+  - Rewards: Notable Loot: Refined Storage Components; Notable Loot: Upgrade Parts; Notable Loot: Valuables; Notable Loot: Medical Items; Notable Loot: Processor Mold; Notable Loot: Skill Books; Notable Loot: Immersive Engineering Components; Notable Loot: Armor Components; Notable Loot: Lore; Notable Loot: Advanced Materials; Notable Loot: Blueprints
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_office/multi_workshop`
+  - Rewards: Notable Loot: Create Components; Notable Loot: Immersive Engineering Components; Notable Loot: Advanced Materials; Notable Loot: Nether Materials; Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Blueprints
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office3b`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Advanced Materials; Notable Loot: Insulation; Notable Loot: Medical Items; Notable Loot: Skill Books; Notable Loot: Upgrade Parts; Notable Loot: Weapon Components; Notable Loot: Armor Components; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office3c`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Advanced Materials; Notable Loot: Guns and Ammunition; Notable Loot: Brewing Materials; Notable Loot: Skill Books; Notable Loot: Upgrade Parts; Notable Loot: Weapon Components; Notable Loot: Armor Components; Notable Loot: Blueprints
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office4`
+  - Rewards: Notable Loot: Brewing Materials; Notable Loot: Nether Materials; Notable Loot: Valuables; Notable Loot: Advanced Materials; Notable Loot: Skill Books; Notable Loot: Flyers
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_office5`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Advanced Materials; Notable Loot: Upgrade Parts; Notable Loot: Skill Books; Notable Loot: Flyers
+- **(untitled)**
+  - An extremely tired office worker. Seems to have slept through the entire apocalypse? Found in: The First (secret basement) Notable Trades: Refined Storage Components NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/blake`
+  - Rewards: 400 XP
+- **(untitled)**
+  - A car mechanic looking to get out of town before the infected come knocking. Found in: Car Workshop Notable Trades: Ingots Diesel Engines Car Parts NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/ford`
+  - Rewards: 400 XP
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_office/building_policeoffice1`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Medical Items; Notable Loot: Weapon Components; Notable Loot: Valuables; Notable Loot: Lore; Notable Loot: Armor Components; Notable Loot: Armor Sets; Notable Loot: Casing Molds; Notable Loot: Badges
+
+### T2 | Highrise Residential District
+
+- **Highrise Residential District** (requires: Moving Onwards: Cold Biomes)
+  - A district full of highrise residential buildings, damaged during the panic of the inital infection. Danger: ☠☠ Temperature: ❄❄ Cold protection recommended: Common Warming Coat or better! For more information, check the Temperature chapter! Biomes: Use a Nature's Compass to locate this district in the following biomes: Taiga Old Growth Pine Taiga Old Growth Spruce Taiga Field Forested Field Coniferous Forest Fir Clearing Maple Woods Craft a Building Catalog to register buildings into this questbook!
+  - Tasks: biome
+  - Rewards: One random: [Basic Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-armor-component), [Intermediate Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-armor-component), [Advanced Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-advanced-armor-component); One random: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster), [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion)
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_residential/building_apartmentsmalla`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Immersive Engineering Components; Notable Loot: Meat; Notable Loot: Skill Books; Notable Loot: Flyers; Notable Loot: Upgrade Parts; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_residential/building_apartmentsmallb`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Medical Items; Notable Loot: Skill Books; Notable Loot: Flyers; Notable Loot: Upgrade Parts; Notable Loot: Armor Sets
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_residential/multi_flatapartment`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Insulation; Notable Loot: Advanced Materials; Notable Loot: Meat; Notable Loot: Upgrade Parts; Notable Loot: Armor Sets; Notable Loot: Immersive Engineering Components; Notable Loot: Skill Books; Notable Loot: Weapon Components; Notable Loot: Armor Components; Notable Loot: Trinkets
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_residential/multi_flatmedium`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Advanced Materials; Notable Loot: Immersive Engineering Components; Notable Loot: Meat; Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Create Components; Notable Loot: Weapon Components; Notable Loot: Upgrade Parts; Notable Loot: Brewing Materials; Notable Loot: Refined Storage Components; Notable Loot: Skill Books; Notable Loot: Armor Components; Notable Loot: Trinkets; Notable Loot: Armor Sets; Notable Loot: Casing Molds
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_residential/multi_policeapartment`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Immersive Engineering Components; Notable Loot: Meat; Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Create Components; Notable Loot: Advanced Materials; Notable Loot: Upgrade Parts; Notable Loot: Skill Books; Notable Loot: Weapon Components; Notable Loot: Casing Molds; Notable Loot: Blueprints; Notable Loot: Armor Components; Notable Loot: Armor Sets
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_residential/multi_hospitaldamaged`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Insulation; Notable Loot: Skill Books; Notable Loot: Golden Apples; Notable Loot: Heart Containers; Notable Loot: Lore; Notable Loot: Armor Sets; Notable Loot: Valuables
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_residential/multi_verticalschool`
+  - Rewards: Notable Loot: Create Components; Notable Loot: Immersive Engineering Components; Notable Loot: Refined Storage Components; Notable Loot: Advanced Materials; Notable Loot: Medical Items; Notable Loot: Meat; Notable Loot: Insulation; Notable Loot: Upgrade Parts; Notable Loot: Skill Books; Notable Loot: Brewing Materials; Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Trinkets; Notable Loot: Lore; Notable Loot: Research Papers; Notable Loot: Armor Components; Notable Loot: Blueprints; Notable Loot: End Materials; Notable Loot: Weapon Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_residential/multi_taigaresidence`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Medical Items; Notable Loot: Meat; Notable Loot: Advanced Materials; Notable Loot: Refined Storage Components; Notable Loot: Insulation; Notable Loot: Trinkets; Notable Loot: Skill Books; Notable Loot: Upgrade Parts; Notable Loot: Weapon Components; Notable Loot: Armor Sets; Notable Loot: Immersive Engineering Components; Notable Loot: Armor Components; Notable Loot: Blueprints; Notable Loot: Casing Molds
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_residential/multi_oasiscondo`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Guns and Ammunition; Notable Loot: Meat; Notable Loot: Valuables; Notable Loot: Advanced Materials; Notable Loot: Skill Books; Notable Loot: Create Components; Notable Loot: Insulation; Notable Loot: Immersive Engineering Components; Notable Loot: Refined Storage Components; Notable Loot: Upgrade Parts; Notable Loot: Brewing Materials; Notable Loot: Weapon Components; Notable Loot: Armor Sets; Notable Loot: Nether Materials; Notable Loot: Armor Components; Notable Loot: Badges; Notable Loot: Heart Containers; Notable Loot: Blueprints; Show More
+- **(untitled)**
+  - An enigmatic doctor, still calmly carrying out his experiments in the ruins of the hospital he used to manage. Found in: Damaged Hospital Notable Trades: Medical Supplies Insulation Supplies Blaze Rods Basic Armor Components Basic Armor Component Blueprints Sun and Ice Fern Seeds NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/tyberghein`
+- **(untitled)**
+  - A quirky chef (lumberjack?) who alternates between serving food to survivors and serving lead to the infected. Found in: Oasis Condominium Notable Trades: Seeds Food NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/chuck`
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_residential/building_apartmentsmallc`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Immersive Engineering Components; Notable Loot: Create Components; Notable Loot: Flyers; Notable Loot: Skill Books; Notable Loot: Upgrade Parts
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_residential/building_apartmentsmallabroken`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Meat; Notable Loot: Immersive Engineering Components; Notable Loot: Valuables; Notable Loot: Skill Books; Notable Loot: Flyers; Notable Loot: Upgrade Parts
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_residential/building_apartmentsmallbbroken`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Medical Items; Notable Loot: Skill Books; Notable Loot: Flyers; Notable Loot: Upgrade Parts; Notable Loot: Armor Sets
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_residential/building_apartmentsmallcbroken`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Guns and Ammunition; Notable Loot: Immersive Engineering Components; Notable Loot: Valuables; Notable Loot: Flyers; Notable Loot: Skill Books; Notable Loot: Upgrade Parts
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_residential/building_apartmentsmalld`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Immersive Engineering Components; Notable Loot: Valuables; Notable Loot: Flyers; Notable Loot: Skill Books; Notable Loot: Upgrade Parts; Notable Loot: Armor Sets
+
+### T3 | Highrise Hotel District
+
+- **Highrise Hotel District** (requires: Moving Onwards: Hotter Biomes)
+  - An entertainment district dominated by hotels and club venues, crowned by a megatall casino. Danger: ☠☠☠ Temperature: 🔥🔥🔥 Heat protection recommended: Rare Cooling Coat or better! For more information, check the Temperature chapter! Biomes: Use a Nature's Compass to locate this district in the following biomes: Rainforest Rocky Rainforest Scrubland Tropics Lush Savanna Craft a Building Catalog to register buildings into this questbook!
+  - Tasks: biome
+  - Rewards: One random: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast), [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber), [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel), [Steel Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel), [Resistant Fabric](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fabric), [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy); One random: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster), [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage), [Medkit](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-medkit), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion), [Tonic](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-tonic), [Healing Herbs](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-healing-herbs)
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_hotel/building_hotela`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Meat; Notable Loot: Medical Items; Notable Loot: Insulation; Notable Loot: Immersive Engineering Components; Notable Loot: Upgrade Parts; Notable Loot: Create Components; Notable Loot: Guns and Ammunition; Notable Loot: Skill Books; Notable Loot: Flyers; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_hotel/building_hotelb`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Medical Items; Notable Loot: Guns and Ammunition; Notable Loot: Meat; Notable Loot: Upgrade Parts; Notable Loot: Create Components; Notable Loot: Insulation; Notable Loot: Immersive Engineering Components; Notable Loot: Skill Books; Notable Loot: Flyers; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_hotel/building_hotelc`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Create Components; Notable Loot: Meat; Notable Loot: Advanced Materials; Notable Loot: Immersive Engineering Components; Notable Loot: Medical Items; Notable Loot: Insulation; Notable Loot: Skill Books; Notable Loot: Upgrade Parts; Notable Loot: Flyers; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_hotel/multi_gallery`
+  - Rewards: Notable Loot: Nether Materials; Notable Loot: End Materials; Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Weapon Components; Notable Loot: Brewing Materials; Notable Loot: Upgrade Parts; Notable Loot: Armor Components; Notable Loot: Trinkets; Notable Loot: Casing Molds; Notable Loot: Immersive Engineering Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_hotel/multi_casino`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Medical Items; Notable Loot: Brewing Materials; Notable Loot: Meat; Notable Loot: Skill Books; Notable Loot: Upgrade Parts; Notable Loot: Weapon Components; Notable Loot: Insulation; Notable Loot: Armor Sets; Notable Loot: Trinkets; Notable Loot: Create Components; Notable Loot: Advanced Materials; Notable Loot: Armor Components; Notable Loot: Casing Molds; Notable Loot: Research Papers; Notable Loot: Blueprints
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_hotel/multi_sunkenclub`
+  - Rewards: Notable Loot: Trinkets; Notable Loot: Medical Items; Notable Loot: Upgrade Parts; Notable Loot: Valuables; Notable Loot: Armor Components; Notable Loot: Blueprints; Notable Loot: Lore; Notable Loot: Badges
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_hotel/building_hoteld`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Medical Items; Notable Loot: Create Components; Notable Loot: Insulation; Notable Loot: Upgrade Parts; Notable Loot: Guns and Ammunition; Notable Loot: Skill Books; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_hotel/multi_thering`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Guns and Ammunition; Notable Loot: Medical Items; Notable Loot: Upgrade Parts; Notable Loot: Skill Books; Notable Loot: Meat; Notable Loot: Create Components; Notable Loot: Advanced Materials; Notable Loot: Brewing Materials; Notable Loot: Weapon Components; Notable Loot: Immersive Engineering Components; Notable Loot: Insulation; Notable Loot: Trinkets; Notable Loot: Armor Sets; Notable Loot: Armor Components; Notable Loot: Blueprints; Notable Loot: Lore; Notable Loot: Badges
+- **(untitled)**
+  - Once the manager of a world-class casino, now trapped and forced to watch as his empire was taken away by the swell of undead. Found in: Casino Notable Trades: Buys Ingots for Cash Buys Ammunition for Cash Buys Produce for Cash NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/john`
+  - Rewards: 800 XP
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/highrise_hotel/multi_sunkenmonumentpark`
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/highrise_hotel/building_premiumclothstore`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Insulation; Notable Loot: Valuables; Notable Loot: Advanced Materials; Notable Loot: Upgrade Parts; Notable Loot: Armor Components; Notable Loot: Blueprints
+
+### T3 | Retail District
+
+- **Retail District** (requires: Moving Onwards: Colder Biomes)
+  - A sprawling retail district, the largest of which is the Terrace Plaza Mall. Danger: ☠☠☠ Temperature: ❄❄❄ Cold protection recommended: Rare Warming Coat or better! For more information, check the Temperature chapter! Biomes: Use a Nature's Compass to locate this district in the following biomes: Snowy Plains Snowy Taiga Muskeg Cold Desert Tundra Dead Forest Snowy Fir Clearing Snowy Coniferous Forest Snowy Maple Woods Craft a Building Catalog to register buildings into this questbook!
+  - Tasks: biome
+  - Rewards: One random: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast), [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber), [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel), [Steel Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel), [Resistant Fabric](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fabric), [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy); One random: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster), [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage), [Medkit](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-medkit), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion), [Tonic](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-tonic), [Healing Herbs](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-healing-herbs)
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/retail_district/multi_gasstation`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Immersive Engineering Components; Notable Loot: Guns and Ammunition; Notable Loot: Insulation; Notable Loot: Advanced Materials; Notable Loot: Valuables; Notable Loot: Lore
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/retail_district/multi_terraceplaza`
+  - Rewards: Notable Loot: Immersive Engineering Components; Notable Loot: Create Components; Notable Loot: Meat; Notable Loot: Refined Storage Components; Notable Loot: Valuables; Notable Loot: Insulation; Notable Loot: Upgrade Parts; Notable Loot: Guns and Ammunition; Notable Loot: Advanced Materials; Notable Loot: Brewing Materials; Notable Loot: Skill Books; Notable Loot: Medical Items; Notable Loot: Golden Apples; Notable Loot: Radiation Gear; Notable Loot: Armor Sets; Notable Loot: Armor Components; Notable Loot: Blueprints; Notable Loot: Lore; Notable Loot: Research Papers; Notable Loot: End Materials; Notable Loot: Casing Molds; Notable Loot: Badges
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/retail_district/building_fastfood`
+  - Rewards: Notable Loot: Meat; Notable Loot: Advanced Materials; Notable Loot: Valuables; Notable Loot: Medical Items; Notable Loot: Flyers; Notable Loot: Lore
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/retail_district/building_flowershop`
+  - Rewards: Notable Loot: Valuables; Notable Loot: Flyers; Notable Loot: Lore
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/retail_district/building_restaurantsushi`
+  - Rewards: Notable Loot: Meat; Notable Loot: Valuables; Notable Loot: Brewing Materials; Notable Loot: Flyers; Notable Loot: Lore
+- **(untitled)**
+  - An eccentric gun store owner, hell-bent on keeping his store and guns out of the hands of the dead — and the living. Found in: Gunstore Notable Trades: Ammunition Gas Masks Intermediate Armor Components Rifle Assembly Parts Blueprint NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/charlie`
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/retail_district/multi_cafe`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Lore
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/retail_district/multi_gunstore`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Weapon Components; Notable Loot: Blueprints; Notable Loot: Lore; Notable Loot: Casing Molds
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/retail_district/building_hardwarestorece`
+  - Rewards: Notable Loot: Create Components; Notable Loot: Skill Books
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/retail_district/building_hardwarestorecedamaged`
+  - Rewards: Notable Loot: Create Components; Notable Loot: Guns and Ammunition; Notable Loot: Skill Books; Notable Loot: Armor Components; Notable Loot: Weapon Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/retail_district/building_hardwarestoreie`
+  - Rewards: Notable Loot: Immersive Engineering Components; Notable Loot: Blueprints; Notable Loot: Advanced Materials; Notable Loot: Skill Books; Notable Loot: Upgrade Parts
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/retail_district/multi_hospital`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Brewing Materials; Notable Loot: Nether Materials; Notable Loot: Heart Containers; Notable Loot: Golden Apples; Notable Loot: Skill Books; Notable Loot: Insulation; Notable Loot: Valuables; Notable Loot: Lore; Notable Loot: Armor Sets; Notable Loot: Armor Components; Notable Loot: Badges
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/retail_district/building_clothstore`
+  - Rewards: Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Insulation; Notable Loot: Flyers; Notable Loot: Advanced Materials; Notable Loot: Upgrade Parts; Notable Loot: Armor Components; Notable Loot: Blueprints
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/retail_district/multi_convenientstore`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Valuables; Notable Loot: Flyers; Notable Loot: Skill Books; Notable Loot: Blueprints
+- **(untitled)**
+  - A foreign shopkeeper, charged by her father to take care of their store of rare parts at all costs. Found in: Terrace Plaza Mall Notable Trades: Upgrade Parts — Basic NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/piko`
+
+### T4 | The Wasteland
+
+- **The Wasteland** (requires: Dealing with Radiation)
+  - Dotted with factories and housing the massive C-07 laboratory, a ruined nuclear reactor has rendered this district hospitable only to the dead. Danger: ☠☠☠☠☠ Temperature: 🔥🔥🔥🔥 Radiation protection recommended: Gas Mask or better! For more information, check the Radiation chapter! Biomes: Use a Nature's Compass to locate this district in the following biomes: Wasteland
+  - Tasks: biome
+  - Rewards: One random: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast), [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber), [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel), [Steel Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel), [Resistant Fabric](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fabric), [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy); One random: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster), [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage), [Medkit](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-medkit), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion), [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion), [Tonic](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-tonic), [Healing Herbs](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-healing-herbs)
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_factorya`
+  - Rewards: Notable Loot: Create Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_factoryb`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Immersive Engineering Components; Notable Loot: Advanced Materials; Notable Loot: Casing Molds
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_factorycdamaged`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Immersive Engineering Components; Notable Loot: Upgrade Parts; Notable Loot: Casing Molds; Notable Loot: Weapon Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_processingunita`
+  - Rewards: Notable Loot: Refined Storage Components; Notable Loot: Immersive Engineering Components; Notable Loot: Create Components; Notable Loot: Advanced Materials; Notable Loot: Processor Mold; Notable Loot: Upgrade Parts
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_wastelandgasstation`
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_warehousea`
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_warehouseadamaged`
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_warehouseb`
+  - Rewards: Notable Loot: Immersive Engineering Components; Notable Loot: Create Components; Notable Loot: Advanced Materials; Notable Loot: Nether Materials; Notable Loot: Netherite Smithing Templates; Notable Loot: Blueprints
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:building/wasteland/building_warehousebdamaged`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Immersive Engineering Components; Notable Loot: Weapon Components; Notable Loot: Upgrade Parts; Notable Loot: Blueprints
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_laboratory`
+  - Rewards: Notable Loot: Immersive Engineering Components; Notable Loot: Guns and Ammunition; Notable Loot: Create Components; Notable Loot: Skill Books; Notable Loot: Advanced Materials; Notable Loot: Valuables; Notable Loot: Upgrade Parts; Notable Loot: End Materials; Notable Loot: Armor Sets; Notable Loot: Lore; Notable Loot: Radiation Gear; Notable Loot: Nether Materials; Notable Loot: Trinkets; Notable Loot: Golden Apples; Notable Loot: Brewing Materials; Notable Loot: Heart Containers; Notable Loot: Armor Components; Notable Loot: Refined Storage Components; Notable Loot: Insulation; Notable Loot: Netherite; Notable Loot: Research Papers; Notable Loot: Casing Molds; Notable Loot: Weapon Components; Notable Loot: Badges
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_militarybase`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Create Components; Notable Loot: Upgrade Parts; Notable Loot: Lore; Notable Loot: Advanced Materials; Notable Loot: Casing Molds; Notable Loot: Immersive Engineering Components; Notable Loot: Golden Apples; Notable Loot: Armor Components; Notable Loot: Blueprints; Notable Loot: Valuables; Notable Loot: Heart Containers; Notable Loot: Skill Books; Notable Loot: Armor Sets; Notable Loot: Trinkets; Notable Loot: Insulation; Notable Loot: Weapon Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_militaryradiocamp`
+  - Rewards: Notable Loot: Create Components; Notable Loot: Guns and Ammunition; Notable Loot: Upgrade Parts; Notable Loot: Immersive Engineering Components; Notable Loot: Casing Molds; Notable Loot: Blueprints; Notable Loot: Armor Components; Notable Loot: Weapon Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_pumpjack`
+  - Rewards: Notable Loot: Create Components; Notable Loot: Immersive Engineering Components; Notable Loot: Medical Items; Notable Loot: Valuables; Notable Loot: Upgrade Parts; Notable Loot: Insulation; Notable Loot: Guns and Ammunition; Notable Loot: Casing Molds; Notable Loot: Blueprints; Notable Loot: Advanced Materials; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_workerquarters`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Upgrade Parts; Notable Loot: Valuables; Notable Loot: Advanced Materials; Notable Loot: Immersive Engineering Components; Notable Loot: Blueprints; Notable Loot: Netherite Smithing Templates; Notable Loot: Casing Molds; Notable Loot: Weapon Components; Notable Loot: Armor Sets; Notable Loot: Armor Components
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_storageyard`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Immersive Engineering Components; Notable Loot: Netherite; Notable Loot: Upgrade Parts; Notable Loot: Casing Molds; Notable Loot: Advanced Materials
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_alienresearch`
+  - Rewards: Notable Loot: Refined Storage Components; Notable Loot: Create Components; Notable Loot: Advanced Materials; Notable Loot: Immersive Engineering Components; Notable Loot: Upgrade Parts; Notable Loot: Netherite; Notable Loot: Armor Sets; Notable Loot: Lore; Notable Loot: Netherite Smithing Templates; Notable Loot: Blueprints; Notable Loot: Armor Components; Notable Loot: Skill Books; Notable Loot: Heart Containers
+- **(untitled)**
+  - A high ranking officer, commanding what's left of the military in a futile attempt to maintain some semblance of order. Found in: Military Base Notable Trades: Ammunition Weapons Mercenaries NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/jackson`
+  - Rewards: 800 XP
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_nuclearpowerplant`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Skill Books; Notable Loot: Radiation Gear; Notable Loot: Refined Storage Components; Notable Loot: Immersive Engineering Components; Notable Loot: Advanced Materials; Notable Loot: Valuables; Notable Loot: Netherite; Notable Loot: Armor Sets; Notable Loot: Blueprints; Notable Loot: Upgrade Parts; Notable Loot: Insulation; Notable Loot: Armor Components; Notable Loot: Lore; Notable Loot: Casing Molds
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_arcfurnace`
+  - Rewards: Notable Loot: Immersive Engineering Components; Notable Loot: Netherite; Notable Loot: Valuables; Notable Loot: Create Components; Notable Loot: Advanced Materials
+- **(untitled)**
+  - An abyss research director, holding part of the key to the cure — and the Abyss itself. Found in: C-07 Laboratory Notable Trades: Refined Storage Components NPCs can be located using a Survivor Radar.
+  - Tasks: Get advancement `deceasedcraft:npcs/alto`
+  - Rewards: 800 XP
+- **(untitled)**
+  - Tasks: Get advancement `deceasedcraft:large_building/wasteland/multi_airforcebase`
+  - Rewards: Notable Loot: Guns and Ammunition; Notable Loot: Refined Storage Components; Notable Loot: Skill Books; Notable Loot: Advanced Materials; Notable Loot: Blueprints; Notable Loot: Valuables; Notable Loot: Immersive Engineering Components; Notable Loot: Radiation Gear; Notable Loot: Netherite; Notable Loot: Upgrade Parts; Notable Loot: Weapon Components; Notable Loot: Armor Components; Notable Loot: Create Components; Notable Loot: Armor Sets; Notable Loot: Heart Containers; Notable Loot: Casing Molds; Notable Loot: Netherite Smithing Templates
+
+## Survivors
+
+### T1 | Gramps Bartley
+
+- **The Old Veteran [START]** (requires: (untitled))
+  - I ran into a grumpy veteran in one of the houses in the Suburb Residential District.
+  - Tasks: Talk To Gramps Bartley
+- **The Old Veteran [1]** (requires: The Old Veteran [START])
+  - He doesn't seem to mind the infection around him — nor does he care for me in particular. He believes the cure is a conspiracy to make people hold out hope. Kill the requested infected.
+  - Tasks: Kill Zombie ×10; Talk To Gramps Bartley
+  - Rewards: [9mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-9mm) ×30
+- **The Old Veteran [2]** (requires: The Old Veteran [1])
+  - The veteran is not amused about my heroics, but tells me about a special infected called the Wheezer. It wears a straw hat, and breathes a pink mist. It can be found spawning in the Suburb Residential District. Kill the requested infected.
+  - Tasks: Kill The Wheezer ×5; Talk To Gramps Bartley
+  - Rewards: [9mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-9mm) ×60
+- **The Old Veteran [END]** (requires: The Old Veteran [2])
+  - The veteran tells me about a group of survivors trying to recreate the cure. He says they can be found in the landmark buildings of each district.
+  - Tasks: Talk To Gramps Bartley
+  - Rewards: [Pistol Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-pistol-assembly-parts) ×1
+
+### T1 | Emily Carter
+
+- **The Last Officer [START]** (requires: (untitled))
+  - I ran into a police officer staffing one of the police stations in the Suburb Residential District.
+  - Tasks: Talk To Emily Carter
+- **The Last Officer [1]** (requires: The Last Officer [START])
+  - She doesn't seem to know anything about the cure besides that a shipment was supposed to arrive, but seems to be willing to ask around on her radio for more information. However, she seems to need my help clearing out some of the zombies threatening the local survivors. Kill the requested infected.
+  - Tasks: Kill Zombie ×10; Talk To Emily Carter
+  - Rewards: [.45 ACP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-45acp) ×30
+- **The Last Officer [2]** (requires: The Last Officer [1])
+  - Emily reports that the area is safer now thanks to your efforts, but the survivors could use some supplies to get re-established. Provide the requested items.
+  - Tasks: Hand in [Cabbage](Items/07%20Food%20and%20medical.md#k-farmersdelight-cabbage) ×6; Hand in [Tomato Seeds](Items/12%20Blocks%20and%20decoration/farmersdelight.md#k-farmersdelight-tomato-seeds) ×6; Talk To Emily Carter
+  - Rewards: [9mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-9mm) ×60
+- **The Last Officer [END]** (requires: The Last Officer [2])
+  - Emily says that there was a shipment of the cure sent to one of the local hospitals or clinics, but she has no idea if it actually arrived. However, she has had some sucess in finding groups that may have been working on the cure: - A group in the Courtyard Office in the Highrise Office District - A group in the Vertical School in the Highrise Residential District - And some strange signals coming from a Hospital
+  - Tasks: Talk To Emily Carter
+  - Rewards: [Attachment Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-attachment-assembly-parts) ×2
+
+### T2 | Ford
+
+- **The Long Drive [START]** (requires: (untitled))
+  - I ran into a mechanic in one of the workshops in the Highrise Office District.
+  - Tasks: Tick to complete
+- **The Long Drive [1]** (requires: The Long Drive [START])
+  - He seems to be assembling a car to be able to travel out of the city, but lacks the resources to do so. Provide the requested items.
+  - Tasks: Hand in [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) ×16; Hand in [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×16; Talk To Ford
+  - Rewards: [Lead Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead) ×16
+- **The Long Drive [2]** (requires: The Long Drive [1])
+  - Unfortunately, Ford doesn't seem to know anything about the cure. He seems to be convinced that if there was one, it means there would be other survivors, which increases his chances of survival. However, he's still missing some tools to finish his car. Provide the requested items.
+  - Tasks: Hand in [Mechanical Crafter](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-crafter) ×8; Talk To Ford
+  - Rewards: [Block of Andesite Alloy](Items/12%20Blocks%20and%20decoration/create.md#k-create-andesite-alloy-block) ×12
+- **The Long Drive [3]** (requires: The Long Drive [2])
+  - Ford seems shocked once he finds out that civilization has collapsed entirely, especially since the military had announced they were quarantining the portals. Despite his attempts now being futile, he still wants to at least finish the car he's been working on. Provide the requested items.
+  - Tasks: Hand in [Thermoelectric Generator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-thermoelectric-generator) ×2; Talk To Ford
+  - Rewards: [HV Accumulator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-capacitor-hv) ×2; [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) ×8
+- **The Long Drive [END]** (requires: The Long Drive [3])
+  - With the car now complete, Ford plans to leave eventually, but allows me to browse whatever he has in his workshop in the meantime.
+  - Tasks: Talk To Ford
+  - Rewards: [Blowtorch](Items/10%20Vehicles.md#k-mts-mtsofficialpack-blowtorch) ×5; [Wheellarge](Items/10%20Vehicles.md#k-mts-mtsofficialpack-wheellarge) ×4; [Engine Mercedesm102 Blueprint](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-engine-mercedesm102-blueprint) ×1; [Engine Escargoti6 Blueprint](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-engine-escargoti6-blueprint) ×1; [Engineescargoti6](Items/10%20Vehicles.md#k-mts-oamp-engineescargoti6) ×1
+
+### T2 | Blake
+
+- **The Exhausted Technician [START]** (requires: (untitled))
+  - I ran into a technician in the Highrise Office District.
+  - Tasks: Talk To Blake
+- **The Exhausted Technician [1]** (requires: The Exhausted Technician [START])
+  - Blake seems exhausted from overwork — to the point where he can barely form sentences. He doesn't seem to know anything about the cure, but needs your help to make the zombies outside quieter. Kill the requested infected.
+  - Tasks: Kill The Bomber ×5; Talk To Blake
+  - Rewards: [Controller](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-controller) ×1
+- **The Exhausted Technician [2]** (requires: The Exhausted Technician [1])
+  - The technician says that while the source of the noise has lessened, another kind of special infected is now causing problems for him. Kill the requested infected.
+  - Tasks: Kill The Rod ×5; Talk To Blake
+  - Rewards: [Crafting Grid](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-crafting-grid) ×1
+- **The Exhausted Technician [3]** (requires: The Exhausted Technician [2])
+  - The technician's final request seems to be to get him some pillows so he can get some sleep. Provide the required items.
+  - Tasks: Hand in [White Pillow](Items/07%20Food%20and%20medical.md#k-embellishcraft-white-pillow) ×1; Talk To Blake
+  - Rewards: [16k Storage Disk](Items/11%20Materials%20and%20misc.md#k-refinedstorage-16k-storage-disk) ×1; [Disk Drive](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-disk-drive) ×1
+- **The Exhausted Technician [END]** (requires: The Exhausted Technician [3])
+  - Blake sleeps.
+  - Tasks: Talk To Blake
+
+### T2 | Chuck
+
+- **The Lumberjack Chef [START]** (requires: (untitled))
+  - I ran into a chef in the Highrise Residential District.
+  - Tasks: Talk To Chuck
+- **The Lumberjack Chef [1]** (requires: The Lumberjack Chef [START])
+  - He seems to be content cooking good food and doing carpentery — even through the world has collapsed around him. He wants me to kill some zombies in exchange for what he knows about the cure, and a good meal. Kill the requested infected.
+  - Tasks: Kill The Hunter ×5; Talk To Chuck
+  - Rewards: [Ratatouille](Items/07%20Food%20and%20medical.md#k-farmersdelight-ratatouille) ×4
+- **The Lumberjack Chef [2]** (requires: The Lumberjack Chef [1])
+  - Having cleared out the zombies, the chef now wants me to collect some saplings for his firewood stockpile. He doesn't seem to want to take no for an answer. Provide the requested items.
+  - Tasks: Hand in [Oak Sapling](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-oak-sapling) ×10; Talk To Chuck
+  - Rewards: [Pasta with Meatballs](Items/07%20Food%20and%20medical.md#k-farmersdelight-pasta-with-meatballs) ×4
+- **The Lumberjack Chef [END]** (requires: The Lumberjack Chef [2])
+  - Having gathered the firewood, Chuck gives me some information on the cure: A group at the Casino in the Highrise Hotel District. A group at the Terrace Plaza Mall in the Retail District.
+  - Tasks: Talk To Chuck
+  - Rewards: [Plate of Roast Chicken](Items/07%20Food%20and%20medical.md#k-farmersdelight-roast-chicken) ×4
+
+### T2 | Dr. Tyberghein
+
+- **The Curious Doctor [START]** (requires: (untitled))
+  - I ran into a neurosurgeon in a ruined hospital in the Highrise Residential District.
+  - Tasks: Talk To Dr. Tyberghein
+- **The Curious Doctor [1]** (requires: The Curious Doctor [START])
+  - He seems to know how to make the cure, but lacks the machines to do so. He can tell me more if I help to clear out some of the horde. Kill the requested infected.
+  - Tasks: Kill The Bomber ×5; Talk To Dr. Tyberghein
+  - Rewards: [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage) ×12
+- **The Curious Doctor [2]** (requires: The Curious Doctor [1])
+  - The doctor reveals that the cure he and the world knows how to make is incomplete and does not prevent the infection, only stop it. This cure was shared across the internet by an unknown party. It seems there are some ingredients missing from the true cure, the secrets of which perhaps are only known to ContinuumTech, the company that made it. He requests some samples of rotten flesh to try and narrow down the ingredients needed. Provide the requested items.
+  - Tasks: Hand in [Rotten Flesh](Items/07%20Food%20and%20medical.md#k-minecraft-rotten-flesh) ×32; Talk To Dr. Tyberghein
+  - Rewards: [Tonic](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-tonic) ×8
+- **The Curious Doctor [END]** (requires: The Curious Doctor [2])
+  - The doctor reveals that the missing ingredients come from the Abyss. Unfortunately, with the portals shut by the military, it is no longer accessible. The entire region has also since been turned into a radioactive Wasteland. He recommends that I gather research papers from other groups — five in total. They should have set up bases in landmark structures in all five districts. There is also perhaps a chance the portal can be reactivated. To do this, I must acquire a Gas Mask somewhere in the Retail District, gain access to the portal in the Wasteland, then reactivate it.
+  - Tasks: Talk To Dr. Tyberghein
+  - Rewards: [Medkit](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-medkit) ×4
+
+### T3 | Charlie
+
+- **The Taste of Freedom [START]** (requires: (untitled))
+  - I ran into the owner of the Gun Store in the Retail District.
+  - Tasks: Talk To Charlie
+- **The Taste of Freedom [1]** (requires: The Taste of Freedom [START])
+  - The gunstore owner refuses to talk or trade until I kill some infected to prove I'm worthy. Kill the requested infected.
+  - Tasks: Kill The Spitter ×5; Talk To Charlie
+  - Rewards: [5.56x45mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-556x45) ×30
+- **The Taste of Freedom [2]** (requires: The Taste of Freedom [1])
+  - The gun store owner wants me to kill some more infected. Kill the requested infected.
+  - Tasks: Kill Boomer ×3; Talk To Charlie
+  - Rewards: [5.56x45mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-556x45) ×60
+- **The Taste of Freedom [3]** (requires: The Taste of Freedom [2])
+  - Still not satisfied with what I've done, the store owner now wants me to kill a special infected called The Skeeper. He says it looks like a thin zombie with a basket on its head. Kill the requested infected.
+  - Tasks: Kill The Skeeper ×3; Talk To Charlie
+  - Rewards: [7.62x39mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x39) ×30
+- **The Taste of Freedom [4]** (requires: The Taste of Freedom [3])
+  - The gun store owner wants me to kill one last infected, a Lurker inside the Terraace Plaza Mall. Kill the requested infected.
+  - Tasks: Kill The Lurker ×1; Talk To Charlie
+  - Rewards: [7.62x39mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x39) ×60
+- **The Taste of Freedom [END]** (requires: The Taste of Freedom [4])
+  - Now that I've completed his tasks, the gun store owner seems much more chatty. He tells me that the research group working on the cure at the Terrace Plaza Mall has most likely been wiped out, though there may still be things left there to investigate. He also says that he sells the gas mask and blueprint for it, a necessary item to be able to enter the wasteland. The funds to purchase it can be gotten from someone at the Casino.
+  - Tasks: Tick to complete
+  - Rewards: [7.62x39mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x39) ×120; [5.56x45mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-556x45) ×120; [5.8mm DBP87 Bullet](Items/03%20Ammunition.md#k-ammo-tacz-58x42) ×120; [Gas Mask](Items/08%20Tools.md#k-hazardous-gasmask) ×1
+
+### T3 | John Maroon
+
+- **The Fallen King [START]** (requires: (untitled))
+  - I ran into the owner of the Casino in the Highrise Hotel District.
+  - Tasks: Talk To John Maroon
+- **The Fallen King [1]** (requires: The Fallen King [START])
+  - The casino owner says there were a group of researchers working on the cure at the casino, but unfortunately they were overrun by the infected. He offers to try and find where they left it if you help clear out some of the horde. Kill the requested infected.
+  - Tasks: Kill Infected Military ×10; Talk To John Maroon
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×4
+- **The Fallen King [2]** (requires: The Fallen King [1])
+  - The casino owner says the researchers left the papers in his secret vault — however, he seems to have forgotten where it is located. He says the location of the vault should be on some music discs in his penthouse. Provide the requested items.
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-stal) ×1; Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-strad) ×1; Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-cat) ×1; Talk To John Maroon
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×8
+- **The Fallen King [END]** (requires: The Fallen King [2])
+  - The casino owner says that the location of the vault is at the bottom layer of the Casino, using the fire exit stairs.
+  - Tasks: Talk To John Maroon
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×8
+
+### T3 | Piko
+
+- **The Lone Shopkeeper [1]** (requires: The Lone Shopkeeper [START])
+  - The shopkeeper seems to have been told by her father to guard the shop. After telling her that rescue will not be coming, she requests items to create a transmitter to let her father know. Provide the requested items.
+  - Tasks: Hand in [Network Transmitter](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-network-transmitter) ×1; Talk To Piko Hayashi
+  - Rewards: [Upgrade Parts](Items/11%20Materials%20and%20misc.md#k-minecraft-enchanted-book) ×1
+- **The Lone Shopkeeper [2]** (requires: The Lone Shopkeeper [1])
+  - The shopkeeper requires more parts to complete the transmitter. While she doesn't know anything about the cure, she says her father who works for the military might. Provide the requested items.
+  - Tasks: Hand in [Thermoelectric Generator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-thermoelectric-generator) ×1; Hand in [Network Receiver](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-network-receiver) ×1; Talk To Piko Hayashi
+  - Rewards: [Upgrade Parts](Items/11%20Materials%20and%20misc.md#k-minecraft-enchanted-book) ×2
+- **The Lone Shopkeeper [END]** (requires: The Lone Shopkeeper [2])
+  - The shopkeeper makes a call to her father, only to recieve a voice message that their home has been overrun and that he's heading to the Abyss. Upon telling her that the abyss portals have been shut and that there were presumably no survivors, she is devastated. She says all she knows about the cure is that there should have been a team of researchers that headed to the top floor of the mall.
+  - Tasks: Talk To Piko Hayashi
+  - Rewards: [Upgrade Parts](Items/11%20Materials%20and%20misc.md#k-minecraft-enchanted-book) ×1
+- **The Lone Shopkeeper [START]** (requires: (untitled))
+  - I ran into a shopkeeper at the Terrace Plaza Mall in the Retail District.
+  - Tasks: Talk To Piko Hayashi
+
+### T4 | Jackson
+
+- **The Final Order [START]** (requires: (untitled))
+  - I ran into a military officer at the Military Base in the Wasteland.
+  - Tasks: Talk To Jackson
+- **The Final Order [1]** (requires: The Final Order [START])
+  - The officer says that the military was dispatched to shut down the portals under the codename Operation Gatekeeper. Even though civilization has collapsed, they continue to hold the quarantine, to prevent any more infected from escaping the district. Among these infected is the Demolisher, which can be found in the military base. Kill the requested infected.
+  - Tasks: Kill Demolisher ×1; Talk To Jackson
+  - Rewards: [7.62x54mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x54) ×60
+- **The Final Order [2]** (requires: The Final Order [1])
+  - The officer explains that the shutting down of the portals was necessary in order to prevent the entities inside the abyss from escaping, which in his opinion are far more dangerous than what's here now. After that, they started evacuating the district. Before he can continue, the officer requires help in killing Patient Zero, which can be found in the Abandoned Hangar. Kill the requested infected.
+  - Tasks: Kill Zero Patient ×1; Talk To Jackson
+  - Rewards: [.308 Winchester Bullet](Items/03%20Ammunition.md#k-ammo-tacz-308) ×60
+- **The Final Order [3]** (requires: The Final Order [2])
+  - The officer talks about the Abyss Sickness, a strange illness that initially only affected people working inside the abyss. Dismissed as a minor disease, its true nature was only revealed once the portals were closed, whereupon everyone who had caught it instantly transformed into the infected. The military, who were tasked to keep the abyssal creatures from escaping, were suddenly surrounded and trapped. Their main base of operations, the C-X Military Complex, was overrun and abandoned, and could use your help clearing it, specifically a boss monster called the Flayed Man. Kill the requested infected.
+  - Tasks: Kill Flayedman Head ×1; Talk To Jackson
+  - Rewards: [Accuracy International AWM](Items/01%20Guns.md#k-gun-tacz-ai-awp) ×1; [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy) ×2; [Sniper Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-sniper-assembly-parts) ×1
+- **The Final Order [4]** (requires: The Final Order [3])
+  - With the complex now clear, the officer can now turn his attention to securing the district. To do so, the Clogger in the Nuclear Reactor must be killed. WARNING: The Nuclear Reactor is highly irradiated and will require radiation protection. It is advised to familiarize yourself with the Radiation chapter in this guidebook before proceeding! Kill the requested infected.
+  - Tasks: Kill The Clogger ×1; Talk To Jackson
+  - Rewards: [.338 Lapua Bullet](Items/03%20Ammunition.md#k-ammo-tacz-338) ×60; [.50 BMG](Items/03%20Ammunition.md#k-ammo-tacz-50bmg) ×60
+- **The Final Order [5]** (requires: The Final Order [4])
+  - The officer informs you that there's a reseatch team in the C-07 Laboratory trapped by an infected called the Heavy. In return, he will give me his keycard, which is needed to access the portal room. Kill the requested infected.
+  - Tasks: Kill The Heavy ×1; Talk To Jackson
+  - Rewards: [Level 5 Keycard](Items/11%20Materials%20and%20misc.md#k-securitycraft-keycard-lv5) ×1
+- **The Final Order [END]** (requires: The Final Order [5])
+  - The military officer says the other keycard can be obtained from Dr. Alto in the C-07 Laboratory. The military keycard is required to gain access to the portal room, at which point the research keycard can be used to reactivate it.
+  - Tasks: Talk To Jackson
+
+### T4 | Dr. Alto
+
+- **The Gateway Beyond [START]** (requires: (untitled))
+  - I ran into a researcher at the C-70 Laboratory in the Wasteland.
+  - Tasks: Talk To Dr. Alto
+- **The Gateway Beyond [1]** (requires: The Gateway Beyond [START])
+  - The researcher says he was part of the ContinuumCorp team that worked on opening the portal. Despite the lack of thorough scouting, the corporation proceeded with colonization of the world on the other side — which would come back to haunt them a few years later when native life was discovered. These creatures proceeded to overrun the Abyss settlements, and forced the emergency closure of the portals. However, the act also caused a large percentage of the world's population to spontaneously mutate as well, perhaps due to them already being infected earlier. The researcher broadcast the cure sent by his colleagues in the Abyss across the Internet despite it being incomplete, hoping others would have time to finish the work they started. He requires some materials to restore his research keycard, which should allow reactivation of the portal. Provide the requested items.
+  - Tasks: Hand in [Level 5 Keycard](Items/11%20Materials%20and%20misc.md#k-securitycraft-keycard-lv5) ×1; Hand in [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern) ×1; Hand in [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor) ×6; Talk To Dr. Alto
+  - Rewards: [Magnetic Card](Black%20Room.md#k-zombie-extreme-magnetic-card) ×1
+- **The Gateway Beyond [END]** (requires: The Gateway Beyond [1])
+  - The researcher says the other keycard can be obtained from Jackson in the military base. The military keycard is required to gain access to the portal room, at which point the research keycard can be used to reactivate it.
+  - Tasks: Talk To Dr. Alto
+  - Rewards: [Catalyst](Black%20Room.md#k-undergarden-catalyst) ×1; END OF CONTENT
+
+## Guides
+
+### Useful Hotkeys
+
+- **Hotkey List**
+  - Below is a list of hotkeys you might find useful while playing. Feel free to rebind them in the controls menu! F6: Advancements F7: Quest Book F8: NPC Quest Log F9: Voice Chat Menu F10: Skill Tree H: Inspect your body limbs health. G: Change your gun's fire mode. B: Open Backpack F: When holding a gun, interact as though using right click. When using the item scrapper table, place item on table. Z: Open your gun's attachment window. P: Open Immersive Vehicles config. R:When holding a gun, reload. When holding a melee weapon, throw weapon. V: Melee if gun has a melee weapon. C: Crawl/Slide. N: Inspect Gun, open night vision. M: Open world map. Forward Slash: Open world map settings. Alt+P: Parcool Settings
+  - Tasks: Tick to complete
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+
+### Survival
+
+- **Fiber on Demand**
+  - Collect hemp seeds from grass and plant them to start growing hemp plants. It's recommended you keep a healthy amount of these, as crafting string uses a lot of fibre.
+  - Tasks: Tick to complete
+  - Rewards: 20 XP; [Industrial Hemp Seeds](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-seed) ×12
+- **String** (requires: Fiber on Demand)
+  - Craft hemp into string, or loot it from cities.
+  - Tasks: Hand in [String](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string) ×1
+  - Rewards: 30 XP; [String](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string) ×12
+- **Dealing With Thirst**
+  - Bottled water is dirty by default, and must be purified by boiling in order to safely be drunk.
+  - Tasks: Tick to complete
+  - Rewards: 20 XP; [Glass Bottle](Items/11%20Materials%20and%20misc.md#k-minecraft-glass-bottle) ×6
+- **Wool** (requires: String)
+  - Craft string into wool. Or start a sheep farm.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP; [White Wool](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-white-wool) ×12
+- **I need healing.** (requires: Wool)
+  - Plasters don't heal much, but they are cheap to craft.
+  - Tasks: Hand in [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster) ×1
+  - Rewards: 20 XP; [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster) ×2
+- **I need healing!** (requires: I need healing., Tonic)
+  - While better than bandages, consider saving up to craft these into medkits instead, which are much more powerful.
+  - Tasks: Hand in [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage) ×1
+  - Rewards: 30 XP; [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage) ×2
+- **Let Him Cook - I** (requires: Dealing With Thirst)
+  - Boil water in a furnace to purify it, ensuring it is safe for consumption.
+  - Tasks: Hand in [Furnace](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-furnace) ×1
+  - Rewards: 30 XP
+- **Purified Water** (requires: Let Him Cook - I, Let Him Cook - II)
+  - Once purified, water can be safely consumed.
+  - Tasks: Hand in [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle) ×1
+  - Rewards: [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle) ×3
+- **I NEED HEALING!!** (requires: I need healing!, Tonic)
+  - The best tier of medical treatment. You could craft these... but perhaps it would be better to try and find them in hospitals.
+  - Tasks: Hand in [Medkit](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-medkit) ×1
+  - Rewards: 50 XP; [Medkit](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-medkit) ×1
+- **Healing Herbs**
+  - Healing herbs are essential for crafting higher tier recovery items. Unfortunately, they can only be looted from medical buildings.
+  - Tasks: Hand in [Healing Herbs](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-healing-herbs) ×1
+  - Rewards: [Healing Herbs](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-healing-herbs) ×1
+- **Tonic** (requires: Healing Herbs)
+  - Craft healing herbs into tonic and bandages.
+  - Tasks: Hand in [Tonic](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-tonic) ×1
+  - Rewards: [Tonic](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-tonic) ×1
+- **Headache**
+  - Headaches occasionally give you blindness — beware!
+  - Tasks: Tick to complete
+  - Rewards: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster) ×1
+- **Vulnerability**
+  - All damage taken from any source except falling is increased by 20% per level.
+  - Tasks: Tick to complete
+  - Rewards: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster) ×1
+- **Hard Falling**
+  - Fall damage is increased by 20% per level.
+  - Tasks: Tick to complete
+  - Rewards: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster) ×1
+- **Mining Fatigue**
+  - Slows down your mining speed.
+  - Tasks: Tick to complete
+  - Rewards: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster) ×1
+- **Slowness**
+  - Slows your movement speed.
+  - Tasks: Tick to complete
+  - Rewards: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster) ×1
+- **Weakness**
+  - Weakens your attack damage, possibly reducing it to 0 if it's already low enough.
+  - Tasks: Tick to complete
+  - Rewards: [Plaster](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-plaster) ×1
+- **DEATH**
+  - Death will cause you to lose some of the bonus hearts gained from eating different types of food. You can regain these hearts by re-eating the forgotten foods. The minimum amount of hearts you can have is 10. NOTE: It may be wise to wait till you are better prepared before trying to gain extra hearts. Vanilla hearts and body part health are linked. Damage dealt to an already destroyed limb will instead be directed to another limb, so watch your health! Natural regeneration by food has been drastically reduced. You will have to regain hearts using healing items, potions, or sleeping in a bed.
+  - Tasks: Tick to complete
+  - Rewards: [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage) ×1
+- **Water on Demand**
+  - Some sinks can provide an endless supply of water, but keep in mind it still needs to be boiled!
+  - Tasks: Observe `refurbished_furniture:dark_oak_kitchen_sink`
+  - Rewards: [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion) ×1
+- **Crystal Hearts** (requires: DEATH)
+  - Crystal Hearts can be looted from hospital buildings. Each one increases your max health by one heart, up to a total of 10 hearts.
+  - Tasks: Hand in [Crystal Heart](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heart-container) ×1
+  - Rewards: [Crystal Heart](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heart-container) ×1
+- **More Food, More Health** (requires: DEATH)
+  - The more types of food you consume, the more bonus hearts you get. This guidebook serves as a tracker for the foods you have eaten. WARNING: You will lose bonus hearts on death during hard mode, causing you to have to re-eat foods you have already eaten!
+  - Tasks: Tick to complete
+  - Rewards: [Food Book](Items/11%20Materials%20and%20misc.md#k-solcarrot-food-book) ×1
+- **Let Him Cook - II** (requires: Dealing With Thirst)
+  - Boil a water bucket in a cooking pot to get 16 purified water, which you can take out with a glass bottle. Remember to retrieve your bucket!
+  - Tasks: Hand in [Cooking Pot](Items/12%20Blocks%20and%20decoration/farmersdelight.md#k-farmersdelight-cooking-pot) ×1
+  - Rewards: 30 XP
+- **LIFE**
+  - Managing your health is essential to survival. This modpack has body part damage, which means limbs can be damaged, causing debuffs. You can check the status of your limbs at any time by pressing [H] to bring up the health tab. A list of debuffs caused by damage to each limb is provided below.
+  - Tasks: Tick to complete
+  - Rewards: [Bandage](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-bandage) ×1
+
+### Temperature
+
+- **Thermometer**
+  - A thermometer can accurately measure the present temperature of the environment. Craft or find one from residential houses in the Suburb Residential District.
+  - Tasks: Hand in [Thermometer](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-thermometer) ×1
+  - Rewards: 20 XP
+- **Cool Me Down**
+  - Iceboxes provide chill in an area if powered by redstone and provided with frozen items like ice.
+  - Tasks: Hand in [Ice Box](Items/12%20Blocks%20and%20decoration/legendarysurvivaloverhaul.md#k-legendarysurvivaloverhaul-cooler) ×1
+  - Rewards: [Ice](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-ice) ×4; [Lever](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-lever) ×1
+- **Warm Me Up**
+  - Boilers provide heat in a radius if powered by redstone and provided with burnable materials like coal.
+  - Tasks: Hand in [Boiler](Items/12%20Blocks%20and%20decoration/legendarysurvivaloverhaul.md#k-legendarysurvivaloverhaul-heater) ×1
+  - Rewards: [Coal](Items/11%20Materials%20and%20misc.md#k-minecraft-coal) ×4; [Lever](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-lever) ×1
+- **Insulating Armor**
+  - A grace period of 5 minutes is given on every respawn during which you are immune to changes in temperature. However, venturing into higher tier Districts require insulating your armor, and you will quickly freeze or overheat if unprepared. Find or craft and use a sewing table to insulate your armor with various materials.
+  - Tasks: Hand in [Sewing Table](Items/12%20Blocks%20and%20decoration/legendarysurvivaloverhaul.md#k-legendarysurvivaloverhaul-sewing-table) ×1
+  - Rewards: [Warm String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-warm-string) ×1; [Cold String](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cold-string) ×1
+- **Bracing the Cold - I** (requires: Insulating Armor)
+  - Coat your armor to increase cold resistance by 3 points.
+  - Tasks: Hand in [Common Warming Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heating-coat-1) ×1
+  - Rewards: [Common Warming Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heating-coat-1) ×1
+- **Adaptive Insulation - I** (requires: Beating the Heat - I, Bracing the Cold - I)
+  - Coat your armor to increase both resistances by 3 points.
+  - Tasks: Hand in [Common Thermal Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-thermal-coat-1) ×1
+  - Rewards: [Common Thermal Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-thermal-coat-1) ×1
+- **Beating the Heat - I** (requires: Insulating Armor)
+  - Coat your armor to increase heat resistance by 3 points.
+  - Tasks: Hand in [Common Cooling Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cooling-coat-1) ×1
+  - Rewards: [Common Cooling Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cooling-coat-1) ×1
+- **Beating the Heat - II** (requires: Beating the Heat - I)
+  - Coat your armor to increase heat resistance by 5 points.
+  - Tasks: Hand in [Rare Cooling Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cooling-coat-2) ×1
+  - Rewards: [Rare Cooling Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cooling-coat-2) ×1
+- **Bracing the Cold - II** (requires: Bracing the Cold - I)
+  - Coat your armor to increase cold resistance by 5 points.
+  - Tasks: Hand in [Rare Warming Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heating-coat-2) ×1
+  - Rewards: [Rare Warming Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heating-coat-2) ×1
+- **Adaptive Insulation - III** (requires: Beating the Heat - III, Bracing the Cold - III)
+  - Coat your armor to increase both resistances by 7 points.
+  - Tasks: Hand in [Epic Thermal Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-thermal-coat-3) ×1
+  - Rewards: [Epic Thermal Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-thermal-coat-3) ×1
+- **Beating the Heat - III** (requires: Beating the Heat - II)
+  - Coat your armor to increase heat resistance by 7 points.
+  - Tasks: Hand in [Epic Cooling Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cooling-coat-3) ×1
+  - Rewards: [Epic Cooling Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-cooling-coat-3) ×1
+- **Bracing the Cold - III** (requires: Bracing the Cold - II)
+  - Coat your armor to increase cold resistance by 7 points.
+  - Tasks: Hand in [Epic Warming Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heating-coat-3) ×1
+  - Rewards: [Epic Warming Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-heating-coat-3) ×1
+- **Adaptive Insulation - II** (requires: Beating the Heat - II, Bracing the Cold - II)
+  - Coat your armor to increase both resistances by 5 points.
+  - Tasks: Hand in [Rare Thermal Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-thermal-coat-2) ×1
+  - Rewards: [Rare Thermal Coat](Items/11%20Materials%20and%20misc.md#k-legendarysurvivaloverhaul-thermal-coat-2) ×1
+- **Calendar**
+  - Temperature is also affected by season, which can be determined using a calendar. Summer and Winter are the coldest and hottest seasons respectively, so plan your scavenging trips well! You can place the calendar in an item frame to be able to tell the current season at a glance.
+  - Tasks: Hand in [Calendar](Items/11%20Materials%20and%20misc.md#k-sereneseasons-calendar) ×1
+  - Rewards: [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion) ×1; [Uncraftable Potion](Items/11%20Materials%20and%20misc.md#k-minecraft-potion) ×1
+- **Automated Heating** (requires: Warm Me Up)
+  - Creating and powering a heater with SU will allow it to heat an area, without the need for fuel.
+  - Tasks: Hand in [Heater](Items/12%20Blocks%20and%20decoration/legendarysurvivaladdon.md#k-legendarysurvivaladdon-heater) ×1
+  - Rewards: One random: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast), [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber), [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel), [Steel Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel), [Resistant Fabric](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fabric), [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy)
+- **Automated Cooling** (requires: Cool Me Down)
+  - Creating and powering a cooler with SU will allow it to cool an area, without the need for fuel.
+  - Tasks: Hand in [Cooler](Items/12%20Blocks%20and%20decoration/legendarysurvivaladdon.md#k-legendarysurvivaladdon-cooler) ×1
+  - Rewards: One random: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast), [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber), [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel), [Steel Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel), [Resistant Fabric](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fabric), [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy)
+
+### ParCool!
+
+- **ParCool!**
+  - Many of the important skills are listed in the images below. For a more comprehensive guide, make sure to read through the Parcool guidebook! Learning to use parkour properly will give you an advantage when navigating in the city - consider building a parkour course to familiarize yourself. If you want to disable certain Parcool actions, press [Alt+P] to bring up the config menu.
+  - Tasks: Tick to complete
+  - Rewards: [Guide Book](Items/11%20Materials%20and%20misc.md#k-patchouli-guide-book) ×1
+- **Ziplines**
+  - Parcool introduces ziplines, which allow you to travel between buildings that are connected by zipline hooks. To begin, craft a wooden or iron zipline hook.
+  - Tasks: Hand in [Wooden Zipline Hook](Items/12%20Blocks%20and%20decoration/parcool.md#k-parcool-wooden-zipline-hook) ×1
+  - Rewards: [Wooden Zipline Hook](Items/12%20Blocks%20and%20decoration/parcool.md#k-parcool-wooden-zipline-hook) ×3
+- **Zipline Rope** (requires: Ziplines)
+  - Once your hooks are installed, you can connect them with zipline rope. [Shift-Right Click] to adjust the tension on the rope. You can grab onto zipline ropes by jumping and holding right click.
+  - Tasks: Hand in [Zipline Rope](Items/11%20Materials%20and%20misc.md#k-parcool-zipline-rope) ×1
+
+### Horde Buildings
+
+- **Horde Buildings**
+  - Buildings marked as Horde Buildings in the guidebook's Districts chapter will always contain a horde of infected. The horde must be defeated before you can loot any chests in the building. Kill all glowing infected until you get a message that the horde has been cleared. WARNING: As no infected will spawn, horde buildings cannot be cleared on the first day! You should use the time to properly prepare, or use a bed to sleep through the first night.
+  - Tasks: Tick to complete
+  - Rewards: One random: [9mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-9mm), [12 Gauge Bullet](Items/03%20Ammunition.md#k-ammo-tacz-12g), [.50 BMG](Items/03%20Ammunition.md#k-ammo-tacz-50bmg), [5.7x28mm AP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-57x28), [5.8mm DBP87 Bullet](Items/03%20Ammunition.md#k-ammo-tacz-58x42), [7.62x54mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x54), [7.62x39mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x39), [.50 AE](Items/03%20Ammunition.md#k-ammo-tacz-50ae), [.308 Winchester Bullet](Items/03%20Ammunition.md#k-ammo-tacz-308), [.338 Lapua Bullet](Items/03%20Ammunition.md#k-ammo-tacz-338), [.45 ACP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-45acp), [.30-06 Springfield Bullet](Items/03%20Ammunition.md#k-ammo-tacz-30-06), [.357 Magnum](Items/03%20Ammunition.md#k-ammo-tacz-357mag), [5.56x45mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-556x45)
+
+### Horde Waves
+
+- **Horde Waves**
+  - Infected hordes show up every 15 days server time. This counts actual in-game days passed — so sleeping WILL speed up the timer! The difficulty of the horde depends on individual player playtime. Each subsequent horde will be stronger than the last, so be sure to upgrade your gear and prepare defenses for your base! Looting or crafting a horde calendar and right clicking it will show you how many days are left until the next horde.
+  - Tasks: Hand in [Horde Calendar](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-horde-calendar) ×1
+  - Rewards: One random: [9mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-9mm), [12 Gauge Bullet](Items/03%20Ammunition.md#k-ammo-tacz-12g), [.50 BMG](Items/03%20Ammunition.md#k-ammo-tacz-50bmg), [5.7x28mm AP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-57x28), [5.8mm DBP87 Bullet](Items/03%20Ammunition.md#k-ammo-tacz-58x42), [7.62x54mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x54), [7.62x39mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x39), [.50 AE](Items/03%20Ammunition.md#k-ammo-tacz-50ae), [.308 Winchester Bullet](Items/03%20Ammunition.md#k-ammo-tacz-308), [.338 Lapua Bullet](Items/03%20Ammunition.md#k-ammo-tacz-338), [.45 ACP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-45acp), [.30-06 Springfield Bullet](Items/03%20Ammunition.md#k-ammo-tacz-30-06), [.357 Magnum](Items/03%20Ammunition.md#k-ammo-tacz-357mag), [5.56x45mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-556x45)
+- **Horde Beacon** (requires: Horde Waves)
+  - Horde Beacons can be looted from high tier military locations. Using one INSTANTLY triggers a horde, and increases the difficulty of subsequent hordes as though one had naturally occured. Do not use unless you are prepared.
+  - Tasks: Hand in [Horde Beacon](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-horde-beacon) ×1
+  - Rewards: One random: [9mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-9mm), [12 Gauge Bullet](Items/03%20Ammunition.md#k-ammo-tacz-12g), [.50 BMG](Items/03%20Ammunition.md#k-ammo-tacz-50bmg), [5.7x28mm AP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-57x28), [5.8mm DBP87 Bullet](Items/03%20Ammunition.md#k-ammo-tacz-58x42), [7.62x54mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x54), [7.62x39mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x39), [.50 AE](Items/03%20Ammunition.md#k-ammo-tacz-50ae), [.308 Winchester Bullet](Items/03%20Ammunition.md#k-ammo-tacz-308), [.338 Lapua Bullet](Items/03%20Ammunition.md#k-ammo-tacz-338), [.45 ACP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-45acp), [.30-06 Springfield Bullet](Items/03%20Ammunition.md#k-ammo-tacz-30-06), [.357 Magnum](Items/03%20Ammunition.md#k-ammo-tacz-357mag), [5.56x45mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-556x45)
+
+### Scrapping
+
+- **Scrapping**
+  - Items with the 🛠Scrappable tooltip can be recycled at a scrapping table. Scrapped items will return 30%–70% of the items used to craft them.
+  - Tasks: Hand in [Item Scrapping Table](Items/12%20Blocks%20and%20decoration/item_scrapper.md#k-item-scrapper-scrapper-block) ×1
+  - Rewards: [Block of Iron](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-block) ×1
+- **Scrapping Hammer** (requires: Scrapping)
+  - To scrap an item, place a scrappable item on the table with [F], then left click your scrapping hammer while looking at the item. NOTE: Make sure to only left-click when the scrapping hammer is fully charged! The sword icon below your crosshair should fill up, then disappear.
+  - Tasks: Hand in [Scrapping Hammer](Items/04%20Melee%20weapons.md#k-item-scrapper-scrapping-hammer) ×1
+  - Rewards: [Block of Iron](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-block) ×1
+
+### Radiation
+
+- **Radiation**
+  - Radiation is emitted by certain types of blocks, as well as passively in the Wasteland. This effect occurs if the blocks are nearby or in your inventory, so be careful! Staying near sources of radiation for too long increases your accumulated dose, which leads to nausea and eventually death. Blocks which emit radiation can be identified by the text [Emissions When Carried] in their description.
+  - Tasks: Tick to complete
+- **Dosimeter** (requires: Radiation)
+  - The Dosimeter shows the player's accumulated radiation. Excessively high accumulated radiation has the following effects: >500 mSv - Nausea >2000 mSv - Damage over time Damage recieved scales depending on the amount of accumulated radiation. Accumulated radiation can be reduced passively over time, or by consuming Pills.
+  - Tasks: Hand in [Dosimeter](Items/11%20Materials%20and%20misc.md#k-hazardous-dosimeter) ×1
+- **Geiger Counter** (requires: Radiation)
+  - The Geiger Counter shows the ambient radiation the player is exposed to. It is recommended to equip one in your curio slot if you're doing anything involving radiation! The higher the ambient radiation, the faster your accumulated dose increases.
+  - Tasks: Hand in [Geiger Counter](Items/11%20Materials%20and%20misc.md#k-hazardous-geiger-counter) ×1
+- **Pills** (requires: Radiation)
+  - Radiation Pills reduce your accumulated dose by 250 mSv when taken. Note: These pills do not affect the ambient radiation — seek shelter or remove the radiation source as soon as possible!
+  - Tasks: Hand in [Pills](Items/07%20Food%20and%20medical.md#k-hazardous-pills) ×1
+  - Rewards: [Dried Kelp Block](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-dried-kelp-block) ×1
+- **Resistance Pills** (requires: Pills)
+  - Resistance Pills grant a temporary 5% reduction to all external sources of radiation. They can be taken 4 times, for a maximum reduction of 20%. Note: These pills do not affect your accumulated dose!
+  - Tasks: Hand in [Resistance Pills](Items/07%20Food%20and%20medical.md#k-hazardous-resistance-pills) ×1
+  - Rewards: [Nether Quartz](Items/11%20Materials%20and%20misc.md#k-minecraft-quartz) ×16
+- **Gas Mask** (requires: Filter, Gas Mask Blueprint)
+  - The Gas Mask is the lowest tier of radiation-resistant armor. It is used in crafting the Hazmat Helmet, which can then be upgraded into the Biohazard Helmet. NOTE: The Gas Mask provides negligible head protection. It is recommended to upgrade to a better alternative as soon as possible!
+  - Tasks: Hand in [Gas Mask](Items/08%20Tools.md#k-hazardous-gasmask) ×1
+  - Rewards: [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×2
+- **Filter** (requires: Radiation)
+  - Most armors that provide radiation protection degrade over time, and must be repaired using Filters.
+  - Tasks: Hand in [Filter](Items/11%20Materials%20and%20misc.md#k-hazardous-filter) ×1
+  - Rewards: [Filter](Items/11%20Materials%20and%20misc.md#k-hazardous-filter) ×1
+- **Gas Mask Blueprint** (requires: Radiation)
+  - Crafting the Gas Mask requires a blueprint, which is sold by Charlie in the Retail District. NOTE: You will have to complete his quests before you can trade with him.
+  - Tasks: Hand in [Gas Mask Blueprint](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-gas-mask-blueprint) ×1
+  - Rewards: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) ×2
+- **Radiation Purifier Base**
+  - The Radiation Purifier prevents the effects of radiation in a radius as long as power is supplied to it. It consts of two blocks, the Purifier Base and Purifier Controller. Place them next to each other to form the final machine.
+  - Tasks: Hand in [Radiation Purifier Base](Items/12%20Blocks%20and%20decoration/hazardous.md#k-hazardous-radiation-purifier-base) ×1; Hand in [Radiation Purifier Controller](Items/12%20Blocks%20and%20decoration/hazardous.md#k-hazardous-radiation-purifier-controller) ×1
+  - Rewards: One random: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast), [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber), [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel), [Steel Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel), [Resistant Fabric](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fabric), [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy)
+
+## Combat
+
+### Armor Sets
+
+- **Tier I**
+  - Tier 1 armor is crafted from leather armor, and can be repaired with leather. NOTE: Armor can be repaired by crafting it with the required materials on a crafting grid — all upgrades will be kept!
+  - Tasks: Tick to complete
+  - Rewards: 10 XP
+- **Leather Armor Set** (requires: Tier I)
+  - Leather armor forms the basis of all T1 armor sets.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 50 XP
+- **Chainmail Armor Set** (requires: Tier II)
+  - Chainmail armor forms the basis of all T2 armor sets.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Steel Armor Set** (requires: Tier III)
+  - Steel armor forms the basis of all T3 armor sets.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 200 XP
+- **Netherite Armor Set** (requires: Tier IV)
+  - Netherite armor and its sets form the endgame tier for this modpack.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 400 XP
+- **Police Set** (requires: Chainmail Armor Set)
+  - Obtain a piece of the police set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Firefighter Set** (requires: Chainmail Armor Set)
+  - Obtain a piece of the firefighter set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Nurse Set** (requires: Leather Armor Set)
+  - Obtain a piece of the nurse set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Ghillie Set** (requires: Leather Armor Set)
+  - Obtain a piece of the ghillie set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Anarchy Set** (requires: Leather Armor Set)
+  - Obtain a piece of the anarchy set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Forest Guard Set** (requires: Leather Armor Set)
+  - Obtain a piece of the forest guard set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Hunting Set** (requires: Leather Armor Set)
+  - Obtain a piece of the hunting set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Vanilla Set** (requires: Leather Armor Set)
+  - Obtain a piece of the vanilla set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 150 XP
+- **Construction Worker Set** (requires: Chainmail Armor Set)
+  - Obtain a piece of the construction worker set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 150 XP
+- **Football Set** (requires: Chainmail Armor Set)
+  - Obtain a piece of the football set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 150 XP
+- **Hazmat Suit Set** (requires: Steel Armor Set)
+  - Obtain a piece of the hazmat suit set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 200 XP
+- **Army General Set** (requires: Chainmail Armor Set)
+  - Obtain a piece of the army general set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 150 XP
+- **Royal Canada Police Officer Set** (requires: Chainmail Armor Set)
+  - Obtain a piece of the royal canada police officer armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 150 XP
+- **Army Set** (requires: Steel Armor Set)
+  - Obtain a piece of the army set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 200 XP
+- **Military Riot Set** (requires: Steel Armor Set)
+  - Obtain a piece of the military riot armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 200 XP
+- **Military Urban Set** (requires: Steel Armor Set)
+  - Obtain a piece of the military urban armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 300 XP
+- **Biohazard Set** (requires: Netherite Armor Set)
+  - Obtain a piece of the biohazard armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 400 XP
+- **UN Set** (requires: Steel Armor Set)
+  - Obtain a piece of the UN armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 200 XP
+- **Swat Set** (requires: Netherite Armor Set)
+  - Obtain a piece of the swat armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 400 XP
+- **Swat Riot Set** (requires: Netherite Armor Set)
+  - Obtain a piece of the swat riot armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 400 XP
+- **Juggernaut Set** (requires: Netherite Armor Set)
+  - Obtain a piece of the juggernaut armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 400 XP
+- **Bomb Squad Set** (requires: Netherite Armor Set)
+  - Obtain a piece of the bomb squad armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 400 XP
+- **Spec Ops Set** (requires: Netherite Armor Set)
+  - Obtain a piece of the spec ops armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 400 XP
+- **Soldier Set** (requires: Netherite Armor Set)
+  - Obtain a piece of the soldier armor set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 400 XP
+- **Repairing Armor**
+  - All armor can be repaired by hand crafting, without needing an anvil. They will keep their upgrades, too! To repair any piece of armor, you will need their base crafting component. For example, Tier 2 and 3 armors will take a basic or intermediate armor component to repair respectively.
+  - Tasks: Tick to complete
+  - Rewards: 10 XP
+- **Upgrade Parts**
+  - Enchantments have been rebranded as upgrade parts, with a new name and texture. However, the fundamental mechanic remains the same. Upgrade parts can be found through looting, and combined in an anvil. NOTE: The enchanting table has been disabled.
+  - Tasks: Tick to complete
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+- **Advanced Manufacturing**
+  - Tier 3 armors and above must be made using the mechanical crafter.
+  - Tasks: Tick to complete
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+- **Fighter Set** (requires: Leather Armor Set)
+  - Obtain a piece of the fighter set.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Tier II**
+  - Tier 2 armor is crafted from chainmail armor, and can be repaired with basic armor components. NOTE: Armor can be repaired by crafting it with the required materials on a crafting grid — all upgrades will be kept! Basic armor components and the blueprint required to make them can be looted from Tier 2 districts. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Basic Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-basic-armor-component) ×1
+  - Rewards: 100 XP
+- **Tier III**
+  - Tier 3 armor is crafted from steel armor, and can be repaired with intermediate armor components. NOTE: Armor can be repaired by crafting it with the required materials on a crafting grid — all upgrades will be kept! Intermediate armor components and the blueprint required to make them can be looted from Tier 3 districts. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Intermediate Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-intermediate-armor-component) ×1
+  - Rewards: 200 XP
+- **Tier IV**
+  - Tier 4 armor is crafted from netherite armor, and can be repaired with advanced armor components. NOTE: Armor can be repaired by crafting it with the required materials on a crafting grid — all upgrades will be kept! Advanced armor components and the blueprint required to make them can be looted from Tier 4 districts. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Advanced Armor Component](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-advanced-armor-component) ×1
+  - Rewards: 400 XP
+- **Armor Set Effects**
+  - Some armor sets will provide a set bonus. You can check the set effect of a piece of armor by hovering over it and pressing [Shift + Ctrl].
+  - Tasks: Tick to complete
+  - Rewards: [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie) ×1
+
+### Melee Weapons
+
+- **Stone Axe**
+  - Tasks: Hand in [Stone Axe](Items/04%20Melee%20weapons.md#k-minecraft-stone-axe) ×1
+  - Rewards: 50 XP
+- **Zinc Axe**
+  - Tasks: Hand in [Zinc Axe](Items/04%20Melee%20weapons.md#k-create-sa-zinc-axe) ×1
+  - Rewards: 50 XP
+- **Copper Axe**
+  - Tasks: Hand in [Copper Axe](Items/04%20Melee%20weapons.md#k-create-sa-copper-axe) ×1
+  - Rewards: 50 XP
+- **Iron Axe**
+  - Tasks: Hand in [Iron Axe](Items/04%20Melee%20weapons.md#k-minecraft-iron-axe) ×1
+  - Rewards: 100 XP
+- **Hand Axe**
+  - Tasks: Hand in [Hand Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-hand-axe) ×1
+  - Rewards: 100 XP
+- **Tourist Axe**
+  - Tasks: Hand in [Tourist Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-tourist-axe) ×1
+  - Rewards: 100 XP
+- **Ice Axe**
+  - Tasks: Hand in [Ice Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-ice-axe) ×1
+  - Rewards: 100 XP
+- **Gardening Axe**
+  - Tasks: Hand in [Gardening Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-gardening-axe) ×1
+  - Rewards: 100 XP
+- **Construction Axe**
+  - Tasks: Hand in [Construction Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-construction-axe) ×1
+  - Rewards: 100 XP
+- **Fire Axe**
+  - Tasks: Hand in [Fire Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-fire-axe) ×1
+  - Rewards: 200 XP
+- **Fire Axe**
+  - Tasks: Hand in [Fire Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-wooden-fire-axe) ×1
+  - Rewards: 200 XP
+- **Emergency Axe**
+  - Tasks: Hand in [Emergency Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-emergency-axe) ×1
+  - Rewards: 200 XP
+- **Lumberjack Axe**
+  - Tasks: Hand in [Lumberjack Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-lumber-jack-axe) ×1
+  - Rewards: 200 XP
+- **Red Lumberjack Axe**
+  - Tasks: Hand in [Red Lumberjack Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-red-lumberjack-axe) ×1
+  - Rewards: 200 XP
+- **Steel Axe**
+  - Tasks: Hand in [Steel Axe](Items/04%20Melee%20weapons.md#k-immersiveengineering-axe-steel) ×1
+  - Rewards: 200 XP
+- **Diamond Axe**
+  - Tasks: Hand in [Diamond Axe](Items/04%20Melee%20weapons.md#k-minecraft-diamond-axe) ×1
+  - Rewards: 200 XP
+- **Gilded Quartz Axe**
+  - Tasks: Hand in [Gilded Quartz Axe](Items/04%20Melee%20weapons.md#k-create-sa-rose-quartz-axe) ×1
+  - Rewards: 200 XP
+- **Netherite Axe**
+  - Tasks: Hand in [Netherite Axe](Items/04%20Melee%20weapons.md#k-minecraft-netherite-axe) ×1
+  - Rewards: 400 XP
+- **Combat Axe**
+  - Tasks: Hand in [Combat Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-combat-axe) ×1
+  - Rewards: 400 XP
+- **Electrical Combat Axe**
+  - Tasks: Hand in [Electrical Combat Axe](Items/04%20Melee%20weapons.md#k-apocalypsenow-electrical-combat-axe) ×1
+  - Rewards: 400 XP
+- **Cutter Knife**
+  - Tasks: Hand in [Cutter Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-cutter-knife) ×1
+  - Rewards: 100 XP
+- **Shiv**
+  - Tasks: Hand in [Shiv](Items/04%20Melee%20weapons.md#k-apocalypsenow-shiv) ×1
+  - Rewards: 100 XP
+- **Scalpel**
+  - Tasks: Hand in [Scalpel](Items/04%20Melee%20weapons.md#k-apocalypsenow-scalpel) ×1
+  - Rewards: 100 XP
+- **Bread Knife**
+  - Tasks: Hand in [Bread Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-bread-knife) ×1
+  - Rewards: 100 XP
+- **Switch Knife**
+  - Tasks: Hand in [Switch Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-switch-knife) ×1
+  - Rewards: 200 XP
+- **Knife**
+  - Tasks: Hand in [Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-knife) ×1
+  - Rewards: 200 XP
+- **Chef's Knife**
+  - Tasks: Hand in [Chef's Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-chefs-knife) ×1
+  - Rewards: 200 XP
+- **Kitchen Knife**
+  - Tasks: Hand in [Kitchen Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-kitchen-knife) ×1
+  - Rewards: 200 XP
+- **Hunting Knife**
+  - Tasks: Hand in [Hunting Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-hunting-knife) ×1
+  - Rewards: 200 XP
+- **Long Knife**
+  - Tasks: Hand in [Long Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-long-knife) ×1
+  - Rewards: 200 XP
+- **Expedition Knife**
+  - Tasks: Hand in [Expedition Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-expedition-knife) ×1
+  - Rewards: 200 XP
+- **Stiletto Knife**
+  - Tasks: Hand in [Stiletto Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-stilettoknife) ×1
+  - Rewards: 200 XP
+- **MK Knife**
+  - Tasks: Hand in [MK Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-mk-knife) ×1
+  - Rewards: 200 XP
+- **English Punch Knife**
+  - Tasks: Hand in [English Punch Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-english-punch-knife) ×1
+  - Rewards: 200 XP
+- **Combat Survival Knife**
+  - Tasks: Hand in [Combat Survival Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-combat-survival-knife) ×1
+  - Rewards: 400 XP
+- **Combat Knife**
+  - Tasks: Hand in [Combat Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-combat-knife) ×1
+  - Rewards: 400 XP
+- **Dagger**
+  - Tasks: Hand in [Dagger](Items/04%20Melee%20weapons.md#k-apocalypsenow-dagger) ×1
+  - Rewards: 400 XP
+- **Butterfly Knife**
+  - Tasks: Hand in [Butterfly Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-butterfly-knife) ×1
+  - Rewards: 400 XP
+- **Military Knife**
+  - Tasks: Hand in [Military Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-military-knife) ×1
+  - Rewards: 400 XP
+- **Tactical Knife**
+  - Tasks: Hand in [Tactical Knife](Items/04%20Melee%20weapons.md#k-apocalypsenow-tactical-knife) ×1
+  - Rewards: 400 XP
+- **Machete**
+  - Tasks: Hand in [Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-machete) ×1
+  - Rewards: 100 XP
+- **Heavy Machete**
+  - Tasks: Hand in [Heavy Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-heavy-machete) ×1
+  - Rewards: 200 XP
+- **Cleaver**
+  - Tasks: Hand in [Cleaver](Items/04%20Melee%20weapons.md#k-apocalypsenow-cleaver) ×1
+  - Rewards: 100 XP
+- **Black Cleaver**
+  - Tasks: Hand in [Black Cleaver](Items/04%20Melee%20weapons.md#k-apocalypsenow-black-cleaver) ×1
+  - Rewards: 100 XP
+- **Serrated Machete**
+  - Tasks: Hand in [Serrated Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-serrated-machete) ×1
+  - Rewards: 100 XP
+- **Hawkbill Machete**
+  - Tasks: Hand in [Hawkbill Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-hawkbill-machete) ×1
+  - Rewards: 100 XP
+- **Taiga-1 Survival Machete**
+  - Tasks: Hand in [Taiga-1 Survival Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-taiga-1-survival-machete) ×1
+  - Rewards: 200 XP
+- **Bowie Machete**
+  - Tasks: Hand in [Bowie Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-bowie-machete) ×1
+  - Rewards: 200 XP
+- **Tactical Machete**
+  - Tasks: Hand in [Tactical Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-tactical-machete) ×1
+  - Rewards: 400 XP
+- **Kukri Machete**
+  - Tasks: Hand in [Kukri Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-kukri-machete) ×1
+  - Rewards: 400 XP
+- **Machete**
+  - Tasks: Hand in [Machete](Items/04%20Melee%20weapons.md#k-apocalypsenow-fire-module-machete) ×1
+  - Rewards: 400 XP
+- **Meat Hammer**
+  - Tasks: Hand in [Meat Hammer](Items/04%20Melee%20weapons.md#k-apocalypsenow-meat-hammer) ×1
+  - Rewards: 200 XP
+- **Rubber Hammer**
+  - Tasks: Hand in [Rubber Hammer](Items/04%20Melee%20weapons.md#k-apocalypsenow-rubber-hammer) ×1
+  - Rewards: 100 XP
+- **Hammer**
+  - Tasks: Hand in [Hammer](Items/04%20Melee%20weapons.md#k-apocalypsenow-hammer) ×1
+  - Rewards: 100 XP
+- **Improvised Hammer**
+  - Tasks: Hand in [Improvised Hammer](Items/04%20Melee%20weapons.md#k-apocalypsenow-improvised-hammer) ×1
+  - Rewards: 100 XP
+- **Premium Hammer**
+  - Tasks: Hand in [Premium Hammer](Items/04%20Melee%20weapons.md#k-apocalypsenow-premium-hammer) ×1
+  - Rewards: 100 XP
+- **Ball Peen Hammer**
+  - Tasks: Hand in [Ball Peen Hammer](Items/04%20Melee%20weapons.md#k-apocalypsenow-ballpeen-hammer) ×1
+  - Rewards: 100 XP
+- **Baseball Bat**
+  - Tasks: Hand in [Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-baseball-bat) ×1
+  - Rewards: 50 XP
+- **Spiked Baseball Bat**
+  - Tasks: Hand in [Spiked Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-spiked-baseball-bat) ×1
+  - Rewards: 50 XP
+- **Wrapped Baseball Bat**
+  - Tasks: Hand in [Wrapped Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-wrapped-baseball-bat) ×1
+  - Rewards: 50 XP
+- **Wired Baseball Bat**
+  - Tasks: Hand in [Wired Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-wired-baseball-bat) ×1
+  - Rewards: 50 XP
+- **Saw Baseball Bat**
+  - Tasks: Hand in [Saw Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-saw-baseball-bat) ×1
+  - Rewards: 50 XP
+- **Electrical Baseball Bat**
+  - Tasks: Hand in [Electrical Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-electrical-baseball-bat) ×1
+  - Rewards: 50 XP
+- **Iron Baseball Bat**
+  - Tasks: Hand in [Iron Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-iron-baseball-bat) ×1
+  - Rewards: 100 XP
+- **Laminated Iron Baseball Bat**
+  - Tasks: Hand in [Laminated Iron Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-laminated-iron-baseball-bat) ×1
+  - Rewards: 400 XP
+- **Iron Baseball Bat**
+  - Tasks: Hand in [Iron Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-flame-module-iron-baseball-bat) ×1
+  - Rewards: 400 XP
+- **Tier 3 - Steel** (requires: Tier 2 - Iron)
+  - Tier three weapons can be repaired with steel.
+  - Tasks: Hand in [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) ×1
+  - Rewards: [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) ×4
+- **Tier 4 - Netherite** (requires: Tier 3 - Steel)
+  - Tier four weapons can be repaired with netherite scrap.
+  - Tasks: Hand in [Netherite Scrap](Items/11%20Materials%20and%20misc.md#k-minecraft-netherite-scrap) ×1
+  - Rewards: [Netherite Scrap](Items/11%20Materials%20and%20misc.md#k-minecraft-netherite-scrap) ×2
+- **Tier 2 - Iron** (requires: Tier 1 - Wood/Wool)
+  - Tier two weapons can be repaired with iron.
+  - Tasks: Hand in [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×1
+  - Rewards: [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×4
+- **Wooden Shovel**
+  - Tasks: Hand in [Wooden Shovel](Items/04%20Melee%20weapons.md#k-minecraft-wooden-shovel) ×1
+  - Rewards: 50 XP
+- **Brass Shovel**
+  - Tasks: Hand in [Brass Shovel](Items/04%20Melee%20weapons.md#k-create-sa-brass-shovel) ×1
+  - Rewards: 100 XP
+- **Stone Shovel**
+  - Tasks: Hand in [Stone Shovel](Items/04%20Melee%20weapons.md#k-minecraft-stone-shovel) ×1
+  - Rewards: 50 XP
+- **Zinc Shovel**
+  - Tasks: Hand in [Zinc Shovel](Items/04%20Melee%20weapons.md#k-create-sa-zinc-shovel) ×1
+  - Rewards: 50 XP
+- **Copper Shovel**
+  - Tasks: Hand in [Copper Shovel](Items/04%20Melee%20weapons.md#k-create-sa-copper-shovel) ×1
+  - Rewards: 50 XP
+- **Iron Shovel**
+  - Tasks: Hand in [Iron Shovel](Items/04%20Melee%20weapons.md#k-minecraft-iron-shovel) ×1
+  - Rewards: 100 XP
+- **Construction Shovel**
+  - Tasks: Hand in [Construction Shovel](Items/04%20Melee%20weapons.md#k-apocalypsenow-construction-shovel) ×1
+  - Rewards: 100 XP
+- **Steel Shovel**
+  - Tasks: Hand in [Steel Shovel](Items/04%20Melee%20weapons.md#k-immersiveengineering-shovel-steel) ×1
+  - Rewards: 200 XP
+- **Snow Shovel**
+  - Tasks: Hand in [Snow Shovel](Items/04%20Melee%20weapons.md#k-apocalypsenow-snow-shovel) ×1
+  - Rewards: 200 XP
+- **Diamond Shovel**
+  - Tasks: Hand in [Diamond Shovel](Items/04%20Melee%20weapons.md#k-minecraft-diamond-shovel) ×1
+  - Rewards: 200 XP
+- **Gilded Quartz Shovel**
+  - Tasks: Hand in [Gilded Quartz Shovel](Items/04%20Melee%20weapons.md#k-create-sa-rose-quartz-shovel) ×1
+  - Rewards: 200 XP
+- **Spiked Iron Baseball Bat**
+  - Tasks: Hand in [Spiked Iron Baseball Bat](Items/04%20Melee%20weapons.md#k-apocalypsenow-spiked-iron-baseball-bat) ×1
+  - Rewards: 200 XP
+- **Sledge Hammer**
+  - Tasks: Hand in [Sledge Hammer](Items/04%20Melee%20weapons.md#k-apocalypsenow-sledge-hammer) ×1
+  - Rewards: 400 XP
+- **Netherite Shovel**
+  - Tasks: Hand in [Netherite Shovel](Items/04%20Melee%20weapons.md#k-minecraft-netherite-shovel) ×1
+  - Rewards: 400 XP
+- **Military Shovel**
+  - Tasks: Hand in [Military Shovel](Items/04%20Melee%20weapons.md#k-apocalypsenow-military-shovel) ×1
+  - Rewards: 400 XP
+- **Tier 1 - Wood/Wool**
+  - Tier one weapons can be repaired with wool.
+  - Tasks: Hand in [Oak Planks](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-oak-planks) ×1
+- **Wooden Sword**
+  - Tasks: Hand in [Wooden Sword](Items/04%20Melee%20weapons.md#k-minecraft-wooden-sword) ×1
+  - Rewards: 50 XP
+- **Stone Sword**
+  - Tasks: Hand in [Stone Sword](Items/04%20Melee%20weapons.md#k-minecraft-stone-sword) ×1
+  - Rewards: 50 XP
+- **Zinc Sword**
+  - Tasks: Hand in [Zinc Sword](Items/04%20Melee%20weapons.md#k-create-sa-zinc-sword) ×1
+  - Rewards: 50 XP
+- **Copper Sword**
+  - Tasks: Hand in [Copper Sword](Items/04%20Melee%20weapons.md#k-create-sa-copper-sword) ×1
+  - Rewards: 50 XP
+- **Brass Sword**
+  - Tasks: Hand in [Brass Sword](Items/04%20Melee%20weapons.md#k-create-sa-brass-sword) ×1
+  - Rewards: 100 XP
+- **Iron Sword**
+  - Tasks: Hand in [Iron Sword](Items/04%20Melee%20weapons.md#k-minecraft-iron-sword) ×1
+  - Rewards: 100 XP
+- **Steel Sword**
+  - Tasks: Hand in [Steel Sword](Items/04%20Melee%20weapons.md#k-immersiveengineering-sword-steel) ×1
+  - Rewards: 200 XP
+- **Diamond Sword**
+  - Tasks: Hand in [Diamond Sword](Items/04%20Melee%20weapons.md#k-minecraft-diamond-sword) ×1
+  - Rewards: 200 XP
+- **Gilded Quartz Sword**
+  - Tasks: Hand in [Gilded Quartz Sword](Items/04%20Melee%20weapons.md#k-create-sa-rose-quartz-sword) ×1
+  - Rewards: 200 XP
+- **Netherite Sword**
+  - Tasks: Hand in [Netherite Sword](Items/04%20Melee%20weapons.md#k-minecraft-netherite-sword) ×1
+  - Rewards: 400 XP
+- **Tactical Sword**
+  - Tasks: Hand in [Tactical Sword](Items/04%20Melee%20weapons.md#k-apocalypsenow-tactical-sword) ×1
+  - Rewards: 400 XP
+- **Tactical Saber**
+  - Tasks: Hand in [Tactical Saber](Items/04%20Melee%20weapons.md#k-apocalypsenow-tactical-saber) ×1
+  - Rewards: 400 XP
+- **Wooden Hoe**
+  - Tasks: Hand in [Wooden Hoe](Items/04%20Melee%20weapons.md#k-minecraft-wooden-hoe) ×1
+  - Rewards: 50 XP
+- **Stone Hoe**
+  - Tasks: Hand in [Stone Hoe](Items/04%20Melee%20weapons.md#k-minecraft-stone-hoe) ×1
+  - Rewards: 50 XP
+- **Copper Hoe**
+  - Tasks: Hand in [Copper Hoe](Items/04%20Melee%20weapons.md#k-create-sa-copper-hoe) ×1
+  - Rewards: 50 XP
+- **Zinc Hoe**
+  - Tasks: Hand in [Zinc Hoe](Items/04%20Melee%20weapons.md#k-create-sa-zinc-hoe) ×1
+  - Rewards: 50 XP
+- **Iron Hoe**
+  - Tasks: Hand in [Iron Hoe](Items/04%20Melee%20weapons.md#k-minecraft-iron-hoe) ×1
+  - Rewards: 100 XP
+- **Brass Hoe**
+  - Tasks: Hand in [Brass Hoe](Items/04%20Melee%20weapons.md#k-create-sa-brass-hoe) ×1
+  - Rewards: 100 XP
+- **Diamond Hoe**
+  - Tasks: Hand in [Diamond Hoe](Items/04%20Melee%20weapons.md#k-minecraft-diamond-hoe) ×1
+  - Rewards: 200 XP
+- **Steel Hoe**
+  - Tasks: Hand in [Steel Hoe](Items/04%20Melee%20weapons.md#k-immersiveengineering-hoe-steel) ×1
+  - Rewards: 200 XP
+- **Netherite Hoe**
+  - Tasks: Hand in [Netherite Hoe](Items/04%20Melee%20weapons.md#k-minecraft-netherite-hoe) ×1
+  - Rewards: 400 XP
+- **Club**
+  - Tasks: Hand in [Club](Items/04%20Melee%20weapons.md#k-apocalypsenow-club) ×1
+  - Rewards: 50 XP
+- **Club with a saw**
+  - Tasks: Hand in [Club with a saw](Items/04%20Melee%20weapons.md#k-apocalypsenow-club-with-saw) ×1
+  - Rewards: 50 XP
+- **Nailed Club**
+  - Tasks: Hand in [Nailed Club](Items/04%20Melee%20weapons.md#k-apocalypsenow-nailed-club) ×1
+  - Rewards: 50 XP
+- **Pipe Wrench**
+  - Tasks: Hand in [Pipe Wrench](Items/04%20Melee%20weapons.md#k-apocalypsenow-pipe-wrench) ×1
+  - Rewards: 100 XP
+- **Pipe**
+  - Tasks: Hand in [Pipe](Items/04%20Melee%20weapons.md#k-apocalypsenow-pipe) ×1
+  - Rewards: 100 XP
+- **Mace**
+  - Tasks: Hand in [Mace](Items/04%20Melee%20weapons.md#k-apocalypsenow-mace) ×1
+  - Rewards: 200 XP
+- **Tactical Mace**
+  - Tasks: Hand in [Tactical Mace](Items/04%20Melee%20weapons.md#k-apocalypsenow-tatical-mace) ×1
+  - Rewards: 400 XP
+- **Electrical Tactical Mace**
+  - Tasks: Hand in [Electrical Tactical Mace](Items/04%20Melee%20weapons.md#k-apocalypsenow-electrical-tactical-mace) ×1
+  - Rewards: 400 XP
+- **Red Boxing Gloves**
+  - Tasks: Hand in [Red Boxing Gloves](Items/04%20Melee%20weapons.md#k-apocalypsenow-red-boxing-gloves) ×1
+  - Rewards: 50 XP
+- **Blue Boxing Gloves**
+  - Tasks: Hand in [Blue Boxing Gloves](Items/04%20Melee%20weapons.md#k-apocalypsenow-blue-boxing-gloves) ×1
+  - Rewards: 50 XP
+- **Reinforced Red Boxing Gloves**
+  - Tasks: Hand in [Reinforced Red Boxing Gloves](Items/04%20Melee%20weapons.md#k-apocalypsenow-reinforced-red-boxing-gloves) ×1
+  - Rewards: 100 XP
+- **Reinforced Blue Boxing Gloves**
+  - Tasks: Hand in [Reinforced Blue Boxing Gloves](Items/04%20Melee%20weapons.md#k-apocalypsenow-reinforced-blue-boxing-gloves) ×1
+  - Rewards: 100 XP
+- **Brass Knuckles**
+  - Tasks: Hand in [Brass Knuckles](Items/04%20Melee%20weapons.md#k-apocalypsenow-brass-knuckles) ×1
+  - Rewards: 200 XP
+- **Night Stick**
+  - Tasks: Hand in [Night Stick](Items/04%20Melee%20weapons.md#k-apocalypsenow-night-stick) ×1
+  - Rewards: 100 XP
+- **Stun Baton**
+  - Tasks: Hand in [Stun Baton](Items/04%20Melee%20weapons.md#k-apocalypsenow-stun-baton) ×1
+  - Rewards: 200 XP
+- **Electric Baton**
+  - Tasks: Hand in [Electric Baton](Items/04%20Melee%20weapons.md#k-apocalypsenow-electric-baton) ×1
+  - Rewards: 200 XP
+- **Katana**
+  - Tasks: Hand in [Katana](Items/04%20Melee%20weapons.md#k-apocalypsenow-katana) ×1
+  - Rewards: 400 XP
+- **Fire Module Katana**
+  - Tasks: Hand in [Fire Module Katana](Items/04%20Melee%20weapons.md#k-apocalypsenow-fire-module-katana) ×1
+  - Rewards: 400 XP
+- **Electric Module Katana**
+  - Tasks: Hand in [Electric Module Katana](Items/04%20Melee%20weapons.md#k-apocalypsenow-electric-module-katana) ×1
+  - Rewards: 400 XP
+- **Throwing**
+  - You can throw melee weapons by pressing [R]. Thrown weapons deal 1.5 times as much damage to enemies.
+  - Tasks: Tick to complete
+  - Rewards: [Shiv](Items/04%20Melee%20weapons.md#k-apocalypsenow-shiv) ×1
+- **Repairing Weapons**
+  - All weapons can be repaired by hand crafting, without needing an anvil. They will keep their upgrades. To repair any weapon, you will need their base crafting component. For example, Tier 2 and Tier 3 weapons will take iron or steel ingots to repair.
+  - Tasks: Tick to complete
+  - Rewards: 10 XP
+- **Scissors**
+  - Tasks: Hand in [Scissors](Items/04%20Melee%20weapons.md#k-apocalypsenow-scissors) ×1
+  - Rewards: 50 XP
+- **Scissors**
+  - Tasks: Hand in [Scissors](Items/04%20Melee%20weapons.md#k-apocalypsenow-scissorst) ×1
+- **Crowbar**
+  - Tasks: Hand in [Crowbar](Items/04%20Melee%20weapons.md#k-apocalypsenow-crowbar) ×1
+  - Rewards: 100 XP
+- **Crowbar**
+  - Tasks: Hand in [Crowbar](Black%20Room.md#k-apocalypsenow-red-crowbar) ×1
+  - Rewards: 100 XP
+- **Rolling Pin**
+  - Tasks: Hand in [Rolling Pin](Items/04%20Melee%20weapons.md#k-apocalypsenow-rolling-pin) ×1
+  - Rewards: 50 XP
+- **Scythe**
+  - Tasks: Hand in [Scythe](Items/04%20Melee%20weapons.md#k-apocalypsenow-scythe) ×1
+  - Rewards: 100 XP
+- **Skillet**
+  - Tasks: Hand in [Skillet](Items/04%20Melee%20weapons.md#k-farmersdelight-skillet) ×1
+  - Rewards: 100 XP
+- **Shield**
+  - Tasks: Hand in [Shield](Items/04%20Melee%20weapons.md#k-minecraft-shield) ×1
+- **Stop Sign Shield**
+  - Tasks: Hand in [Stop Sign Shield](Items/04%20Melee%20weapons.md#k-apocalypsenow-stopsign-shield) ×1
+- **Trash Can Shield**
+  - Tasks: Hand in [Trash Can Shield](Items/04%20Melee%20weapons.md#k-apocalypsenow-trash-shield) ×1
+- **Police Shield**
+  - Tasks: Hand in [Police Shield](Items/04%20Melee%20weapons.md#k-apocalypsenow-police-shield) ×1
+- **Heavy Plated Shield**
+  - Tasks: Hand in [Heavy Plated Shield](Items/04%20Melee%20weapons.md#k-immersiveengineering-shield) ×1
+- **Riot Shield**
+  - Tasks: Hand in [Riot Shield](Items/04%20Melee%20weapons.md#k-apocalypsenow-riot-shield) ×1
+- **Ballistic Shield**
+  - Tasks: Hand in [Ballistic Shield](Items/04%20Melee%20weapons.md#k-apocalypsenow-ballistic-shield) ×1
+
+### Ranged Weapons
+
+- **Gunsmith Table**
+  - Three types of crafting tables are used to make guns — be sure to check them all!
+  - Tasks: Hand in [TaCZ Gun Smith Table](Items/12%20Blocks%20and%20decoration/tacz.md#k-tacz-gun-smith-table) ×1; Hand in [block.tacz.workbench_b](Black%20Room.md#k-tacz-workbench-b) ×1; Hand in [block.tacz.workbench_a](Black%20Room.md#k-tacz-workbench-a) ×1
+  - Rewards: 100 XP
+- **Steel Mechanical Component** (requires: Gunsmith Table)
+  - Can be found in Tier 3 districts.
+  - Tasks: Hand in [Steel Mechanical Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×1
+  - Rewards: [Steel Mechanical Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×4
+- **Steel Plate** (requires: Gunsmith Table)
+  - Can be found in Tier 3 districts.
+  - Tasks: Hand in [Steel Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) ×1
+  - Rewards: [Steel Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) ×4
+- **Aluminium Plate** (requires: Gunsmith Table)
+  - Can be found in Tier 2 districts.
+  - Tasks: Hand in [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) ×1
+  - Rewards: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) ×4
+- **Attachment Assembly Parts** (requires: Attachment Table)
+  - Attachment Parts can be found in high security areas.
+  - Tasks: Hand in [Attachment Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-attachment-assembly-parts) ×1
+  - Rewards: 250 XP
+- **Pistol Assembly Parts** (requires: Gunsmith Table)
+  - Pistol Assembly Parts can be looted from buildings in the Suburb Residential district. They are used together with a Gunsmith Table to craft guns. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Pistol Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-pistol-assembly-parts) ×1
+  - Rewards: 100 XP
+- **Smg Assembly Parts** (requires: Gunsmith Table)
+  - SMG Assembly Parts can be looted from buildings in the Highrise Office district. They are used together with a Gunsmith Table to craft guns. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Smg Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-smg-assembly-parts) ×1
+  - Rewards: 200 XP
+- **Shotgun Assembly Parts** (requires: Gunsmith Table)
+  - Shotgun Assembly Parts can be looted from buildings in the Highrise Residential district. They are used together with a Gunsmith Table to craft guns. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Shotgun Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-shotgun-assembly-parts) ×1
+  - Rewards: 300 XP
+- **Rifle Assembly Parts** (requires: Gunsmith Table)
+  - Rifle Assembly Parts can be looted from buildings in the Highrise Hotel district. They are used together with a Gunsmith Table to craft guns. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Rifle Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rifle-assembly-parts) ×1
+  - Rewards: 400 XP
+- **Sniper Assembly Parts** (requires: Gunsmith Table)
+  - Sniper Assembly Parts can be looted from buildings in the Wasteland. They are used together with a Gunsmith Table to craft guns. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Sniper Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-sniper-assembly-parts) ×1
+  - Rewards: 500 XP
+- **Hmg Assembly Parts** (requires: Gunsmith Table)
+  - HMG Assembly Parts can be looted from buildings in the Wasteland. They are used together with a Gunsmith Table to craft guns. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Hmg Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-hmg-assembly-parts) ×1
+  - Rewards: 600 XP
+- **Special Assembly Parts** (requires: Gunsmith Table)
+  - Special Assembly Parts can be looted from buildings in the Abyss. They are used together with a Gunsmith Table to craft guns. NOTE: While you can craft this item by hand, using Sequenced Assembly will reduce the material cost greatly — refer to the Create chapter in the guidebook for details!
+  - Tasks: Hand in [Special Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-special-assembly-parts) ×1
+  - Rewards: 1000 XP
+- **Duroplast Sheet** (requires: Gunsmith Table)
+  - Can be found in most districts.
+  - Tasks: Hand in [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) ×1
+  - Rewards: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) ×4
+- **Bullet Casings** (requires: Ammo Assembly Table)
+  - Firing a bullet will drop its casing. Casings can be recycled back into their respective bullets with some gunpowder and lead nuggets on the gunsmith table. Alternatively, automating bullet creation using Deployers gives a 10% chance for double the bullet yield. For more information, consult the Bullet Automation chapter.
+  - Tasks: Hand in [Bullet Casing 9mm Round](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-bullet-casing-9mm-round) ×1
+  - Rewards: [Lead Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead) ×1
+- **Ammo Boxes** (requires: Gunsmith Table)
+  - Ammo boxes can be crafted for storing multiple stacks of a single type of ammo, saving space. Different tiers of ammo boxes can store more stacks of each type of ammo. Iron can store 3 stacks, Gold can store 7 stacks, and Diamond can store 12 stacks.
+  - Tasks: Hand in [Iron Ammo Box](Black%20Room.md#k-tacz-ammo-box) ×1
+  - Rewards: [Iron Ammo Box](Black%20Room.md#k-tacz-ammo-box) ×1
+- **Gunshot Sounds** (requires: Gunsmith Table)
+  - Gunshots attract nearby zombies! Be careful when using your guns. Attaching a silencer will reduce the range of sound created drastically.
+  - Tasks: Tick to complete
+  - Rewards: [Attachment Assembly Parts](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-attachment-assembly-parts) ×1
+- **Ammo Assembly Table** (requires: Gunsmith Table)
+  - All ammo types can be crafted at the ammo assembly table. NOTE: Consider automating ammo production if you plan to use a lot of ammo!
+  - Tasks: Hand in [block.tacz.workbench_a](Black%20Room.md#k-tacz-workbench-a) ×1
+  - Rewards: [Gunpowder](Items/11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1
+- **Attachment Table** (requires: Gunsmith Table)
+  - Weapon attachments can be crafted at the attachment table. To know what kind of attachments your weapon can support, press [F] while looking at the attachment table while holding your weapon. Add attachments by pressing [Z] while holding your weapon.
+  - Tasks: Hand in [block.tacz.workbench_c](Items/12%20Blocks%20and%20decoration/tacz.md#k-tacz-workbench-c) ×1
+  - Rewards: [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×1
+- **Gun Durability** (requires: Gunsmith Table)
+  - Guns take damage with use and must be repaired at an anvil with their respective parts. While they will not break at 0% durability, they will do less damage, take longer to reload and are less accurate after their durability drops below 40%. This degradation maxes out at a 30% reduction of stats, so keep those guns well maintained!
+  - Tasks: Tick to complete
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Dual Wielding** (requires: Gunsmith Table)
+  - SMGs and Pistols can be dual-wielded by placing a second gun into your offhand.
+  - Tasks: Tick to complete
+  - Rewards: One random: [9mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-9mm), [12 Gauge Bullet](Items/03%20Ammunition.md#k-ammo-tacz-12g), [.50 BMG](Items/03%20Ammunition.md#k-ammo-tacz-50bmg), [5.7x28mm AP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-57x28), [5.8mm DBP87 Bullet](Items/03%20Ammunition.md#k-ammo-tacz-58x42), [7.62x54mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x54), [7.62x39mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-762x39), [.50 AE](Items/03%20Ammunition.md#k-ammo-tacz-50ae), [.308 Winchester Bullet](Items/03%20Ammunition.md#k-ammo-tacz-308), [.338 Lapua Bullet](Items/03%20Ammunition.md#k-ammo-tacz-338), [.45 ACP Bullet](Items/03%20Ammunition.md#k-ammo-tacz-45acp), [.30-06 Springfield Bullet](Items/03%20Ammunition.md#k-ammo-tacz-30-06), [.357 Magnum](Items/03%20Ammunition.md#k-ammo-tacz-357mag), [5.56x45mm Bullet](Items/03%20Ammunition.md#k-ammo-tacz-556x45)
+
+### Boss Monsters
+
+- **Kill The Pregnant**
+  - Tasks: Kill The Pregnant ×1
+  - Rewards: 200 XP
+- **Kill The Glitter**
+  - Tasks: Kill The Glitter ×1
+  - Rewards: 200 XP
+- **Kill The Lurker**
+  - Tasks: Kill The Lurker ×1
+  - Rewards: 200 XP
+- **Kill The Bigger Suck**
+  - Tasks: Kill The Bigger Suck ×1
+  - Rewards: 500 XP
+- **Kill Demolisher**
+  - Tasks: Kill Demolisher ×1
+  - Rewards: 500 XP
+- **Kill Zero Patient**
+  - Tasks: Kill Zero Patient ×1
+  - Rewards: 500 XP
+- **Kill Rat King**
+  - Tasks: Kill Rat King ×1
+  - Rewards: 500 XP
+- **Kill The Heavy**
+  - Tasks: Kill The Heavy ×1
+  - Rewards: 500 XP
+- **Kill The Clogger**
+  - Tasks: Kill The Clogger ×1
+  - Rewards: 500 XP
+- **Kill Wendigo**
+  - Tasks: Kill Wendigo ×1
+  - Rewards: 1000 XP
+- **Kill Inquisitor**
+  - Tasks: Kill Inquisitor ×1
+  - Rewards: 1000 XP
+- **Kill Ogre**
+  - Tasks: Kill Ogre ×1
+  - Rewards: 1000 XP
+- **Kill Hollenhund**
+  - Tasks: Kill Hollenhund ×1
+  - Rewards: 1000 XP
+- **Kill Sieger**
+  - Tasks: Kill Sieger ×1
+  - Rewards: 2000 XP
+- **Kill GazenBreacher**
+  - Tasks: Kill GazenBreacher ×1
+  - Rewards: 2000 XP
+- **Kill Hohlfresser**
+  - Tasks: Kill Hohlfresser ×1
+  - Rewards: 2000 XP
+- **Kill Howitzer**
+  - Tasks: Kill Howitzer ×1
+  - Rewards: 2000 XP
+- **Kill The Great Visage**
+  - Tasks: Kill The Great Visage ×1
+  - Rewards: 1000 XP
+- **Kill Verfalldrache**
+  - Tasks: Kill Verfalldrache ×1
+- **Kill Hindenburg**
+  - Tasks: Kill Hindenburg ×1
+  - Rewards: 2000 XP
+- **Kill Stahlmorder**
+  - Tasks: Kill Stahlmorder ×1
+  - Rewards: 2000 XP
+- **Kill Leviathan**
+  - Tasks: Kill Leviathan ×1
+  - Rewards: 2000 XP
+- **Kill Grakensenker**
+  - Tasks: Kill Grakensenker ×1
+  - Rewards: 2000 XP
+- **Kill Brotkatze**
+  - Tasks: Kill Brotkatze ×1
+  - Rewards: 1000 XP
+- **Kill Groberfub**
+  - Tasks: Kill Groberfub ×1
+  - Rewards: 1000 XP
+
+## Technology
+
+### Useful Tools
+
+- **Mining Drill**
+  - The mining drill allows players to break multiple blocks in one go, digging out a 3x3 area. Switch between modes using shift + right-click. Note: The Mining Drill requires Drill Heads and Fuel (Gasoline, Diesel, Biodiesel) to function. Place the Mining Drill on the Engineer's Workbench to add a drill head and modify its attachments.
+  - Tasks: Hand in [Mining Drill](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-drill) ×1
+- **Useful Items**
+  - This chapter focuses on miscellaneous useful items that don't fit in any particular chapter.
+  - Tasks: Tick to complete
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+- **Jerrycan** (requires: Mining Drill, Buzzsaw)
+  - The Jerrycan can store up to 10 buckets of Fuel (Gasoline, Diesel, Biodiesel) inside it, allowing the player to refuel their tools on the go. Craft the Jerrycan with a Mining Drill or Buzzsaw to refuel it. Note:The Jerrycan cannot pick up liquids straight from the ground! Gas Stations are a good early-game location to find fuel.
+  - Tasks: Hand in [Jerrycan](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-jerrycan) ×1
+- **Additional Augers** (requires: Mining Drill)
+  - Increases the speed of the mining drill. Stacks up to 3.
+  - Tasks: Hand in [Additional Augers](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-toolupgrade-drill-damage) ×1
+  - Rewards: [Additional Augers](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-toolupgrade-drill-damage) ×1
+- **Pressurized Air Tank** (requires: Mining Drill)
+  - Allows the drill to operate underwater.
+  - Tasks: Hand in [Pressurized Air Tank](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-toolupgrade-drill-waterproof) ×1
+- **Railgun**
+  - The Railgun is a single target high damage ranged weapon, with 100% armor penetration, making it suitable for use against bosses. Hold right-click to charge the Railgun, then release to fire once the gauge hits 99%. The damage of the Railgun depends on the rod that it shoots. - Graphite Electrode : 60 - Steel Rod : 48 - Iron Rod : 32 - Aluminum Rod : 20 Place the Railgun on the Engineer's Workbench to add or modify its attachments.
+  - Tasks: Hand in [Railgun](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-railgun) ×1
+- **Accumulator Backpack** (requires: Railgun)
+  - The Accumulator Backpack is a wearable that can hold accumulators inside of it, allowing players to carry around a supply of FE. This is particularly useful when using the Railgun for long durations due to its small energy capacity. Charged Accumulators can be placed inside the Accumulator Backpack using the Engineer's Workbench, or the entire backpack can be charged using a Charging Station.
+  - Tasks: Hand in [Accumulator Backpack](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-powerpack) ×1
+- **Advanced Heatsinks** (requires: Railgun)
+  - The Advanced Heatsinks allow the Railgun to charge much faster, allowing a higher fire rate.
+  - Tasks: Hand in [Advanced Heatsinks](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-toolupgrade-railgun-capacitors) ×1
+- **Grapplin Whisk**
+  - A useful tool to scale buildings or traverse long distances. [Right-Click] to launch the hook. [Right-Click] again to detach it. Requires fuel to operate.
+  - Tasks: Hand in [Grapplin Whisk](Items/11%20Materials%20and%20misc.md#k-create-sa-grapplin-whisk) ×1
+- **Large Filling Tank** (requires: Medium Filling Tank)
+  - Tasks: Hand in [Large Filling Tank](Items/11%20Materials%20and%20misc.md#k-create-sa-large-filling-tank) ×1
+- **Jetpacks**
+  - Jetpacks allow the wearer to fly, swim and move faster. Requires fuel and water to operate. You can view extra information about this item by hovering over it and pressing [Shift].
+  - Tasks: Hand in [Netherite Jetpack](Items/05%20Armor.md#k-create-sa-netherite-jetpack-chestplate) ×1
+  - Rewards: One random: [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel), [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel), [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft), [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector), [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox), [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive)
+- **Collapsible Glider**
+  - Without access to the End, the Collapsible Glider is an alternative to the Elytra. However, it cannot be repaired, and must be replaced.
+  - Tasks: Hand in [Collapsible Glider](Items/08%20Tools.md#k-immersiveengineering-glider) ×1
+  - Rewards: [Collapsible Glider](Items/08%20Tools.md#k-immersiveengineering-glider) ×1
+- **Rich Soil**
+  - Rich Soil allows crops and trees to grow significantly faster than planting them on regular dirt. Rich Soil can be also be used in Garden Cloches, increasing the yield of crops. For a list of crops boosted by Rich Soil, right click on the entry for Rich Soil in JEI.
+  - Tasks: Hand in [Rich Soil](Items/12%20Blocks%20and%20decoration/farmersdelight.md#k-farmersdelight-rich-soil) ×1
+  - Rewards: [Rich Soil](Items/12%20Blocks%20and%20decoration/farmersdelight.md#k-farmersdelight-rich-soil) ×3
+- **Wand Of Symmetry**
+  - The Wand of Symmetry allows the player to place blocks symmetrically. [Right-Click] to place down a mirror axis. [Shift Right-Click] to configure the wand's settings. You can view extra information about this item by hovering over it and pressing [Shift].
+  - Tasks: Hand in [Wand Of Symmetry](Items/11%20Materials%20and%20misc.md#k-create-wand-of-symmetry) ×1
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+- **Buzzsaw**
+  - With tree falling enabled for all axes, the buzzsaw is obsolete for its intended purpose. However, equipping it with a Rockcutter Blade gives it the Silk Touch enchantment, which may be useful for players struggling to find the necessary upgrade part. Note: The Buzzsaw requires Sawblades and Fuel (Gasoline, Diesel, Biodiesel) to function. Place the Buzzsaw on the Engineer's Workbench to add sawblades and modify its attachments.
+  - Tasks: Hand in [Buzzsaw](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-buzzsaw) ×1
+- **Maintenance Kit**
+  - The Maintenance Kit acts like a portable Engineer's Workbench, allowing the player to change the upgrades on their tools on the go.
+  - Tasks: Hand in [Maintenance Kit](Black%20Room.md#k-immersiveengineering-maintenance-kit) ×1
+  - Rewards: [Maintenance Kit](Black%20Room.md#k-immersiveengineering-maintenance-kit) ×1
+- **Small Filling Tank**
+  - Filling tanks will automatically transfer water to any items that require water in your inventory. Filling tanks can be filled by right-clicking on water, or by using a spout, with each block providing 100 units of liquid. You can view extra information about this item by hovering over it and pressing [Shift].
+  - Tasks: Hand in [Small Filling Tank](Items/11%20Materials%20and%20misc.md#k-create-sa-small-filling-tank) ×1
+  - Rewards: [Water Bucket](Items/11%20Materials%20and%20misc.md#k-minecraft-water-bucket) ×1
+- **Small Fueling Tank**
+  - Fueling tanks will automatically transfer fuel to any items that require fuel in your inventory. Fueling tanks can be filled by right-clicking on lava, or by using a spout, with each block providing 100 units of fuel. You can view extra information about this item by hovering over it and pressing [Shift].
+  - Tasks: Hand in [Small Fueling Tank](Items/11%20Materials%20and%20misc.md#k-create-sa-small-fueling-tank) ×1
+  - Rewards: [Lava Bucket](Items/09%20Defenses.md#k-minecraft-lava-bucket) ×1
+- **Medium Filling Tank** (requires: Small Filling Tank)
+  - Tasks: Hand in [Medium Filling Tank](Items/11%20Materials%20and%20misc.md#k-create-sa-medium-filling-tank) ×1
+- **Medium Fueling Tank** (requires: Small Fueling Tank)
+  - Tasks: Hand in [Medium Fueling Tank](Items/11%20Materials%20and%20misc.md#k-create-sa-medium-fueling-tank) ×1
+- **Large Fueling Tank** (requires: Medium Fueling Tank)
+  - Tasks: Hand in [Large Fueling Tank](Items/11%20Materials%20and%20misc.md#k-create-sa-large-fueling-tank) ×1
+- **Andesite Jetpack**
+  - Tasks: Hand in [Andesite Jetpack](Items/05%20Armor.md#k-create-sa-andesite-jetpack-chestplate) ×1
+  - Rewards: One random: [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel), [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel), [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft), [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector), [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox), [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive)
+- **Copper Jetpack**
+  - Tasks: Hand in [Copper Jetpack](Black%20Room.md#k-create-sa-copper-jetpack-chestplate) ×1
+  - Rewards: One random: [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel), [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel), [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft), [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector), [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox), [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive)
+- **Brass Jetpack**
+  - Tasks: Hand in [Brass Jetpack](Items/05%20Armor.md#k-create-sa-brass-jetpack-chestplate) ×1
+  - Rewards: One random: [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel), [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel), [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft), [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector), [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox), [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive)
+- **Iron Drill Head** (requires: Mining Drill)
+  - Tasks: Hand in [Iron Drill Head](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-drillhead-iron) ×1
+- **Steel Drill Head** (requires: Mining Drill)
+  - Tasks: Hand in [Steel Drill Head](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-drillhead-steel) ×1
+- **Sawblade** (requires: Buzzsaw)
+  - Use with the Buzzsaw to allow it to function as a saw. ...Why would you make this? The drill is better...
+  - Tasks: Hand in [Sawblade](Items/08%20Tools.md#k-immersiveengineering-sawblade) ×1
+  - Rewards: [Sawblade](Items/08%20Tools.md#k-immersiveengineering-sawblade) ×1
+- **Rockcutter Blade** (requires: Buzzsaw)
+  - Use with the buzzsaw to grant it Silk Touch, as well as allow it to break blocks, at the cost of being bad at chopping trees.
+  - Tasks: Hand in [Rockcutter Blade](Items/08%20Tools.md#k-immersiveengineering-rockcutter) ×1
+  - Rewards: [Rockcutter Blade](Items/08%20Tools.md#k-immersiveengineering-rockcutter) ×1
+- **Advanced Lubrication System** (requires: Mining Drill, Buzzsaw)
+  - Makes the drill or sawblade take less damage per use.
+  - Tasks: Hand in [Advanced Lubrication System](Black%20Room.md#k-immersiveengineering-toolupgrade-drill-lube) ×1
+- **Rock Softening Acid** (requires: Mining Drill)
+  - Equivalent to giving the Mining Drill Fortune III.
+  - Tasks: Hand in [Rock Softening Acid](Black%20Room.md#k-immersiveengineering-toolupgrade-drill-fortune) ×1
+- **Large Tank** (requires: Mining Drill, Buzzsaw)
+  - Increases the fuel tank size of the mining drill or buzzsaw.
+  - Tasks: Hand in [Large Tank](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-toolupgrade-drill-capacity) ×1
+- **Blade Quiver** (requires: Buzzsaw)
+  - Allows you to carry two additional sawblades. Swap between sawblades by sneaking and scrolling.
+  - Tasks: Hand in [Blade Quiver](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-toolupgrade-buzzsaw-spareblades) ×1
+- **Induction Charger** (requires: Accumulator Backpack)
+  - The Induction Charger allows the Accumulator Backpack to automatically recharge items that require FE. Place the Accumulator Backpack on the Engineer's Workbench to add or modify its attachments.
+  - Tasks: Hand in [Induction Charger](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-toolupgrade-powerpack-induction) ×1
+- **Powered Lantern**
+  - Provides light and prevents mob spawns in a 32 block radious. Must be connected to an energy source via wires. Requires a redstone signal to light up. Invert this behaviour using an Engineer's Screwdriver.
+  - Tasks: Hand in [Powered Lantern](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-electric-lantern) ×1
+  - Rewards: [Incandescent Light Bulb](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-light-bulb) ×1
+- **Floodlight**
+  - Provides light and prevents mob spawns in a 32 block cone. The angle and rotation of the floodlight can be adjusted by [Right-Clicking] or [Shift-Right-Clicking] using an Engineer's Hammer. Must be connected to an energy source via wires. Requires a redstone signal to light up. Invert this behaviour using an Engineer's Screwdriver.
+  - Tasks: Hand in [Floodlight](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-floodlight) ×1
+  - Rewards: [Incandescent Light Bulb](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-light-bulb) ×1
+- **Item Trash Can**
+  - Destroys items placed in it. Can be configured to whitelist or blacklist certain items.
+  - Tasks: Hand in [Item Trash Can](Items/12%20Blocks%20and%20decoration/trashcans.md#k-trashcans-item-trash-can) ×1
+- **Fluid Trash Can**
+  - Destroys liquids placed or pumped into it. Can be configured to whitelist or blacklist certain liquids.
+  - Tasks: Hand in [Fluid Trash Can](Items/12%20Blocks%20and%20decoration/trashcans.md#k-trashcans-liquid-trash-can) ×1
+- **Hypertube Accelerator Block** (requires: Hypertube Funnel)
+  - The Hypertube Accelerator Block is used for accelerating or decelerating a player inside a hypertube network. It needs to be provided with RPM to function. The higher the RPM, the greater the effect. By default, players travelling through it will be sped up. Changing the accelerator to Brake mode by [Right-Clicking] it with a wrench will cause it to slow down players instead. Ponder this block by mousing over it and holding [W] for a detailed guide.
+  - Tasks: Hand in [Hypertube Accelerator Block](Items/12%20Blocks%20and%20decoration/create_hypertube.md#k-create-hypertube-hypertube-accelerator) ×1
+  - Rewards: [Hypertube Block](Items/12%20Blocks%20and%20decoration/create_hypertube.md#k-create-hypertube-hypertube) ×1
+- **Hypertube Entrance Block** (requires: Hypertube Funnel)
+  - The Hypertube Entrance Block allows a player to enter the hypertube network. It needs to be provided with RPM to function. The higher the RPM, the faster the travel time. Two Hypertube Entrances can be placed on either end of a hypertube network to allow for two-way trael. Enter the hypertube by pressing [Shift] when near it, or set it to automatically suck in players by [Right-Clicking] on it with a Wrench. Ponder this block by mousing over it and holding [W] for a detailed guide.
+  - Tasks: Hand in [Hypertube Entrance Block](Items/12%20Blocks%20and%20decoration/create_hypertube.md#k-create-hypertube-hypertube-entrance) ×1
+  - Rewards: [Hypertube Block](Items/12%20Blocks%20and%20decoration/create_hypertube.md#k-create-hypertube-hypertube) ×1
+- **Hypertube Block** (requires: Hypertubes)
+  - Hypertube Blocks are used to extend the hypertube network. [Right-Click] on a Hypertube Entrance, Hypertube Accelerator or another Hypertube Block to enter placement mode, then [Right-Click] again to confirm placement. Ponder this block by mousing over it and holding [W] for a detailed guide.
+  - Tasks: Hand in [Hypertube Block](Items/12%20Blocks%20and%20decoration/create_hypertube.md#k-create-hypertube-hypertube) ×1
+  - Rewards: [Hypertube Block](Items/12%20Blocks%20and%20decoration/create_hypertube.md#k-create-hypertube-hypertube) ×3
+- **Cloud in a Bottle**
+  - Creates a temporary block in the air, which allows the player to replace it with any other block in their hand.
+  - Tasks: Hand in [Cloud in a Bottle](Black%20Room.md#k-quark-bottled-cloud) ×1
+- **Trowel**
+  - Places a random block from the player's inventory.
+  - Tasks: Hand in [Trowel](Items/11%20Materials%20and%20misc.md#k-quark-trowel) ×1
+- **Target Dummy**
+  - Allows players to check their DPS with weapons. Note: The Target Dummy can also be equipped with armor like an armour stand! To measure single shot damage, also consider crafting the Humanoid Target from TacZ!
+  - Tasks: Hand in [Target Dummy](Items/11%20Materials%20and%20misc.md#k-dummmmmmy-target-dummy) ×1
+  - Rewards: [Humanoid Target](Items/12%20Blocks%20and%20decoration/tacz.md#k-tacz-target) ×1
+- **Abacus**
+  - Allows easy measuring of distances between blocks.
+  - Tasks: Hand in [Abacus](Items/11%20Materials%20and%20misc.md#k-quark-abacus) ×1
+- **Cooking Guide**
+  - The Cooking Guide allows recipes from Farmer's Delight to be automated. When combined with a Blaze Burner and a Cooking Pot or Skillet, Mechanical Arms can be used to place and remove items from them. Ponder this block by mousing over it and holding [W] for a detailed guide.
+  - Tasks: Hand in [Cooking Guide](Items/11%20Materials%20and%20misc.md#k-create-central-kitchen-cooking-guide) ×1
+  - Rewards: One random: [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel), [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel), [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft), [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector), [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox), [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive)
+- **Ultimate Trash Can** (requires: Item Trash Can, Fluid Trash Can, Energy Trash Can)
+  - Destroys items, liquids and energy. Each category can be configured independently.
+  - Tasks: Hand in [Ultimate Trash Can](Items/12%20Blocks%20and%20decoration/trashcans.md#k-trashcans-ultimate-trash-can) ×1
+- **Copper Backtank**
+  - Backtanks allow players to store Pressurized Air for tools that require it to function. You can refill it by providing Rotational Force to the top of the tank, when it is placed on the ground. The higher the RPM, the faster the refilling speed. You can view extra information about this item by hovering over it and pressing [Shift].
+  - Tasks: Hand in [Copper Backtank](Items/05%20Armor.md#k-create-copper-backtank) ×1
+  - Rewards: One random: [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel), [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel), [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft), [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector), [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox), [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive)
+- **Netherite Backtank** (requires: Copper Backtank)
+  - Tasks: Hand in [Netherite Backtank](Items/05%20Armor.md#k-create-netherite-backtank) ×1
+  - Rewards: One random: [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel), [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel), [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft), [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector), [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox), [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive)
+- **Extendo Grip** (requires: Copper Backtank)
+  - The Extendo Grip provides players with +4 range. If used without a Backtank it will take durability damage. A full Backtank will provide 1000 free uses of Extendo Grip. You can view extra information about this item by hovering over it and pressing [Shift].
+  - Tasks: Hand in [Extendo Grip](Items/08%20Tools.md#k-create-extendo-grip) ×1
+  - Rewards: One random: [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel), [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel), [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft), [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector), [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox), [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive)
+- **Hypertubes**
+  - Hypertubes can be used to set up quick transportation from point to point, given enough Rotational Force to power them. This can be useful for travelling inside a base, or to nearby locations.
+  - Tasks: Tick to complete
+  - Rewards: 100 XP
+- **Pipez**
+  - Pipes allow for faster and easier transportation of items, fluids or energy. By default, a pipe will only deposit its contents into a connected block. To extract items, the pipe must be configured using [Shift-Right-Click] on the end connected to the block with an appropriate wrench. Pipes in extraction mode can be further configured by [Right-Clicking] it. Base transportation rate: Item pipe: 4 items per 20 ticks, Fluid pipe: 100mb every tick, Energy pipe: 4096 FE every tick,
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: [Item Pipe](Items/12%20Blocks%20and%20decoration/pipez.md#k-pipez-item-pipe) ×16; [Fluid Pipe](Items/12%20Blocks%20and%20decoration/pipez.md#k-pipez-fluid-pipe) ×16; [Energy Pipe](Items/12%20Blocks%20and%20decoration/pipez.md#k-pipez-energy-pipe) ×16
+- **Universal Pipe** (requires: Pipez)
+  - Combines the function of all three types of pipe. WARNING: This item is known to cause lag and FPS drops. Use sparingly!
+  - Tasks: Hand in [Universal Pipe](Items/12%20Blocks%20and%20decoration/pipez.md#k-pipez-universal-pipe) ×1
+  - Rewards: [Skeleton Skull](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-skeleton-skull) ×1
+- **Supported Wrenches** (requires: Pipez)
+  - Not all wrenches can be used to configure pipes. The supported wrenches are listed above.
+  - Tasks: Hand in [Pipe Wrench](Items/08%20Tools.md#k-pipez-wrench) ×1; Hand in [Wrench](Items/08%20Tools.md#k-create-wrench) ×1; Hand in [Extreme Wrench](Black%20Room.md#k-bigreactors-wrench) ×1
+- **Basic Pipe Upgrade** (requires: Pipez)
+  - Upgrades a pipe's extraction rate. Enables control of extraction using redstone. Upgraded transportation rate: Item pipe: 8 items per 15 ticks, Fluid pipe: 200mb every tick, Energy pipe: 8192 FE every tick,
+  - Tasks: Hand in [Basic Pipe Upgrade](Items/11%20Materials%20and%20misc.md#k-pipez-basic-upgrade) ×1
+- **Improved Pipe Upgrade** (requires: Basic Pipe Upgrade)
+  - Upgrades a pipe's extraction rate. Enables pipes to control where items are sent. Upgraded transportation rate: Item pipe: 16 items per 10 ticks, Fluid pipe: 1000mb every tick, Energy pipe: 32768 FE every tick,
+  - Tasks: Hand in [Improved Pipe Upgrade](Items/11%20Materials%20and%20misc.md#k-pipez-improved-upgrade) ×1
+- **Advanced Pipe Upgrade** (requires: Improved Pipe Upgrade)
+  - Upgrades a pipe's extraction rate. Enables filtering of extracted items. Upgraded transportation rate: Item pipe: 32 items per 5 ticks, Fluid pipe: 5000mb every tick, Energy pipe: 131072 FE every tick,
+  - Tasks: Hand in [Advanced Pipe Upgrade](Items/11%20Materials%20and%20misc.md#k-pipez-advanced-upgrade) ×1
+- **Ultimate Pipe Upgrade** (requires: Advanced Pipe Upgrade)
+  - Upgrades a pipe's transportation rate. Upgraded transportation rate: Item pipe: 64 items per tick, Fluid pipe: 20000mb every tick, Energy pipe: 524288 FE every tick,
+  - Tasks: Hand in [Ultimate Pipe Upgrade](Items/11%20Materials%20and%20misc.md#k-pipez-ultimate-upgrade) ×1
+- **Filter Destination Tool** (requires: Advanced Pipe Upgrade)
+  - The Filter Destination Tool allows players to control where the output of a pipe will be sent. While holding the tool, [Right-Click] the target container where you want the output to be sent. NOTE: The face you click on must be the same face as where the pipe is connected to! Once the target container has been set, [Right-Click] a pipe in extraction mode, click on the "ADD" button, then place the configured Filter Destination Tool in the provided slot. Lastly, provide an item or tag to filter in the Item slot, then click "SUBMIT". If everything is set up correctly, that item will now be sent to the target container.
+  - Tasks: Hand in [Filter Destination Tool](Items/11%20Materials%20and%20misc.md#k-pipez-filter-destination-tool) ×1
+- **Energy Trash Can**
+  - Consumes energy piped into it. Can be configured to drain a fixed amount of energy.
+  - Tasks: Hand in [Energy Trash Can](Items/12%20Blocks%20and%20decoration/trashcans.md#k-trashcans-energy-trash-can) ×1
+- **Hypertube Funnel** (requires: Hypertube Block)
+  - Tasks: Hand in [Hypertube Funnel](Items/11%20Materials%20and%20misc.md#k-create-hypertube-hypertube-funnel) ×1
+- **Hypertube Splitter** (requires: Hypertube Funnel)
+  - The Hypertube Splitter allows a network to branch into multiple paths. The path taken can be controlled by using the [Movement Keys] while travelling. [Right-Clicking] using a Wrench can also change the default path taken through the junction. Ponder this block by mousing over it and holding [W] for a detailed guide.
+  - Tasks: Hand in [Hypertube Splitter](Items/12%20Blocks%20and%20decoration/create_hypertube.md#k-create-hypertube-hypertube-junction) ×1
+  - Rewards: [Hypertube Block](Items/12%20Blocks%20and%20decoration/create_hypertube.md#k-create-hypertube-hypertube) ×1
+
+### Tech | Immersive Engineering
+
+- **Clay Ball**
+  - Clay deposits can be found near rivers and in oceans. It can also be automated as a byproduct of crushing gravel using Create.
+  - Tasks: Hand in [Clay Ball](Items/11%20Materials%20and%20misc.md#k-minecraft-clay-ball) ×1
+  - Rewards: [Clay](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-clay) ×5
+- **Brick** (requires: Clay Ball)
+  - Some clay will need to be smelted to become bricks. Make sure to keep enough, as the coke brick recipe uses them in a 1:1 ratio.
+  - Tasks: Hand in [Brick](Items/11%20Materials%20and%20misc.md#k-minecraft-brick) ×1
+  - Rewards: [Brick](Items/11%20Materials%20and%20misc.md#k-minecraft-brick) ×5
+- **Coke Brick** (requires: Clay Ball, Brick, Sandstone)
+  - Craft a coke brick using clay, bricks, and sandstone.
+  - Tasks: Hand in [Coke Brick](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-cokebrick) ×1
+  - Rewards: [Coke Brick](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-cokebrick) ×5
+- **Coke Oven** (requires: Coke Brick)
+  - Be sure to check the Engineer's Manual for how to create a Coke Oven under [Workbenches And Furnaces > Coke Oven]
+  - Tasks: Get advancement `immersiveengineering:main/mb_cokeoven`
+  - Rewards: 100 XP
+- **Bucket of Creosote Oil** (requires: Coke Oven)
+  - Burn logs, coal or charcoal to obtain creosote oil. You can take it out using a bucket.
+  - Tasks: Hand in [Bucket of Creosote Oil](Black%20Room.md#k-immersiveengineering-creosote-bucket) ×1
+  - Rewards: [Bucket of Creosote Oil](Black%20Room.md#k-immersiveengineering-creosote-bucket) ×1
+- **Treated Wood Planks** (requires: Bucket of Creosote Oil)
+  - Craft treated wood planks by combining planks with creosote oil. Treated wood forms the basis for many Immersive Engineering machines. Be sure to check what can be crafted using it!
+  - Tasks: Hand in [Treated Wood Planks](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-treated-wood-horizontal) ×1
+  - Rewards: [Treated Wood Planks](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-treated-wood-horizontal) ×32
+- **Mass Torch Production** (requires: Bucket of Creosote Oil)
+  - One of the new recipes added by this modpack lets you craft torches in bulk using creosote and wool. See if you can find it!
+  - Tasks: Hand in [Torch](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-torch) ×32
+  - Rewards: [Torch](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-torch) ×64
+- **Coal Coke** (requires: Coke Oven)
+  - A byproduct of the production of creosote oil is coal coke, which is an excellent fuel. It is highly recommended to use this for creating steel.
+  - Tasks: Hand in [Coal Coke](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-coal-coke) ×1
+  - Rewards: [Coal Coke](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-coal-coke) ×15
+- **The Engineer's Manual**
+  - Immersive Engineering is crucial in creating and automating late game materials. It is recommended you consult their manual if you're ever stuck about how to use a machine.
+  - Tasks: Tick to complete
+  - Rewards: [Engineer's Manual](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-manual) ×1
+- **Schematic Table** (requires: Multiblock Machines)
+  - The Schematic Table allows you to display multiblock buildings layer by layer - as well as showing where you may have placed or used incorrect blocks. Place paper into the slot and select the building you want to make. Once you've made the schematic, hold [Shift + Right Click] on the ground to mark the location you want to build. After that, placing the schematic on your offhand will show a hologram of the structure. WARNING: Due to mod incompatiblities, the schematic table WILL NOT WORK with shaders enabled. You can temporarily disable your shader to use the table.
+  - Tasks: Hand in [Schematic Table](Items/12%20Blocks%20and%20decoration/engineered_schematics.md#k-engineered-schematics-schematic-table-block) ×1
+- **Engineer's Hammer** (requires: The Engineer's Manual)
+  - The Engineer's Hammer is used in crafting ingots into plates, which are used for many Immersive Engineering recipes. [Right-Clicking] on the side of certain blocks like the Fluid Pump or Accumulator will also switch that face between Input, Output and No Connection. It also is the final step in assembling multiblock machines.
+  - Tasks: Hand in [Engineer's Hammer](Items/08%20Tools.md#k-immersiveengineering-hammer) ×1
+  - Rewards: [Iron Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) ×1
+- **Engineer's Wire Cutters** (requires: The Engineer's Manual)
+  - The Engineer's Wire Cutters allows you to turn plates into wires. Wire Coils are a cheap way to transfer energy between machines.
+  - Tasks: Hand in [Engineer's Wire Cutters](Items/08%20Tools.md#k-immersiveengineering-wirecutter) ×1
+  - Rewards: [Copper Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) ×1
+- **Sandstone**
+  - Find sandstone from deserts, craft it from sand, or grind gravel into sand using Create.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+- **Blast Brick** (requires: Nether Brick, Magma Block, Brick)
+  - Craft a blast brick using nether bricks, bricks, and magma block.
+  - Tasks: Hand in [Blast Brick](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-blastbrick) ×1
+- **Blast Furnace** (requires: Coal Coke, Blast Brick, Loot - Iron)
+  - Be sure to check the Engineer's Manual for how to create a Blast Furnace under [Workbenches And Furnaces > Crude Blast Furnace]
+  - Tasks: Get advancement `immersiveengineering:main/mb_blastfurnace`
+- **Improved Blast Furnace** (requires: Blast Furnace Preheater)
+  - Improved Blast Furnaces can use Blast Furnace Preheaters to speed up the process of steelmaking. Up to two preheaters can be attached to each side. Each attached preheater will increase the processing speed of steel by 2x. NOTE: Blast Furnace Preheaters need to be powered! For more information, consult the Engineer's Manual: [Workbenches And Furnaces > Improved Blast Furnace]
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_improvedblastfurnace`
+- **Crusher**
+  - Crusher is used for doing Crusher recipes. It can take items by dropping them to its top or they can be inserted from the places where players put the hoppers while assembling the Crusher via inserter type blocks. It consumes 80/t FE. Please conduct the Engineer's Manual for more information on usage and building instructions of Crusher.
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_crusher`
+- **Metal Press**
+  - Metal Press allows players to use specific molds to make them able to craft the desired item. Player can give the desired Mold to Metal Press by Doing Right Mouse Button action to the press part of the Metal Pres while holding the desired mold. Players can change the mold by doing Right Mouse Button action to the same place while holding an other mold. Metal Press can get inputs directly with inserter type blocks from its back. Metal Press will deposit output directly to the container that is infront of its output. Metal Press Will deposit the output directly on the containet that is on the end of its track. It consumes 20/t FE. Please conduct the Engineer's Manual for more information on usage and building instructions of Metal Press.
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_metalpress`
+- **Blast Furnace Preheater** (requires: Simple Machines)
+  - Blast Furnace Preheaters are used alongside the Improved Blast Furnace in order to speed up steel processing. Each preheater will consume 32 FE/t, which must be supplied from the top. For more information, consult the Engineer's Manual: [Workbenches And Furnaces > Improved Blast Furnace]
+  - Tasks: Hand in [Blast Furnace Preheater](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-blastfurnace-preheater) ×1
+- **Multiblock Machines** (requires: Alternate Power Transfer)
+  - Larger Immersive Engineering machines are built as Multiblocks that must be assembled by placing certain block types in a specific order. Building instructions for these machines can be found in the Engineer's Manual under Heavy Machinery. Once the blocks are placed, the machine can be assembled by [Right-Clicking] the face highlighted in red with an Engineer's Hammer. Most machines have several features in common: Positions with a Copper Dot/Sockets are where the machine should recieve/output power. Positions marked with Blue are material/fluid inputs. Positions marked with Orange are material/fluid outputs.
+  - Tasks: Tick to complete
+- **Engineer's Workbench** (requires: Treated Wood Planks, Alloys, Engineer's Blueprint, Steel Ingot)
+  - The Engineer's Workbench is used to craft components that may be needed in the recipes of most machine blocks. In order to use it, you will need the Blueprint for the item you wish to craft. Place the blueprint into the left slot, then place the required crafting materials into the 6 middle slots. If all required materials are present, the desired component can be removed from the right slot.
+  - Tasks: Hand in [Engineer's Workbench](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-workbench) ×1
+- **Nether Brick**
+  - Nether Bricks are made from smelting Netherrack. Netherrack can be found naturally underground in Volcano biomes. Netherrack and Nether Bricks can also be looted from certain buildings.
+  - Tasks: Hand in [Nether Brick](Items/11%20Materials%20and%20misc.md#k-minecraft-nether-brick) ×1
+- **Magma Block**
+  - Magma Blocks can be found naturally generated in the world. It is also abundant in the Highrise Residential District.
+  - Tasks: Hand in [Magma Block](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-magma-block) ×1
+- **Steel Ingot** (requires: Blast Furnace)
+  - Steel is a middle-tier material used in weapons, armor and many machines. NOTE: As it is very commonly used in recipes, it is advised that players automate steel as soon as possible.
+  - Tasks: Hand in [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) ×1
+  - Rewards: [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) ×2
+- **Garden Cloche** (requires: Simple Machines)
+  - Garden Cloches are used for rapid growing of crops. They require a suitable soil, seeds, water and power. For more information, consult the Engineer's Manual: [Simple Machines > Garden Cloche]
+  - Tasks: Hand in [Garden Cloche](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-cloche) ×1
+- **Engineer's Screwdriver** (requires: The Engineer's Manual)
+  - The Engineer's Screwdriver allows you to change the redstone configuration of certain machines.
+  - Tasks: Hand in [Engineer's Screwdriver](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-screwdriver) ×1
+- **Automated Workbench**
+  - Automated Workbench allow players to automate blueprint recipes. Places indicated with Blue are Input. Players must provide the Blueprint of desired item and chose it from the Automated Workbench's GUI. It will output from the end of the belt it can store the outputs directly inside of the container that is infront of its output. It consumes 128/t FE. Please conduct the Engineer's Manual for more information on usage and building instructions of Automated Workbench.
+  - Tasks: Tick to complete
+- **Fluid Pump** (requires: Simple Machines)
+  - Fluid Pumps are used for extracting fluids from the world or from fluid containers. [Left-Clicking] its side with an Engineer's Hammer will switch it between Input, Output and No Connection. The Fluid Pump must be turned on with a redstone signal. The Fluid Pump consumes 250 FE/t, which must be supplied from the top. For more information, consult the Engineer's Manual: [Simple Machines > Fluid Transport]
+  - Tasks: Hand in [Fluid Pump](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-fluid-pump) ×1
+- **Thermoelectric Generator** (requires: Engineer's Workbench)
+  - The Thermoelectric Generator generates FE according to the temperature difference of the blocks placed on opposite sides of it. Valid Hot Blocks: -Lava. -Magma Block. -Uranium Block. Valid Cold Blocks: -Water. -Ice. -Packed Ice. -Blue Ice. NOTE: This block has no internal storage, meaning power will not be generated unless there is a block that consumes power on the network. Consult the Engineer's Manual for more information on this block: [Power, Wires, Generators > Thermoelectric Generator]
+  - Tasks: Hand in [Thermoelectric Generator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-thermoelectric-generator) ×1
+- **Kinetic Dynamo** (requires: Engineer's Workbench)
+  - The Kinetic Dynamo is required to extract FE from the Waterwheel/Windmill that is attached to it. NOTE: This block has no internal storage, meaning power will not be generated unless there is a block that consumes power on the network. Consult the Engineer's Manual for more information on this block: [Power, Wires, Generators > Power Generation]
+  - Tasks: Hand in [Kinetic Dynamo](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-dynamo) ×1
+- **Simple Machines** (requires: Alternate Power Transfer)
+  - Simple Machines are single or double block machines that can be crafted in a crafting grid. Consider making the following: Improved Blast Furnace - Speeding up steel production Garden Cloches - Rapid growing of food Charging Stations - Recharging devices
+  - Tasks: Tick to complete
+- **Alloys** (requires: Kiln Brick)
+  - Some machine parts require the alloys Electrum and Constantan. These alloys can be looted from buildings, or made using an Alloy Kiln, Mechanical Mixer, and later on, an Arc Furnace.
+  - Tasks: Hand in [Constantan Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-constantan) ×1; Hand in [Electrum Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-electrum) ×1
+- **Alternate Power Transfer** (requires: Thermoelectric Generator, Alternator, Kinetic Dynamo)
+  - The Pipez mod provides a better alternative for energy transfer than IE's default wires. Consider checking out how to use it in the Useful Tools chapter.
+  - Tasks: Tick to complete
+- **External Heater** (requires: Simple Machines)
+  - The External Heater allows vanilla furnaces to work without any fuel. Each added External Heater on the sides of the furnace will increase the processing speed of the furnace. The first heater will consume 8 FE/t. Each additional heater willl consume 24 FE/t. For more information, consult the Engineer's Manual: [Simple Machines > External Heater]
+  - Tasks: Hand in [External Heater](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-furnace-heater) ×1
+- **Charging Station** (requires: Simple Machines)
+  - The Charging Station allows players to charge items that require FE to function. It can transfer power to an inserted item at a rate of up to 256 FE/t. For more information, consult the Engineer's Manual: [Simple Machines > Charging Station]
+  - Tasks: Hand in [Charging Station](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-charging-station) ×1
+- **LV Accumulator** (requires: Alternate Power Transfer)
+  - Accumulators are used to store energy. The LV Accumulator can store 1,000,000 FE. Its Input rate is 1024 FE/t. Its Output rate is 1024 FE/t. [Right-Clicking] a side with an Engineer's Hammer will switch it between Input, Output and No Connection. NOTE: Recieving energy requires that a side be set to Input. Likewise, sending energy requires that a side be set to Output.
+  - Tasks: Hand in [LV Accumulator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-capacitor-lv) ×1
+- **MV Accumulator** (requires: LV Accumulator)
+  - Accumulators are used to store energy. The MV Accumulator can store 4,000,000 FE. Its Input rate is 2048 FE/t. Its Output rate is 2048 FE/t. [Right-Clicking] a side with an Engineer's Hammer will switch it between Input, Output and No Connection. NOTE: Recieving energy requires that a side be set to Input. Likewise, sending energy requires that a side be set to Output.
+  - Tasks: Hand in [MV Accumulator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-capacitor-mv) ×1
+- **HV Accumulator** (requires: MV Accumulator)
+  - Accumulators are used to store energy. The HV Accumulator can store 8,000,000 FE. Its Input rate is 4096 FE/t. Its Output rate is 4096 FE/t. [Right-Clicking] a side with an Engineer's Hammer will switch it between Input, Output and No Connection. NOTE: Recieving energy requires that a side be set to Input. Likewise, sending energy requires that a side be set to Output.
+  - Tasks: Hand in [HV Accumulator](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-capacitor-hv) ×1
+- **Alternator** (requires: Engineer's Workbench)
+  - The Alternator generates FE using Create's SU. It will generate 180FE/t with 256 RPM / 8192 SU. Make sure to Ponder [W] this block for more assembly and usage instructions!
+  - Tasks: Hand in [Alternator](Items/12%20Blocks%20and%20decoration/createaddition.md#k-createaddition-alternator) ×1
+- **Water Wheel** (requires: Kinetic Dynamo)
+  - The Waterwheel will generate FE according to the amount of flowing water on each side. Each Kinetic Dynamo can support up to 3 Waterwheels. Consult the Engineer's Manual for more information on this block: [Power, Wires, Generators > Power Generation]
+  - Tasks: Hand in [Water Wheel](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-watermill) ×1
+- **Windmill** (requires: Kinetic Dynamo)
+  - The Windmill will generate FE depending on its height and the free space around it. Consult the Engineer's Manual for more information on this block: [Power, Wires, Generators > Power Generation]
+  - Tasks: Hand in [Windmill](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-windmill) ×1
+- **Windmill Sail** (requires: Windmill)
+  - Adding Windmill Sails to the Windmill will make it spin faster and generate more electricity. Consult the Engineer's Manual for more information on this block: [Power, Wires, Generators > Power Generation]
+  - Tasks: Hand in [Windmill Sail](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-windmill-sail) ×1
+- **Engineer's Blueprint**
+  - The Engineer's Blueprint for Crafting Components and Metal Press Molds can be looted in the Highrise Office Car Workshop. It can also be purchased from NPCs.
+  - Tasks: Hand in [Engineer's Blueprint](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-blueprint) ×1
+- **Lightning Rod**
+  - Lightning Rod can capture large amount of FE from lightnings. Chance for a lightning to struck the rod is increased by making the steel rod longer and adding more fences to its end. Lighning rod does not use natural lighnints instead each rainy and thunderstorms makes it so lighning rod can spawn its own lightning. Please conduct the Engineer's Manual for more information on usage and building instructions of Lightning Rod.
+  - Tasks: Tick to complete
+- **Heavy Engineering Block** (requires: Heavy Engineering Blueprint)
+  - A block used in the construction of multiblock machines. Requires a blueprint to craft. NOTE: Some buildings contain fully assembled machines. It is recommended you loot these while exploring the city districts.
+  - Tasks: Hand in [Heavy Engineering Block](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-heavy-engineering) ×1
+- **Redstone Engineering Block** (requires: Multiblock Machines)
+  - A block used in the construction of multiblock machines. NOTE: Some buildings contain fully assembled machines. It is recommended you loot these while exploring the city districts.
+  - Tasks: Hand in [Redstone Engineering Block](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-rs-engineering) ×1
+- **Light Engineering Block** (requires: Multiblock Machines)
+  - A block used in the construction of multiblock machines. NOTE: Some buildings contain fully assembled machines. It is recommended you loot these while exploring the city districts.
+  - Tasks: Hand in [Light Engineering Block](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-light-engineering) ×1
+- **Radiator Block** (requires: Multiblock Machines)
+  - A block used in the construction of multiblock machines. NOTE: Some buildings contain fully assembled machines. It is recommended you loot these while exploring the city districts.
+  - Tasks: Hand in [Radiator Block](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-radiator) ×1
+- **Generator Block** (requires: Multiblock Machines)
+  - A block used in the construction of multiblock machines. NOTE: Some buildings contain fully assembled machines. It is recommended you loot these while exploring the city districts.
+  - Tasks: Hand in [Generator Block](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-generator) ×1
+- **Kiln Brick**
+  - Kiln Bricks can be crafted using bricks and sandstone. Check the Engineer's Manual for how to create an Alloy Kiln under [Workbenches And Furnaces > Alloy Kiln]
+  - Tasks: Hand in [Kiln Brick](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-alloybrick) ×1
+- **Heavy Engineering Blueprint** (requires: Multiblock Machines)
+  - The Heavy Engineering Block Blueprint can be found in the Hardware Store - IE in the Retail District.
+  - Tasks: Hand in [Heavy Engineering Blueprint](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-heavy-engineering-blueprint) ×1
+
+### Tech | Create
+
+- **Andesite Alloy**
+  - Andesite Alloy is the base material for most Create contraptions. It is crafted from andesite and iron or zinc nuggets. While it is possible to automate andesite production using lava, gravel and flint, looting buildings for create components may be faster for starting up.
+  - Tasks: Hand in [Andesite Alloy](Items/11%20Materials%20and%20misc.md#k-create-andesite-alloy) ×1
+- **Shaft**
+  - Shafts allow for power to be transferred in a straight line. Its also used as a base component for most of the Create parts. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft) ×1
+- **Casings**
+  - Casing can case in specific create parts such as shafts and cogwheels. They are also used as a base component for most of the Creates mechanisms. This part can be looted from cities. Make sure to Ponder [W] the Casing for assembly and usage instructions!
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+- **Cogwheels**
+  - Cogwheels allow transferring power to adjacent cogwheels. Its also used as a base component for most of the Creates mechanisms. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-cogwheel) ×1; Hand in [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel) ×1
+- **Wrench**
+  - The Wrench is a very useful tool for rotating and dismantling Create mechanisms. It is recommended you get one as soon as possible if you plan to build a lots of Create mechanisims. More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [Wrench](Items/08%20Tools.md#k-create-wrench) ×1
+  - Rewards: [Red Toolbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-red-toolbox) ×1
+- **Engineer's Goggles**
+  - Engineer's Goggles allow players to see more detailed information about Create mechanisms. More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [Engineer's Goggles](Items/11%20Materials%20and%20misc.md#k-create-goggles) ×1
+- **Hand Crank** (requires: Rotational Force Generation)
+  - The hand crank is the most basic power source for Create. It is very weak, but should allow you to run the simplest machines. Make sure to Ponder [W] the this block for assembly and usage instructions!
+  - Tasks: Hand in [Hand Crank](Items/12%20Blocks%20and%20decoration/create.md#k-create-hand-crank) ×1
+- **Water Wheel** (requires: Rotational Force Generation)
+  - Water wheels are one of the most primal methods of generatin SU. They spin by having water/lava flow from one direction. Small water wheel generates 128 SU and spins in 8 RPM. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Water Wheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-water-wheel) ×1
+- **Large Water Wheel** (requires: Water Wheel)
+  - Large Water Wheel is an upgraded version of the Water Wheel. Large Water Wheel generates 512 SU and spins in 4 RPM. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Large Water Wheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-water-wheel) ×1
+- **Depot**
+  - Depot allows one stack of items to be deposited on top of the Depot. It is also used along with Deployers and Spouts for making few recipes. This part can be looted from cities. Make sure to Ponder [W] the Depot for assembly and usage instructions!
+  - Tasks: Hand in [Depot](Items/12%20Blocks%20and%20decoration/create.md#k-create-depot) ×1
+- **Basin**
+  - Basins can hold 9 different items and hold 1,000mb of two different liquids. This part can be looted from cities. Make sure to Ponder [W] the Basin for assembly and usage instructions!
+  - Tasks: Hand in [Basin](Items/12%20Blocks%20and%20decoration/create.md#k-create-basin) ×1
+- **Deployer** (requires: Depot)
+  - Deployers allows players to interract with the world around them automaticly They are also widely used in Seqeunce recipes. It can work in Contraptions. This part can be looted from cities. Make sure to Ponder [W] the Deployer in order to learn more about world interractions.
+  - Tasks: Hand in [Deployer](Items/12%20Blocks%20and%20decoration/create.md#k-create-deployer) ×1
+- **Mechanical Press** (requires: Depot, Basin)
+  - Mechanical Presses are used in varaity of recipe types and is a must to automate most basic products such as plates. For Metal Press to function Depot or Basin must be one block below from Metals press. This part can be looted from cities. Make sure to Ponder [W] the Metal Press for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Press](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-press) ×1
+- **Mechanical Mixer** (requires: Basin)
+  - Mechanical Mixers are used along with basins. There must be one block gap between Mixer and the Basin To make mixing or automated brewing recipes players need to give Rotational force from top cog part and provide the materials to Basing below the mixer. This part can be looted from cities. Make sure to Ponder [W] the Mechanical Mixer for more assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Mixer](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-mixer) ×1
+- **Mechanical Saw**
+  - Mechanical saw is a mechanism thats mostly used in Sawing recipes and Tree farms. It can work in Contraptions. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Saw](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-saw) ×1
+- **Rolling Mill**
+  - Rolling mills ares used in Rolling recipes. Make sure to Ponder [W] the Rolling Mill for assembly and usage instructions!
+  - Tasks: Hand in [Rolling Mill](Items/12%20Blocks%20and%20decoration/createaddition.md#k-createaddition-rolling-mill) ×1
+- **Mechanical Bearing** (requires: Contraptions)
+  - Mechanical Bearing allows the making of contraptions that rotates. Make sure to Ponder [W] the Mechanical Bearing for more assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Bearing](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-bearing) ×1
+- **Windmill Bearing** (requires: Contraptions, Rotational Force Generation)
+  - Windmill Bearing allows players to make Windmill Contraptions Generating SU. Windmill Bearings SU and RPM depends on the amount of Sail like blocks Attached to it these being: - Wool. - Sail. - Sail Frame. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Windmill Bearing](Items/12%20Blocks%20and%20decoration/create.md#k-create-windmill-bearing) ×1
+- **Mechanical Belt** (requires: Item Logistics)
+  - Belts allows the transportation of items and is an important part to automate Sequenced recipes. Belts can extend to max of 20 blocks. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Belt](Items/12%20Blocks%20and%20decoration/create.md#k-create-belt-connector) ×1
+- **Chute** (requires: Item Logistics)
+  - Chute allows vetircal transportation of items. This part can be looted from cities. Make sure to Ponder [W] the Chute for more assembly and usage instructions!
+  - Tasks: Hand in [Chute](Items/12%20Blocks%20and%20decoration/create.md#k-create-chute) ×1
+- **Item Vault** (requires: Item Logistics)
+  - Item Vault is a special storage container that can store large quantities of items. One Item Vault can hold 20 stacks. Their size can be: - 1x1 / 3 Blocks Lenght. - 2x2 / 6 Blocks Lenght. - 3x3 / 9 Blocks Lenght. Make sure to Ponder [W] the Item Vault for assembly and usage instructions!
+  - Tasks: Hand in [Item Vault](Items/12%20Blocks%20and%20decoration/create.md#k-create-item-vault) ×1
+- **Andesite Funnel** (requires: Item Logistics)
+  - Andesite Funnel allows outputting/inputting of items from most blocks with inventories. Make sure to Ponder [W] the Andesite Funnel for more assembly and usage instructions!
+  - Tasks: Hand in [Andesite Funnel](Items/12%20Blocks%20and%20decoration/create.md#k-create-andesite-funnel) ×1
+- **Smart Chute** (requires: Item Logistics)
+  - Smart Chute allows vertical transportation of items in a more configurable way. Make sure to Ponder [W] the Smart Chute for more assembly and usage instructions!
+  - Tasks: Hand in [Smart Chute](Items/12%20Blocks%20and%20decoration/create.md#k-create-smart-chute) ×1
+- **Brass Funnel** (requires: Item Logistics)
+  - Brass Funnel allows outputting/inputting of items from most blocks with inventories in a more configurable way. Make sure to Ponder [W] the Brass Funnel for more assembly and usage instructions!
+  - Tasks: Hand in [Brass Funnel](Items/12%20Blocks%20and%20decoration/create.md#k-create-brass-funnel) ×1
+- **Spout** (requires: Depot, Basin)
+  - Spout is a Mechanism that can fill Fluid Containers with fluid and spout fluid on items. They do not requaire Rotational Force to function. For its recipes Depot or Basin must be one block below from Spout. Make sure to Ponder [W] the spout for more assembly and usage instructions
+  - Tasks: Hand in [Spout](Items/12%20Blocks%20and%20decoration/create.md#k-create-spout) ×1
+- **Item Logistics** (requires: Logistics)
+  - These are creates item logistics.
+  - Tasks: Tick to complete
+- **Fluid Tank** (requires: Fluid Logistics)
+  - The Fluid Tank is a special storage container that can store large quantities of fluids. A Fluid Tank can hold up to 8000mb of one fluid. Fluid Tanks can be extended up to 32 blocks tall by adding additional tanks. They can also be 1x1, 2x2, or 3x3. Make sure to Ponder [W] this block for assembly and usage instructions!
+  - Tasks: Hand in [Fluid Tank](Items/12%20Blocks%20and%20decoration/create.md#k-create-fluid-tank) ×1
+- **Encased Fan**
+  - Enchased Fans can push or pull items with airflow. It is also used to do Blasting/Washing/Smoking/Haunting recipes. When doing these recipe types only having more fans will increase the processing speed. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Encased Fan](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-fan) ×1
+- **Super Glue** (requires: Contraptions)
+  - Super Glue Allows non-sticky blocks to be attached to Contraptions. Make sure to Ponder [W] the Super Glue for more assembly and usage instructions!
+  - Tasks: Hand in [Super Glue](Items/08%20Tools.md#k-create-super-glue) ×1
+- **Linear Chassis** (requires: Contraptions)
+  - Linear Chasis allows attachment of blocks to contraptions with less glue use. Make sure to Ponder [W] the Linear Chassis for more assembly and usage instructions!
+  - Tasks: Hand in [Linear Chassis](Items/12%20Blocks%20and%20decoration/create.md#k-create-linear-chassis) ×1
+- **Secondary Linear Chassis** (requires: Contraptions)
+  - Secondary Linear Chasis allows attachment of blocks to contraptions with less glue use. Make sure to Ponder [W] the Secondary Linear Chassis for more assembly and usage instructions!
+  - Tasks: Hand in [Secondary Linear Chassis](Items/12%20Blocks%20and%20decoration/create.md#k-create-secondary-linear-chassis) ×1
+- **Hose Pulley** (requires: Fluid Logistics)
+  - The Hose Pulley allows for the filling or draining of a location with fluids. For a fluid source to be counted as a Bottomless Source (infinite) it must have a volume of 10.000 blocks or more. This does not have to be all source blocks! NOTE: Only water and lava can be bottomless sources! Make sure to Ponder [W] this block for assembly and usage instructions!
+  - Tasks: Hand in [Hose Pulley](Items/12%20Blocks%20and%20decoration/create.md#k-create-hose-pulley) ×1
+- **Fluid Pipe** (requires: Fluid Logistics)
+  - Fluid Pipes are used alongside Mechanical Pumps for fluid transportation. Make sure to Ponder [W] this block for assembly and usage instructions!
+  - Tasks: Hand in [Fluid Pipe](Items/12%20Blocks%20and%20decoration/create.md#k-create-fluid-pipe) ×1
+- **Mechanical Pump** (requires: Fluid Logistics)
+  - The Mechanical Pump allows players to extract fluids into a connected pipe from the world or a connected fluid storage. The pumping speed of a Mechanical Pump depends on its RPM. (mb/t = RPM/2) Pumps can send fluids up to 16 blocks forwards or backwards. Make sure to Ponder [W] this block for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Pump](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-pump) ×1
+- **Steam Engine** (requires: Blaze Burner)
+  - Steam Engines Allow players to generate large amounts Rotational Force making them relaible in bases or any create setup that requaires large amounts of Rotational Force. Steam Engine's Rotational Force generation will depend on its level, 3 factors decides Steam engines level. -Size. -Water. -Heat level. I will try to explain the details of these in the next checkmarks. Level of a Steam Engine depends on the lowest factor. A max level for a Steam Engine is 18. Make sure to Ponder [W] the Steam Engine for for assembly and usage instructions!
+  - Tasks: Hand in [Steam Engine](Items/12%20Blocks%20and%20decoration/create.md#k-create-steam-engine) ×1
+- **Mechanical Harvester**
+  - Mechanical harvester is a mechanism thats used in crops farms. It can work only in Contraptions. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Harvester](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-harvester) ×1
+- **Blaze Burner** (requires: Empty Blaze Burner)
+  - Blazer Burners can be heated to provide heat to certian recipes or provide heat to a Steam Engine. There is Two types of heat level for Burners: - Heated (Lava, Burnable Items, Creosote) - Super Heated (Diesel, Gasoline, Blaze Cakes) Its advised that players use fluids to Superheat their burners since Blaze Cake production can cause unnecessary lag.
+  - Tasks: Hand in [Blaze Burner](Items/12%20Blocks%20and%20decoration/create.md#k-create-blaze-burner) ×1
+- **Empty Blaze Burner** (requires: Rotational Force Generation)
+  - Empty Blaze Burners are used to capture blazes or to craft burners. Make sure to Ponder [W] the this block for assembly and usage instructions!
+  - Tasks: Hand in [Empty Blaze Burner](Items/12%20Blocks%20and%20decoration/create.md#k-create-empty-blaze-burner) ×1
+- **Item Drain** (requires: Fluid Logistics)
+  - The Item Drain allows fluids to be drained from containers such as buckets or bottles into connected pipes. Make sure to Ponder [W] this block for assembly and usage instructions!
+  - Tasks: Hand in [Item Drain](Items/12%20Blocks%20and%20decoration/create.md#k-create-item-drain) ×1
+- **Rope Pulley** (requires: Contraptions)
+  - Rope Pulley allows the making of contraptions that can go Upwards and Downwards. Make sure to Ponder [W] the Rope Pulley for more assembly and usage instructions!
+  - Tasks: Hand in [Rope Pulley](Items/12%20Blocks%20and%20decoration/create.md#k-create-rope-pulley) ×1
+- **Elevator Pulley** (requires: Contraptions)
+  - Elevator Pulley allows the making of Elevator Contraptions. Most Large buildings will contain a pre built Elevator its suggested that players repair it for easier acces to floors in case they base in one of them. Make sure to Ponder [W] the Elevator Pulley for more assembly and usage instructions!
+  - Tasks: Hand in [Elevator Pulley](Items/12%20Blocks%20and%20decoration/create.md#k-create-elevator-pulley) ×1
+- **Rotational Force Logistics** (requires: Logistics)
+  - These parts allow players to have control ever the Rotational Force.
+  - Tasks: Tick to complete
+- **Fluid Logistics** (requires: Logistics)
+  - These are the fluid logistics of create.
+  - Tasks: Tick to complete
+- **Kinetic Appliances** (requires: Create)
+  - Kinetic Appliances are used in production of materials. All Kinetic Appliances uses Rotational Force in order to work. Rotational Force consists of two things: -Stress Units. -Rotation Per Minute.
+  - Tasks: Tick to complete
+- **Straw** (requires: Blaze Burner)
+  - Blaze burners can be converted to use flammable liquids as fuel instead of solids by giving them a straw. Liquids can be pumped in from any side.
+  - Tasks: Hand in [Straw](Items/11%20Materials%20and%20misc.md#k-createaddition-straw) ×1
+- **Burner** (requires: Empty Blaze Burner)
+  - The Burner is an alternative to the Blaze Burner, and can be used wherever one is required. It runs on flammable fluids. (Gasoline, Diesel, Biodiesel) Adjust its heat level between Heated and Superheated by providing rotation to the shafts on its sides.
+  - Tasks: Hand in [Burner](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-burner) ×1
+- **Rotation Speed Controller** (requires: Rotational Force Logistics)
+  - Rotation Speed Controller allows fine adjusting of RPM. This part can be looted from cities. Make sure to Ponder [W] the Rotation Speed Controller for assembly and usage instructions!
+  - Tasks: Hand in [Rotation Speed Controller](Items/12%20Blocks%20and%20decoration/create.md#k-create-rotation-speed-controller) ×1
+- **Speedometer**
+  - Speedometer allows players to view the Rotations Per Minute in a Rotational Force system. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Speedometer](Items/12%20Blocks%20and%20decoration/create.md#k-create-speedometer) ×1
+- **Stressometer**
+  - Stressometer allow players the Amount of Stress Units used in a Rotational Force system. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Stressometer](Items/12%20Blocks%20and%20decoration/create.md#k-create-stressometer) ×1
+- **Cart Assembler** (requires: Contraptions)
+  - Cart assembler allows the making of contraptions that can go on rails. Make sure to Ponder [W] the Cart assembler for more assembly and usage instructions!
+  - Tasks: Hand in [Cart Assembler](Items/12%20Blocks%20and%20decoration/create.md#k-create-cart-assembler) ×1
+- **Contraptions** (requires: Mechanical Drill, Mechanical Saw, Mechanical Plough, Mechanical Harvester, Deployer, Mechanical Roller)
+  - Contraption mechanisms allow players to make structures that can interract with the world. Note: Only vanilla Minecraft and Create Containers allow storing items in a contraption. Max amount of blocks that can be in a Contraiption is 384.
+  - Tasks: Tick to complete
+- **Mechanical Arm** (requires: Item Logistics)
+  - Mechnacial Arm allows players to set input and output locations letting Mechanical Arm carry outputs to selected input. Make sure to Ponder [W] the Mechanical Arm for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Arm](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-arm) ×1
+- **Crushing Wheel** (requires: Millstone)
+  - Crushing wheel is a Create mechanism that allow players to do Crushing recipes. They can be placed horizontally and vertically. They can crush items faster than Mill stone. Faster the crushing wheel pair spins faster the crushing will be. Crushing wheel's will delete items that dont have any recipes when inputted. Warning: Crushing Wheels will suck and damage the mobs and players that happen to touch its input part. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Crushing Wheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-crushing-wheel) ×1
+- **Mechanical Crafter**
+  - Mechanical Crafter is a crucial mechanism in Deceasedcraft since most high level recipes relies the usage of them. To successfully craft in Mechanical Crafters Few contidions Needs to be met: - Mechanical Crafters can be put in any desired shape aslong as sides of all crafters are touching each others. - All arrows on the mechanical crafter should led to the same mechanical crafter at end where the last crafter points outwards from the mechanical crafter setup. -If all slots of a Mechanical Crafter Setup is not filled players can give a redstone signal to any of the crafters to start the crafting. Players can loot these mechanisms in Cities. Make sure to Ponder [W] the Mechanical Crafter for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Crafter](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-crafter) ×1
+- **Mechanical Drill**
+  - Mechanical drill is a mechanism that can mine the block infront of it. It can work in Contraptions. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Drill](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-drill) ×1
+- **Millstone**
+  - Rolling mills ares used in Milling recipes. There is a shaft input from bottom. Make sure to Ponder [W] the Rolling Mill for assembly and usage instructions!
+  - Tasks: Hand in [Millstone](Items/12%20Blocks%20and%20decoration/create.md#k-create-millstone) ×1
+- **Gearbox** (requires: Rotational Force Logistics)
+  - Gearboxes allow Rotational force to change directions. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!m!
+  - Tasks: Hand in [Gearbox](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearbox) ×1
+- **Clutch** (requires: Rotational Force Logistics)
+  - Allows players to stop Rotational force with redstone. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Clutch](Items/12%20Blocks%20and%20decoration/create.md#k-create-clutch) ×1
+- **Gearshift** (requires: Rotational Force Logistics)
+  - Gearshift changes the rotation with redstone signal. This part can be looted from cities. Make sure to Ponder [W] the Gearshift for assembly and usage instructions!
+  - Tasks: Hand in [Gearshift](Items/12%20Blocks%20and%20decoration/create.md#k-create-gearshift) ×1
+- **Encased Chain Drive** (requires: Rotational Force Logistics)
+  - Enchased Chain drives allows players to transport Rotational force in one row. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Encased Chain Drive](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-chain-drive) ×1
+- **Adjustable Chain Gearshift** (requires: Rotational Force Logistics)
+  - Adjustable Chain Gearshift allows players to double or half the RPM of the Rotaional force. This part can be looted from cities. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Adjustable Chain Gearshift](Items/12%20Blocks%20and%20decoration/create.md#k-create-adjustable-chain-gearshift) ×1
+- **Chain Conveyor** (requires: Rotational Force Logistics)
+  - Chain Conveyor allow players to transmit Rotational Force over distance using chains. Make sure to Ponder [W] the Chain Conveyor for assembly and usage instructions!
+  - Tasks: Hand in [Chain Conveyor](Items/12%20Blocks%20and%20decoration/create.md#k-create-chain-conveyor) ×1
+- **Valves** (requires: Rotational Force Generation)
+  - Valves are an alternative to Hand Crank allowing players to rotate them in specific angels. Make sure to Ponder [W] the this block for assembly and usage instructions!
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+- **Create**
+  - Create is used in all stages of progression, especially mid-tier items and equipment, as well as for ammo production. The simplest way to understand how create machines work is to hover your cursor over the item and hold [W] to ponder.
+  - Tasks: Tick to complete
+- **Electric Motor** (requires: Alternative Power Sources)
+  - Electric Motor Uses FE (Forge Energy) to generate Rotational Force. Electric Motor will produce 8.192 Rotational force increasing its power consumption in higher RPM's. Make sure to Ponder [W] the Electric Motor for assembly and usage instructions!
+  - Tasks: Hand in [Electric Motor](Items/12%20Blocks%20and%20decoration/createaddition.md#k-createaddition-electric-motor) ×1
+- **Brass Ingot** (requires: Zinc Ingot)
+  - Brass is an alloy added by Create and its an essential for making bullets and being used in some Create mechanisms recipes. Players can alloy Copper and Zinc using either Alloy Kiln, Heated Mixing, or Arc Furnace. Its suggested players loot the brass requaired for crafting Create mechanisms or loot the mechanisms that requaires brass from cities since they might want to save brass for ammo production.
+  - Tasks: Hand in [Brass Ingot](Items/11%20Materials%20and%20misc.md#k-create-brass-ingot) ×1
+- **Zinc Ingot**
+  - Zinc is an ore added by Create its used mainly in making Brass but some recipes do requaire Zinc. Zinc generaters Between -63 and 70 Y levels. Its suggested Players loot for this ore as some buildings contain them.
+  - Tasks: Hand in [Zinc Ingot](Items/11%20Materials%20and%20misc.md#k-create-zinc-ingot) ×1
+- **Mechanical Plough**
+  - Mechanical Plough is a mechanism that can break blocks with no solid collision hitbox. It can work only in Contraptions. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Plough](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-plough) ×1
+- **Mechanical Piston** (requires: Contraptions)
+  - Mechanical Piston can push blocks infront of them making them act as a Contraption. Make sure to Ponder [W] the Mechanical Piston for more assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Piston](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-piston) ×1
+- **Sticky Mechanical Piston** (requires: Contraptions)
+  - Sticky Mechanical Piston can push and pull blocks infront of them making them act as a Contraption. Make sure to Ponder [W] the Sticky Mechanical Piston for more assembly and usage instructions!
+  - Tasks: Hand in [Sticky Mechanical Piston](Items/12%20Blocks%20and%20decoration/create.md#k-create-sticky-mechanical-piston) ×1
+- **Alternative Power Sources** (requires: Rotational Force Generation)
+  - There are some Alternative Rotational Force generation methods for players to use these being:
+  - Tasks: Tick to complete
+- **Portable Storage Interface** (requires: Contraptions)
+  - Portable Storage Interface Allows items to be inputed/outputed to Contraptions. Make sure to Ponder [W] the Portable Storage Interface for more assembly and usage instructions!
+  - Tasks: Hand in [Portable Storage Interface](Items/12%20Blocks%20and%20decoration/create.md#k-create-portable-storage-interface) ×1
+- **Portable Fluid Interface** (requires: Contraptions)
+  - Portable Fluid Interface Allows Fluids to be inputed/outputed to Contraptions. Make sure to Ponder [W] the Portable Fluid Interface for more assembly and usage instructions!
+  - Tasks: Hand in [Portable Fluid Interface](Items/12%20Blocks%20and%20decoration/create.md#k-create-portable-fluid-interface) ×1
+- **Sequenced Assembly** (requires: Deployer)
+  - Sequnced recipes are a special recipes type from create it consists of using certian mechanisms on an item to get a product. In each Sequenced recipe there is a Starter Item and actions that needs to be applied to the starter item. Note:Guides Above will show only Deployers used being used in a recipe but if a player comes across different mechanisms that are used but no need to worry since the premise is the same as the deployers.
+  - Tasks: Tick to complete
+- **Rotational Force Generation** (requires: Create)
+  - This part of the quest line will focus on showing the player the ways they can generate Rotational Force.
+  - Tasks: Tick to complete
+- **Display Link**
+  - Display Link can get various information out of certian Create Parts, Mechanisms and Storage blocks and send them to Display Board and Nixie Tube. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Display Link](Items/12%20Blocks%20and%20decoration/create.md#k-create-display-link) ×1
+- **Redstone Link** (requires: Redstone Logistics)
+  - Redstone Link allows the transmittion of redstone signal wirelessly. Make sure to Ponder [W] the Redstone Link for more assembly and usage instructions!
+  - Tasks: Hand in [Redstone Link](Items/12%20Blocks%20and%20decoration/create.md#k-create-redstone-link) ×1
+- **Analog Lever** (requires: Redstone Logistics)
+  - Analog Lever is a lever that can have its redstone signal level adjusted. Make sure to Ponder [W] the Analog Lever for more assembly and usage instructions!
+  - Tasks: Hand in [Analog Lever](Items/12%20Blocks%20and%20decoration/create.md#k-create-analog-lever) ×1
+- **Pulse Repeater** (requires: Redstone Logistics)
+  - Pulse Repeater allows players to delay a redstone signal. It can be toggeled to give always redstone signal before reciveing a redstone signal to make it not give a redstone signal. Make sure to Ponder [W] the Pulse Repeater for more assembly and usage instructions!
+  - Tasks: Hand in [Pulse Repeater](Items/12%20Blocks%20and%20decoration/create.md#k-create-pulse-repeater) ×1
+- **Pulse Extender** (requires: Redstone Logistics)
+  - Pulse Extender allows players to lengthen a redstone signal it will still give redstone signal for a set amount of time when the input signal is lost. It can be toggeled to give always redstone signal before reciveing a redstone signal to make it not give a redstone signal. Make sure to Ponder [W] the Pulse Externder for more assembly and usage instructions!
+  - Tasks: Hand in [Pulse Extender](Items/12%20Blocks%20and%20decoration/create.md#k-create-pulse-extender) ×1
+- **Pulse Timer** (requires: Redstone Logistics)
+  - Pulse Timer allows players to send a redstone signal in a set amount of time. Make sure to Ponder [W] the Pulse Timer for more assembly and usage instructions!
+  - Tasks: Hand in [Pulse Timer](Items/12%20Blocks%20and%20decoration/create.md#k-create-pulse-timer) ×1
+- **Powered Latch** (requires: Redstone Logistics)
+  - Powered Latch is a redstone to toggeled lever. Make sure to Ponder [W] the Powered Latch for more assembly and usage instructions!
+  - Tasks: Hand in [Powered Latch](Items/12%20Blocks%20and%20decoration/create.md#k-create-powered-latch) ×1
+- **Powered Toggle Latch** (requires: Redstone Logistics)
+  - Powered Toggle Latch is a redstone to toggeled lever. Make sure to Ponder [W] the Powered Toggle Latch for more assembly and usage instructions!
+  - Tasks: Hand in [Powered Toggle Latch](Items/12%20Blocks%20and%20decoration/create.md#k-create-powered-toggle-latch) ×1
+- **List Filter**
+  - List Filter allows players to Filter More than One item on Create Parts or Mechanisms. Items can also be dragged from JEI to be filtered allowing players to get past overlapping recipes. More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [List Filter](Items/11%20Materials%20and%20misc.md#k-create-filter) ×1
+- **Attribute Filter**
+  - Attribute Filter allow players to set Filters Using NBT Tags and Attributes of the set item. More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [Attribute Filter](Items/11%20Materials%20and%20misc.md#k-create-attribute-filter) ×1
+- **Threshold Switch** (requires: Redstone Logistics)
+  - Threshold Switch can be configured to give redstone signal once the container its connected to has a set amount of content. Make sure to Ponder [W] the Threshold Switch for more assembly and usage instructions!
+  - Tasks: Hand in [Threshold Switch](Items/12%20Blocks%20and%20decoration/create.md#k-create-stockpile-switch) ×1
+- **Andesite Tunnel** (requires: Item Logistics)
+  - Andesite Tunnel allows routing that are running on a belt. Make sure to Ponder [W] the Andedite Tunnel for more assembly and usage instructions!
+  - Tasks: Hand in [Andesite Tunnel](Items/12%20Blocks%20and%20decoration/create.md#k-create-andesite-tunnel) ×1
+- **Brass Tunnel** (requires: Item Logistics)
+  - Brass Tunnel allows routing that are running on a belt and can also be configured. Make sure to Ponder [W] the Andedite Tunnel for more assembly and usage instructions!
+  - Tasks: Hand in [Brass Tunnel](Items/12%20Blocks%20and%20decoration/create.md#k-create-brass-tunnel) ×1
+- **Smart Observer** (requires: Redstone Logistics)
+  - Smart Observers can be filtered to give redstone signal once they see a certain block/content/fluid. Make sure to Ponder [W] the Smart Observer for more assembly and usage instructions!
+  - Tasks: Hand in [Smart Observer](Items/12%20Blocks%20and%20decoration/create.md#k-create-content-observer) ×1
+- **Mechanical Roller**
+  - Mechanical Roller is a mechanism that is used for mostly making roads and bridges. It can work only in Contraptions. Make sure to Ponder [W] the block for assembly and usage instructions!
+  - Tasks: Hand in [Mechanical Roller](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-roller) ×1
+- **Gantry Carriage**
+  - Gantry Carriage allows the making of Contraptions that can go on Gantry Shafts. Make sure to Ponder [W] the Gantry Carriage for more assembly and usage instructions!
+  - Tasks: Hand in [Gantry Carriage](Items/12%20Blocks%20and%20decoration/create.md#k-create-gantry-carriage) ×1
+- **Display Board**
+  - Display Board Allows the display of information from Data Link or can be Written on it Using the Clip Board. Make sure to Ponder [W] the Display Board for assembly and usage instructions!
+  - Tasks: Hand in [Display Board](Items/12%20Blocks%20and%20decoration/create.md#k-create-display-board) ×1
+- **Nixie Tube**
+  - Nixie Tube Allows the display of information from Data Link or can be Written on it Using the Clip Board. Make sure to Ponder [W] the Nixie Tube for assembly and usage instructions!
+  - Tasks: Hand in [Nixie Tube](Items/12%20Blocks%20and%20decoration/create.md#k-create-nixie-tube) ×1
+- **Redstone Logistics** (requires: Logistics)
+  - Create has many redstone logistics take a look at them !!
+  - Tasks: Tick to complete
+- **Useful Items** (requires: Create)
+  - This part of the quest line shows useful things to know from create.
+  - Tasks: Tick to complete
+- **Logistics** (requires: Create)
+  - Create adds many logistics lets take look at them!
+  - Tasks: Tick to complete
+- **Clipboard**
+  - Clipboards allow players to write custom text on the Display Board and Nixie Tube. More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [Clipboard](Items/12%20Blocks%20and%20decoration/create.md#k-create-clipboard) ×1
+- **Radial Chassis** (requires: Contraptions)
+  - Radial Chasis allows attachment of blocks to contraptions with less glue use. Make sure to Ponder [W] the Radial Chassis for more assembly and usage instructions!
+  - Tasks: Hand in [Radial Chassis](Items/12%20Blocks%20and%20decoration/create.md#k-create-radial-chassis) ×1
+- **Redstone Contact** (requires: Contraptions)
+  - Redstone Contact will give out a Redstone signal if its face touches an other Redstone Contacts face. Make sure to Ponder [W] the Redstone Contact for more assembly and usage instructions!
+  - Tasks: Hand in [Redstone Contact](Items/12%20Blocks%20and%20decoration/create.md#k-create-redstone-contact) ×1
+- **Diesel Engine** (requires: Alternative Power Sources)
+  - Diesel Engines allows players to use Diesel and Gasoline to generate Rotational Force. Diesel will provide more Rotational Force generation than Gasoline. Higher Tiers of Diesel Engine will generate more Rotational force. Diesel Engine Generates with: Gasoline: 4.096 Su Diesel: 6.144 Su Make sure to Ponder [W] the Diesel Engine for assembly and usage instructions!
+  - Tasks: Hand in [Diesel Engine](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-diesel-engine) ×1
+- **Huge Diesel Engine** (requires: Modular Diesel Engine)
+  - Huge Diesel Engine Generates with: Gasoline: 12.288 Su Diesel: 16.384 Su Make sure to Ponder [W] the Huge Diesel Engine for assembly and usage instructions!
+  - Tasks: Hand in [Huge Diesel Engine](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-huge-diesel-engine) ×1
+- **Modular Diesel Engine** (requires: Diesel Engine)
+  - Modular Diesel Engine Generates with: Gasoline: 6.144 Su Diesel: 8.192 Su Make sure to Ponder [W] the Modular Diesel Engine for assembly and usage instructions!
+  - Tasks: Hand in [Modular Diesel Engine](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-large-diesel-engine) ×1
+- **Size**
+  - Size of a Steam Engine depends on how many fluid tanks it has. Its suggested that players make their Steam Engines bottom 3x3 for being able to supply the maximum amount of heat. Maximum Size for a Steam engine is 3x8x3.
+  - Tasks: Tick to complete
+- **Water**
+  - Water shows amount of water that is inside the Steam Engine. Players can use Pumps to supply their Steam Engine with water. Higher Heat levels will make Steam Engine consume more water.
+  - Tasks: Tick to complete
+- **Heat**
+  - Amount of water that can be boiled depends on the Heat level. There is 3 types of Heat supplies. Passive (Gives 0 Heat level): -Fire. -Campfire. -Lava. -Magma. -Empty Blaze Burner. -Heat (Gives 1 Hear level for each placed): -Heated Blaze Burner. Super Heat (Gives 2 Heat level for each placed): -Super Heated Blaze Burner.
+  - Tasks: Tick to complete
+- **Gear Ratio**
+  - Here is an example of How player can do Gear Ratioing to increase the RPM of a Rotational Force System. Players can use casings in order to compact the desing.
+  - Tasks: Tick to complete
+- **Manual Applying** (requires: Sequenced Assembly)
+  - Players can do Sequenced recipes manually by putting the starter item on top of a depot and applying the requaired step one by one. As shown in the images above crafting the 9mm bullets first step is applying gunpowder pinch to the 9mm bullet casing so a player can put down a deployer and a depot as shown in the image above to manually apply the gunpowder pinch to the 9mm bullet casing. Players can give the requaired item to deployer by either giving the item to its hand or supplying the deployer via item inserters such as Hopper,Funnels ,Pipez,Exporter.
+  - Tasks: Tick to complete
+- **Automated Applying** (requires: Sequenced Assembly)
+  - Players can do Sequenced recipes automatically by putting the starter item on top belt line in order to apply the requaired steps one by one. As shown in the image above crafting the Basic armor Components needs a longer chain of deployers players can setup a belt line as shown in the other image to automaticly apply all of the items to the starter item. Some Sequenced recipes will requaire repeating this means after the first initial applying steps must be done again as the amount shown under the recipe.
+  - Tasks: Tick to complete
+- **Create Pump**
+  - A Steam Engine that uses a Mechanical pump for water intake. Rotational force that is generated from Steam Engine can be routed back to the pump to make it self sustaining.
+  - Tasks: Tick to complete
+- **Pump**
+  - A Steam Engine that uses a Pump for water intake. Pump Requaires FE and redstone signal to be able to pump water.
+  - Tasks: Tick to complete
+- **Passive**
+  - A Passive heated Steam Engine only produced 2,048 SU.
+  - Tasks: Tick to complete
+- **Heated**
+  - A Steam Engine that is powered by 9 Heated Blaze Burners can produce 147,456 SU.
+  - Tasks: Tick to complete
+- **Super Heated**
+  - A Steam Engine that is powered by 9 Super Heated Blaze Burners can produce 294,912 SU.
+  - Tasks: Tick to complete
+- **Stress Units** (requires: Kinetic Appliances)
+  - Stress Units (SU) represent the total amount of force that can be used across a connected set of mechanisms. Every mechanism uses a set amount of SU, which increases with higher Rotations Per Minute (RPM). If the amount of SU generated is lower than the amount of SU required by all connected mechanisms, the entire system will overstress and stop. Increase with RPM depends on the Kinetic Stress Impact of a mechanism which can be viewed by hovering your cursor on the mechanism in the inventory. Player can view the SU information of a Rotational Force system by using a Stressometer.
+  - Tasks: Tick to complete
+- **Rotation Per Minute** (requires: Kinetic Appliances)
+  - Rotation Per Minute (RPM) is the spin speed of an Rotational Force system. Higher RPM will make mechanisms work faster. Max RPM is 256 if it exceeds 256 part that causes it to exceed will break. If two different Rotational Force systems that have different RPM connect the connected Rotational Force system will have the RPM of the highest one. Players can view the RPM of a Rotational Force system by using a Speedometer.
+  - Tasks: Tick to complete
+- **Schematicannon** (requires: Schematic Table, Schematic And Quill)
+  - The Schematicannon can construct structures from a loaded Schematic when provided with the required blocks and gunpowder. WARNING: SecurityCraft blocks are known to cause crashes when being placed by the Schematicannon and should be avoided! More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [Schematicannon](Items/12%20Blocks%20and%20decoration/create.md#k-create-schematicannon) ×1
+- **Schematic Table** (requires: Empty Schematic)
+  - The Schematic Table allows you to load .nbt files into Empty Schematics. Note that you can also import external .nbt files into the save folder! WARNING: SecurityCraft blocks are known to cause crashes when being placed by the Schematicannon and should be avoided! More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [Schematic Table](Items/12%20Blocks%20and%20decoration/create.md#k-create-schematic-table) ×1
+- **Schematic And Quill** (requires: Empty Schematic)
+  - The Schematic and Quill is used to save structures into Minecraft's .nbt format. WARNING: SecurityCraft blocks are known to cause crashes when being placed by the Schematicannon and should be avoided! More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [Schematic And Quill](Items/11%20Materials%20and%20misc.md#k-create-schematic-and-quill) ×1
+- **Empty Schematic**
+  - The Schematic is used to hold a copy of an .nbt structure to be built using the Schematicannon. In order to save a structure, it must be crafted into a Schematic and Quill. Saved structures can be loaded into the schematic using a Schematic Table. WARNING: SecurityCraft blocks are known to cause crashes when being placed by the Schematicannon and should be avoided! More information about this item can be seen by pressing [Shift].
+  - Tasks: Hand in [Empty Schematic](Items/11%20Materials%20and%20misc.md#k-create-empty-schematic) ×1
+- **Copper Sink** (requires: Fluid Logistics)
+  - Tasks: Hand in [Copper Sink](Black%20Room.md#k-fluid-copper-sink) ×1
+
+### Tech | Extreme Reactors
+
+- **Fundamentals of Nuclear Physics**
+  - Even destroyed, the nuclear power plant in the wasteland provides a significant amount of reactor components... Perhaps it is time to try building your own? The nuclear reactor and its turbines are the end-game power solution for Deceasedcraft. However, acquiring the parts needed to assemble such a reactor is quite the challenge, and will likely require significant automation or exploration. NOTE: Due to the complexities of this mod, this guidebook only provides a brief overview - consider looking for guides online on how a reactor should be built!
+  - Tasks: Tick to complete
+  - Rewards: [Guide Book](Items/11%20Materials%20and%20misc.md#k-patchouli-guide-book) ×1
+- **Reactor Casing (Reinforced)** (requires: Machine Casing, Steel Ingot)
+  - A reactor's walls must be made of reactor casings. The smallest reactor is a 3x3 cube, which consists of 21 casings. Every reactor must have at minimum: • 1 Reactor Power Tap (side) • 1 Reactor Controller (side) • 1 Solid Access Port (side) • 1 Reactor Control Rod (top)
+  - Tasks: Hand in [Reactor Casing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcasing) ×1
+  - Rewards: [Reactor Casing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcasing) ×7
+- **Reactor Fuel Rod (Reinforced)** (requires: Uranium Ingot)
+  - A reactor needs at least one fuel rod, made of fuel rod blocks stretching from the floor to the ceiling. The smallest reactor is a 3x3 cube, and has one fuel rod block in the center.
+  - Tasks: Hand in [Reactor Fuel Rod (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorfuelrod) ×1
+  - Rewards: [Reactor Fuel Rod (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorfuelrod) ×3
+- **Reactor Control Rod (Reinforced)** (requires: Graphite Electrode)
+  - Every fuel rod in the reactor must be capped on top with a control rod. The smallest reactor is a 3x3 cube, and has one control rod block in the middle on top.
+  - Tasks: Hand in [Reactor Control Rod (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcontrolrod) ×1
+  - Rewards: [Reactor Control Rod (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcontrolrod) ×1
+- **Reactor Controller (Reinforced)** (requires: Reactor Casing (Reinforced))
+  - The reactor controller is the main control panel for the reactor. All reactors require a reactor controller.
+  - Tasks: Hand in [Reactor Controller (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcontroller) ×1
+  - Rewards: [Reactor Casing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcasing) ×8
+- **Reactor Active Forge Energy Power Tap (Reinforced)** (requires: Reactor Casing (Reinforced))
+  - The active power tap is one of two ways to extract power from the reactor. It is best used with Immersive Engineering power cables. NOTE: Consider switching to the using other power tap if you cannot extract power from the reactor.
+  - Tasks: Hand in [Reactor Active Forge Energy Power Tap (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorpowertapfe-active) ×1
+  - Rewards: [Reactor Casing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcasing) ×8
+- **Reactor Passive Forge Energy Power Tap (Reinforced)** (requires: Reactor Casing (Reinforced))
+  - The passive power tap is one of two ways to extract power from the reactor. It is best used with Pipez cables. NOTE: Consider switching to the using other power tap if you cannot extract power from the reactor.
+  - Tasks: Hand in [Reactor Passive Forge Energy Power Tap (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorpowertapfe-passive) ×1
+  - Rewards: [Reactor Casing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcasing) ×8
+- **Reactor Solid Access Port (Reinforced)** (requires: Reactor Casing (Reinforced))
+  - The solid access port is the means by which uranium is inserted and waste is extracted from the reactor. All reactors require a solid access port on one of its sides.
+  - Tasks: Hand in [Reactor Solid Access Port (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorsolidaccessport) ×1
+  - Rewards: [Reactor Casing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorcasing) ×8
+- **Uranium Ingot** (requires: Fundamentals of Nuclear Physics)
+  - Uranium is used as the fuel for the reactor, as well as a component for making the reactor fuel rod. WARNING: Reactors use a massive amount of uranium. It is recommended to have an Excavator from Immersive Enginnering built on a Uraninite resource vein before getting into Extreme Reactors!
+  - Tasks: Hand in [Uranium Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-uranium) ×1
+  - Rewards: [Glass](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass) ×2
+- **Core Moderators** (requires: Reactor Fuel Rod (Reinforced))
+  - When expanding a reactor beyond a 3x3 footprint, never leave empty air pockets between your fuel rods and the casing walls! Placing solid moderator blocks—such as Graphite Blocks or Diamond Blocks—in the internal gaps to absorb radiation, accelerates heat transfer to the exterior walls, and drastically improve fuel burn efficiency.
+  - Tasks: Hand in [Graphite Block](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-graphite-block) ×1
+  - Rewards: [Graphite Block](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-graphite-block) ×4
+- **Controlling the Reaction** (requires: Reactor Control Rod (Reinforced))
+  - [Right-Clicking] the Control Rod block on top of your reactor allows you to calibrate its insertion percentage: • 0% Insertion: Full core exposure. Maximum heat, maximum power, but maximum fuel consumption. • 50%–90% Insertion: Dampens the fission chain reaction. Power output decreases, but Uranium fuel lasts significantly longer. TIP: If your power buffer is constantly full or the core is running excessively hot, increase rod insertion to conserve precious fuel!
+  - Tasks: Tick to complete
+  - Rewards: 200 XP
+- **Cyanite Ingot** (requires: Reactor Solid Access Port (Reinforced))
+  - As the reactor burns Uranium, spent fuel gradually turns into Cyanite Ingots which are output through the Solid Access Port. Cyanite Ingots can be reprocessed into higher grade fuels and alloys, which in turn can be used to create higher quality turbines.
+  - Tasks: Hand in [Cyanite Ingot](Items/11%20Materials%20and%20misc.md#k-bigreactors-cyanite-ingot) ×1
+  - Rewards: [Cyanite Ingot](Items/11%20Materials%20and%20misc.md#k-bigreactors-cyanite-ingot) ×2
+- **The Reprocessor** (requires: Cyanite Ingot)
+  - The Reprocessor is a 3x3x7 multiblock machine that recycles radioactive waste into advanced fuels. To construct it: • Build a 3x3x7 frame using Reprocessor Casings. • Place a Reprocessor Waste Injector on the TOP FACE of the frame. • Place a Reprocessor Collector on the BOTTOM FACE of the frame. • Place a Reprocessor Controller, Reprocessor Fluid Injector, Reprocessor Power Port, and Reprocessor Output Port on the SIDES of the frame. • Fill in any remaining space on the sides with Reprocessor Casing or Reprocessor Glass. The Extreme Book has a visual diagram on how to assemble this machine - check it out for more details!
+  - Tasks: Hand in [Reprocessor Controller](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reprocessorcontroller) ×1; Hand in [Reprocessor Casing](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reprocessorcasing) ×8
+  - Rewards: [Reprocessor Casing](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reprocessorcasing) ×4
+- **The Fluidizer** (requires: Cyanite Ingot)
+  - The Fluidizer is a multiblock structure that converts nuclear solids into liquids, as well as mixes them. Its minimum size is 3x3x3, but can be made larger to accomodate more liquids. To construct it: • Build a 3x3x3 or larger frame using Fluidizer Casings. • Place a Fludizer Controller, Fluidizer Power Port and Fluidizer Output Port on any side of the frame. • The Fluidizer can then be further set into different modes depending on the desired recipe. Fluidizer Modes: • Single Solid Melting: 1x Solid Injector - Melts solid ingots into their liquid forms. • Fluid Mixing: 2x Fluid Injectors - Combines two different liquids. • Solid Mixing: 2x Solid Injectors - Combines two different solids. The Extreme Book has a visual diagram on how to assemble this machine - check it out for more details!
+  - Tasks: Hand in [Fluidizer Controller](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-fluidizercontroller) ×1; Hand in [Fluidizer Casing](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-fluidizercasing) ×8
+  - Rewards: [Fluidizer Casing](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-fluidizercasing) ×4
+- **Cyanite Bucket** (requires: The Fluidizer)
+  - Convert Cyanite into its liquid form using the Fluidizer.
+  - Tasks: Hand in [Cyanite Bucket](Black%20Room.md#k-bigreactors-cyanite-bucket) ×1
+  - Rewards: 250 XP
+- **Steam Generation** (requires: Reactor Active Forge Energy Power Tap (Reinforced), Reactor Passive Forge Energy Power Tap (Reinforced))
+  - Passive reactors that produce Forge Energy directly cap out in efficiency. To reach endgame power levels, you must convert your reactor to Active Cooling. Replace your Power Tap with two Reactor Fluid Ports: • Inlet Port: Pump cold Water into the reactor. • Outlet Port: Extreme core heat boils the water into pressurized Steam. Steam carries far more energy than direct electrical taps, but you will need a Steam Turbine to harvest it!
+  - Tasks: Hand in [Reactor Active Forge Fluid Port (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorfluidport-forge-active) ×2
+  - Rewards: [Fluid Pipe](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-fluid-pipe) ×8
+- **The Steam Turbine** (requires: Steam Generation)
+  - A Steam Turbine is a multiblock generator that converts pressurized Steam into immense electrical output. How it works: 1. Steam from your active reactor enters through a Fluid Port. 2. Expanding steam forces internal Rotor Blades to spin an axle at high speed. 3. Inductor Coils around the axle convert rotational kinetic energy into electricity. 4. Exhaust steam condenses back into Water and exits through a second Fluid Port. Like the reactor, it must be an enclosed cuboid frame of Turbine Casings.
+  - Tasks: Hand in [Turbine Controller (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinecontroller) ×1; Hand in [Turbine Housing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinecasing) ×24
+  - Rewards: [Turbine Housing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinecasing) ×8
+- **Turbine Rotors** (requires: The Steam Turbine)
+  - Inside the turbine's hollow interior: 1. Place a Rotor Bearing centered on the interior back or bottom wall. 2. Run a straight line of Rotor Shafts connected to the bearing. 3. Attach Rotor Blades along the shaft. More blades allow the turbine to swallow more steam per tick and accelerate to operating speed faster.
+  - Tasks: Hand in [Turbine Rotor Bearing (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinerotorbearing) ×1; Hand in [Turbine Rotor Shaft (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinerotorshaft) ×4; Hand in [Turbine Rotor Blade (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinerotorblade) ×8
+  - Rewards: [Turbine Rotor Blade (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinerotorblade) ×4
+- **Turbine Coils** (requires: Turbine Rotors)
+  - Surround the rotor shaft directly adjacent to the Rotor Bearing with a ring of metal blocks. These act as Inductor Coils. • Beginners can start with Iron or Gold Blocks. • Coils extract power and exert magnetic drag to regulate rotor speed. ★ The Golden Rule: Turbines produce exponentially more power at exactly 900 RPM or 1800 RPM! Adjust the max steam intake slider in the Turbine Controller until your speed stabilizes near one of these sweet spots. NOTE: While basic Iron and Gold coils are radiation-free, advanced endgame coils emit dangerous radiation that scales with their tier!
+  - Tasks: Hand in [Block of Iron](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-block) ×4
+  - Rewards: [Block of Gold](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-gold-block) ×4
+- **Turbine Inputs and Outputs** (requires: Turbine Coils)
+  - Install a Turbine Power Tap on your turbine casing to extract your generated Forge Energy (FE)! Note that Reactors and Turbines consume an immense amount of water to generate steam. TIP: A Copper Sink provides an unlimited water source. When combined with a Fluid Pipe and a powerful Pipez upgrade (Advanced or Ultimate, configured to extract), you can pump high-throughput water directly into your coolant ports so your core never runs dry.
+  - Tasks: Hand in [Turbine Active Forge Fluid Port (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinefluidport-forge-active) ×2; Hand in [Turbine Active Forge Energy Power Tap (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-turbinepowertapfe-active) ×1
+  - Rewards: [Fluid Pipe](Items/12%20Blocks%20and%20decoration/pipez.md#k-pipez-fluid-pipe) ×8; [Improved Pipe Upgrade](Items/11%20Materials%20and%20misc.md#k-pipez-improved-upgrade) ×1
+- **Ludicrite Ingot** (requires: Cyanite Bucket, Blutonium Ingot)
+  - Combine 2 ingots of Blutonium with 1000mb of Cyanite in a Reprocessor to form Ludicrite.
+  - Tasks: Hand in [Ludicrite Ingot](Black%20Room.md#k-bigreactors-ludicrite-ingot) ×1
+  - Rewards: [Ludicrite Ingot](Black%20Room.md#k-bigreactors-ludicrite-ingot) ×2
+- **Liquid Fueling** (requires: Verderium Bucket)
+  - Burning liquid fuels requires the reactor's Solid Access Port be swapped for a Fuel Injection Port. Two ports are required to insert fuel and remove waste.
+  - Tasks: Hand in [Reactor Fuel Injection Port (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorfluidaccessport) ×1
+- **Ludicrite Coils** (requires: Ludicrite Ingot, Turbine Inputs and Outputs)
+  - Replacing the steam turbine's iron or gold coils with Ludicrite will allow it to generate greater amounts of power. ☢ Radiation Warning: Ludicrite coils and their upgraded variants emit heavy radiation. Setting up a Radiation Purifier is highly recommended.
+  - Tasks: Hand in [Ludicrite Block](Black%20Room.md#k-bigreactors-ludicrite-block) ×1
+  - Rewards: [End Crystal](Items/11%20Materials%20and%20misc.md#k-minecraft-end-crystal) ×1
+- **Ridiculite Ingot** (requires: Ludicrite Ingot, Magentite Bucket)
+  - Combine 2 ingots of Ludicrite with 1000mb of Magentite in a Reprocessor to form Ridiculite.
+  - Tasks: Hand in [Ridiculite Ingot](Black%20Room.md#k-bigreactors-ridiculite-ingot) ×1
+- **Inanite Ingot** (requires: Ridiculite Ingot, Rossinite Bucket)
+  - Combine 2 ingots of Ridiculite with 1000mb of Rossinite in a Reprocessor to form Inanite. NOTE: The tier above Inanite, Insanite, is currently not attainable in this modpack.
+  - Tasks: Hand in [Inanite Ingot](Black%20Room.md#k-bigreactors-inanite-ingot) ×1
+  - Rewards: 1000 XP
+- **Reactor Glass (Reinforced)** (requires: 6F4FE6682011D556)
+  - Reinforced glass can be used as a substitute for casings for the sides of a reactor, allowing you to see inside. NOTE: Corners and edges cannot be made of glass!
+  - Tasks: Hand in [Reactor Glass (Reinforced)](Items/12%20Blocks%20and%20decoration/bigreactors.md#k-bigreactors-reinforced-reactorglass) ×1
+- **Blutonium Ingot** (requires: The Reprocessor)
+  - Use the Reprocessor to turn Cyanite into Blutonium using FE and water. Blutonium can then be re-used as a more effective fuel in the nuclear reactor. WARNING: Further ingots in this chain will be more and more radioactive - it is recommended to use proper radiation protection when dealing with these items!
+  - Tasks: Hand in [Blutonium Ingot](Items/11%20Materials%20and%20misc.md#k-bigreactors-blutonium-ingot) ×1
+  - Rewards: [Cyanite Ingot](Items/11%20Materials%20and%20misc.md#k-bigreactors-cyanite-ingot) ×1
+- **Magentite Ingot** (requires: Blutonium Ingot)
+  - Burning Blutonium as fuel in a nuclear reactor produces Magentite as a waste product.
+  - Tasks: Hand in [Magentite Ingot](Black%20Room.md#k-bigreactors-magentite-ingot) ×1
+  - Rewards: [Magentite Ingot](Black%20Room.md#k-bigreactors-magentite-ingot) ×2
+- **Magentite Bucket** (requires: Magentite Ingot)
+  - Convert Magentite into its liquid form using the Fluidizer.
+  - Tasks: Hand in [Magentite Bucket](Black%20Room.md#k-bigreactors-magentite-bucket) ×1
+- **Ridiculite Coils** (requires: Ridiculite Ingot)
+  - Further upgrade your steam turbines with Ridiculite for greater power production.
+  - Tasks: Hand in [Ridiculite Block](Black%20Room.md#k-bigreactors-ridiculite-block) ×1
+  - Rewards: [Nether Star](Items/11%20Materials%20and%20misc.md#k-minecraft-nether-star) ×1
+- **Inanite Coils** (requires: Inanite Ingot)
+  - Further upgrade your steam turbines with Inanite for even greater power production.
+  - Tasks: Hand in [Inanite Block](Black%20Room.md#k-bigreactors-inanite-block) ×1
+  - Rewards: [Block of Netherite](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-netherite-block) ×1
+- **Yellorium Bucket** (requires: Uranium Ingot)
+  - Convert Uranium into liquid Yellorium in the Fluidizer.
+  - Tasks: Hand in [Yellorium Bucket](Black%20Room.md#k-bigreactors-yellorium-bucket) ×1
+- **Blutonium Bucket** (requires: Blutonium Ingot)
+  - Convert Blutonium into its liquid form using the Fluidizer.
+  - Tasks: Hand in [Blutonium Bucket](Black%20Room.md#k-bigreactors-blutonium-bucket) ×1
+- **Verderium Bucket** (requires: Yellorium Bucket, Blutonium Bucket)
+  - Mix liquid Yellorium with liquid Blutonium in a Fluidizer to obtain Verderium. NOTE: This recipe also works with solid Uranium and Blutonium blocks!
+  - Tasks: Hand in [Verderium Bucket](Black%20Room.md#k-bigreactors-verderium-bucket) ×1
+- **Rossinite Bucket** (requires: Liquid Fueling)
+  - Verderium is converted to Rossinite as it is consumed. Rossinite has no solid form - it must be extracted directly through a Fuel Injection Port set to Outlet using fluid pipes.
+  - Tasks: Hand in [Rossinite Bucket](Black%20Room.md#k-bigreactors-rossinite-bucket) ×1
+
+### Storage | Storage Drawers
+
+- **Storage Drawers**
+  - Storage Drawers are blocks that allow players to store large quantities of up to four types of items in a single block. At base levels: The 1x1 Drawer can store 32 stacks of one type of item. The 1x2 Drawer can store 16 stacks of two types of item. The 2x2 Drawer can store 8 stacks of four types of item. Half drawers can store half the stacks of their full sized counterpart. Store items into drawers with [RMB]. Note that this will store the entire stack, if space is available! Remove a single item from a drawer using [LMB]. [Shift+LMB] to remove an entire stack.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+- **Drawer Controller** (requires: Storage Drawers)
+  - Drawer Controllers can read the contents of any drawers that are connected to it within a 50 block radius. This can be done by placing drawers directly adjacent to it, using drawer trims, or by using the Remote Upgrade. [Right-Clicking] on it with any item already in the drawer network will automatically try to store the item in the respective drawer. While players can only deposit items through the Drawer Controller, other mods such as Refined Storage's External Storage and Pipez's Item Pipe can request items from the drawer network.
+  - Tasks: Hand in [Drawer Controller](Items/12%20Blocks%20and%20decoration/storagedrawers.md#k-storagedrawers-controller) ×1
+- **Drawer Controller Slave** (requires: Drawer Controller)
+  - The Drawer Controller Slave acts as an extension for Drawer Controller, allowing another point of access to the drawer network. While there can only be one Drawer Controller per network, there can be multiple Drawer Controller Slaves.
+  - Tasks: Hand in [Drawer Controller IO](Items/12%20Blocks%20and%20decoration/storagedrawers.md#k-storagedrawers-controller-slave) ×1
+- **Tier 2 Compacting Drawer** (requires: Compacting Drawers)
+  - Holds items with up to two levels of compression. (for example, Iron Ingots and Iron Blocks) Holds up to 128 stacks of the most compact form, before upgrades.
+  - Tasks: Hand in [Compacting Drawers (2-Tier)](Items/12%20Blocks%20and%20decoration/storagedrawers.md#k-storagedrawers-compacting-drawers-2) ×1
+- **Tier 3 Compacting Drawer** (requires: Compacting Drawers)
+  - Holds items with up to three levels of compression. (for example, Iron Nuggets, Iron Ingots, and Iron Blocks) Holds up to 128 stacks of the most compact form, before upgrades.
+  - Tasks: Hand in [Compacting Drawers (3-Tier)](Items/12%20Blocks%20and%20decoration/storagedrawers.md#k-storagedrawers-compacting-drawers-3) ×1
+- **Tier 2 Compacting Half Drawer** (requires: Compacting Drawers)
+  - Holds items with up to two levels of compression. (for example, Iron Ingots and Iron Blocks) Holds up to 64 stacks of the most compact form, before upgrades.
+  - Tasks: Hand in [Compacting Half Drawers (2-Tier)](Items/12%20Blocks%20and%20decoration/storagedrawers.md#k-storagedrawers-compacting-half-drawers-2) ×1
+- **Tier 3 Compacting Half Drawer** (requires: Compacting Drawers)
+  - Holds items with up to three levels of compression. (for example, Iron Nuggets, Iron Ingots, and Iron Blocks) Holds up to 64 stacks of the most compact form, before upgrades.
+  - Tasks: Hand in [Compacting Half Drawers (3-Tier)](Items/12%20Blocks%20and%20decoration/storagedrawers.md#k-storagedrawers-compacting-half-drawers-3) ×1
+- **Compacting Drawers** (requires: Storage Drawers)
+  - Compacting Drawers allow items that have compressed forms (for example, Nuggets->Ingots->Blocks) to exist in both their compressed and uncompressed forms simultaneously. The maximum amount they can hold is decided by the most compressed form of the item.
+  - Tasks: Tick to complete
+- **Drawer Trims** (requires: Drawer Controller)
+  - Drawer Trims allows connecting drawers to a drawer network without needing to use normal drawers to bridge the gap.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+- **Framing Table** (requires: Storage Drawers)
+  - The Framing Table allows applying block textures to drawers. Top Left: Drawer Casing texture. Top right: Drawer Border texture. Bottom Left: Drawer Slot texture. NOTE: Blocks used will be consumed!
+  - Tasks: Hand in [Framing Table](Items/12%20Blocks%20and%20decoration/storagedrawers.md#k-storagedrawers-framing-table) ×1
+  - Rewards: One random: [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Lead Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead), [Leather](Items/11%20Materials%20and%20misc.md#k-minecraft-leather), [White Wool](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-white-wool)
+- **Drawer Puller** (requires: Storage Drawers)
+  - The Drawer Puller allows removing drawer slots from a drawer while keeping their contents. This allows you to move items around without having to break and replace the drawer itself. NOTE: Contents of a drawer slot cannot be accessed until placed back into a drawer!
+  - Tasks: Hand in [Drawer Puller](Items/11%20Materials%20and%20misc.md#k-storagedrawers-drawer-puller) ×1
+  - Rewards: One random: [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Lead Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead), [Leather](Items/11%20Materials%20and%20misc.md#k-minecraft-leather), [White Wool](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-white-wool)
+- **Drawer Key** (requires: Storage Drawers)
+  - The Drawer Key is used to lock a drawer to only accept the type of item it already contains. If it is empty, it will lock to the first item placed into it. [Right-Click] a drawer to apply the key's affect. Right clicking a Drawer Controller will apply the key's effect to all drawers in the network.
+  - Tasks: Hand in [Drawer Key](Items/11%20Materials%20and%20misc.md#k-storagedrawers-drawer-key) ×1
+  - Rewards: [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot) ×1
+- **Quantify Key** (requires: Drawer Key)
+  - Makes drawers display the quantity of contained items.
+  - Tasks: Hand in [Quantify Key](Items/11%20Materials%20and%20misc.md#k-storagedrawers-quantify-key) ×1
+  - Rewards: [Book](Items/11%20Materials%20and%20misc.md#k-minecraft-book) ×1
+- **Personal Key** (requires: Drawer Key)
+  - Restricts access of a drawer to only the locking player. WARNING: DOES NOT MAKE THE DRAWER UNBREAKABLE.
+  - Tasks: Hand in [Personal Key](Items/11%20Materials%20and%20misc.md#k-storagedrawers-personal-key) ×1
+  - Rewards: [Name Tag](Items/11%20Materials%20and%20misc.md#k-minecraft-name-tag) ×1
+- **Priority Key** (requires: Drawer Key)
+  - Allows assigning a priority level to each drawer, making them recieve the inputs from a Drawer Controller according to their priority level. [Right-Click] on a drawer to cycle between priority levels. Priority Heirachy (First > Last): Double Red Arrow Single Red Arrow Blank Single Blue Arrow Double Blue Arrow
+  - Tasks: Hand in [Priority Key](Items/11%20Materials%20and%20misc.md#k-storagedrawers-priority-key) ×1
+  - Rewards: [Compass](Items/11%20Materials%20and%20misc.md#k-minecraft-compass) ×1
+- **Key Ring** (requires: Concealment Key, Drawer Key, Personal Key, Priority Key, Quantify Key)
+  - Allows multiple keys to be stored as a single item. Add keys by picking them up and [Right-Clicking] them on the key ring. Remove keys by [Right-Clicking] the key ring. [Shift+Right-Click] to cycle between keys.
+  - Tasks: Hand in [Keyring](Black%20Room.md#k-storagedrawers-keyring) ×1
+  - Rewards: [Iron Nugget](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-nugget) ×1
+- **Concealment Key** (requires: Drawer Key)
+  - Hides the contents of drawers.
+  - Tasks: Hand in [Concealment Key](Items/11%20Materials%20and%20misc.md#k-storagedrawers-shroud-key) ×1
+  - Rewards: [Ender Pearl](Items/11%20Materials%20and%20misc.md#k-minecraft-ender-pearl) ×1
+- **Drawer Upgrades** (requires: Storage Drawers)
+  - Drawer Upgrades can be added to a drawer to increase its storage size or grant it additional abilities. Players can view a drawer's upgrades by opening the interface of the drawer using [SHIFT + RMB].
+  - Tasks: Hand in [Upgrade Template](Items/11%20Materials%20and%20misc.md#k-storagedrawers-upgrade-template) ×1
+  - Rewards: [Upgrade Template](Items/11%20Materials%20and%20misc.md#k-storagedrawers-upgrade-template) ×2
+- **Storage Upgrades** (requires: Drawer Upgrades)
+  - Storage Upgrades increase the stack capacity of drawers. The total amount of stacks the drawer can store is its base stack value multiplied by the sum of all stack upgrades. Example: A 1x1 drawer has a base capacity of 32 stacks. Adding a Stack Upgrade (V) and a Stack Upgrade (II) would multiply the total by 64 + 4 = 68x This gives a final capacity of 32 x 68 = 2176 stacks!
+  - Tasks: Tick to complete
+- **Void Upgrade**
+  - Allows drawers to automatically void excess inputs if all drawers containing that item are full.
+  - Tasks: Hand in [Void Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-void-upgrade) ×1
+  - Rewards: [Obsidian](Items/09%20Defenses.md#k-minecraft-obsidian) ×1
+- **Remote Upgrade**
+  - Allows connecting a single drawer to a distant Drawer Controller. [Right-Click] the upgrade to bind it to the Drawer Controller.
+  - Tasks: Hand in [Remote Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-remote-upgrade) ×1
+  - Rewards: [Ender Pearl](Items/11%20Materials%20and%20misc.md#k-minecraft-ender-pearl) ×1
+- **Balanced Fill Upgrade**
+  - Distributes items evenly across all drawers with the same type of item. NOTE: This only occurs when items are input via the Drawer Controller. Placing items in a drawer manually will have no effect!
+  - Tasks: Hand in [Balanced Fill Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-balance-fill-upgrade) ×1
+  - Rewards: [Redstone Comparator](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-comparator) ×1
+- **Illumination Upgrade**
+  - Makes the contents of drawers glow.
+  - Tasks: Hand in [Illumination Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-illumination-upgrade) ×1
+  - Rewards: [Glowstone Dust](Items/11%20Materials%20and%20misc.md#k-minecraft-glowstone-dust) ×1
+- **Redstone Upgrade**
+  - Sends out a redstone signal (0-15) depending on how full the drawer is. For multiple slot drawers, this is the sum of all of the items. NOTE: Signals can be read using a comparator.
+  - Tasks: Hand in [Redstone Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-redstone-upgrade) ×1
+- **Max Redstone Upgrade**
+  - Sends out a redstone signal (0-15) depending on how full the most filled slot on the drawer is. NOTE: Signals can be read using a comparator.
+  - Tasks: Hand in [Max Redstone Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-max-redstone-upgrade) ×1
+- **Min Redstone Upgrade**
+  - Sends out a redstone signal (0-15) depending on how full the least filled slot on the drawer is. NOTE: Signals can be read using a comparator.
+  - Tasks: Hand in [Min Redstone Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-min-redstone-upgrade) ×1
+- **Fill Level Upgrade**
+  - Displays a fill level meter on the drawer.
+  - Tasks: Hand in [Fill Level Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-fill-level-upgrade) ×1
+  - Rewards: [Redstone Repeater](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-repeater) ×1
+- **Storage Upgrade (I)** (requires: Storage Upgrades)
+  - Tasks: Hand in [Storage Upgrade (I)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-obsidian-storage-upgrade) ×1
+  - Rewards: [Obsidian](Items/09%20Defenses.md#k-minecraft-obsidian) ×1
+- **Storage Upgrade (III)** (requires: Storage Upgrades)
+  - Tasks: Hand in [Storage Upgrade (III)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-iron-storage-upgrade) ×1
+  - Rewards: [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×1
+- **Storage Upgrade (IV)** (requires: Storage Upgrades)
+  - Tasks: Hand in [Storage Upgrade (IV)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-gold-storage-upgrade) ×1
+  - Rewards: [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot) ×1
+- **Storage Upgrade (VI)** (requires: Storage Upgrades)
+  - Tasks: Hand in [Storage Upgrade (VI)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-diamond-storage-upgrade) ×1
+  - Rewards: [Diamond](Items/11%20Materials%20and%20misc.md#k-minecraft-diamond) ×1
+- **Storage Upgrade (V)** (requires: Storage Upgrades)
+  - Tasks: Hand in [Storage Upgrade (V)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-emerald-storage-upgrade) ×1
+  - Rewards: [Emerald](Items/11%20Materials%20and%20misc.md#k-minecraft-emerald) ×1
+- **Storage Downgrade** (requires: Storage Upgrades)
+  - Tasks: Hand in [Storage Downgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-one-stack-upgrade) ×1
+  - Rewards: [Flint](Items/11%20Materials%20and%20misc.md#k-minecraft-flint) ×1
+- **Storage Upgrade (II)** (requires: Storage Upgrades)
+  - Tasks: Hand in [Storage Upgrade (II)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-copper-storage-upgrade) ×1
+  - Rewards: [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) ×1
+- **Remote Group Upgrade**
+  - Allows connecting a drawer group to a distant Drawer Controller. A drawer group is a set of drawers connected adjacent to each other, physically or via Drawer Trims. [Right-Click] the upgrade to bind it to the Drawer Controller.
+  - Tasks: Hand in [Remote Group Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-remote-group-upgrade) ×1
+  - Rewards: [Ender Pearl](Items/11%20Materials%20and%20misc.md#k-minecraft-ender-pearl) ×1
+- **Magnet Upgrade (I)** (requires: Hopper Upgrade)
+  - Tasks: Hand in [Magnet Upgrade (I)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-magnet-upgrade) ×1
+  - Rewards: [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) ×1
+- **Magnet Upgrade (II)** (requires: Magnet Upgrade (I))
+  - Tasks: Hand in [Magnet Upgrade (II)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-magnet-upgrade-2) ×1
+  - Rewards: [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) ×1
+- **Magnet Upgrade (III)** (requires: Magnet Upgrade (II))
+  - Tasks: Hand in [Magnet Upgrade (III)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-magnet-upgrade-3) ×1
+  - Rewards: [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) ×1
+- **Hopper Upgrade**
+  - Tasks: Hand in [Hopper Upgrade](Items/11%20Materials%20and%20misc.md#k-storagedrawers-hopper-upgrade) ×1
+  - Rewards: [Hopper](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-hopper) ×1
+- **Team Key** (requires: Personal Key)
+  - Restricts access of a drawer to the locking player, as well as their team. WARNING: DOES NOT MAKE THE DRAWER UNBREAKBLE.
+  - Tasks: Hand in [Personal Key (FTB)](Items/11%20Materials%20and%20misc.md#k-storagedrawers-personal-key-ftb) ×1
+
+### Storage | Refined Storage
+
+- **The Controller** (requires: Refined Storage)
+  - The Controller acts as the battery for the refined storage system, and can be powered from any side. It will light up if powered correctly. You can check how much power a certain part of a system uses by [Right-Clicking] the controller block. NOTE: There can only be one controller per Refined Storage Network. While you can obtain this item via crafting, consider looting it from T2 districts instead!
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable) ×4
+- **The Disk Drive** (requires: Refined Storage)
+  - The Disk Drive can fit up to 8 storage disks, which determine how many items your storage system can hold. Place it next to the controller, or connected via cable. While you can obtain this item via crafting, consider looting it from T2 districts instead!
+  - Tasks: Hand in [Disk Drive](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-disk-drive) ×1
+  - Rewards: [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable) ×4
+- **Storage Disks** (requires: The Disk Drive)
+  - Storage Disks act as storage space for the Refined Storage Network, and can be placed in the Disk Drive. These disks are where your items are actually stored, so don't lose them! While you can obtain this item via crafting, it is far easier to loot it from T2 districts!
+  - Tasks: Hand in [1k Storage Disk](Items/11%20Materials%20and%20misc.md#k-refinedstorage-1k-storage-disk) ×1; Hand in [4k Storage Disk](Items/11%20Materials%20and%20misc.md#k-refinedstorage-4k-storage-disk) ×1; Hand in [16k Storage Disk](Items/11%20Materials%20and%20misc.md#k-refinedstorage-16k-storage-disk) ×1; Hand in [64k Storage Disk](Items/11%20Materials%20and%20misc.md#k-refinedstorage-64k-storage-disk) ×1
+  - Rewards: [1k Storage Part](Items/11%20Materials%20and%20misc.md#k-refinedstorage-1k-storage-part) ×3
+- **The Grid** (requires: Machine Casing)
+  - The Grid is required to craft the Crafting Grid. It allows for storing and retrieving items from the network, but does not include a crafting table. While you can obtain this item via crafting, consider looting it from T2 districts instead!
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **The Crafting Grid** (requires: Refined Storage)
+  - The Crafting Grid allows access to a crafting table, as well as enabling the storing and retrieval of items from the Refined Storage Network. Place it next to the controller, or connected via cable. [Right-Click] to open up the crafting menu. While you can obtain this item via crafting, consider looting it from T2 districts instead!
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor) ×1
+- **Advanced Processor** (requires: Expanding your Network)
+  - Advanced processors are used to make the Controller, the heart of a refined storage system. This item is very hard to craft - consider trading, looting, or scrapping more advanced components instead.
+  - Tasks: Hand in [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor) ×1
+  - Rewards: [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor) ×1
+- **Expanding your Network** (requires: Cable)
+  - Unlocking the more advanced features of Refined Storage requires a steady supply of Processors. Making them by hand requires smelting Silicon using an Arc Furnace, as well as a complex sequenced assembly chain. Due to this, it is recommended you focus on looting and scrapping existing Refined Storage components using the Scrapping Table.
+  - Tasks: Tick to complete
+  - Rewards: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon) ×15
+- **Machine Casing** (requires: Cable)
+  - Machine Casings are used to make many blocks in Refined Storage and Extreme Reactors, most notably the Controller and Reactor Casing. Due to this, it is a recommended target for automation!
+  - Tasks: Hand in [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing) ×1
+  - Rewards: [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing) ×1
+- **Storage Parts** (requires: Storage Disks)
+  - Storage Parts are used to craft Storage Disks, which determine the amount of items you can store in your storage system. They can be upgraded into higher tiers, which store more items: 1k > 4k > 16k > 64k Storage parts can be removed from empty disks using [Shift-Right Click] with an empty disk in your hand. This item is very hard to craft - consider trading, looting, or scrapping more advanced components instead.
+  - Tasks: Hand in [1k Storage Part](Items/11%20Materials%20and%20misc.md#k-refinedstorage-1k-storage-part) ×1
+  - Rewards: [Circuit Backplane](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×4
+- **Basic Processor** (requires: Expanding your Network)
+  - Basic processors are used to make construction and destruction cores, which are used in blocks that interact with the world (importers/exporters/grids). This item is very hard to craft - consider trading, looting, or scrapping more advanced components instead.
+  - Tasks: Hand in [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor) ×1
+  - Rewards: [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor) ×1
+- **Improved Processor** (requires: Expanding your Network)
+  - Improved processors are used to make importers, exporters, and many advanced blocks. This item is very hard to craft - consider trading, looting, or scrapping more advanced components instead.
+  - Tasks: Hand in [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor) ×1
+  - Rewards: [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor) ×1
+- **Construction and Destruction Cores** (requires: Basic Processor)
+  - Construction and Destruction Cores are used in blocks that interact with the world (importers/exporters/grids). You will need at least one of each if you're building the system from scratch, as they are used to make the Grid.
+  - Tasks: Hand in [Construction Core](Items/11%20Materials%20and%20misc.md#k-refinedstorage-construction-core) ×1; Hand in [Destruction Core](Items/11%20Materials%20and%20misc.md#k-refinedstorage-destruction-core) ×1
+  - Rewards: [Construction Core](Items/11%20Materials%20and%20misc.md#k-refinedstorage-construction-core) ×1; [Destruction Core](Items/11%20Materials%20and%20misc.md#k-refinedstorage-destruction-core) ×1
+- **Importing Items** (requires: Construction and Destruction Cores)
+  - Importers will automatically pull items from the inventory it is connected to into the storage system. The items imported can be controlled by placing the desired items in its filter slot.
+  - Tasks: Hand in [Importer](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-importer) ×1
+  - Rewards: [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable) ×4
+- **Exporting Items** (requires: Construction and Destruction Cores)
+  - Exporters will automatically send items from the storage system into the inventory it is connected to. Unlike importers, exporters will not export items unless you tell it what to send by placing the desired item in its filter slot.
+  - Tasks: Hand in [Exporter](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-exporter) ×1
+  - Rewards: [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable) ×4
+- **Refined Storage**
+  - Refined Storage is a mod that allows for bulk storage of items in a compact space, as long as you have enough storage space and power. This chapter will walk you through the basics of how to set up a simple storage system. While many of Refined Storage's components can be crafted, it is far easier to loot them from T2 districts!
+  - Tasks: Tick to complete
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+- **Portable Grid** (requires: Refined Storage)
+  - The Portable Grid acts as a miniature Refined Storage Network, allowing you to carry one disk's worth of items on the go. It needs to be charged with FE, and uses energy every time an item is inserted or removed from it. Charge it by connecting it to a power source, or use a Backpack with a Battery Upgrade. While you can obtain this item via crafting, consider looting it from T2 districts instead!
+  - Tasks: Hand in [Portable Grid](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-portable-grid) ×1
+- **Constructor** (requires: Construction and Destruction Cores)
+  - Constructors will automatically place blocks in front of it. Unlike the Destructor, Constructors will not place blocks unless you tell it what to place by placing the desired item in its filter slot. They can be also be toggled to drop the block as an item instead of placing it.
+  - Tasks: Hand in [Constructor](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-constructor) ×1
+- **Destructor** (requires: Construction and Destruction Cores)
+  - Destructors will automatically break blocks placed in front of it. The destructed blocks can be controlled by placing the desired block in its filter slots. They can be also be toggled to drop the block as an item after breaking it instead of automatically importing it.
+  - Tasks: Hand in [Destructor](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-destructor) ×1
+- **Wireless Transmitter** (requires: Machine Casing)
+  - Wireless Transmitters allow Wireless Grids to function when within range. The base range of a transmitter is 16 blocks.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+- **Network Card** (requires: Machine Casing)
+  - The Network Card allows Network Transmitters to connect to Network Receivers. [Right-Click] a Reciever with a Network Card to bind the card to the Reciever, then place it in the Transmitter.
+  - Tasks: Hand in [Network Card](Items/11%20Materials%20and%20misc.md#k-refinedstorage-network-card) ×1
+- **Network Receiver** (requires: Network Card)
+  - The Network Reciever allows for recieving of a network's data, if paired with a Network Transmitter using a Network Card. NOTE: Both the Reciever and Transmitter must be chunkloaded in order to function.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+- **Network Transmitter** (requires: Network Card)
+  - The Network Transmitter allows the main network to be accessible from anywhere in the world, if paired with a Network Reciever using a Network Card. NOTE: Both the Reciever and Transmitter must be chunkloaded in order to function.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+- **Security Card** (requires: Network Card)
+  - The Security Card is used in the Security Manager to specify a player has access to in a network. [Right-Clicking] with an unbound security card will bind it to that player.
+  - Tasks: Hand in [Security Card](Items/11%20Materials%20and%20misc.md#k-refinedstorage-security-card) ×1
+- **Fluid Interface** (requires: Interface)
+  - Fluid Interfaces act exactly like the normal Interface, but for liquids instead.
+  - Tasks: Hand in [Fluid Interface](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-fluid-interface) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Interface** (requires: Machine Casing)
+  - Interfaces allow the logistic systems of other mods (Pipez, Create, etc) to interact with items in the Refined Storage network. They have their own inventory which can store a set amount of items, which can be configured by [Right-Clicking] on it.
+  - Tasks: Hand in [Interface](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-interface) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Security Manager** (requires: Security Card)
+  - The Security Manager allows the owner of the network (the player who places the Security Manager) to assign permissions or restrictions for other players. Permissions can be set for a player by placing a bound Security Card in the bottom slot, and then storing the card in the top slots. WARNING: This does not prevent interacting or destroying Refined Storage blocks through other means!
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+- **Storage Monitor** (requires: Machine Casing)
+  - Storage Monitors allow displaying the amount of an item in the network on a screen.
+  - Tasks: Hand in [Storage Monitor](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-storage-monitor) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Relay** (requires: Machine Casing)
+  - Relays act as a cable that can be toggled on and off, allowing players to split the network.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Cable** (requires: The Controller, The Crafting Grid, The Disk Drive)
+  - Cables allow Refined Storage components to connect to each other without being directly adjacent. While you can obtain this item via crafting, consider looting it from T2 districts instead!
+  - Tasks: Hand in [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable) ×16
+  - Rewards: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) ×4
+- **Detector** (requires: Machine Casing)
+  - Detectors emit a redstone signal depending on the amount of a desired item, block or fluid present inside the network. This amount can be configured by [Right-Clicking] on the detector.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Crafter** (requires: The Pattern Grid)
+  - Crafters allow players to request automated crafting of a recipe. Crafters with an Exact type Pattern can be placed anywhere, as long as they are connected to the network. Crafters with a Processing type Pattern must be placed with the dot on top facing the machine the item being processed needs to be sent into.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Pattern** (requires: The Pattern Grid)
+  - Patterns are set in inside a Pattern Grid and put inside of Crafters.
+  - Tasks: Hand in [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **External Storage** (requires: Construction and Destruction Cores)
+  - The External Storage allows the network to access the contents of containers placed in the world, essentially making them act like storage disks. This can be combined with Storage Drawers to allow easy storage of massive amounts of items.
+  - Tasks: Hand in [External Storage](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-external-storage) ×1
+- **Crafting Monitor** (requires: Crafter)
+  - Allows players to watch the current ongoing crafting actions inside the network.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Fluid Grid** (requires: The Grid)
+  - The Fluid Grid allows storing and retrieving of fluids from the network. Note: It is advised to store fluids using tanks from other mods connected by an External Storage, since the disks required to store fluids are not lootble and complex to craft for newer players. While you can obtain this item via crafting, consider looting it from T2 districts instead!
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Wireless Crafting Grid** (requires: Wireless Grids)
+  - Tasks: Hand in [Wireless Crafting Grid](Items/11%20Materials%20and%20misc.md#k-refinedstorageaddons-wireless-crafting-grid) ×1
+- **Wireless Crafting Monitor** (requires: Wireless Grids)
+  - Tasks: Hand in [Wireless Crafting Monitor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-wireless-crafting-monitor) ×1
+- **Wireless Fluid Grid** (requires: Wireless Grids)
+  - Tasks: Hand in [Wireless Fluid Grid](Items/11%20Materials%20and%20misc.md#k-refinedstorage-wireless-fluid-grid) ×1
+- **Wireless Grid** (requires: Wireless Grids)
+  - Tasks: Hand in [Wireless Grid](Items/11%20Materials%20and%20misc.md#k-refinedstorage-wireless-grid) ×1
+- **Wireless Grids** (requires: Wireless Transmitter)
+  - Wireless Grids can access the main network remotely when within range of a Wireless Transmitter. They function the same as the Grid used to craft them. Using the Wireless grid requires energy, which can be recharged using the following: - Charging Station - Accumulator Backpack with Induction Charger Upgrade - Backpack with Battery Upgrade.
+  - Tasks: Tick to complete
+- **Engineer's Hammer** (requires: Basic Processor)
+  - Can be used to rotate blocks using [Right-Click].
+  - Tasks: Hand in [Engineer's Hammer](Items/08%20Tools.md#k-immersiveengineering-hammer) ×1
+- **Filter** (requires: The Grid)
+  - Filters can be used in Grids to filter what can be displayed when viewing them.
+  - Tasks: Hand in [Filter](Items/11%20Materials%20and%20misc.md#k-refinedstorage-filter) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Range Upgrade** (requires: Upgrade)
+  - Increases the range of the Wireless Transmitter by 8 per upgrade.
+  - Tasks: Hand in [Range Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-range-upgrade) ×1
+- **Upgrade** (requires: Improved Processor)
+  - Refined Storage Upgrades can be placed in blocks such as importers and exporters to enchance their abilities.
+  - Tasks: Hand in [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade) ×1
+- **Speed Upgrade** (requires: Upgrade)
+  - Increases the transfer rate of items. This upgrade can be stacked. Devices that can use this upgrade: -Exporter. -Importer. -Interfaces. -Crafter. -Disk Manipulators.
+  - Tasks: Hand in [Speed Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-speed-upgrade) ×1
+- **Crafting Upgrade** (requires: Upgrade)
+  - Allows Exporters and Interfaces to request crafting recipes from a Crafter. NOTE: Exporters and Interfaces will only request crafting if there are no items left inside the main system.
+  - Tasks: Hand in [Crafting Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-crafting-upgrade) ×1
+- **Stack Upgrade** (requires: Upgrade)
+  - Increases the stack size of items transferred. This upgrade can be stacked. Devices that can use this upgrade: -Exporter. -Importer. -Disk Manipulator.
+  - Tasks: Hand in [Stack Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-stack-upgrade) ×1
+- **Silk Touch Upgrade** (requires: Upgrade)
+  - Applies Silk Touch to the blocks that are destructed by a Destructor.
+  - Tasks: Hand in [Silk Touch Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silk-touch-upgrade) ×1
+- **Fortune Upgrade** (requires: Upgrade)
+  - Applies Fortune to the blocks that are destroyed by a Destructor.
+  - Tasks: Hand in [Fortune Upgrade](Black%20Room.md#k-refinedstorage-fortune-1-upgrade) ×1
+- **Fortune II Upgrade** (requires: Upgrade)
+  - Applies Fortune II to the blocks that are destroyed by a Destructor.
+  - Tasks: Hand in [Fortune Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-fortune-2-upgrade) ×1
+- **Fortune III Upgrade** (requires: Upgrade)
+  - Applies Fortune III to the blocks that are destroyed by a Destructor.
+  - Tasks: Hand in [Fortune Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-fortune-3-upgrade) ×1
+- **Regulator Upgrade** (requires: Upgrade)
+  - Makes Exporters keep the specified amount of the set item in the container they are connected to.
+  - Tasks: Hand in [Regulator Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-regulator-upgrade) ×1
+- **Disk Manipulator** (requires: Machine Casing)
+  - The Disk Manipulator allows transfer of contents between disks and the storage system. What can be transfered into or from a disk can be configured.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Crafter Manager** (requires: Crafter)
+  - Allows the user to view all patterns that are currently inside the crafters.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **The Pattern Grid** (requires: The Grid)
+  - The Pattern Grid allows players to store crafting recipes into Patterns, which can then be used in a Crafter. Players can chose to create Exact or Processing recipes. Exact: Similar to vanilla crafting table recipes. You can specify a recipe to use from JEI by [Left-Clicking] on the item in JEI and clicking Move Items. Processing: Works by making crafters send an input set of items and waiting for the desired output to be returned to the network. While you can obtain this item via crafting, consider looting it from T2 districts instead!
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+- **Requester** (requires: Crafter)
+  - The Requester attempts to maintain a preset amount of the provided item inside the RS system by automatically crafting the item using any connected Crafters.
+  - Tasks: Hand in [Requester](Items/12%20Blocks%20and%20decoration/rsrequestify.md#k-rsrequestify-requester) ×1
+  - Rewards: One random: [Silicon](Items/11%20Materials%20and%20misc.md#k-refinedstorage-silicon), [Basic Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-basic-processor), [Improved Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-improved-processor), [Advanced Processor](Items/11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor), [Cable](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-cable), [Machine Casing](Items/12%20Blocks%20and%20decoration/refinedstorage.md#k-refinedstorage-machine-casing), [Upgrade](Items/11%20Materials%20and%20misc.md#k-refinedstorage-upgrade), [Pattern](Items/11%20Materials%20and%20misc.md#k-refinedstorage-pattern)
+
+### Defense
+
+- **Defending**
+  - With Hordes coming up every 15 days players who have decided to base up must build defenses in order for protecting their bases from Block Destroying Zombie variants. Fortunately this guide section will be showing off the various ways to defend your base from Hordes.
+  - Tasks: Tick to complete
+- **Claymore**
+  - Claymore will explode whenever an entity triggers it by stepping near its trigger point (indicated by white lines coming out from the claymore) the Player/Team that owns the Claymore will not trigger it to explode.
+  - Tasks: Hand in [Claymore](Items/09%20Defenses.md#k-securitycraft-claymore) ×1
+- **Land Mine**
+  - Land Mine will explode whenever an entity triggers it by stepping on the Land Mine including the player who have placed the mine.
+  - Tasks: Hand in [Land Mine](Items/09%20Defenses.md#k-apocalypsenow-land-mine) ×1
+- **Mine**
+  - Mine will explode whenever an entity triggers it by stepping on the Mine the Player/Team that owns the mine will not trigger it to explode. The Mine can be hidden inside various blocks players can see the compatible blocks via checking the recipe from JEI.
+  - Tasks: Hand in [Mine](Items/09%20Defenses.md#k-securitycraft-mine) ×1
+- **Barbed Fence**
+  - Barbed Fences inflict the bleeding effect on mobs that touch it. It cannot be crafted, and can only be looted from structures in the Wasteland. Mobs treat this block as though it is air.
+  - Tasks: Hand in [Barbed Fence](Black%20Room.md#k-zombie-extreme-barbed-fence) ×1
+  - Rewards: [Barbed Fence](Black%20Room.md#k-zombie-extreme-barbed-fence) ×4
+- **Barbed Wire**
+  - Barbed Wire is a cheap and economical way to defend your base. However, it only deals damage if the mob inside the wire is moving. Mobs treat this block as though it is air.
+  - Tasks: Hand in [Barbed Wire](Items/09%20Defenses.md#k-createaddition-barbed-wire) ×1
+  - Rewards: [Barbed Wire](Items/09%20Defenses.md#k-createaddition-barbed-wire) ×4
+- **Razor Wire**
+  - Razor Wire is more expensive to craft, but deals a higher amount of damage consistently. Additionally, an LV wire can be attached to it and powered to deal more damage. It can only be removed by using the Engineer's Wirecutters. Mobs treat this block as though it is air.
+  - Tasks: Hand in [Razor Wire](Items/09%20Defenses.md#k-immersiveengineering-razor-wire) ×1
+  - Rewards: [Razor Wire](Items/09%20Defenses.md#k-immersiveengineering-razor-wire) ×4
+- **Universal Block Reinforcer (LvL1)**
+  - Block Reinforcer allows players to make indestructible blocks these special blocks can only be removed by the Player/Team that owns the Reinforced Block. Reinforceable block can be viewed from JEI through by looking at the recipes for Block Reinforcer.
+  - Tasks: Hand in [Universal Block Reinforcer (LvL1)](Items/09%20Defenses.md#k-securitycraft-universal-block-reinforcer-lvl1) ×1
+- **Universal Block Reinforcer (LvL2)**
+  - Tasks: Hand in [Universal Block Reinforcer (LvL2)](Items/09%20Defenses.md#k-securitycraft-universal-block-reinforcer-lvl2) ×1
+- **Universal Block Reinforcer (LvL3)**
+  - Tasks: Hand in [Universal Block Reinforcer (LvL3)](Items/09%20Defenses.md#k-securitycraft-universal-block-reinforcer-lvl3) ×1
+- **Obsidian**
+  - Obsidian is the easiest block to get for defending your base from first few Hordes but keep in mind that in later hordes obsidian will not be able to keep up with the later horde zombies so players must use some thing special...
+  - Tasks: Hand in [Obsidian](Items/09%20Defenses.md#k-minecraft-obsidian) ×1
+- **Lava Bucket**
+  - Lava can be generated for placing inside the moat via: - Putting down a Quark Iron Grate on top of a lava source allows Mechanical Pump to source infinite lava from the single source of lava. - Using a Hose Pulley on a lava pool that covers 10.000 space worth of blocks (The lava that covers 10.000 block of space doesnt necessarily have to be all source blocks.) - Using Dripstone and Cauldron to generate lava and pumping the generated lava inside the Cauldron via Mechanical Pump. (It tooks approximately 20 Minutes for lava to be generated inside a single cauldron.)
+  - Tasks: Hand in [Lava Bucket](Items/09%20Defenses.md#k-minecraft-lava-bucket) ×1
+- **Cross-border Pursuit Permit**
+  - Cross-border Pursuit Permit allows players to Whitelist/Blacklist Mobs and players. Make sure to view the Cross-border Pursuit Permit information by doing [SHIFT)  to learn more about its properties.
+  - Tasks: Hand in [Cross-border Pursuit Permit](Items/09%20Defenses.md#k-sentrymechanicalarm-fire-control-clipboard) ×1
+- **Sentry Mechanical Arm**
+  - Sentry Mechanical Arms can hold any Timeless and Classics Zero Gun and use them with no reloading restrictions. Because Sentry Arms bypass reloading it is very easy for them to waste ammunition it is advised players automate ammunition before starting to use Sentry Arms Make sure to Ponder [W] the Sentry Mechanical Arm for more assembly and usage instructions!
+  - Tasks: Hand in [Sentry Mechanical Arm](Items/09%20Defenses.md#k-sentrymechanicalarm-sentry-mechanical-arm) ×1
+- **Blaze Fire Control**
+  - Blaze Fire Control is used for connecting the listed Mobs/Players from Cross-border Pursuit Permit to Sentry Arm. Make sure to Ponder [W] the Blaze Fire Control for more assembly and usage instructions!
+  - Tasks: Hand in [Blaze Fire Control](Items/09%20Defenses.md#k-sentrymechanicalarm-blaze-fire-control) ×1
+- **Fake Water Bucket**
+  - Fake Water deals damage to any mob/player that touches it. Acts like a normal water.
+  - Tasks: Hand in [Fake Water Bucket](Black%20Room.md#k-securitycraft-bucket-f-water) ×1
+- **Explosives**
+  - Explosives gives players a way to do Area Damage via explosion to intruders.
+  - Tasks: Tick to complete
+- **Bouncing Betty**
+  - Bouncing Betty jumps high in the sky and explodes in the mid air whenever an entity triggers it by stepping on the Bouncing Betty the Player/Team that owns the Bouncing Betty will not trigger it to explode.
+  - Tasks: Hand in [Bouncing Betty](Items/09%20Defenses.md#k-securitycraft-bouncing-betty) ×1
+- **Defensive Walls**
+  - There are several blocks available to slow and kill infected. As they do not consume resources, consider fortifying your base and creating a safe perimeter using them whenever possible!
+  - Tasks: Tick to complete
+- **Electrocution**
+  - Uninsulated wires from Immersive Engineering deals damage that ignores armor that scales with the wire type and the amount of FE running through the wire system. Wires can pass through the Fences with the exceptation of Razor Wire which can have LV wires connected to make it electrified.
+  - Tasks: Tick to complete
+- **Fortifiying**
+  - Players should fortify their base with blocks that can not be broken easily/can not be broken in order for blocking Hordes breaking inside the base and destroying the interior.
+  - Tasks: Tick to complete
+- **(untitled)**
+  - Making a Moat for letting Horde Zombies to fall in allows players to passively kill the horde waves with lesser resource consumption.
+  - Tasks: Tick to complete
+- **Bucket of Redstone Acid**
+  - Liquid Redstone Acid on world will give mobs and players Conductive 2 effect when touched which makes wires from Immersive Engineering deal more damage.
+  - Tasks: Hand in [Bucket of Redstone Acid](Items/09%20Defenses.md#k-immersiveengineering-redstone-acid-bucket) ×1
+- **Tesla Coil**
+  - Tesla Coil From Immersive Engineering damages single target with in a 5 block of radius.
+  - Tasks: Hand in [Tesla Coil](Items/09%20Defenses.md#k-immersiveengineering-tesla-coil) ×1
+- **Tesla Coil**
+  - Tesla Coil From Create damages enemies with in a 3 blocks of radius and stuns them.
+  - Tasks: Hand in [Tesla Coil](Items/09%20Defenses.md#k-createaddition-tesla-coil) ×1
+- **Turrets**
+  - Automated turrets are extremely useful for getting rid of large hordes of zombies, but consume large amounts of resources.
+  - Tasks: Tick to complete
+- **(untitled)**
+  - Cannons allows players to shoot Cannon Shells which depending on the type can do different kinds of damage. More about building and using a Cannon can be found in Cannon guide section.
+  - Tasks: Tick to complete
+- **Aa Base**
+  - The AA Baseplate allows for mounting of two types of turrets.
+  - Tasks: Hand in [Aa Base](Items/09%20Defenses.md#k-mts-mtsofficialpack-aa-base) ×1
+- **Aa Turret 37** (requires: Aa Base)
+  - Tasks: Hand in [Aa Turret 37](Items/09%20Defenses.md#k-mts-mtsofficialpack-aa-turret-37) ×1
+  - Rewards: [Bullet3700proxy Mag](Items/10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700proxy-mag) ×1; [Bullet3700solid Mag](Items/10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700solid-mag) ×1; [Bullet3700he Mag](Items/10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700he-mag) ×1
+- **Aa Turret 762** (requires: Aa Base)
+  - NOTE: Only IV 7.62mm will work for this weapon — normal 7.62 will not!
+  - Tasks: Hand in [Aa Turret 762](Items/09%20Defenses.md#k-mts-mtsofficialpack-aa-turret-762) ×1
+  - Rewards: [Bullet762](Items/10%20Vehicles.md#k-mts-mtsofficialpack-bullet762) ×1
+- **Automating Turrets**
+  - [Right-Clicking] using a ticket on AA turrets will allow mobs to use the turret to shoot at enemies. This can be any friendly mob!
+  - Tasks: Hand in [Ticket](Items/09%20Defenses.md#k-mts-mts-ticket) ×1
+
+### Cannons
+
+- **Step 1: Casting** (requires: Step 0: Moulding)
+  - Layers of casting sand need to be stacked and the moulds inserted to form the final shape of your cannon, and the desired material pumped into it afterwards. As the cannon CANNOT be moved or changed by hand after it is cast, the entire cannon must be assembled in one go, with all necessary block moulds present. Be sure to Ponder [w] the sand for more information, or search online for video guides.
+  - Tasks: Hand in [Casting Sand](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-casting-sand) ×1
+  - Rewards: [Casting Sand](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-casting-sand) ×7
+- **Autocannon Barrel Cast Mould** (requires: Step 0: Moulding)
+  - One part of three of the autocannon. Every autocannon needs at least one barrel, but can have more depending on how many the material can support.
+  - Tasks: Hand in [Autocannon Barrel Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-autocannon-barrel-cast-mould) ×1
+  - Rewards: 50 XP
+- **Step 0: Moulding**
+  - In order to begin making cannons or autocannons, you must first acquire the needed moulds by sawing logs with a mechanical saw. You can choose which mould to craft by crafting a List Filter and dragging the desired mould from JEI into the filter list... or you can gamble until you get the mould you want, then set the filter on the saw.
+  - Tasks: Hand in [Mechanical Saw](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-saw) ×1
+  - Rewards: [Oak Log](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-oak-log) ×32
+- **Cannon Builder**
+  - The cannon builder allows for stacking layers of cannon moulds together to form a thicker barrel. Be sure to Ponder [w] it for more details.
+  - Tasks: Hand in [Cannon Builder](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-cannon-builder) ×1
+  - Rewards: [Piston Extension Pole](Items/12%20Blocks%20and%20decoration/create.md#k-create-piston-extension-pole) ×4
+- **Cannon End Cast Mould** (requires: Step 0: Moulding)
+  - The weakest of the loading mechanisms, a cap for the cannon that requires it to be loaded from the front. Only available for cast iron cannons.
+  - Tasks: Hand in [Cannon End Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-cannon-end-cast-mould) ×1
+  - Rewards: 50 XP
+- **Sliding Breech Cast Mould** (requires: Step 0: Moulding)
+  - A medium strength loading mechanism that comes in a quick firing version that can be opened by hand. Available for all cannons except nethersteel.
+  - Tasks: Hand in [Sliding Breech Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-sliding-breech-cast-mould) ×1
+  - Rewards: 50 XP
+- **Screw Breech Cast Mould** (requires: Step 0: Moulding)
+  - The highest strength loading mechanism. Only available for steel and nethersteel cannons.
+  - Tasks: Hand in [Screw Breech Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-screw-breech-cast-mould) ×1
+  - Rewards: 50 XP
+- **Autocannon Recoil Spring Cast Mould** (requires: Step 0: Moulding)
+  - Every autocannon needs a recoil spring in the middle, in front of the breech
+  - Tasks: Hand in [Autocannon Recoil Spring Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-autocannon-recoil-spring-cast-mould) ×1
+  - Rewards: 50 XP
+- **Autocannon Breech Cast Mould** (requires: Step 0: Moulding)
+  - Every autocannon needs a breech at the back.
+  - Tasks: Hand in [Autocannon Breech Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-autocannon-breech-cast-mould) ×1
+  - Rewards: 50 XP
+- **Very Small Cast Mould** (requires: Step 0: Moulding)
+  - The smallest cast for a cannon barrel. As barrel thickness does not affect strength, any larger barrel sizes are just for aesthetics.
+  - Tasks: Hand in [Very Small Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-very-small-cast-mould) ×1
+  - Rewards: 50 XP
+- **Small Cast Mould** (requires: Step 0: Moulding)
+  - Tasks: Hand in [Small Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-small-cast-mould) ×1
+  - Rewards: 50 XP
+- **Medium Cast Mould** (requires: Step 0: Moulding)
+  - Tasks: Hand in [Medium Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-medium-cast-mould) ×1
+  - Rewards: 50 XP
+- **Large Cast Mould** (requires: Step 0: Moulding)
+  - Tasks: Hand in [Large Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-large-cast-mould) ×1
+  - Rewards: 50 XP
+- **Very Large Cast Mould** (requires: Step 0: Moulding)
+  - Tasks: Hand in [Very Large Cast Mould](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-very-large-cast-mould) ×1
+  - Rewards: 50 XP
+- **Molten Cast Iron Bucket**
+  - Tasks: Hand in [Molten Cast Iron Bucket](Black%20Room.md#k-createbigcannons-molten-cast-iron-bucket) ×1
+  - Rewards: [Cast Iron Ingot](Items/11%20Materials%20and%20misc.md#k-createbigcannons-cast-iron-ingot) ×4
+- **Molten Steel Bucket**
+  - Tasks: Hand in [Molten Steel Bucket](Black%20Room.md#k-createbigcannons-molten-steel-bucket) ×1
+  - Rewards: [Steel Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) ×4
+- **Molten Nethersteel Bucket**
+  - Tasks: Hand in [Molten Nethersteel Bucket](Black%20Room.md#k-createbigcannons-molten-nethersteel-bucket) ×1
+  - Rewards: [Nethersteel Ingot](Items/11%20Materials%20and%20misc.md#k-createbigcannons-nethersteel-ingot) ×4
+- **Step 2: Drilling** (requires: Mechanical Pump, Step 1.5: Moving Your Cannon)
+  - The next step is boring a hole in the cannon. This requires mounting the cannon on a turntable, providing the drill with torque and water, as well as piston extension poles. As with casting, be sure to Ponder [w] the drill for more information, or search online for video guides.
+  - Tasks: Hand in [Cannon Drill](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-cannon-drill) ×1
+  - Rewards: [Piston Extension Pole](Items/12%20Blocks%20and%20decoration/create.md#k-create-piston-extension-pole) ×4
+- **Step 3: Annealing** (requires: Step 2.5: Moving Parts, Lava Bucket)
+  - Cannon layers must be cooked into barrels by blowing lava over them with an encased fan. You can tell if the setup is correct if they start to smoke. Once this is complete, they will transform from layers to barrels or chambers automatically.
+  - Tasks: Hand in [Encased Fan](Items/12%20Blocks%20and%20decoration/create.md#k-create-encased-fan) ×1
+  - Rewards: [Iron Bars](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-bars) ×3
+- **Step 4: Mounting** (requires: Step 3: Annealing)
+  - Move the finished cannon onto a cannon mount. Once attached and activated with a lever, the cannon can be steered up and down using the shaft on the side and steered left and right using the shaft on the bottom. Be sure to Ponder [w] the cannon mount for more information, or search online for video guides.
+  - Tasks: Hand in [Cannon Mount](Items/09%20Defenses.md#k-createbigcannons-cannon-mount) ×1
+  - Rewards: [Lever](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-lever) ×1; [Oak Button](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-oak-button) ×1
+- **Loading and Removing Shells**
+  - Shells and charges can be loaded by a ram and removed with a worm.
+  - Tasks: Hand in [Ram Head](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-ram-head) ×1; Hand in [Worm Head](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-worm-head) ×1
+  - Rewards: [Stick](Items/11%20Materials%20and%20misc.md#k-minecraft-stick) ×4
+- **Manual Loading** (requires: Loading and Removing Shells)
+  - Shells up to three blocks long can be manually loaded using the ram rod. Be sure to Ponder [w] the ram rod for more information!
+  - Tasks: Hand in [Ram Rod](Items/09%20Defenses.md#k-createbigcannons-ram-rod) ×1; Hand in [Worm](Items/11%20Materials%20and%20misc.md#k-createbigcannons-worm) ×1
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Powder Charge**
+  - At least one charge needs to be loaded behind a shell for the cannon to fire. The maximum depends on the strength of your cannon - too strong and it might explode, too weak and it might get stuck! You can check how many charges your cannon can withstand by looking at a cannon mount with an assembled cannon using enginner goggles.
+  - Tasks: Hand in [Powder Charge](Items/09%20Defenses.md#k-createbigcannons-powder-charge) ×1
+  - Rewards: [Powder Charge](Items/09%20Defenses.md#k-createbigcannons-powder-charge) ×3
+- **Solid Shot**
+  - There are many other types of cannon rounds - be sure to experiment to find out what works for you!
+  - Tasks: Hand in [Solid Shot](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-solid-shot) ×1
+  - Rewards: [Solid Shot](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-solid-shot) ×3
+- **Heavy Artillery** (requires: Step 4: Mounting, Powder Charge, Solid Shot, Manual Loading, Automatic Loading)
+  - In order to fire your cannon, you will need to load shells into it. This guide will only go through the basics of making shells - it is recommended you check guides online for more effective ways to assemble cannons in general.
+  - Tasks: Tick to complete
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Lead Rain** (requires: Step 4: Mounting, Autocannon Cartridge)
+  - In order to fire your autocannon, you will need to craft ammo containers, which will need to be loaded with shells. This guide will only go through the basics of making shells - it is recommended you check guides online for more effective ways to assemble cannons in general.
+  - Tasks: Hand in [Autocannon Ammo Container](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-autocannon-ammo-container) ×1
+  - Rewards: [Armor Piercing (AP) Autocannon Round](Items/11%20Materials%20and%20misc.md#k-createbigcannons-ap-autocannon-round) ×16; [Flak Autocannon Round](Items/11%20Materials%20and%20misc.md#k-createbigcannons-flak-autocannon-round) ×16
+- **Autocannon Cartridge Sheet**
+  - Saw plates to make sheets.
+  - Tasks: Hand in [Autocannon Cartridge Sheet](Items/11%20Materials%20and%20misc.md#k-createbigcannons-autocannon-cartridge-sheet) ×1
+  - Rewards: [Autocannon Cartridge Sheet](Items/11%20Materials%20and%20misc.md#k-createbigcannons-autocannon-cartridge-sheet) ×3
+- **Empty Autocannon Cartridge** (requires: Autocannon Cartridge Sheet)
+  - Press sheets to make cartridges.
+  - Tasks: Hand in [Empty Autocannon Cartridge](Items/11%20Materials%20and%20misc.md#k-createbigcannons-empty-autocannon-cartridge) ×1
+  - Rewards: [Empty Autocannon Cartridge](Items/11%20Materials%20and%20misc.md#k-createbigcannons-empty-autocannon-cartridge) ×3
+- **Filled Autocannon Cartridge** (requires: Empty Autocannon Cartridge)
+  - Deploy gunpowder to fill cartridges.
+  - Tasks: Hand in [Filled Autocannon Cartridge](Items/11%20Materials%20and%20misc.md#k-createbigcannons-filled-autocannon-cartridge) ×1
+  - Rewards: [Filled Autocannon Cartridge](Items/11%20Materials%20and%20misc.md#k-createbigcannons-filled-autocannon-cartridge) ×3
+- **Armor Piercing (AP) Autocannon Round**
+  - Tasks: Hand in [Armor Piercing (AP) Autocannon Round](Items/11%20Materials%20and%20misc.md#k-createbigcannons-ap-autocannon-round) ×1
+  - Rewards: [Tracer Tip](Items/11%20Materials%20and%20misc.md#k-createbigcannons-tracer-tip) ×4
+- **Flak Autocannon Round**
+  - Tasks: Hand in [Flak Autocannon Round](Items/11%20Materials%20and%20misc.md#k-createbigcannons-flak-autocannon-round) ×1
+  - Rewards: [Tracer Tip](Items/11%20Materials%20and%20misc.md#k-createbigcannons-tracer-tip) ×4
+- **Autocannon Cartridge** (requires: Filled Autocannon Cartridge, Armor Piercing (AP) Autocannon Round, Flak Autocannon Round)
+  - Combine filled cartridges with a round of your choice.
+  - Tasks: Hand in [Autocannon Cartridge](Items/11%20Materials%20and%20misc.md#k-createbigcannons-autocannon-cartridge) ×1
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Automatic Loading** (requires: Loading and Removing Shells)
+  - A cannon loader is needed for shells longer than three blocks. Be sure to Ponder [w] the cannon loader for more information!
+  - Tasks: Hand in [Cannon Loader](Items/12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-cannon-loader) ×1
+  - Rewards: [Piston Extension Pole](Items/12%20Blocks%20and%20decoration/create.md#k-create-piston-extension-pole) ×4
+- **Step 2.5: Moving Parts** (requires: Step 2: Drilling)
+  - Some blocks like the sliding breech, screw breech, autocannon breech or autocannon recoil spring will require additional components to complete after being drilled.
+  - Tasks: Tick to complete
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Mechanical Pump**
+  - Water needs to be pumped into the cannon drill while it is drilling.
+  - Tasks: Hand in [Mechanical Pump](Items/12%20Blocks%20and%20decoration/create.md#k-create-mechanical-pump) ×1
+  - Rewards: [Fluid Pipe](Items/12%20Blocks%20and%20decoration/create.md#k-create-fluid-pipe) ×4
+- **Lava Bucket**
+  - The encased fan needs to blow into lava to cook the cannon barrels.
+  - Tasks: Hand in [Lava Bucket](Items/09%20Defenses.md#k-minecraft-lava-bucket) ×1
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Radar Bearing**
+  - A radar allows you to automatically target and aim cannons at hostile targets. The radar itself must be built on top of a radar bearing and powered.
+  - Tasks: Hand in [Radar Bearing](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-radar-bearing) ×1
+  - Rewards: [Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-shaft) ×8
+- **Radar Receiver Block** (requires: Radar Bearing)
+  - Each radar must have one reciever. Place it on top of the bearing.
+  - Tasks: Hand in [Radar Receiver Block](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-radar-receiver-block) ×1
+  - Rewards: 200 XP
+- **Radar Plate** (requires: Radar Receiver Block)
+  - The radar's range can be extended using either radar plates or dishes attached to the reciever. Both provide the same benefits and can be used interchangeably.
+  - Tasks: Hand in [Radar Plate](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-radar-plate-block) ×1
+  - Rewards: [Radar Plate](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-radar-plate-block) ×3
+- **Radar Dish** (requires: Radar Receiver Block)
+  - The radar's range can be extended using either radar plates or dishes attached to the reciever. Both provide the same benefits and can be used interchangeably.
+  - Tasks: Hand in [Radar Dish](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-radar-dish-block) ×1
+  - Rewards: [Radar Dish](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-radar-dish-block) ×3
+- **Data Link** (requires: Radar Receiver Block)
+  - The data link allows for transfer of data from the radar to a monitor, and then to the pitch and yaw controllers. You will need to craft at least three.
+  - Tasks: Hand in [Data Link](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-data-link) ×1
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Monitor** (requires: Data Link)
+  - The monitor allows you to display all mobs within the radar's radius. You can extend it by connecting more monitors, so long as it is a square. (2x2,3x3, etc) Right click on the monitor with a data link, then shift right click on the radar bearing to bind the radar to the monitor.
+  - Tasks: Hand in [Monitor](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-monitor) ×1
+  - Rewards: [Monitor](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-monitor) ×3
+- **Auto Yaw Controller** (requires: Data Link, Monitor)
+  - The yaw controller automatically controls the yaw of a cannon. It should be placed on the bottom of the cannon mount and provided with torque. Right click on a monitor with a data link, then shift right click on the yaw controller to bind the monitor to the controller.
+  - Tasks: Hand in [Auto Yaw Controller](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-auto-yaw-controller) ×1
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Auto Pitch Controller** (requires: Data Link, Monitor)
+  - The pitch controller automatically controls the pitch of a cannon. It should be placed on the side of the cannon mount and provided with torque. Right click on a monitor with a data link, then shift right click on the pitch controller to bind the monitor to the controller.
+  - Tasks: Hand in [Auto Pitch Controller](Items/12%20Blocks%20and%20decoration/create_radar.md#k-create-radar-auto-pitch-controller) ×1
+  - Rewards: [Cookie](Items/07%20Food%20and%20medical.md#k-minecraft-cookie) ×1
+- **Step 1.5: Moving Your Cannon** (requires: Step 1: Casting)
+  - Once casted, cannons cannot be moved by hand or broken. They must be moved around using Create's contraptions and mechanisms.
+  - Tasks: Tick to complete
+  - Rewards: [Gantry Carriage](Items/12%20Blocks%20and%20decoration/create.md#k-create-gantry-carriage) ×1; [Gantry Shaft](Items/12%20Blocks%20and%20decoration/create.md#k-create-gantry-shaft) ×1
+
+### Automation | Advanced Materials
+
+- **Duroplast** (requires: Phenolic Resin)
+  - Obtain duroplast by bottling phenolic resin in a Bottling Machine using a Metal Press Mold: Plate.
+  - Tasks: Hand in [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) ×1
+  - Rewards: [Duroplast Sheet](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) ×4
+- **Rubber** (requires: Rubber Base, Bucket of Redstone Acid)
+  - Mix rubber base and redstone acid in a heated Create basin to create rubber.
+  - Tasks: Hand in [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×1
+  - Rewards: [Rubber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×2
+- **High Resistance Fabric** (requires: Resistant Fiber)
+  - Craft nine high resistance fibers together to create high-resistance fabric.
+  - Tasks: Hand in [Resistant Fabric](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fabric) ×1
+  - Rewards: [Resistant Fabric](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fabric) ×2
+- **High Carbon Steel Alloy** (requires: Netherite Scrap, Block of Coal Coke, Arc Furnace)
+  - Obtain High-Carbon Steel Alloy by melting steel ingots, a block of coal coke, and netherite scrap in an Arc Furnace.
+  - Tasks: Hand in [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy) ×1
+  - Rewards: [High Carbon Steel Alloy](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-high-carbon-steel-alloy) ×4
+- **Netherite Scrap**
+  - Netherite scrap can be obtained by looting.
+  - Tasks: Hand in [Netherite Scrap](Items/11%20Materials%20and%20misc.md#k-minecraft-netherite-scrap) ×1
+  - Rewards: 100 XP
+- **Phenolic Resin** (requires: Acetaldehyde, Bucket of Creosote Oil, Refinery)
+  - Refine Acetaldehyde with Creosote Oil in the Refinery to obtain Phenolic Resin. Phenolic Resin is used in many materials, so be sure to keep a good stock!
+  - Tasks: Hand in [Bucket of Phenolic Resin](Black%20Room.md#k-immersiveengineering-phenolic-resin-bucket) ×1
+  - Rewards: [Bucket of Phenolic Resin](Black%20Room.md#k-immersiveengineering-phenolic-resin-bucket) ×1
+- **Acetaldehyde** (requires: Refinery)
+  - Refine ethanol into acetaldehyde in the Refinery using a silver plate as the catalyst.
+  - Tasks: Hand in [Bucket of Acetaldehyde](Black%20Room.md#k-immersiveengineering-acetaldehyde-bucket) ×1
+  - Rewards: [Bucket of Acetaldehyde](Black%20Room.md#k-immersiveengineering-acetaldehyde-bucket) ×1
+- **Bucket of Ethanol** (requires: Fermenter)
+  - Obtain ethanol by fermenting plants in the Fermenter. A list of fermentable plants can be found in the Engineer's Manual under [Heavy Machinery > Fermenter]
+  - Tasks: Hand in [Bucket of Ethanol](Black%20Room.md#k-immersiveengineering-ethanol-bucket) ×1
+  - Rewards: [Bucket of Ethanol](Black%20Room.md#k-immersiveengineering-ethanol-bucket) ×1
+- **Bucket of Plant Oil** (requires: Squeezer)
+  - Obtain plant oil by squeezing plants in the Squeezer. A list of squeezable plants can be found in the Engineer's Manual under [Heavy Machinery > Squeezer]
+  - Tasks: Hand in [Bucket of Plant Oil](Black%20Room.md#k-immersiveengineering-plantoil-bucket) ×1
+  - Rewards: [Bucket of Plant Oil](Black%20Room.md#k-immersiveengineering-plantoil-bucket) ×1
+- **Rubber Base** (requires: Phenolic Resin, Bucket of Plant Oil)
+  - Mix plant oil and phenolic resin in a heated Create basin to create rubber base.
+  - Tasks: Hand in [Rubber Base](Black%20Room.md#k-deceasedcraft-rubber-base) ×1
+  - Rewards: [Rubber Base](Black%20Room.md#k-deceasedcraft-rubber-base) ×3
+- **Bucket of Redstone Acid**
+  - Mix redstone dust and water to obtain redstone acid.
+  - Tasks: Hand in [Bucket of Redstone Acid](Items/09%20Defenses.md#k-immersiveengineering-redstone-acid-bucket) ×1
+  - Rewards: [Bucket of Redstone Acid](Items/09%20Defenses.md#k-immersiveengineering-redstone-acid-bucket) ×1
+- **Resistant Fiber** (requires: Phenolic Resin, Molten Nethersteel Bucket)
+  - Mix molten nethersteel and phenolic resin in a superheated Create basin to create high-resistance fiber.
+  - Tasks: Hand in [Resistant Fiber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fiber) ×1
+  - Rewards: [Resistant Fiber](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-resistant-fiber) ×3
+- **Block of Coal Coke** (requires: Coal Coke)
+  - Craft coal coke into a block. This shouldn't be too hard.
+  - Tasks: Hand in [Block of Coal Coke](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-coke) ×1
+  - Rewards: 100 XP
+- **Cast Iron Ingot**
+  - Compact iron ingots and coal in a heated basin to obtain cast iron.
+  - Tasks: Hand in [Cast Iron Ingot](Items/11%20Materials%20and%20misc.md#k-createbigcannons-cast-iron-ingot) ×1
+  - Rewards: 100 XP
+- **Nethersteel Ingot** (requires: Netherite Scrap, Cast Iron Ingot)
+  - Mix netherite scrap and cast iron ingots in a superheated Create basin to create nethersteel.
+  - Tasks: Hand in [Nethersteel Ingot](Items/11%20Materials%20and%20misc.md#k-createbigcannons-nethersteel-ingot) ×1
+  - Rewards: [Nethersteel Ingot](Items/11%20Materials%20and%20misc.md#k-createbigcannons-nethersteel-ingot) ×2
+- **Molten Nethersteel Bucket** (requires: Nethersteel Ingot)
+  - Break nethersteel into nethersteel nuggets, then melt the nuggets in a heated Create basin with a Foundry Lid to create molten nethersteel.
+  - Tasks: Hand in [Molten Nethersteel Bucket](Black%20Room.md#k-createbigcannons-molten-nethersteel-bucket) ×1
+  - Rewards: [Molten Nethersteel Bucket](Black%20Room.md#k-createbigcannons-molten-nethersteel-bucket) ×1
+- **Arc Furnace** (requires: Steel Ingot, Graphite Electrode)
+  - The Arc Furnace is used for high tier recipes, as well as increasing ore yields. It requires three Graphite Electrodes placed in the top slots to function. Power must be supplied to the three plug-shaped sockets at the back. At maximum speed, it consumes 6144 FE/t. For more information, consult the Engineer's Manual: [Heavy Machinery > Arc Furnace]
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_arcfurnace`
+  - Rewards: [Graphite Electrode](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-graphite-electrode) ×1
+- **Refinery** (requires: Bucket of Ethanol)
+  - The Refinery can be used for making Biodiesel and Phenolic Resin. Fluid must be pumped into both tanks of the Refinery through the ports on the side. Any Catalyst, if required, will not be consumed. The Refinery consumes 80 FE/t. NOTE: The Refinery is used for quite a few advanced materials — consider making one to handle each step of the process! Consult the Engineer's Manual for more information on this machine: [Heavy Machinery > Refinery]
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_refinery`
+  - Rewards: [Silver Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-silver) ×1
+- **Fermenter**
+  - The Industrial Fermenter is used for making Ethanol. Power must be provided through the copper dot on the top. Ports marked with Blue are Inputs. Ports marked with Orange are Outputs. The Fermenter consumes 640 FE/t. Consult the Engineer's Manual for more information on this machine: [Heavy Machinery > Fermenter]
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_fermenter`
+  - Rewards: [Potato](Items/07%20Food%20and%20medical.md#k-minecraft-potato) ×8
+- **Squeezer**
+  - The Industrial Squeezer is used mainly for making Plant Oil. It can also be used to press fruits into juice. Power must be provided through the copper dot on the top. Ports marked with Blue are Inputs. Ports marked with Orange are Outputs. The Squeezer consumes 640 FE/t. Consult the Engineer's Manual for more information on this machine: [Heavy Machinery > Squeezer]
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_squeezer`
+  - Rewards: [Industrial Hemp Seeds](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-seed) ×8
+- **Graphite Electrode** (requires: HOP Graphite Ingot, Metal Press Mold: Rod, Arc Furnace Electrode Blueprint)
+  - The Graphite Electrode is used for the Arc Furnace from Immersive Enginnering as well as the Reactor Control Rod from Extreme Reactors. Consider upgrading your smelting setup to take advantage of the increased ore yield!
+  - Tasks: Hand in [Graphite Electrode](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-graphite-electrode) ×1
+- **Metal Press Mold: Rod** (requires: Metal Press Molds Blueprint)
+  - Tasks: Hand in [Metal Press Mold: Rod](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-mold-rod) ×1
+- **HOP Graphite Ingot** (requires: HOP Graphite Dust)
+  - Smelt HOP Graphite Dust into ingots.
+  - Tasks: Hand in [HOP Graphite Ingot](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-hop-graphite) ×1
+- **HOP Graphite Dust** (requires: Coke Dust)
+  - Squeeze coke dust into HOP Graphite Dust.
+  - Tasks: Hand in [HOP Graphite Dust](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-dust-hop-graphite) ×1
+- **Coke Dust** (requires: Coal Coke)
+  - Grind coal coke into coke dust.
+  - Tasks: Hand in [Coke Dust](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-dust-coke) ×1
+- **Metal Press Molds Blueprint**
+  - Tasks: Hand in [Engineer's Blueprint](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-blueprint) ×1
+- **Arc Furnace Electrode Blueprint**
+  - Tasks: Hand in [Engineer's Blueprint](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-blueprint) ×1
+
+### Automation | Ammunition
+
+- **Sphalerite Mineral Vein** (requires: Industrial Mining)
+  - Tasks: Tick to complete
+  - Rewards: 100 XP
+- **Industrial Mining** (requires: Mineral Survey Tools, Mineral Veins, Core Sample Drill)
+  - Excavator is used for getting the ores out from a Mineral Vein. For most chace for getting an ore out of a scoop players can put the most bottom steel block of the Excavator's Bucket Wheel in the same X and Z level of the most saturation containing coordinate of the Mineral Vein. Excavators dont care about Y level meaning players can stack them on top of each other in air. Its FE input is located on its side shaped like plugs. It will drop the scooped up contents of the vein from its back it will also deposit them to any container that is infront if its output. It consumes 4096/t FE. Please conduct the Engineer's Manual for more information on usage and building instructions of Excavator.
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_excavator`
+  - Rewards: [Mineral Survey Tools](Black%20Room.md#k-immersiveengineering-survey-tools) ×1
+- **Mineral Survey Tools**
+  - Utilize the mineral survey tool to search for traces of mineral veins in the vicinity.
+  - Tasks: Hand in [Mineral Survey Tools](Black%20Room.md#k-immersiveengineering-survey-tools) ×1
+  - Rewards: [Mineral Survey Tools](Black%20Room.md#k-immersiveengineering-survey-tools) ×1
+- **Auricupride Mineral Vein** (requires: Industrial Mining)
+  - Tasks: Tick to complete
+  - Rewards: 100 XP
+- **Mineral Veins**
+  - Many types of mineral veins can be found in the world, each containing specific blocks and/or ores that can be extracted using an Excavator. Refer to the Engineer's Manual [Overview and Resources > Mineral Deposits] for more information.
+  - Tasks: Tick to complete
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+- **Brass Ingot** (requires: Sphalerite Mineral Vein, Auricupride Mineral Vein)
+  - You can smelt the brass ingot using any of the following methods; it doesn't matter which one you choose. - Arc Furnace - Mechanical Mixer - Alloy Kiln
+  - Tasks: Hand in [Brass Ingot](Items/11%20Materials%20and%20misc.md#k-create-brass-ingot) ×1
+  - Rewards: 300 XP
+- **Casing Molds** (requires: Brass Ingot)
+  - Casing Molds can be found as rare loot in certain buildings. The Districts tab has a rough overview of which buildings contain molds. Clicking on the mold in JEI will also show which buildings have it as loot, if you have previously discovered the building.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 300 XP
+- **Final Assembly** (requires: The Finest Product, Casings, Lead Nugget)
+  - Combine the bullet casing, lead nugget and gunpowder to make bullets. To maximize the efficiency of bullet production, consider using a deployer, as they consume fewer resources.
+  - Tasks: Hand in [Deployer](Items/12%20Blocks%20and%20decoration/create.md#k-create-deployer) ×1
+  - Rewards: [Deployer](Items/12%20Blocks%20and%20decoration/create.md#k-create-deployer) ×3
+- **Cobblestone** (requires: Mechanical Generator)
+  - Tasks: Hand in [Cobblestone](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-cobblestone) ×1
+  - Rewards: 100 XP
+- **Sandstone** (requires: Sand)
+  - Find sandstone from deserts, craft it from sand, or grind gravel into sand using Create.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Nitrate Dust** (requires: Sandstone)
+  - Tasks: Hand in [Nitrate Dust](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-dust-saltpeter) ×1
+  - Rewards: 300 XP
+- **Blaze Powder** (requires: Blaze Rod)
+  - Tasks: Hand in [Blaze Powder](Items/11%20Materials%20and%20misc.md#k-minecraft-blaze-powder) ×1
+  - Rewards: 100 XP
+- **Blaze Rod**
+  - Blaze rods can be found by killing blazes in volcanic biomes.
+  - Tasks: Hand in [Blaze Rod](Items/11%20Materials%20and%20misc.md#k-minecraft-blaze-rod) ×1
+  - Rewards: [Blaze Rod](Items/11%20Materials%20and%20misc.md#k-minecraft-blaze-rod) ×6
+- **Recyling Rods** (requires: Blaze Powder)
+  - Craft or obtain a rod mold and use it in a press to convert blaze powder back into blaze rods,
+  - Tasks: Hand in [Metal Press Mold: Rod](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-mold-rod) ×1
+  - Rewards: 1000 XP
+- **Sulfur Dust** (requires: Blaze Rod)
+  - Sulfur is obtained as a byproduct of crushing blaze rods. Alternatively, it can be mined from several types of mineral veins.
+  - Tasks: Hand in [Sulfur Dust](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-dust-sulfur) ×1
+  - Rewards: [Sulfur Dust](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-dust-sulfur) ×12
+- **Gravel** (requires: Cobblestone)
+  - Tasks: Hand in [Gravel](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-gravel) ×1
+  - Rewards: 100 XP
+- **Sand** (requires: Gravel)
+  - Tasks: Hand in [Sand](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-sand) ×1
+  - Rewards: 100 XP
+- **The Finest Product** (requires: Nitrate Dust, Sulfur Dust, Charcoal)
+  - Produce gunpowder.
+  - Tasks: Hand in [Gunpowder](Items/11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1
+  - Rewards: 300 XP
+- **The Bullets** (requires: Final Assembly)
+  - Fully automate your bullet production.
+  - Tasks: Tick to complete; Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 1000 XP
+- **Casings** (requires: Casing Molds)
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 500 XP
+- **Charcoal** (requires: Logs)
+  - Create allows you to do this using encased fans and lava, make sure to ponder [W] on the entry for fans.
+  - Tasks: Hand in [Charcoal](Items/11%20Materials%20and%20misc.md#k-minecraft-charcoal) ×1
+  - Rewards: 100 XP
+- **Lead Nugget** (requires: Galena Mineral Vein)
+  - Tasks: Hand in [Lead Nugget](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-nugget-lead) ×1
+  - Rewards: 300 XP
+- **Logs** (requires: Planting Trees)
+  - Consider automating this for power generation as well.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Planting Trees**
+  - Obtain any sapling and start planting trees.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: 100 XP
+- **Galena Mineral Vein** (requires: Industrial Mining)
+  - Tasks: Tick to complete
+  - Rewards: 100 XP
+- **Core Sample Drill**
+  - The Core Sample Drill is used to get more detailed information about an area's mineral veins. It shows the amount of ores that are in the vein as well as its saturation, which is the chance for the Excavator to return an ore. It consumes 40 FE/t. Refer to the Engineer's Manual [Overview and Resources > Mineral Deposits] for more information.
+  - Tasks: Hand in [Core Sample Drill](Items/12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-sample-drill) ×1
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+- **Mechanical Generator**
+  - The Mechanical Generator is a compact and efficient way to mass produce stone.
+  - Tasks: Hand in [Mechanical Generator](Items/12%20Blocks%20and%20decoration/createcobblestone.md#k-createcobblestone-mechanical-generator) ×1
+  - Rewards: [Steel Drill Head](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-drillhead-steel) ×1
+
+### Automation | Fuel
+
+- **Finding Oil**
+  - The Oil Scanner allows players to check if a chunk contains oil. Use it by [Right-Clicking] while having it equipped. Once the scan completes, you will recieve 1 of 3 results, indicating the amount of oil present: ▒▒▒ No Oil █▒▒ A bit of Oil ██▒ Loads of Oil Note: Pressing [F3+G] can help to show where chunk borders are! Make sure to Ponder [W] this item for usage instructions!
+  - Tasks: Hand in [Oil Scanner](Items/11%20Materials%20and%20misc.md#k-createdieselgenerators-oil-scanner) ×1
+- **Oil Biomes** (requires: Finding Oil)
+  - Oil occurs more frequently in T3 and T4 biomes. Oil Biomes: Use a Nature's Compass to to search for the following biomes: Snowy Plains Snowy Taiga Muskeg Cold Desert Tundra Dead Forest Snowy Fir Clearing Snowy Coniferous Forest Snowy Maple Woods Rainforest Rocky Rainforest Scrubland Tropics Floodplain Lush Desert Lush Savanna Wasteland
+  - Tasks: Tick to complete
+- **Pumpjack Crank** (requires: Finding Oil)
+  - A visual guide to setting up a pumpjack can be seen by Pondering [W] this item! The Pumpjack Crank is how the Pumpjack recieves power. Once placed, the crank size can be configured between Normal and Large by [Holding Right-Click] on its side. The crank size determines the height of the pumpjack, its power demand, and its pumping speed: Normal mode cranks - 4 blocks Large mode cranks - 5 blocks Note: Using the Large crank size may be prefered if you have power to spare, as it doubles the oil pumping speed.
+  - Tasks: Hand in [Pumpjack Crank](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-pumpjack-crank) ×1
+- **Pumpjack Bearing** (requires: Pumpjack Blueprint, Pumpjack Crank)
+  - A visual guide to setting up a pumpjack can be seen by Pondering [W] this item! A pumpjack requires two Pumpjack Bearings, one above the Pumpjack Crank and one in the middle of the pumpjack arm. The bearing above the Pumpjack Crank can be placed easily by looking at the crank with a Pumpjack Bearing and [Right-Clicking] when an up arrow appears. The second bearing needs to be at least 3 blocks away from the back bearing, and will act as the pivot for the pumpjack arm. Note 1: As long as all functional parts are present, any block can be used to form the pumpjack arm. Note 2: The formula for calculating the arm length to oil extracted is 1000*(headPos/backBearingPos)mB
+  - Tasks: Hand in [Pumpjack Bearing](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-pumpjack-bearing) ×2
+- **Pumpjack Head** (requires: Pumpjack Bearing, Pumpjack Hole)
+  - A visual guide to setting up a pumpjack can be seen by Pondering [W] this item! The Pumpjack Head allows the Pumpjack to attach to the Pumpjack Hole. It must be placed directly above the Pumpjack Hole and connected to the Back Pumpjack Bearing with blocks. The entire arm must be glued together with Super Glue. Note: As long as all functional parts are present, any block can be used to form the pumpjack arm.
+  - Tasks: Hand in [Pumpjack Head](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-pumpjack-head) ×1
+- **Pumpjack Hole** (requires: Finding Oil)
+  - A visual guide to setting up a pumpjack can be seen by Pondering [W] this item! Extracting oil requires a Pumpjack Hole connected directly to bedrock. This can be done by either placing Fluid Pipes under the Pumpjack Hole straight to bedrock, or by directly putting the Pumpjack Hole on top of bedrock. Note: If using Fluid Pipes to reach bedrock, make sure that they connect both blocks in a straight line! Once the Pumpjack Hole is connected under a functional Pumpjack, looking at it will display the exact amount of oil in the chunk. The extracted oil can be pumped out from this block using a Mechanical Pump once the Pumpjack is active.
+  - Tasks: Hand in [Pumpjack Hole](Items/12%20Blocks%20and%20decoration/createdieselgenerators.md#k-createdieselgenerators-pumpjack-hole) ×1; Hand in [Fluid Pipe](Items/12%20Blocks%20and%20decoration/create.md#k-create-fluid-pipe) ×16
+- **Distillation Controller** (requires: Oil Transportation, Fluid Tank)
+  - A visual guide to setting up a distiller can be seen by Pondering [W] this item! Distillation Controllers are required to turn Fluid Tanks into Distillers, which allows turning Crude Oil into Diesel and Gasoline. Valid Fluid Tank sizes are 1x1x3, 2x2x3, and 3x3x3. To convert a Fluid Tank to a Distiller, [Right-Click] the tank while holding as many Distillation Controllers as there are tanks. Note: The size of the Distiller does not affect the production rate, only the storage capacity!
+  - Tasks: Hand in [Distillation Controller](Items/11%20Materials%20and%20misc.md#k-createdieselgenerators-distillation-controller) ×1
+  - Rewards: [Distillation Controller](Items/11%20Materials%20and%20misc.md#k-createdieselgenerators-distillation-controller) ×1
+- **Oil Transportation** (requires: Pumpjack Head)
+  - It is likely that your oil setup will be located a significant distance away from your main base. The most reliable way of transferring oil over long distances are: Refined Storage > Network Transmitters and Network Recievers Create > Trains
+  - Tasks: Tick to complete
+  - Rewards: [Crude Oil Bucket](Items/11%20Materials%20and%20misc.md#k-createdieselgenerators-crude-oil-bucket) ×1
+- **Pumpjack Blueprint** (requires: Finding Oil)
+  - In order to assemble a Pumpjack, you must first obtain its blueprint. It can be found as loot in the Wasteland.
+  - Tasks: Hand in [Pumpjack Blueprint](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-pumpjack-blueprint) ×1
+- **Diesel and Gasoline** (requires: Distillation Controller)
+  - Pump Crude Oil into the bottom Fluid Tank of the Distiller, and supply a source of heat underneath it using a Burner or Blaze Burner. If done correctly, the middle tank will start filling with Diesel, and the top tank will fill with Gasoline. Note: If either one of the output products fill their tanks, the Distiller will stop working! Superheated Distillers will produce more products. A visual guide to setting up a distiller can be seen by Pondering [W] the Distillation Controller.
+  - Tasks: Hand in [Diesel Bucket](Black%20Room.md#k-createdieselgenerators-diesel-bucket) ×1
+  - Rewards: [Diesel Bucket](Black%20Room.md#k-createdieselgenerators-diesel-bucket) ×1
+- **Diesel Generator** (requires: Bucket of Biodiesel, Diesel and Gasoline)
+  - The Diesel Generator can produce up to 6144 FE/t, enough to run a single Arc Furnace. It can be fueled using: -Biodiesel -Diesel -Creosote Oil Fuel must be input though the ports on either one of its sides. Power is output from the top copper sockets. Consult the Engineer's Manual for more information on this machine: [Power, Wires, Generators > Diesel Generator]
+  - Tasks: Get advancement `immersiveengineering:multiblocks/mb_dieselgen`
+- **Bucket of Biodiesel** (requires: Bucket of Plant Oil, Bucket of Ethanol)
+  - Create Biodiesel by refining Plant Oil and Ethanol in a Refinery.
+  - Tasks: Hand in [Bucket of Biodiesel](Black%20Room.md#k-immersiveengineering-biodiesel-bucket) ×1
+  - Rewards: [Bucket of Biodiesel](Black%20Room.md#k-immersiveengineering-biodiesel-bucket) ×1
+
+## Transport
+
+### Trains
+
+- **Steam Engine**
+  - Tasks: Hand in [Steam Engine](Items/11%20Materials%20and%20misc.md#k-create-sa-steam-engine) ×1
+  - Rewards: [Steam Engine](Items/11%20Materials%20and%20misc.md#k-create-sa-steam-engine) ×3
+- **Train Track**
+  - Alternatively, try to restore the existing railway system for fast travel!
+  - Tasks: Hand in [Train Track](Items/12%20Blocks%20and%20decoration/create.md#k-create-track) ×1
+  - Rewards: [Train Track](Items/12%20Blocks%20and%20decoration/create.md#k-create-track) ×31
+- **Train Station** (requires: Steam Engine, Train Casing, Heat Engine)
+  - The train station allows you to assemble your train, among other things. Ponder it with [W] to get a more detailed tutorial!
+  - Tasks: Hand in [Train Station](Items/12%20Blocks%20and%20decoration/create.md#k-create-track-station) ×1
+  - Rewards: 500 XP
+- **Train Fueling** (requires: All Aboard!)
+  - Trains require fuels such as coal placed in chests or barrels on them to be able to move.
+  - Tasks: Hand in [Tag Filter](Items/11%20Materials%20and%20misc.md#k-itemfilters-tag) ×1
+  - Rewards: [Chest](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-chest) ×1
+- **Train Controls** (requires: Train Casing, Precision Mechanism)
+  - The train controller allows you to actually control your train. Place a seat, sit in it and right click the controller to start driving.
+  - Tasks: Hand in [Train Controls](Items/12%20Blocks%20and%20decoration/create.md#k-create-controls) ×1
+  - Rewards: 500 XP
+- **Train Casing**
+  - The train casing is used in many train-related blocks. Craft one by using a sturdy sheet on a brass casing.
+  - Tasks: Hand in [Train Casing](Items/12%20Blocks%20and%20decoration/create.md#k-create-railway-casing) ×1
+  - Rewards: [Train Casing](Items/12%20Blocks%20and%20decoration/create.md#k-create-railway-casing) ×3
+- **Heat Engine**
+  - Tasks: Hand in [Heat Engine](Items/11%20Materials%20and%20misc.md#k-create-sa-heat-engine) ×1
+  - Rewards: [Heat Engine](Items/11%20Materials%20and%20misc.md#k-create-sa-heat-engine) ×3
+- **Precision Mechanism**
+  - Tasks: Hand in [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism) ×1
+  - Rewards: [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism) ×3
+- **All Aboard!** (requires: Train Station, Train Controls, Train Casing, Train Track)
+  - Successfully assemble a train using the train station.
+  - Tasks: Get advancement `create:train`
+  - Rewards: One random: [Orange Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-orange-juice), [Grape Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-grape-juice), [Apple Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-apple-juice), [Peach Juice](Items/07%20Food%20and%20medical.md#k-apocalypsenow-peach-juice), [Sweet Berry Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-sweet-berry-cookie), [Honey Cookie](Items/07%20Food%20and%20medical.md#k-farmersdelight-honey-cookie), [Purified Water Bottle](Items/07%20Food%20and%20medical.md#k-legendarysurvivaloverhaul-purified-water-bottle), [Chicken Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-chicken-sandwich), [Bacon Sandwich](Items/07%20Food%20and%20medical.md#k-farmersdelight-bacon-sandwich), [Golden Apple](Items/07%20Food%20and%20medical.md#k-minecraft-golden-apple)
+
+### Planes
+
+- **Aircraft Engine** (requires: Taking Flight)
+  - Immersive Aircraft planes all use a common engine type, which can be crafted once you have the blueprint. Feel free to check the entries for the respective aircraft to have a better understanding of which one is more suitable for you!
+  - Tasks: Hand in [Advanced Engine](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-engine) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Biplane** (requires: Aircraft Engine)
+  - Fast and rather reliable. Make sure your runway is long enough. Weapon Slots: 1 Upgrade Slots: 4 Cargo Slots: 16
+  - Tasks: Hand in [Biplane](Items/10%20Vehicles.md#k-immersive-aircraft-biplane) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Quadrocopter** (requires: Aircraft Engine)
+  - Perfect for building, and that's about it. Weapon Slots: 1 Upgrade Slots: 1 Cargo Slots: 6
+  - Tasks: Hand in [Quadrocopter](Items/10%20Vehicles.md#k-immersive-aircraft-quadrocopter) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Cargo Airship** (requires: Aircraft Engine)
+  - Slow and fuel hungry, but carries an entire storage. Weapon Slots: 0 Upgrade Slots: 4 Slots: 80
+  - Tasks: Hand in [Cargo Airship](Items/10%20Vehicles.md#k-immersive-aircraft-cargo-airship) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Warship** (requires: Aircraft Engine)
+  - A flying fortress, slow but heavily armed. Weapon Slots: 2 Upgrade Slots: 6 Cargo Slots: 66
+  - Tasks: Hand in [Warship](Items/10%20Vehicles.md#k-immersive-aircraft-warship) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Airship** (requires: Aircraft Engine)
+  - Slow but easy to maneuver. Weapon Slots: 1 Upgrade Slots: 3 Cargo Slots: 16
+  - Tasks: Hand in [Airship](Items/10%20Vehicles.md#k-immersive-aircraft-airship) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Reinforced Hull**
+  - Tasks: Hand in [Reinforced Hull](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-hull-reinforcement) ×1
+  - Rewards: [Hull](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-hull) ×1
+- **Industrial Gears**
+  - Tasks: Hand in [Industrial Gears](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-industrial-gears) ×1
+  - Rewards: [Large Cogwheel](Items/12%20Blocks%20and%20decoration/create.md#k-create-large-cogwheel) ×1
+- **Improved Landing Gear**
+  - Tasks: Hand in [Improved Landing Gear](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-improved-landing-gear) ×1
+  - Rewards: [Steel Rod](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) ×1
+- **Sturdy Pipes**
+  - Tasks: Hand in [Sturdy Pipes](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-sturdy-pipes) ×1
+  - Rewards: [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) ×1
+- **Gyroscope**
+  - Tasks: Hand in [Gyroscope](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-gyroscope) ×1
+  - Rewards: [Compass](Items/11%20Materials%20and%20misc.md#k-minecraft-compass) ×1
+- **Telescope**
+  - Tasks: Hand in [Telescope](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-telescope) ×1
+  - Rewards: [Spyglass](Items/11%20Materials%20and%20misc.md#k-minecraft-spyglass) ×1
+- **Rotary Cannon**
+  - Tasks: Hand in [Rotary Cannon](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-rotary-cannon) ×1
+  - Rewards: [Dispenser](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-dispenser) ×1
+- **Bomb Bay**
+  - Tasks: Hand in [Bomb Bay](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-bomb-bay) ×1
+  - Rewards: [TNT](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-tnt) ×1
+- **Heavy Crossbow**
+  - Tasks: Hand in [Heavy Crossbow](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-heavy-crossbow) ×1
+  - Rewards: [Crossbow](Items/08%20Tools.md#k-minecraft-crossbow) ×1
+- **Eco Engine** (requires: Aircraft Engine)
+  - The Eco Engine is an optional aircraft upgrade that changes the performance of your aircraft's engine. NOTE: Like all Immersive Aircraft upgrade, it takes up an upgrade slot!
+  - Tasks: Hand in [Water Engine](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-eco-engine) ×1
+  - Rewards: [Advanced Engine](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-engine) ×1
+- **Lava Engine** (requires: Aircraft Engine)
+  - The Lava Engine is an optional aircraft upgrade that changes the performance of your aircraft's engine. NOTE: Like all Immersive Aircraft upgrade, it takes up an upgrade slot!
+  - Tasks: Hand in [Lava Engine](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-nether-engine) ×1
+  - Rewards: [Advanced Engine](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-engine) ×1
+- **Immersive Aircraft Upgrades** (requires: Taking Flight)
+  - Immersive Aircraft upgrades are split into two categories, Aircraft Weapons and Aircraft Upgrades. Each type of aircraft can only hold a certain amount of each category, so plan well!
+  - Tasks: Tick to complete
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Brass Propeller**
+  - Tasks: Hand in [Brass Propeller](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-enhanced-propeller) ×1
+  - Rewards: [Large Propeller](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-propeller) ×1
+- **Iron Boiler**
+  - Tasks: Hand in [Iron Boiler](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-steel-boiler) ×1
+  - Rewards: [Basic Engine](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-boiler) ×1
+- **Electronic Gyroscope** (requires: Gyroscope)
+  - Tasks: Hand in [Electronic Gyroscope](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-gyroscope-hud) ×1
+  - Rewards: [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot) ×1
+- **Advanced Gyroscope** (requires: Gyroscope)
+  - Tasks: Hand in [Advanced Gyroscope](Items/11%20Materials%20and%20misc.md#k-immersive-aircraft-gyroscope-dials) ×1
+  - Rewards: [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot) ×1
+- **Bamboo Hopper** (requires: Biplane)
+  - A chonky aircraft with three seats and pontoons to land safely on water. Weapon Slots: 2 Upgrade Slots: 4 Cargo Slots: 16
+  - Tasks: Hand in [Copper Seaplane](Items/10%20Vehicles.md#k-immersive-aircraft-bamboo-hopper) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Taking Flight**
+  - In order to build planes from the Immersive Aircraft mod, you must first find the blueprint for the Aircraft Engine. It can be found in T3 districts, specifically the Casino or Convenience Store.
+  - Tasks: Hand in [Aircraft Engine Blueprint](Items/11%20Materials%20and%20misc.md#k-deceasedcraft-aircraft-engine-blueprint) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Fuel Tank** (requires: Aircraft Engine)
+  - Fuel Tanks allow Immersive Aircraft to consume liquid fuels such as Diesel and Gasoline. They can also be fueled using burnables, but are far less efficient. To refill a Fuel Tank, place it on the ground with [Right-Click] and use a pump or bucket to fill it.
+  - Tasks: Hand in [Fuel Tank](Items/12%20Blocks%20and%20decoration/liquidfuels.md#k-liquidfuels-fuel-tank) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+- **Large Fuel Tank** (requires: Fuel Tank)
+  - Tasks: Hand in [Large Fuel Tank](Items/12%20Blocks%20and%20decoration/liquidfuels.md#k-liquidfuels-large-fuel-tank) ×1
+  - Rewards: One random: [Aluminium Plate](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum), [Electrum Wire](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum), [Electronic Component](Items/11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), [Precision Mechanism](Items/11%20Materials%20and%20misc.md#k-create-precision-mechanism), [Iron Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-iron-ingot), [Copper Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-copper-ingot), [Gold Ingot](Items/11%20Materials%20and%20misc.md#k-minecraft-gold-ingot)
+
+### Automobiles
+
+- **Cars 101**
+  - Vehicles can spawn in various states of disrepair in the cities, waiting to be restored. Most vehicle parts will need to be made in their respective crafting benches, then installed on the vehicle chassis using a Wrench. NOTE: This guide will walk you through the basics, but be sure to read the mod manual for more information!
+  - Tasks: Hand in [Handbook Car](Items/10%20Vehicles.md#k-mts-mts-handbook-car) ×1
+- **Wheelbench** (requires: Vehiclebench)
+  - The Wheel Bench is used to make wheels and tracks. Some vehicles come pre-installed with wheels, but most will need at least four in order to function. Be sure to check which components your vehicle can accept using a Part Scanner before you craft them!
+  - Tasks: Hand in [Wheelbench](Items/10%20Vehicles.md#k-mts-mts-wheelbench) ×1
+- **Vehiclebench** (requires: Cars 101)
+  - The chassis of most vehicles can be crafted at a Vehicle Bench. To make them fully functional, however, you will need to also need to craft wheels, seats, and engines at their respective benches. Note: Consider scavenging or restoring existing vehicles, as the materials required for some of the recipes are quite complex! Note 2: Some vehicles come with parts pre-installed! Consider crafting something like the Quad from the MTS Official Vehicle Pack if you prefer a working vehicle straight away.
+  - Tasks: Hand in [Vehiclebench](Items/10%20Vehicles.md#k-mts-mts-vehiclebench) ×1
+- **Gunbench**
+  - The Gun Bench is used for crafting turrets, some guns, and vehicle ammunition.
+  - Tasks: Hand in [Gunbench](Items/10%20Vehicles.md#k-mts-mts-gunbench) ×1
+- **Instrumentbench** (requires: Vehiclebench)
+  - The Instrument Bench is used for making vehicle instruments. Most vehicles already come with instruments, but different instruments can be swapped in by [Right-Clicking] the vehicle with a Wrench.
+  - Tasks: Hand in [Instrumentbench](Items/10%20Vehicles.md#k-mts-mts-instrumentbench) ×1
+- **Propellerbench**
+  - The Propellor Bench is used for crafting aircraft propellors.
+  - Tasks: Hand in [Propellerbench](Items/10%20Vehicles.md#k-mts-mts-propellerbench) ×1
+- **Custombench**
+  - The Custom Bench is used for crafting miscellaneous car accessories.
+  - Tasks: Hand in [Custombench](Items/10%20Vehicles.md#k-mts-mts-custombench) ×1
+- **Decorbench**
+  - The Decor Bench is used for crafting blocks unique to MTS.
+  - Tasks: Hand in [Decorbench](Items/10%20Vehicles.md#k-mts-mts-decorbench) ×1
+- **Enginebench** (requires: Vehiclebench)
+  - The Engine Bench is used for making vehicle engines. Most vehicles already come with an engine installed, but may accept different types of engines. This is useful if you plan to change a vehicle to use a different fuel. Be sure to check which components your vehicle can accept using a Part Scanner before you craft them!
+  - Tasks: Hand in [Enginebench](Items/10%20Vehicles.md#k-mts-mts-enginebench) ×1
+- **Partscanner** (requires: Cars 101)
+  - Holding a Part Scanner in your hand will highlight yellow and grey boxes on vehicles, which indicate places where vehicle parts can be installed. Looking at the boxes will cause the scanner to beep, as well as show a list of compatible parts for that location. Note: Installed parts will not show a box until removed using a wrench!
+  - Tasks: Hand in [Partscanner](Items/10%20Vehicles.md#k-mts-mts-partscanner) ×1
+- **Wrench** (requires: Cars 101)
+  - The Wrench allows you to configure a vehicle's dashboard, as well as uninstall parts and/or pick up the vehicle itself. [Left-Click] while looking at a part to uninstall it. [Right-Click] the vehicle to open up the dashboard configuration UI. [Shift+Right-Click] to set the vehicle's license plate. [Shift+Left-Click] to pick up the vehicle (turn it into an item).
+  - Tasks: Hand in [Wrench](Items/10%20Vehicles.md#k-mts-mts-wrench) ×1
+- **Seatbench** (requires: Vehiclebench)
+  - The Seat and Cargo Bench is used for making vehicle seats and additional cargo storage. Some vehicles come pre-installed with seats, but most will need at least one seat (the driver's seat) in order to function. Be sure to check which components your vehicle can accept using a Part Scanner before you craft them!
+  - Tasks: Hand in [Seatbench](Items/10%20Vehicles.md#k-mts-mts-seatbench) ×1
+- **Fuelhose** (requires: Cars 101)
+  - Used to craft the Fuel Pump. Can also be used to transfer fuel between vehicles.
+  - Tasks: Hand in [Fuelhose](Items/10%20Vehicles.md#k-mts-mts-fuelhose) ×1
+- **Fuelpump** (requires: Fuelhose)
+  - Most vehicles require Gasoline or Diesel, depending on the engine type. This can be pumped into a Fuel Pump from the bottom. To use the Gas Pump, [Right-Click] it. If there is a valid vehicle nearby, it will automatically connect and start fueling it. WARNING: Fuel cannot be removed from an existing vehicle! Swapping the engine will reset the fuel in it.
+  - Tasks: Hand in [Fuelpump](Items/10%20Vehicles.md#k-mts-mts-fuelpump) ×1
+- **Planes 102** (requires: Cars 101)
+  - Immersive Vehicles also allows for the creation of aircraft, which while simpler to make are quite complex to fly. They can be made from the Vehicle Bench. We recommend practicing in creative, or using Immersive Aircraft instead.
+  - Tasks: Hand in [Handbook Plane](Items/10%20Vehicles.md#k-mts-mts-handbook-plane) ×1
+
+## Collectibles
+
+### 1 | Trinkets
+
+- **Police Badge**
+  - Found in: Police Office
+  - Tasks: Hand in [Police Badge](Items/06%20Trinkets.md#k-deceasedcraft-police-badge) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Outlaw Badge**
+  - Found in: Oasis Condomimium
+  - Tasks: Hand in [Outlaw Badge](Items/06%20Trinkets.md#k-deceasedcraft-outlaw-badge) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Army Badge**
+  - Found in: Terrace Plaza Mall The Ring
+  - Tasks: Hand in [Army Badge](Items/06%20Trinkets.md#k-deceasedcraft-army-badge) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Special Forces Badge**
+  - Found in: C-07 Laboratory
+  - Tasks: Hand in [Special Forces Badge](Items/06%20Trinkets.md#k-deceasedcraft-special-forces-badge) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Elite Special Forces Badge**
+  - Tasks: Hand in [Elite Special Forces Badge](Black%20Room.md#k-deceasedcraft-elite-special-forces-badge) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Medic Badge**
+  - Found in: Hospital Terrace Plaza Mall
+  - Tasks: Hand in [Medic Badge](Items/06%20Trinkets.md#k-deceasedcraft-medic-badge) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Chef Badge**
+  - Found in: Terrace Plaza Mall
+  - Tasks: Hand in [Chef Badge](Items/06%20Trinkets.md#k-deceasedcraft-chef-badge) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Miner Badge**
+  - Found in: Sunken Clubhouse
+  - Tasks: Hand in [Miner Badge](Items/06%20Trinkets.md#k-deceasedcraft-miner-badge) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Running Shoes**
+  - Found in: Small Flat Apartment Medium Flat Apartment Sunken Clubhouse
+  - Tasks: Hand in [Running Shoes](Items/06%20Trinkets.md#k-artifacts-running-shoes) ×1
+- **Kitty Slippers**
+  - Found in: Small Flat Apartment Medium Flat Apartment Sunken Clubhouse
+  - Tasks: Hand in [Kitty Slippers](Items/06%20Trinkets.md#k-artifacts-kitty-slippers) ×1
+- **Angler's Hat**
+  - Found in: Small Flat Apartment Medium Flat Apartment C-70 Laboratory
+  - Tasks: Hand in [Angler's Hat](Items/06%20Trinkets.md#k-artifacts-anglers-hat) ×1
+- **Snorkel**
+  - Found in: Small Flat Apartment Medium Flat Apartment Vertical School
+  - Tasks: Hand in [Snorkel](Items/06%20Trinkets.md#k-artifacts-snorkel) ×1
+- **Feral Claws**
+  - Found in: Medium Flat Apartment Community Center
+  - Tasks: Hand in [Feral Claws](Items/06%20Trinkets.md#k-artifacts-feral-claws) ×1
+- **Digging Claws**
+  - Found in: Medium Flat Apartment Community Center
+  - Tasks: Hand in [Digging Claws](Items/06%20Trinkets.md#k-artifacts-digging-claws) ×1
+- **Lucky Scarf**
+  - Found in: Taiga Residence Filmworks Tower Gallery
+  - Tasks: Hand in [Lucky Scarf](Items/06%20Trinkets.md#k-artifacts-lucky-scarf) ×1
+- **Cross Necklace**
+  - Found in: Taiga Residence Bank
+  - Tasks: Hand in [Cross Necklace](Items/06%20Trinkets.md#k-artifacts-cross-necklace) ×1
+- **Panic Necklace**
+  - Found in: Taiga Residence Bank
+  - Tasks: Hand in [Panic Necklace](Items/06%20Trinkets.md#k-artifacts-panic-necklace) ×1
+- **Shock Pendant**
+  - Found in: Taiga Residence Bank
+  - Tasks: Hand in [Shock Pendant](Items/06%20Trinkets.md#k-artifacts-shock-pendant) ×1
+- **Flame Pendant**
+  - Found in: Taiga Residence Bank
+  - Tasks: Hand in [Flame Pendant](Items/06%20Trinkets.md#k-artifacts-flame-pendant) ×1
+- **Thorn Pendant**
+  - Found in: Taiga Residence Bank
+  - Tasks: Hand in [Thorn Pendant](Items/06%20Trinkets.md#k-artifacts-thorn-pendant) ×1
+- **Charm of Sinking**
+  - Found in: Taiga Residence C-70 Laboratory
+  - Tasks: Hand in [Charm of Sinking](Items/06%20Trinkets.md#k-artifacts-charm-of-sinking) ×1
+- **Whoopee Cushion**
+  - Found in: Taiga Residence
+  - Tasks: Hand in [Whoopee Cushion](Items/06%20Trinkets.md#k-artifacts-whoopee-cushion) ×1
+- **Superstitious Hat**
+  - Found in: Taiga Residence Filmworks Tower Gallery
+  - Tasks: Hand in [Superstitious Hat](Items/06%20Trinkets.md#k-artifacts-superstitious-hat) ×1
+- **Crystal Heart**
+  - Found in: Vertical School Gallery
+  - Tasks: Hand in [Crystal Heart](Items/06%20Trinkets.md#k-artifacts-crystal-heart) ×1
+- **Universal Attractor**
+  - Found in: Vertical School Filmworks Tower
+  - Tasks: Hand in [Universal Attractor](Items/06%20Trinkets.md#k-artifacts-universal-attractor) ×1
+- **Antidote Vessel**
+  - Found in: Vertical School Filmworks Tower
+  - Tasks: Hand in [Antidote Vessel](Items/06%20Trinkets.md#k-artifacts-antidote-vessel) ×1
+- **Umbrella**
+  - Found in: Vertical School Filmworks Tower
+  - Tasks: Hand in [Umbrella](Items/06%20Trinkets.md#k-artifacts-umbrella) ×1
+- **Pocket Piston**
+  - Found in: Vertical School Community Center Hybrid Timber Tower Courtyard Office
+  - Tasks: Hand in [Pocket Piston](Items/06%20Trinkets.md#k-artifacts-pocket-piston) ×1
+- **Aqua-Dashers**
+  - Found in: Vertical School Sunken Clubhouse C-70 Laboratory
+  - Tasks: Hand in [Aqua-Dashers](Items/06%20Trinkets.md#k-artifacts-aqua-dashers) ×1
+- **Flippers**
+  - Found in: Vertical School Sunken Clubhouse
+  - Tasks: Hand in [Flippers](Items/06%20Trinkets.md#k-artifacts-flippers) ×1
+- **Helium Flamingo**
+  - Found in: Vertical School C-70 Laboratory
+  - Tasks: Hand in [Helium Flamingo](Items/06%20Trinkets.md#k-artifacts-helium-flamingo) ×1
+- **Tear Of The Sea**
+  - Found in: Vertical School C-70 Laboratory
+  - Tasks: Hand in [Tear Of The Sea](Items/06%20Trinkets.md#k-nameless-trinkets-tear-of-the-sea) ×1
+- **Gills**
+  - Found in: Vertical School C-70 Laboratory
+  - Tasks: Hand in [Gills](Items/06%20Trinkets.md#k-nameless-trinkets-gills) ×1
+- **Experience Battery**
+  - Found in: Vertical School The Ring Casino
+  - Tasks: Hand in [Experience Battery](Items/06%20Trinkets.md#k-nameless-trinkets-experience-battery) ×1
+- **Experience Magnet**
+  - Found in: Vertical School The Ring Casino
+  - Tasks: Hand in [Experience Magnet](Items/06%20Trinkets.md#k-nameless-trinkets-experience-magnet) ×1
+- **Callus**
+  - Found in: Vertical School The Ring Casino
+  - Tasks: Hand in [Callus](Items/06%20Trinkets.md#k-nameless-trinkets-callus) ×1
+- **Speed Force**
+  - Found in: Vertical School The Ring Casino
+  - Tasks: Hand in [Speed Force](Items/06%20Trinkets.md#k-nameless-trinkets-speed-force) ×1
+- **Four Leaf Clover**
+  - Found in: Vertical School The Ring Casino
+  - Tasks: Hand in [Four Leaf Clover](Items/06%20Trinkets.md#k-nameless-trinkets-four-leaf-clover) ×1
+- **Power Glove**
+  - Found in: Community Center Hybrid Timber Tower Courtyard Office
+  - Tasks: Hand in [Power Glove](Items/06%20Trinkets.md#k-artifacts-power-glove) ×1
+- **Fire Gauntlet**
+  - Found in: Community Center Hybrid Timber Tower Courtyard Office
+  - Tasks: Hand in [Fire Gauntlet](Items/06%20Trinkets.md#k-artifacts-fire-gauntlet) ×1
+- **Cloud in a Bottle**
+  - Found in: Filmworks Tower
+  - Tasks: Hand in [Cloud in a Bottle](Items/06%20Trinkets.md#k-artifacts-cloud-in-a-bottle) ×1
+- **Onion Ring**
+  - Found in: Hybrid Timber Tower Courtyard Office Sunken Clubhouse C-70 Laboratory
+  - Tasks: Hand in [Onion Ring](Items/06%20Trinkets.md#k-artifacts-onion-ring) ×1
+- **Golden Hook**
+  - Found in: Hybrid Timber Tower Courtyard Office Gallery
+  - Tasks: Hand in [Golden Hook](Items/06%20Trinkets.md#k-artifacts-golden-hook) ×1
+- **Steadfast Spikes**
+  - Found in: Hybrid Timber Tower Courtyard Office Sunken Clubhouse
+  - Tasks: Hand in [Steadfast Spikes](Items/06%20Trinkets.md#k-artifacts-steadfast-spikes) ×1
+- **Plastic Drinking Hat**
+  - Found in: Sunken Clubhouse
+  - Tasks: Hand in [Plastic Drinking Hat](Items/06%20Trinkets.md#k-artifacts-plastic-drinking-hat) ×1
+- **Broken Magnet**
+  - Found in: The Ring Casino
+  - Tasks: Hand in [Broken Magnet](Items/06%20Trinkets.md#k-nameless-trinkets-broken-magnet) ×1
+- **Light Gloves**
+  - Found in: Casino The Ring C-70 Laboratory
+  - Tasks: Hand in [Light Gloves](Items/06%20Trinkets.md#k-nameless-trinkets-light-gloves) ×1
+- **Ice Cube**
+  - Found in: The Ring Casino
+  - Tasks: Hand in [Ice Cube](Items/06%20Trinkets.md#k-nameless-trinkets-ice-cube) ×1
+- **Heat Resistance Ring**
+  - Obtained by: Purchased from Dr. Tyberghein
+  - Tasks: Hand in [Heat Resistance Ring](Items/06%20Trinkets.md#k-legendarysurvivaloverhaul-heat-resistance-ring) ×1
+- **Cold Resistance Ring**
+  - Obtained by: Purchased from Dr. Tyberghein
+  - Tasks: Hand in [Cold Resistance Ring](Items/06%20Trinkets.md#k-legendarysurvivaloverhaul-cold-resistance-ring) ×1
+- **Thermal Resistance Ring**
+  - Obtained by: Crafting Heat and Cold Resistance Rings Military Base
+  - Tasks: Hand in [Thermal Resistance Ring](Items/06%20Trinkets.md#k-legendarysurvivaloverhaul-thermal-resistance-ring) ×1
+- **Reforger**
+  - Found in: Military Base
+  - Tasks: Hand in [Reforger](Items/06%20Trinkets.md#k-nameless-trinkets-reforger) ×1
+- **Night Vision Goggles**
+  - Found in: Military Base C-70 Laboratory
+  - Tasks: Hand in [Night Vision Goggles](Items/06%20Trinkets.md#k-artifacts-night-vision-goggles) ×1
+- **Miner's Soul**
+  - Found in: C-70 Laboratory
+  - Tasks: Hand in [Miner's Soul](Items/06%20Trinkets.md#k-nameless-trinkets-miners-soul) ×1
+- **Blaze Nucleus**
+  - Found in: C-70 Laboratory
+  - Tasks: Hand in [Blaze Nucleus](Items/06%20Trinkets.md#k-nameless-trinkets-blaze-nucleus) ×1
+- **Puffer Fish Liver**
+  - Found in: C-70 Laboratory
+  - Tasks: Hand in [Puffer Fish Liver](Items/06%20Trinkets.md#k-nameless-trinkets-puffer-fish-liver) ×1
+- **Amphibious Hands**
+  - Found in: C-70 Laboratory
+  - Tasks: Hand in [Amphibious Hands](Items/06%20Trinkets.md#k-nameless-trinkets-amphibious-hands) ×1
+
+### 2 | Plushies
+
+- **Allay Plushie**
+  - Found in: Office - 1A
+  - Tasks: Hand in [Allay Plushie](Black%20Room.md#k-plushie-buddies-plushie-allay) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Armadillo Plushie**
+  - Found in: Suburban House - A
+  - Tasks: Hand in [Armadillo Plushie](Black%20Room.md#k-plushie-buddies-plushie-armadillo) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Axolotl Plushie**
+  - Found in: Suburban House - B
+  - Tasks: Hand in [Axolotl Plushie](Black%20Room.md#k-plushie-buddies-plushie-axolotl) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Bat Plushie**
+  - Found in: Suburban House - C
+  - Tasks: Hand in [Bat Plushie](Black%20Room.md#k-plushie-buddies-plushie-bat) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Bee Plushie**
+  - Found in: Suburban House - D
+  - Tasks: Hand in [Bee Plushie](Black%20Room.md#k-plushie-buddies-plushie-bee) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Blaze Plushie**
+  - Found in: C-X Military Complex
+  - Tasks: Hand in [Blaze Plushie](Black%20Room.md#k-plushie-buddies-plushie-blaze) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Breeze Plushie**
+  - Found in: Damaged Hospital
+  - Tasks: Hand in [Breeze Plushie](Black%20Room.md#k-plushie-buddies-plushie-breeze) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Camel Plushie**
+  - Found in: Suburban House - E
+  - Tasks: Hand in [Camel Plushie](Black%20Room.md#k-plushie-buddies-plushie-camel) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Cat Plushie**
+  - Found in: Suburban House - F
+  - Tasks: Hand in [Cat Plushie](Black%20Room.md#k-plushie-buddies-plushie-cat) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Cave Spider Plushie**
+  - Found in: Convenience Store
+  - Tasks: Hand in [Cave Spider Plushie](Black%20Room.md#k-plushie-buddies-plushie-cave-spider) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Chicken Plushie**
+  - Found in: Polyclinic
+  - Tasks: Hand in [Chicken Plushie](Black%20Room.md#k-plushie-buddies-plushie-chicken) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Cow Plushie**
+  - Found in: Office - 3A
+  - Tasks: Hand in [Cow Plushie](Black%20Room.md#k-plushie-buddies-plushie-cow) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Creeper Plushie**
+  - Found in: Apartment - D
+  - Tasks: Hand in [Creeper Plushie](Black%20Room.md#k-plushie-buddies-plushie-creeper) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Dolphin Plushie**
+  - Found in: Suburban Survivor House Community Center
+  - Tasks: Hand in [Dolphin Plushie](Black%20Room.md#k-plushie-buddies-plushie-dolphin) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Donkey Plushie**
+  - Found in: Community Center
+  - Tasks: Hand in [Donkey Plushie](Black%20Room.md#k-plushie-buddies-plushie-donkey) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Drowned Plushie**
+  - Found in: Apartment - C
+  - Tasks: Hand in [Drowned Plushie](Black%20Room.md#k-plushie-buddies-plushie-drowned) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Elder Guardian Plushie**
+  - Found in: Terrace Plaza Mall
+  - Tasks: Hand in [Elder Guardian Plushie](Black%20Room.md#k-plushie-buddies-plushie-elder-guardian) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Enderdragon Plushie**
+  - Found in: Community Center
+  - Tasks: Hand in [Enderdragon Plushie](Black%20Room.md#k-plushie-buddies-plushie-enderdragon) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Enderman Plushie**
+  - Found in: Medium Flat Apartment
+  - Tasks: Hand in [Enderman Plushie](Black%20Room.md#k-plushie-buddies-plushie-enderman) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Evoker Plushie**
+  - Found in: Vertical School
+  - Tasks: Hand in [Evoker Plushie](Black%20Room.md#k-plushie-buddies-plushie-evoker) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Fox Plushie**
+  - Tasks: Hand in [Fox Plushie](Black%20Room.md#k-plushie-buddies-plushie-fox) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Frog Plushie**
+  - Found in: Office - 2B
+  - Tasks: Hand in [Frog Plushie](Black%20Room.md#k-plushie-buddies-plushie-frog) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Ghast Plushie**
+  - Found in: Abandoned Hangar
+  - Tasks: Hand in [Ghast Plushie](Black%20Room.md#k-plushie-buddies-plushie-ghast) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Glow Squid Plushie**
+  - Found in: Hybrid Timber Tower
+  - Tasks: Hand in [Glow Squid Plushie](Black%20Room.md#k-plushie-buddies-plushie-glow-squid) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Goat Plushie**
+  - Found in: Police Office
+  - Tasks: Hand in [Goat Plushie](Black%20Room.md#k-plushie-buddies-plushie-goat) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Guardian Plushie**
+  - Found in: Hardware Store - CE
+  - Tasks: Hand in [Guardian Plushie](Black%20Room.md#k-plushie-buddies-plushie-guardian) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Horse Plushie**
+  - Found in: Office - 2A
+  - Tasks: Hand in [Horse Plushie](Black%20Room.md#k-plushie-buddies-plushie-horse) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Hoglin Plushie**
+  - Found in: Worker Quarters
+  - Tasks: Hand in [Hoglin Plushie](Black%20Room.md#k-plushie-buddies-plushie-hoglin) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Husk Plushie**
+  - Found in: Apartment - B
+  - Tasks: Hand in [Husk Plushie](Black%20Room.md#k-plushie-buddies-plushie-husk) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Magma Cube Plushie**
+  - Tasks: Hand in [Magma Cube Plushie](Black%20Room.md#k-plushie-buddies-plushie-magma-cube) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Mooshroom Plushie**
+  - Found in: Office - 3C
+  - Tasks: Hand in [Mooshroom Plushie](Black%20Room.md#k-plushie-buddies-plushie-mooshroom) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Mule Plushie**
+  - Found in: Bank
+  - Tasks: Hand in [Mule Plushie](Black%20Room.md#k-plushie-buddies-plushie-mule) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Panda Plushie**
+  - Found in: Office - 3B
+  - Tasks: Hand in [Panda Plushie](Black%20Room.md#k-plushie-buddies-plushie-panda) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Parrot Plushie**
+  - Found in: Police Substation
+  - Tasks: Hand in [Parrot Plushie](Black%20Room.md#k-plushie-buddies-plushie-parrot) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Peter Plushie**
+  - Tasks: Hand in [Peter Plushie](Black%20Room.md#k-plushie-buddies-plushie-peter) ×1
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×4
+- **Phantom Plushie**
+  - Found in: Hardware Store - IE
+  - Tasks: Hand in [Phantom Plushie](Black%20Room.md#k-plushie-buddies-plushie-phantom) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Pig Plushie**
+  - Found in: The Ring
+  - Tasks: Hand in [Pig Plushie](Black%20Room.md#k-plushie-buddies-plushie-pig) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Piglin Plushie**
+  - Found in: Storage Yard
+  - Tasks: Hand in [Piglin Plushie](Black%20Room.md#k-plushie-buddies-plushie-piglin) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Piglin Brute Plushie**
+  - Found in: Military Radio Camp
+  - Tasks: Hand in [Piglin Brute Plushie](Black%20Room.md#k-plushie-buddies-plushie-piglin-brute) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Polar Bear Plushie**
+  - Found in: Office - 4
+  - Tasks: Hand in [Polar Bear Plushie](Black%20Room.md#k-plushie-buddies-plushie-polar-bear) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Pufferfish Plushie**
+  - Found in: Office - 5
+  - Tasks: Hand in [Pufferfish Plushie](Black%20Room.md#k-plushie-buddies-plushie-pufferfish) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Pillager Plushie**
+  - Found in: Police Apartment
+  - Tasks: Hand in [Pillager Plushie](Black%20Room.md#k-plushie-buddies-plushie-pillager) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Rabbit Plushie**
+  - Found in: Hotel - A
+  - Tasks: Hand in [Rabbit Plushie](Black%20Room.md#k-plushie-buddies-plushie-rabbit) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Ravanger Plushie**
+  - Tasks: Hand in [Ravanger Plushie](Black%20Room.md#k-plushie-buddies-plushie-ravanger) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Sheep Plushie**
+  - Found in: Sunken Clubhouse
+  - Tasks: Hand in [Sheep Plushie](Black%20Room.md#k-plushie-buddies-plushie-sheep) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Shulker Plushie**
+  - Found in: Sushi Restaurant
+  - Tasks: Hand in [Shulker Plushie](Black%20Room.md#k-plushie-buddies-plushie-shulker) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Skeleton Plushie**
+  - Found in: Taiga Residence
+  - Tasks: Hand in [Skeleton Plushie](Black%20Room.md#k-plushie-buddies-plushie-skeleton) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Skeleton Horse Plushie**
+  - Found in: Flower Shop
+  - Tasks: Hand in [Skeleton Horse Plushie](Black%20Room.md#k-plushie-buddies-plushie-skeleton-horse) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Slime Plushie**
+  - Found in: Fast Food Restaurant
+  - Tasks: Hand in [Slime Plushie](Black%20Room.md#k-plushie-buddies-plushie-slime) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Sniffer Plushie**
+  - Found in: Hotel - D
+  - Tasks: Hand in [Sniffer Plushie](Black%20Room.md#k-plushie-buddies-plushie-sniffer) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Spider Plushie**
+  - Found in: Gunstore
+  - Tasks: Hand in [Spider Plushie](Black%20Room.md#k-plushie-buddies-plushie-spider) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Squid Plushie**
+  - Found in: Premium Clothes Store
+  - Tasks: Hand in [Squid Plushie](Black%20Room.md#k-plushie-buddies-plushie-squid) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Stray Plushie**
+  - Found in: Small Flat Apartment
+  - Tasks: Hand in [Stray Plushie](Black%20Room.md#k-plushie-buddies-plushie-stray) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Strider Plushie**
+  - Found in: Courtyard Office
+  - Tasks: Hand in [Strider Plushie](Black%20Room.md#k-plushie-buddies-plushie-strider) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Iron Golem Plushie**
+  - Found in: Cafeteria
+  - Tasks: Hand in [Iron Golem Plushie](Black%20Room.md#k-plushie-buddies-plushie-iron-golem) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Llama Plushie**
+  - Found in: Hotel - B
+  - Tasks: Hand in [Llama Plushie](Black%20Room.md#k-plushie-buddies-plushie-llama) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Turtle Plushie**
+  - Found in: Office - 1B
+  - Tasks: Hand in [Turtle Plushie](Black%20Room.md#k-plushie-buddies-plushie-turtle) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Trader Lama Plushie**
+  - Found in: Hotel - C
+  - Tasks: Hand in [Trader Lama Plushie](Black%20Room.md#k-plushie-buddies-plushie-trader-lama) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Vex Plushie**
+  - Tasks: Hand in [Vex Plushie](Black%20Room.md#k-plushie-buddies-plushie-vex) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Villager Plushie**
+  - Found in: Casino
+  - Tasks: Hand in [Villager Plushie](Black%20Room.md#k-plushie-buddies-plushie-villager) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Vindicator Plushie**
+  - Found in: Oasis Condominium
+  - Tasks: Hand in [Vindicator Plushie](Black%20Room.md#k-plushie-buddies-plushie-vindicator) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Warden Plushie**
+  - Found in: Terrace Plaza Mall
+  - Tasks: Hand in [Warden Plushie](Black%20Room.md#k-plushie-buddies-plushie-warden) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Wandering Trader Plushie**
+  - Found in: Filmworks Tower The First
+  - Tasks: Hand in [Wandering Trader Plushie](Black%20Room.md#k-plushie-buddies-plushie-wandering-trader) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Witch Plushie**
+  - Found in: Terrace Plaza Mall
+  - Tasks: Hand in [Witch Plushie](Black%20Room.md#k-plushie-buddies-plushie-witch) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Wither Skeleton Plushie**
+  - Found in: Military Base
+  - Tasks: Hand in [Wither Skeleton Plushie](Black%20Room.md#k-plushie-buddies-plushie-wither-skeleton) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Wolf Plushie**
+  - Found in: Gallery
+  - Tasks: Hand in [Wolf Plushie](Black%20Room.md#k-plushie-buddies-plushie-wolf) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×6
+- **Zoglin Plushie**
+  - Found in: Pumpjack Site
+  - Tasks: Hand in [Zoglin Plushie](Black%20Room.md#k-plushie-buddies-plushie-zoglin) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Zombie Plushie**
+  - Found in: Apartment - A
+  - Tasks: Hand in [Zombie Plushie](Black%20Room.md#k-plushie-buddies-plushie-zombie) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Zombified Piglin Plushie**
+  - Found in: C-07 Laboratory
+  - Tasks: Hand in [Zombified Piglin Plushie](Black%20Room.md#k-plushie-buddies-plushie-zombified-piglin) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+- **Darth Vader Plushie**
+  - Tasks: Hand in [Darth Vader Plushie](Black%20Room.md#k-plushie-buddies-plushie-dark-father) ×1
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×4
+- **Emperor Plushie**
+  - Tasks: Hand in [Emperor Plushie](Black%20Room.md#k-plushie-buddies-plushie-emperor) ×1
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×4
+- **Yoda Plushie**
+  - Tasks: Hand in [Yoda Plushie](Black%20Room.md#k-plushie-buddies-plushie-yoga) ×1
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×4
+- **Chewie Plushie**
+  - Tasks: Hand in [Chewie Plushie](Black%20Room.md#k-plushie-buddies-plushie-chewie) ×1
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×4
+- **Dan Rolo Plushie**
+  - Tasks: Hand in [Dan Rolo Plushie](Black%20Room.md#k-plushie-buddies-plushie-dan-rolo) ×1
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×4
+- **Storm Soldier Plushie**
+  - Tasks: Hand in [Storm Soldier Plushie](Black%20Room.md#k-plushie-buddies-plushie-storm-soldier) ×1
+  - Rewards: [Money Block](Items/12%20Blocks%20and%20decoration/apocalypsenow.md#k-apocalypsenow-money-block) ×4
+- **Wither Plushie**
+  - Tasks: Hand in [Wither Plushie](Black%20Room.md#k-plushie-buddies-plushie-wither) ×1
+  - Rewards: [Money](Items/11%20Materials%20and%20misc.md#k-apocalypsenow-money) ×12
+
+### 3 | Music Discs
+
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-13) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-cat) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-blocks) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-chirp) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-far) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-mall) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-mellohi) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-stal) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-strad) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-ward) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-11) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-wait) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-otherside) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-5) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-pigstep) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-minecraft-music-disc-relic) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Items/11%20Materials%20and%20misc.md#k-quark-music-disc-endermosh) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-dreiton-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-aerie-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-ancestry-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-labyrinthine-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-clark-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-chris-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-axolotl-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-chrysopoeia-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-aria-math-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-rubedo-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-so-below-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-danny-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-wending-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-floating-dream-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-infinite-amethyst-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-left-to-bloom-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-one-more-day-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-death-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-dog-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-beginning-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-firebugs-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-door-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-biomesoplenty-music-disc-wanderer) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-droopy-likes-ricochet-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-droopy-likes-your-face-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-dry-hands-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-excuse-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-haggstrom-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-key-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-living-mice-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-mice-on-venus-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-minecraft-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-moog-city-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-subwoofer-lullaby-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-sweden-music-disc) ×1
+- **Music Disc**
+  - Tasks: Hand in [Music Disc](Black%20Room.md#k-vanillamusicdiscs-wet-hands-music-disc) ×1
+
+### 4 | Lore Books
+
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+- **Written Book**
+  - Tasks: Hand in [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+  - Rewards: [Written Book](Items/11%20Materials%20and%20misc.md#k-minecraft-written-book) ×1
+
+## Credits
+
+### Credits
+
+- **The End!**
+  - We hope you've enjoyed DeceasedCraft! For feedback and suggestions, be sure to check out our Discord. Feel free to support us on Patreon as we continue improving the experience of this pack! Special Thanks: Bawnorton,bogdan_off — Honorary Developers Great_dochi — NPC Quest/TACZ NPC Rework lindor35 — Item Textures jamminek — Composer McJty — The Lost Cities Mod Author legsandarms — Undead Revamped Mod Author VM 汉化组 — Chinese Translation The Discord Vet Team achrelois, jollysmol, jeagui_, da1dal, diovllun, zeflohema, genesis_gaming112, kebep, mayobman, zhmykhnulo, snooploops_zombiesoup Questbook, NPC Skins, Playtesting, Misc Modding Support
+  - Tasks: Tick to complete
+  - Rewards: [Zombie Head](Items/12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-zombie-head) ×1
+- **T4 Supporters #1**
+  - chickon98 Steve McMaster Quant Bunny Ceedib X Papa Smurf Dennis Seumer δKoviet424δ Timofey Khromov Raging Zen Devin Doucette Prian Cᐰptain ᐰwsome #119864 snapd Hoonter Snooploops CedSharp GM Trash GreatGreenGoo Kate Lance Davis Paul Clark Dmitry Azarsky SincerePain 8603 Alistar Emp Ming Ming Jeffrey Hunter Spector Vulpix Alolan iamDxfferent
+  - Tasks: Tick to complete
+- **T4 Supporters #2**
+  - Kazuhira Kaiser Standoffishman Radio Silence Mr_Italion rereu ?? DyukFox Jerry pazaran Mat Hill Ricardo Guereca Slaanesh RCeLn Michael Bender Cannikin Quasitedjr SPRKY roatigern Ashira Pueblo Michael Solari Niclas Bergh Olavi Halla-aho Sal Cardinale Xin Lin Takano Cody Drago The Dragon Talon Teikou/Elwing Wintelo Michal
+  - Tasks: Tick to complete
+- **T4 Supporters #3**
+  - Tony Stolsworth Isaiah Taylor NyxTheVixen Verfluchter Jäger Maks Mamcarz Qxqsa nicholas bousquet Vinweh APrettyGoodMeal Ethan Posey Jayden Ferguson Justice Vollmer LittleRowanPlays MaxLeonn Minoru Shoji NotAJoke The Lounge Network Victor Angel M Maciel jr 龙腾云颠 无敌萝卜王 raven JM Really not Muselk C-boi Jose Perez Charles Sousa NotNecessery 爱发电用户_u8ns _Happy_Bean_
+  - Tasks: Tick to complete
+- **T4 Supporters #4**
+  - aaaa BooneTheAussie GreenLS Riktor Rag SimuFrag Sleep Thomas J Elledge II Topyke Volrath Stormborn ZombieOverLord03
+  - Tasks: Tick to complete
+- **T3 Supporters #1**
+  - Eric Müllen Phil Shroyer Pigeonboi 真正的演员 jb Maurel Marie SonicDJA Unknown9 J Jack Matthews Joseph Annegan Joseph Castillo SariekYang Sebastian Gallardo WillyBonka Ethan Lin fjiown すのー RainCloudz- Jerry Chan Logan Ashcraft Mr. big VTheJester Darkstar Quinny Wictor Walter AssassinKingmgk Chris Ivan Ramos padtrack quax
+  - Tasks: Tick to complete
+- **T3 Supporters #2**
+  - Trainton Antony Christopher Digby Drakshaw Enillor Grannom Gaming IAmPsychoGaming ItzAstralis ✨ Jevzi LoneSage1944 Lt Silverious Nunya Schrabidium Wolf TunAlbacore Dario Trojan Givee CLM_ Mamba Rami Alalajati Erold fridrich Anion D'Anion Juan Plays Mario L Pereira Vaz samuel XyonGaming 鎧任 蔡 Cody Johnstone Fance Prothero Harry Marshall James BlockyBreaker9001
+  - Tasks: Tick to complete
+- **T3 Supporters #3**
+  - Bobbilluey Bryan Doan Corey Sexton D3VL_Raptor Daniel hipy Horus IsoBlacko J P Liam Pastorious McCastle Seth Glover Soulan Spirit Veciper 조성혁 Tam T Lea Jin config Kevin Xuli TheManWithNoPlan Name Fake User_notexist Zed B. MrChairman As2Pyke Morph \& Heimdale AstralLin Detant ev1lry
+  - Tasks: Tick to complete
+- **T3 Supporters #4**
+  - Jahat230 Jaymes Jean jimkorn Jun Seo Moon Jupiter MacchaMaui Mathew Boland MrRyanBot Multi Nathan Darden Nicholas guerra Ninisty rad Randy Ranger Account Simon Fox Ugliest Animal 宏浩 黃 BM 9 John Freitag ShadowPonyGamer //SPG PG1230 Logan Bolander sp-19932 Cy ethan CjM Fed N Woojin Sim Olivier Girard
+  - Tasks: Tick to complete
+- **T3 Supporters #5**
+  - Alex AsheN bubblebuddy gaming Chris Fultz Edward Eilon cg HoshiKuzu Inkyyx Killian Cuellar aka BeanCraft meatysplash Sebastian TheRealDuck אביאל בלן 박 호 akosgamer100 louka louchez Barry Scotte Aaron Deathly defhjoefjo Kamron Phillips Tutel 도 15 Asen Steve NNNNNMNNNM Luddebama Ryan Wang Derek Breakwell '@Tristen Patt Records
+  - Tasks: Tick to complete
+- **T3 Supporters #6**
+  - Ajitama9 Aki_Asakawa Alex Amber Anarook Connor Harper DeadToast Divinesmiter Finnfoni Hyper Vex Juan Ryan Gaming Senpai Kyomi Tensei Shiro tesque Gro Thunderpatty trollerdude49 unknown William Du Zero gaming 21 氣的巧克力貓 帥 주원 윤 shun yeon Ihazard stars George ArkDuck michael c The Real Cactoos Harzo 101
+  - Tasks: Tick to complete
+- **T3 Supporters #7**
+  - ChengHsienD Fuqn Wao Fynn Lang José Sánchez M8seMilk Till Fechner Thepetgod Araevin Gaming Ol Seagoat Simpli Phi Tucker882022 Ysuke013 Crobee Baby Cegłardo Liam coarsely YFsharp Samuel Lim Blake Thompson Brett Collier emerald FrenchyPlays 321 Gabriel Gallo Gabriel_ HD Hayden ivegotideas Jacob Qin Jimbo Kutasiewicz Jon Pustylnik Living Shadow MightyNote
+  - Tasks: Tick to complete
+- **T3 Supporters #8**
+  - Noah Webster Oliver Walter Quinn Rainville rein Saturated Matt SawnikRings Solar Eclipse 123 Steven Surel Bakar Tkdriverx Vale Shady Wanna_Nap XFunnelCake ᴰʳʸˢᵒᶜᵏˢ 윤 화 Mike Henriksen Валентина Кутафина Loorikeet Scuffed SMP Birk Ødegård David111we Gromit ShrimpSauce Verity Raine foot ExG Remember Carlos Eduardo Bruxel Naizu sakuraseseragi 포도 해리
+  - Tasks: Tick to complete
+- **T3 Supporters #9**
+  - salem khalifa Lizeardd Martino Scarnecchia Morax Boxcraft Leb Lorenzo Nembrini Leopold von Wendt Milo Peng Lukáš Fuščič AnnoyingPerson BLACKOUT_THE_ORIGINAL Chimi CryptoDany ddolgi12 dorian Klamus Dryxon98 Eli Eric FailNexus favulaskoes hungerfan jackson Jared Woodard Jesse JJ Joshua forest Jrmed06 Kairo_Lewis Leo Maou
+  - Tasks: Tick to complete
+- **T3 Supporters #10**
+  - Lieutenant Lewd Strawberry NOVA PyroPet R0xn sasha z Silver5664 skyellaim TehBluPanda Tou Urdernmoon51 Venator Prime vichevy A Yaku 駿介 山下 건희 김 비군 예 Slayer2015kille Chetty Bendo Mexo '@str@ BigDave Josh tim Extreme Machine Wolan PorscheEnthusiast Ghost Of Rivia DegenerateSoul みりたりぃ Rell T Leung
+  - Tasks: Tick to complete
+- **T3 Supporters #11**
+  - nui cy 69 Edward Emanuel Garcia Amos Kit_Fister llxDarkMercyxll Matterz Orion Sky raager Silverwolf68 道洋 陳 동훈이 R. Shen Xing neco arc Ollie Madman 想睡觉 困死 Easytoon Nathan Ackerman WOLFyTRASh SexyBeast AJ Read SCP_173_J Forever Insane SMP :P doesntmatter Retro0 ExoNova gggesher User117235 Daniel Luz
+  - Tasks: Tick to complete
+- **T3 Supporters #12**
+  - Sisarurota Connor Alley UNKN0WN_H0ST Zyban Kadzinger writermin Ciprian Preda ThatDoorGuy ted fehn Ville Fehn MailMan Jos van de Minkelis Roberto Grasiano Naslundds kenapii 1llus0n Austin Brittany Widmann Colin Thoe Collin Waldron David Jr DoctaJones81 Fred Fridman Gabriel Huff Goats Galore HMMMMMMMM James Zupko Jan Monat K. Sinclaire longbobthegod
+  - Tasks: Tick to complete
+- **T3 Supporters #13**
+  - Martian Michael Ponseigo Miggy Tiongson Monam Omer Arditi Pome Pontus Andersson Professional Outbacker R rainn redlobsterstine Septic shadswill gamer Silver Fox Swaythian Tony Barbarrel xXTremisXx 21 Давайте Повеселимся Вместе 織雨 夢 도환 안 홀라 김
+  - Tasks: Tick to complete
+- **T2 Supporters #1**
+  - The Canadian Kitten King Fred III BlueBottle 余尘 별이 빛나는 공허 윤철 신 kirk Inndakut Cat Cookie xavhq Lancelot Lorenzo killeurook gamer Alan Whittle lewis chisnall Armando DeLeon Connor Isaacs CrossHair5878 Dylan Guidry Ethan Goldsmith Joseph-Marco Santullo kellan hill Moksh Desai Nexus Nick Celiberti Páll Stefánsson Rich stickbush The32ndWalrus Xavier XDGamer_PL Ainsley Clarke
+  - Tasks: Tick to complete
+- **T2 Supporters #2**
+  - PUPPYGAMING/BLAZER Pez_IX rien 주경 박 Maik De Boer gaming zForev3r enjoykilian ppp Zuikaku Fourzito Ben Igor Hogz__ Jhon Appleseed dori Mateo Hernandez Anthony Dearman [C.F] Bayonetta Capn' Chance Miller David DMR23 Goldie Isaac wymer jafet arellano jesus rodriguez Joey Paniello Jonathan Loftus
+  - Tasks: Tick to complete
+- **T2 Supporters #3**
+  - Lucas Jones MechaCocZilla Mirror Lapis Nora Mikano Originalbro Sebastian Garcia Tristian Hutchinson tyler Xboxhater007 you an 不周 曲 예카니아 창우 변 Camilo FANG 爱发电用户_7wXB 克尔 Jonathan Kong Christian hansen THYABSOLUTEUNIT J TH CHUN KIU CHU Ostry Kacper Sawczuk Guigo wesley henrrique pepegarandomshit 套个皮筋骗她是超薄 星球·无声落雪 Sebastian Schontag
+  - Tasks: Tick to complete
+- **T2 Supporters #4**
+  - Hendrik Kivisild Nsims25 Kaleidoskopia Hydr0zone DummyKat Tomáš Rybáček Louis Boshoff McChicken TheMineFix Hadezz Cool Guys Nation gaetan paris GD Azian Lorenzo TMG Mayuki Mehmet Can Kereci nicholas brisco notreal quit1 ranchan _ Raymond Mendoza RelayTheory SIVAL 加欣 張 희윤 정 北陌 Tempi Aden Soric Dado Pablos Vortex
+  - Tasks: Tick to complete
+- **T2 Supporters #5**
+  - Hun Kid Daniel Edwards MrNevets6 AsakuraChiFre Reiacy Zbr Cr Dyon Stolk allumentium Azri Ali Justin Yi Janek Ismael Bados Heras 峻颉 赵 Igor Buckley Karagiozaki Michael 0TWINSTAR0 486DX33MHz (Josh) ACN10 andrew Andrew Tran Angel Garza Big Bob BurntWaflles Castlim catpoun4 Chris Cooper Chris H CopperTop CyrusFigaro
+  - Tasks: Tick to complete
+- **T2 Supporters #6**
+  - Ddoodle Derek Keller Drip2Hard D’Glester Hardunkichud Edward L. Fearthesponge FerrisCG For Genshin Frederik Lacroix G5 Griffin Holl Hao Hu Hao Yan Inazuma Izaya Kelly Jacob Gruly Jadiel Montero JavonneV Jingwei Yang jmj Joseph Richey Josh Dischinger Lebie Luis Ornelas Mega Fight721 Meka Fujiwey Miroguy Superguy Mr Taco Necrophage410 Nick Lang
+  - Tasks: Tick to complete
+- **T2 Supporters #7**
+  - Noah Savage Nolan nosir Pandora's_Box_Of_Goods PR1VATE CuPCaKE profesor1917 Project-Eclipso Qro Rafe RedDeadConejo Regoren Reimund Kare Rousch Lammers Saftwasserchen Sage Bering SlyVesta tele timetravellingBlockhead tkrizal Trent Seaward xXPlaying 4funXx ZENOS12 11 라센 명규 조 Martin Bartošík kinglex321 Jan Rajňačok Simhaus Jej ケチングシンプ Daniel Sterling
+  - Tasks: Tick to complete
+- **T2 Supporters #8**
+  - Jack Rendleman Matthew PHPT328 Winters Knight shiyi wang 一木木 Carlos Oliveira 爱发电用户_BrS9 Evra007 Niceguy RedPatriot Vincent Duncan Snider marley games2213 Kausthub Vedantham Augustus Holeksa Róbert Takács Jeriel Du David Mario Bouzakhm Shubax LoneWolf320 粘液球 MercurialRachis Dougllas Jonathan _Clore_ Cayden Saxton Elisa Steam JaeKai Laucatrio
+  - Tasks: Tick to complete
+- **T2 Supporters #9**
+  - Yáskara de Camargo Corrêa lord Angideone Tensor6 TheThinkingMan Dawid Lapinski Matthew Biller Avar Nyx Steven Aerts Tajus Sabaliauskas Yure Namehere Anthony Paez Biggesttie evildeeds 187 FrostieMoth Hobie1620 Jordan Stelly kameron dailey Random Viewer Rasmus Tanggaard soar s polyHiiKooxide 陈 9_timeo_4 Dasarel RP millenium ? Tom Simon Alexandre GourandNguyen Force8660 HasleyFoxxo
+  - Tasks: Tick to complete
+- **T2 Supporters #10**
+  - yao Thomas you Ayoub Ennassiri wenxuan wei Samiral Louis Vermeulen Tj Payne Kregler Matheus Jaiydn Rogers Kyran Cagney Aesthetiqq Ag paully alia309 Andrew Wang Animeenjoyer apt4gh Azam Azimuth Bee Boi blaze3421990 boi idk bot Brandon DuPree breakfast Cai Eric Carlos Barreto Carson Walker Carter Sanders Cat
+  - Tasks: Tick to complete
+- **T2 Supporters #11**
+  - CCBubba Chad ChristianYT‘s Support Page! Comedic Username cool bub cool554 Cryston Daniel Adkins Danijel Čoković DarlingDemon david tandri DeadDaySam Death Ghost Devin Tran Devon Griepentrog Diego Martinez Dilon Villlarreal DmytroM Dohyun Kim Doktor Nutt Dom B Dread_Rabbit Eduardo Limon Elden ERROR Evan Vazquez FA Farkas Raul Franco Cruz Franklyn Cruz
+  - Tasks: Tick to complete
+- **T2 Supporters #12**
+  - Geminii George Campbell gokugonza hbg777 Henson Geraci HughMungus Hunnit Pujunnit HZ S Jacob Carrington Jacob Dotson Jacob Line james Qin JaynK3K Jesse Joe john onlyPhams john simith Jon Nava jr zxc kickflip offadog Lavender LeaJin lewi lucas Lukas MarksmIn MaroonAngel Masquerade Mekintoshi Michael Wong
+  - Tasks: Tick to complete
+- **T2 Supporters #13**
+  - mike kulas min R. mindmelter Mistlilly Moonface Naterino San Neon Star Nitipat Pongtavornpinyo Paul Ashdown PEEK Peter Godfrey Pokin Patrick Raymond He Ringotheflamingo RJ Roary Saurus Robert Rust_player Sabrina Brum Sarun Jirawattanachai Sebaste Pistis Sebastian Black Seduxi Senna Kools skdl duns Spencer Froese SpoonBox Squish Thadd Man The Fated Hand Team
+  - Tasks: Tick to complete
+- **T2 Supporters #14**
+  - The.New.Artist.GR tk Tommy Luong Tony uios L Vera Vinsmoke Woodstock Wuna🌼🌿 xminigamemasterx Yui Naru Zachary Kowalski ZeroZXL ZLL2 ศุภวิชญ์ ขันธิกุล 千夏 明華 子豪 付 彣澔 施 耀慶 方 마계나비 rea 명 익 바다성 이콘 아 정하 맹 Brice Marchel 캐 부 John Lo Poopoo Caca Daniel Borim AFK
+  - Tasks: Tick to complete
+- **T2 Supporters #15**
+  - Parzyval - Baguette_Sadique j un CJFVZ honer buyer zerotwo 侵略如火 爱发电用户_WcdN Mathieu BraveryProject! ARandomNon Austin Dowty Brian Colin Mink ENDLG Garratte Poblete Grandpa David mdcha12 Raymond cam. That_Vik1ng Szymon Romanko Chounan Ing Enier David Aragón Espinoza SE 毛里求斯大酋长 cassybara Erik Huion JinGrey Paladin maick sab Salty
+  - Tasks: Tick to complete
+- **T2 Supporters #16**
+  - Mauricio  Amaro-Barnard Wagner Caetano Damian Lopez The Wain Hexany Bocchi Marc Evers Pedro Teixeira utku who goes there 진용 정 Jason Bekker Thompson Daniel Cehovskis Andrei Ceniza 爱发电用户_yxRe I_KI Big Barza Chirou's Shadow Daniel G. Smith FamilialMedal97 Gabriel Cowley GASSMASKMAN Glixtor LazyVizy TaborlintheGreat Zoey Roulette Magma Jacob Baimbridge Tyrone Biggums genericname
+  - Tasks: Tick to complete
+- **T2 Supporters #17**
+  - Matijas Gaiming gijsje007 Auris _ Lorenzo Invernizzi Bartosz Czuszel matheus rezende xXrobberXx Gaming ksawier bartnicki VelleFreak BenceGLG DrCorEm Kyouka Lactose plowolq Rye Sinister1030 Wyatt W. Rui Alves Bigibook07 Jean Lucca Liuan 浩天 吴 TheManWhoSoldNothing Tristan Ledeux GuNz Kaleb Goodwin H4rrY3O47 Nikita Hecko Leonhard Mehnert 爱发电用户_Udus
+  - Tasks: Tick to complete
+- **T2 Supporters #18**
+  - DarkAxe David Weiß Andromeda Dova Quentin Lesport Haoyu Ding ._.bamboo_ Alex Gonzales Andrea Rivera angelll_tf apersonjustlikeu apple pie Arai~ Arrow Atom Kor Auggie Actually Awoopup Azalea Chaplet Bantha bigggg___tomato Bonicki Brett Reeves Buddy bud Can Koçak CapColton Capn Nickels Carterlarsen Casmond Relaford Cason Chiang coolgamer gamer_YT
+  - Tasks: Tick to complete
+- **T2 Supporters #19**
+  - Cow Holy Dakota Blake Dani'ello Patreon Dark wolf David Deceasedcraft (MC USER) Delison Razo Delta Doruk Emin dragoresh Dumboldor The,Great Dylan Cornelius Elucidator Ethan Smith facebooktest1 facebooktest1 Faustino Guzman ForlornFly Gai Gan Ka Hau Garrett Sexton Gary Chen gatesghost Giancarlo goog Grayson Castelli Gxeans Hamdan Kamil Harrow41 Hartina hollow
+  - Tasks: Tick to complete
+- **T2 Supporters #20**
+  - Horge 114 ImWolfin Isaiah Howell Itachi's Vow Izrul74 Jack Courim Jake Dufrene Jake Eaton Jayden Feliciano Jermaine Gordon John John Santiago JonahW107 Jonathan jonathanRL Justin O'Connor Justmike Kaden Miller Kamukura katashiii kdhon8 keung keypup Kidd Rock Kiko Kyle Leasure Le Khoa leviathan Louis Ogiomai LukLau isn't funny
+  - Tasks: Tick to complete
+- **T2 Supporters #21**
+  - M C Macknzbt Manggo 74 Manny Morell Matthew Sanders Meatloaf MetalMan2975 Mhedge Mickey Zager Mlem'n Lime (LB) Nathan Keown Nathan Moronchuk nattopig808 Neer Drag Neo_1029 Nibelkor nicklaus cavanagh NM Norbie Hirst nothingtown Period Pink Panda qkdejrtm Ragor RandomBeans Rashawn McCullough Raven Malcolm Rwen Maratas Salevao Sarma Rutmanis
+  - Tasks: Tick to complete
+- **T2 Supporters #22**
+  - shainee Shark Soonpil Yang Spearton816 spryo StateOfMind Stuff SupcioYt2 SuperBuilder463 Tarin Everett Tea's McGee Th3Horror Thatscool The UFO's Art Basement TheStrawberryWicker Tinbeno Toasted Turtle Totallynotshid Tristan Henry ultradif vagaggaegseg Viola Vito Javarone Voxxy Vyklade wvcz awp Wyatte Hawes Xander Lewis Xu NineDays yolo man
+  - Tasks: Tick to complete
+- **T2 Supporters #23**
+  - Yun Yurii Erdembat Zane 國振 周 死月 DeathMoon 軍幃 艾 鳌 巨 건 이 도곤 유 도끼든키위새 무근 안 상율자 서윤 정 우식 최 준호 서 충 국밥 캍 chris 轩辕 亚洲奶龙大王 blacky chou david silva Joel Bowden Pineapple Man Freddy Wood h7cdr Mr.尼古拉斯 Boneboy emanuel francois Santiago Olmos
+  - Tasks: Tick to complete
+- **T2 Supporters #24**
+  - TheDragonEye Jonathan Burtón Zarco oluwyn 爱发电用户_79678 pf RodrigoYoung Nax3 르밤 현석 오 SanhuaSS Włodzimiesz Czarny Carlos Florez John Swift Massaa MRM Studios MyAmazinSelf Paul Just_Gerdex Eragon Samuel Fajardo freddyboy123 Ziper122 Rafał Rubaj Matheus Lima Causley 13637 A1pine arcana Ashenrawr biotechwarlord FireFly
+  - Tasks: Tick to complete
+- **T2 Supporters #25**
+  - Frozenfire huangfu liunan itsjustkyo Jacob Arceneaux Lance Doyle Luis OppRGH TheSaintlyRamirez Tianyi Tang Tran Van Kim VoLCaNoBoY2061 Wonoh Suk Zachyu 현수 현호 오 Reece Lee Bruh LunaEllis 爱发电用户_nSyR Neon离殇 Wren Z Something Gooner Belamf 68 A SKIPER Justin Reece doyle YiHao
+  - Tasks: Tick to complete
+- **T2 Supporters #26**
+  - Lenny Dumorne ChapLeGamer nils bernard Auzer 旺旺 房石诶多 爱发电用户_SW35 11111 yinxing Tony Gabriel Janssens LiankiTv B1eli cao12 diemoe diemoe94shuai Elca Fate/Grand Legacy Freddye . Full Name Jasper Burd Josue Rocha luckyA . Nerd Attack Nation 古 魚 IWillGetYouNow45 Echo M DandelionZF Diiiik Nanner Javahound
+  - Tasks: Tick to complete
+- **T2 Supporters #27**
+  - Alexandre TIRAND Samuel Bappop AzTimo axeloth B12 rickel Scrub Tooru Miki mrAndersen Emre Kaya Samuli Järvelä Taramiracraft Seppo IMath12 Just Xadox kevin .Pinguin 爱发电用户_JjvX 请输入文本 ICFCable Hans Helium235 Guizin GG thedankfoxy mlg Fixelpos Trung Leonardo Ferreira Ruben Meijer Kyrim 0 Samanta Serpa Danny Phantom 15155656
+  - Tasks: Tick to complete
+- **T2 Supporters #28**
+  - ADeafBoi Adv3ntur0us AJay Hageness Ajeiigbe Johnston Aldatoh alex Alutard Amumu Anagram3k AnemicZombie425 Ava Thayer Azeltorez Belle4life blockvtl Bogdan Dejanu BrandonH Brendan Abdallah Brian Tapias Bubblepanda cow cakecat gaming caleb knight Can can tüfekçi Chris the Edgelord chromosome churrochomper1022 Cinergy92 cl4ud1u411 Cloudy Colin Kwasnik
+  - Tasks: Tick to complete
+- **T2 Supporters #29**
+  - Collin Smith Connor Rosling CosmicKillsSouls CosmicKitten246 Crasd Creativious Custardring Cyo dahon420 Dakota Blake Dante Dirt Dominic Roel DROAKMD Ducky Duncan Shimojima Earl Joshua Viernes Emmalee Russo Epicface Evan Evan Salmons Excel FelixTheCatboy Fernando Pena Franco French Toast Gabriel Ibarra GHT WOLF Giinkie Gin-German
+  - Tasks: Tick to complete
+- **T2 Supporters #30**
+  - Good Day Green Boy1107 Greg Halzerr Hiller Hoover impvt IronForests . Isaiah Maldonado Jacob Hansen Jayden Feng jim Joel G Joel Houseman Joseph Maiah K1NGLEADER katie klein🖤 Klis KurtDaHuman Landon laqnBG lemonmag Levi Bennick Logan Matic Lomcresant Luca Gregston Lwallis101 MAELO RO Mark Dudnyk Mathias
+  - Tasks: Tick to complete
+- **T2 Supporters #31**
+  - Matthew Duque Mike Schmidt mocto megalo MrDeadWalker NEKO nel Newt Nicholas Donazal nii pannn nimble rat No No Norman Rubio OTZ Pascal Sieber Pixl League Prnis Schanz RaufSSen RavensEtcetera Red Eagle Resul Çetinkaya Rt F Ru22 Saggypotato26 Sam Rowlett SamHasPatreon Sandwich225 Seth Knapp Shadowed Eclipse Shay Siege Machine
+  - Tasks: Tick to complete
+- **T2 Supporters #32**
+  - Skye Realm Snafu central T Kesselman Te ku TeaTimeMFS Thatoneguy THYABSOLUTEUNIT Ti Ti TongLeeOnn Tony DiSanto Trevor Trask TsarBrand Tubsey Tyler Sonnier Valdís Gale VenusRainsAcid William Keller X3rxes Xenon Yure! Zn zombotron 子勤 楊 洪偉的 TRPG 蓝吉昌 경렬 백 늘 하 니로 제 시누 최 용균 김
+  - Tasks: Tick to complete
+- **T2 Supporters #33**
+  - 우림 서 좀비뜷어 준호 박 지승 윤 찬식 민 택근 김 트레이너 현우 최
+  - Tasks: Tick to complete
+
+## Advancements
+
+| Advancement | Description | ID |
+|---|---|---|
+| The Abyss | Visit the Abyssal City | `deceasedcraft:building/abyss_district` |
+| Abyss Residential A | Visit Abyss Residential A | `deceasedcraft:building/abyss_district/building_abyssresidentiala` |
+| Abyss Residential B | Visit Abyss Residential B | `deceasedcraft:building/abyss_district/building_abyssresidentialb` |
+| Small Building Mastery | Explore all small buildings! | `deceasedcraft:building/building` |
+| District: Highrise Hotel | Visit the Highrise Hotel District | `deceasedcraft:building/highrise_hotel` |
+| Hotel - A | Goldenrod Suites<br>Enjoy unparalleled views of the Hotel District from your bedroom with floor to ceiling windows.<br>Relax and unwind after a day of adventure in our lounge.<br><br>Dark, modern luxury — a must for the refined traveller. | `deceasedcraft:building/highrise_hotel/building_hotela` |
+| Hotel - B | The Spiral<br>Your choice of our in house pastries provided free-of-charge on checkout!<br><br>Birthday month? You may be entitled to a session at our SAUNA SUITE — with authentic magma rock from the Nether! | `deceasedcraft:building/highrise_hotel/building_hotelb` |
+| Hotel - C |  | `deceasedcraft:building/highrise_hotel/building_hotelc` |
+| Hotel - D | The Galaxy Lounge<br>Now accepting non-hotel customers!<br><br>Indulge in our hand-selected collection of artisan wines — and stand a chance to take a bottle home!<br>Raffle tickets available on purchase of any drink, with a special bonus for overnight bookings! | `deceasedcraft:building/highrise_hotel/building_hoteld` |
+| Premium Clothes Store | CLEARANCE SALE<br>Everything Must Go — Up to 80% Discounts<br><br>Custom Liners Available: Enquire Within | `deceasedcraft:building/highrise_hotel/building_premiumclothstore` |
+| District: Highrise Office | Visit the Highrise Office District | `deceasedcraft:building/highrise_office` |
+| Office - 1A | Visit Office Type 1A | `deceasedcraft:building/highrise_office/building_office1a` |
+| Office - 1B | Visit Office Type 1B | `deceasedcraft:building/highrise_office/building_office1b` |
+| Office - 2A | Visit Office Type 2A | `deceasedcraft:building/highrise_office/building_office2a` |
+| Office - 2B | Visit Office Type 2B | `deceasedcraft:building/highrise_office/building_office2b` |
+| Office - 3A | Visit Office Type 3A | `deceasedcraft:building/highrise_office/building_office3a` |
+| Office - 3B | Visit Office Type 3B | `deceasedcraft:building/highrise_office/building_office3b` |
+| Office - 3C | Visit Office Type 3C | `deceasedcraft:building/highrise_office/building_office3c` |
+| Office - 4 | Visit Office Type 4 | `deceasedcraft:building/highrise_office/building_office4` |
+| Office - 5 | Visit Office Type 5 | `deceasedcraft:building/highrise_office/building_office5` |
+| Bank | Visit the Bank | `deceasedcraft:building/highrise_office/building_officebank` |
+| Police Office | Visit the Police Office | `deceasedcraft:building/highrise_office/building_policeoffice1` |
+| District: Highrise Residential | Visit the Highrise Residential District | `deceasedcraft:building/highrise_residential` |
+| Apartment - A | Visit Apartment Type A | `deceasedcraft:building/highrise_residential/building_apartmentsmalla` |
+| Apartment - A (Damaged) | Visit Apartment Type A (Damaged) | `deceasedcraft:building/highrise_residential/building_apartmentsmallabroken` |
+| Apartment - B | Visit Apartment Type B | `deceasedcraft:building/highrise_residential/building_apartmentsmallb` |
+| Apartment - B (Damaged) | Visit Apartment Type B (Damaged) | `deceasedcraft:building/highrise_residential/building_apartmentsmallbbroken` |
+| Apartment - C | Visit Apartment Type C | `deceasedcraft:building/highrise_residential/building_apartmentsmallc` |
+| Apartment - C (Damaged) | Visit Apartment Type C (Damaged) | `deceasedcraft:building/highrise_residential/building_apartmentsmallcbroken` |
+| Apartment - D | Visit Apartment Type D | `deceasedcraft:building/highrise_residential/building_apartmentsmalld` |
+| District: Retail | Visit the Retail District | `deceasedcraft:building/retail_district` |
+| Clothes Store | Visit the Clothes Store | `deceasedcraft:building/retail_district/building_clothstore` |
+| Fast Food Restaurant | Visit the Fast Food Restaurant | `deceasedcraft:building/retail_district/building_fastfood` |
+| Flower Store | Visit the Flower Store | `deceasedcraft:building/retail_district/building_flowershop` |
+| Hardware Store - CE | Visit the Hardware Store Type CE | `deceasedcraft:building/retail_district/building_hardwarestorece` |
+| Hardware Store - CE (Damaged) | Visit the Hardware Store Type CE (Damaged) | `deceasedcraft:building/retail_district/building_hardwarestorecedamaged` |
+| Hardware Store - IE | Visit the Hardware Store Type IE | `deceasedcraft:building/retail_district/building_hardwarestoreie` |
+| Sushi Restaurant | Visit the Sushi Restaurant | `deceasedcraft:building/retail_district/building_restaurantsushi` |
+| District: Suburb Residential | Visit the Suburb Residential District | `deceasedcraft:building/suburb_residential` |
+| Gas Station |  | `deceasedcraft:building/suburb_residential/building_gasstation` |
+| Suburban House - A | Survivor's Note:<br>Pretty unremarkable. Make sure to check the drawers and crates! | `deceasedcraft:building/suburb_residential/building_residentiala` |
+| Suburban House - B | Survivor's Note:<br>The previous owner of this house seems to have stashed a few crates of vegetables in here. Not sure why they didn't go for canned food. | `deceasedcraft:building/suburb_residential/building_residentialb` |
+| Suburban House - C | Survivor's Note:<br>There's some Create components in the attic. A workshop, maybe? I guess we'll never find out... | `deceasedcraft:building/suburb_residential/building_residentialc` |
+| Suburban House - D | Survivor's Note:<br>A tailor's house, if the sewing machines and wool are any hint. Worth stopping by to pick them up if you don't already have one. | `deceasedcraft:building/suburb_residential/building_residentiald` |
+| The Wasteland | Visit the Wasteland | `deceasedcraft:building/wasteland` |
+| Factory - A | Visit Factory Type A | `deceasedcraft:building/wasteland/building_factorya` |
+| Factory - B | Visit Factory Type B | `deceasedcraft:building/wasteland/building_factoryb` |
+| Factory - C (Damaged) | Visit Factory Type C (Damaged) | `deceasedcraft:building/wasteland/building_factorycdamaged` |
+| Processing Unit | Visit the Processing Unit | `deceasedcraft:building/wasteland/building_processingunita` |
+| Warehouse - A | Visit Warehouse Type A | `deceasedcraft:building/wasteland/building_warehousea` |
+| Warehouse - A (Damaged) | Visit Warehouse Type A (Damaged) | `deceasedcraft:building/wasteland/building_warehouseadamaged` |
+| Warehouse - B | Visit Warehouse Type B | `deceasedcraft:building/wasteland/building_warehouseb` |
+| Warehouse - B (Damaged) | Visit Warehouse Type B (Damaged) | `deceasedcraft:building/wasteland/building_warehousebdamaged` |
+| Wasteland Gas Station | Visit the Wasteland Gas Station | `deceasedcraft:building/wasteland/building_wastelandgasstation` |
+| Urban Exploring | Explore a building! | `deceasedcraft:exploration` |
+| The Abyss | Visit the Abyssal City | `deceasedcraft:large_building/abyss_district` |
+| District: Highrise Hotel | Visit the Highrise Hotel District | `deceasedcraft:large_building/highrise_hotel` |
+| Casino | Double Or Nothing — The King Provides<br>We are proud to announce that the grand finals of the Double Or Nothing tournament will be taking place at The King!<br><br>Sixteen finalists will be facing off in a game of high stakes poker to win the coveted Golden Otter — and they need an audience.<br>The tables will be open right up until the tournament starts; will you be able to win yourself a seat? | `deceasedcraft:large_building/highrise_hotel/multi_casino` |
+| Gallery | The Exotics @ The Gallery<br>Join us today as we exhibit a never-before seen collection of plants and materials from other worlds — graciously donated by our sponsor, ContinuumCorp!<br><br>Want to take one home? Many of these exhibits are scheduled to be up for auction!<br>Directions to the exhibiton are below; we hope to see you there soon! | `deceasedcraft:large_building/highrise_hotel/multi_gallery` |
+| Sunken Clubhouse | Curfew Notice — All Activities Suspended<br>Due to the official declaration of curfew by the military, the Clubhouse must regrettably inform you that all night activities have been put on hold until further notice.<br><br>Do note that our lost and found has been getting increasingly full — uncollected items will be disposed of once the curfew goes into effect. | `deceasedcraft:large_building/highrise_hotel/multi_sunkenclub` |
+| Sunken Monument Park | Monument Renovation Notice<br>Repainting of the "Villager" monument is expected to take two weeks, at which time the statue will be covered and unavailable for photography. <br>We apologize for any inconvenience caused.<br>The park remains open to the public. | `deceasedcraft:large_building/highrise_hotel/multi_sunkenmonumentpark` |
+| The Ring | Opulence. Luxury. A home in the sky.<br><br>Designed by award-winning architect C-70, The Ring defies traditional architectural norms and asserts its own.<br><br>Lounge and enjoy a cool drink in our suspended circular sky garden.<br>Swim among the clouds in our world-record cantilevered infinity pool.<br>Watch the sunrise from the tallest observation deck ever built.<br><br>All this and more — only at The Ring. | `deceasedcraft:large_building/highrise_hotel/multi_thering` |
+| District: Highrise Office | Visit the Highrise Office District | `deceasedcraft:large_building/highrise_office` |
+| Courtyard Office | Coworking Space Now Available<br>Floors 12 — 17<br><br>Tired of working at home? Stuck behind the four walls of a tiny rent-out cubicle? The Courtyard Office is now renting out its top floors for remote workers and small businesses!<br><br>Enjoy breathtaking views above the clouds from our sky lobby at floor 11,  then relax with our full suite of our amenities at our double-decker rooftop lounge and bar.<br><br>With floor-to-ceiling windows and Refined Storage capable workstations, let us take care of the chaff while you focus on what matters to you. | `deceasedcraft:large_building/highrise_office/multi_courtyardofficetower` |
+| Filmworks Tower | Hiring Extras for AvM — Walk in Interview<br>Inclined to spontaneous acts of stylized violence?<br>Solid colored?<br>Suspiciously stick-shaped?<br><br>We might have the acting job for you!<br>Join us and kickstart your career! | `deceasedcraft:large_building/highrise_office/multi_filmworkstower` |
+| The First | Tian He II Supercomputer @ The First<br>Join us as we explore the history, development and use of the Refined Storage system, originally developed by the Redstone Division.<br>Previously closed, The First is now running guided tours of its basement — allowing visitors to take a peek at one of the many <br>supercomputers used for Abyssal research and simulations.<br><br>Limited slots available — Sign up today! | `deceasedcraft:large_building/highrise_office/multi_officethefirst` |
+| Hybrid Timber Tower | HTT Holiday Promotion<br>Come join in the festivities at our mid-floor garden!<br>Treasure hunts, lucky draws and more — with a chance to win an all expenses paid vacation!<br><br>Will you be the one to find the secrets in the Timber Tower? | `deceasedcraft:large_building/highrise_office/multi_timbertower` |
+| Car Workshop | HIRING INTERN MECHANICS<br>Help repair and refurbish vintage vehicles for our clients — learn useful trade skills on the side!<br>Flexible hours; meals included!<br><br>Contact Ford at the number below for enquiries. | `deceasedcraft:large_building/highrise_office/multi_workshop` |
+| District: Highrise Residential | Visit the Highrise Residential District | `deceasedcraft:large_building/highrise_residential` |
+| Small Flat Apartment | LONG TERM STAYS AVAILABLE<br>Rooms available for rent up to 6 months at competitive rates.<br>Found a better deal elsewhere? Contact us — and we'll settle the difference!<br><br>Spire Group - The Traveller's Choice | `deceasedcraft:large_building/highrise_residential/multi_flatapartment` |
+| Large Flat Apartment |  | `deceasedcraft:large_building/highrise_residential/multi_flatlarge` |
+| Medium Flat Apartment | QUARANTINE NOTICE IN EFFECT<br>As per official orders given over public broadcast, all residents are advised to stay indoors and avoid close contact until further notice.<br>Please register a designated member with building management to facilitate easy communication and access to and from the apartment. | `deceasedcraft:large_building/highrise_residential/multi_flatmedium` |
+| Damaged Hospital | NOTICE: Respiratory Ward At Capacity<br>We regret to inform that Respiratory Diseases Ward is currently operating at maximum capacity.<br>Additional patients will no longer be accepted. Transfer to one of our other facilities can be arranged, though due to the existing backlog it is recommended that visitors who are able to travel visit those facilities themselves.<br><br>We apologize for the inconvenience. | `deceasedcraft:large_building/highrise_residential/multi_hospitaldamaged` |
+| Oasis Condominium | Saplings & Stew<br>The Oasis Group is proud to announce the arrival of the Saplings & Stew, headed by the renowned chef Mr. Chuck.<br>His restaurant can be found at the top floor of the condominium, beside the wine and pool lounge.<br><br>Non-residents are welcome to visit by checking in at the lobby and selecting the 28th floor. Do note that access to resident facilities will not be available. | `deceasedcraft:large_building/highrise_residential/multi_oasiscondo` |
+| Police Apartment | Volunteers Required<br>Due to the recent announcement of the curfew and subsequent quarantine, our existing police officers have been overworked and are currently spread too thin.<br>Help us help them — volunteer as a patrolman for your zone today!<br><br>Compensation for your time and curfew exceptions will be provided as benefits. | `deceasedcraft:large_building/highrise_residential/multi_policeapartment` |
+| Taiga Residence | MILITARY QUARANTINE NOTICE<br>Due to an outbreak of the Long Bloom Respiratory Virus (LBRV) in this building, a decontamination team has been dispatched by the military and will be enforcing a strict quarantine until the situation is resolved.<br><br>All residents are to remain in their unit and inform building management, or the stationed officers, of any situations that require exiting the building.<br><br>Orders by military personnel or medical personnel are to be obeyed to the best of your ability. | `deceasedcraft:large_building/highrise_residential/multi_taigaresidence` |
+| Vertical School | NEW SOCIAL DISTANCING REGULATIONS<br>Face masks are now mandatory for all students and faculty under the new pandemic orders.<br>As we look to transitioning to remote learning, classes will continue as usual with staggered schedules.<br><br>Please note that all club and extracurricular activities will be suspended at this time and will need official permission to continue. | `deceasedcraft:large_building/highrise_residential/multi_verticalschool` |
+| Mega Building Mastery | Explore all mega buildings! | `deceasedcraft:large_building/large_building` |
+| District: Retail | Visit the Retail District | `deceasedcraft:large_building/retail_district` |
+| Cafeteria | EVERYTHING MUST GO — BUY 1 FREE 1<br><br>The Cafeteria will reducing operations for the duration of the announced quarantine — so everything must go!<br><br>Cookies, donuts, cakes and more, we'll be selling till the very end, so make sure to catch us in the Retail District before it's all gone! | `deceasedcraft:large_building/retail_district/multi_cafe` |
+| Convenience Store | LIMITED OPERATIONS NOTICE<br>In compliance with quarantine orders, BamlyMart will be operating with limited access until further notice.<br><br>Customers are advised to make their orders online and arrange for delivery. Walk-in customers may be subject to queues to ensure proper social distancing.<br><br>BamlyMart — Convenience At Cost | `deceasedcraft:large_building/retail_district/multi_convenientstore` |
+| Medium Gas Station | Gas N' Go<br>Your one stop shop for snacks, insulation, tools and more!<br><br>New location now open — 25% discount for the first 100 customers! | `deceasedcraft:large_building/retail_district/multi_gasstation` |
+| Gunstore | Do you need more FIREPOWER?<br>Get your GUNS and AMMUNITION at<br>CHARLIE'S ARSENAL<br><br>M249 "The Saw"<br><br>Located at the Retail District! | `deceasedcraft:large_building/retail_district/multi_gunstore` |
+| Hospital | NOTICE: Quarantine Order In Effect<br>In compliance with the quarantine order, visitation hours have been reduced to two (2) hours per day.<br>Visitation bookings can be made up to three weeks in advance through our online portal.<br><br>Do note that visitations are limited to one (1) family member. Please present identification at the front desk on arrival. | `deceasedcraft:large_building/retail_district/multi_hospital` |
+| Terrace Plaza Mall | Spanning 35 chunks and containing over a dozen shops, a food court, a grocer, a furniture shop and community areas, the Terrace Plaza Mall is the crown jewel of the Retail District.<br><br>Don't miss out on exclusive deals — Sign up to be a member today! | `deceasedcraft:large_building/retail_district/multi_terraceplaza` |
+| District: Suburb Residential | Visit the Suburb Residential District | `deceasedcraft:large_building/suburb_residential` |
+| Community Center | NOTICE:<br>Due to the quarantine, all club activities are cancelled until further notice.<br>We apologize for the inconvenience.<br><br>Limited auction of Shulker Shells to take place this Sunday — please register online if interested! | `deceasedcraft:large_building/suburb_residential/multi_communitycenter` |
+| Police Substation | Survivor's Note:<br>Pretty small, but a good place to stock up on pistols and ammunition. <br>Judging from the occasional radio transmission, there might still be people in there. | `deceasedcraft:large_building/suburb_residential/multi_policestation` |
+| Polyclinic | Lung Bloom Serum Now In Stock<br>Please book your vaccinations via the online portal!<br><br>Walk in patients will NOT be accepted! | `deceasedcraft:large_building/suburb_residential/multi_polyclinic` |
+| Suburban House - E | Visit Suburban House Type E | `deceasedcraft:large_building/suburb_residential/multi_residentiale` |
+| Suburban House - F | Visit Suburban House Type F | `deceasedcraft:large_building/suburb_residential/multi_residentialf` |
+| Suburban Survivor House | Survivor's Note:<br>Someone's barricaded themselves in this house. Not sure if they're still in there.<br>The loot might be worth the risk regardless. | `deceasedcraft:large_building/suburb_residential/multi_residentialsurvivor` |
+| The Wasteland | Visit the Wasteland | `deceasedcraft:large_building/wasteland` |
+| C-X Military Complex | Survivor's Note:<br>To think, the most advanced toys of war — completely useless to stop whatever turned the whole world into... whatever this is. <br><br>Well, I'm sure they have some magic world-saving weapons stashed in there somewhere. Shame I can't stay to check it out. | `deceasedcraft:large_building/wasteland/multi_airforcebase` |
+| Abandoned Hangar | Survivor's Note:<br>Strange that the military would just have an empty hangar just sitting around here... Seems to have been abandoned for a long time, even before the whole "end of the world" situation.<br><br>Then again, maybe that's just what they want me to think. I don't have time to dig, I have to move on. | `deceasedcraft:large_building/wasteland/multi_alienresearch` |
+| Foundry | Survivor's Note:<br>The giant arc furnace seems to still work, if you care to take it apart and reassemble it elsewhere.<br>As it stands, I don't have the time or tools to do so.<br><br>I wonder how you'd source the graphite rods needed for it now, though... | `deceasedcraft:large_building/wasteland/multi_arcfurnace` |
+| C-07 Laboratory | Survivor's Note:<br>They say this is where it all started. Where they first went through the portal to the other side. To be fair, it looks pretty pristine for something that spawned the apocalypse.<br><br>Too dangerous for me to enter, at any rate. Maybe someone else will. | `deceasedcraft:large_building/wasteland/multi_laboratory` |
+| Military Base | Survivor's Note:<br>Way too many infected to go in there. I think I head gunshots. Some poor souls might still be alive down there... or maybe these monsters have learned to use guns.<br><br>I'm not staying around to find out. | `deceasedcraft:large_building/wasteland/multi_militarybase` |
+| Military Radio Camp | STATE OF EMERGENCY — SEEK LOCAL AUTHORITIES<br>If you are reading this pamphlet, a large, widespread incident has caused the collapse of all local energency communication channels.<br><br>Recipients are advised to collaborate to seek food, water and shelter until which time communications can be restored. Do not panic.<br><br>Directions to the closest military installation have been included for those able to travel. | `deceasedcraft:large_building/wasteland/multi_militaryradiocamp` |
+| Nuclear Power Plant | Survivor's Note:<br>Welcome to what made the wasteland the wasteland! From what I can tell, the core's wide open — you're going to need every inch of shielding and whatever pills you can chug to stand a chance of getting in there.<br><br>Ugh, even from here my meter's going off. That's all for me. | `deceasedcraft:large_building/wasteland/multi_nuclearpowerplant` |
+| Pumpjack Site | Survivor's Note:<br>There's just enough parts in this factory to put together a working pumpjack, I think. That, and the blueprints needed to make more.<br>Not that we'll be mining oil anytime soon in the apocalypse, but who knows what one could do given enough time... | `deceasedcraft:large_building/wasteland/multi_pumpjack` |
+| Storage Yard | Survivor's Note:<br>There's strange sounds coming from one of the containers. Something big's trapped in there.<br>I'm not going to risk going in there, but a lot of these containers seem to be headed for the Abyss.<br><br>If so, they could have some pretty good resources in them. | `deceasedcraft:large_building/wasteland/multi_storageyard` |
+| Worker Quarters | Survivor's Note:<br>Pretty impressive living quarters for what amounts to a work camp. These guys are lucky to have such a good employer.<br>There seems to be some blueprints for some type of... advanced armor? What were they actually working on?<br><br>I suppose we'll never know... | `deceasedcraft:large_building/wasteland/multi_workerquarters` |
+| deceasedcraft.advancement.title.npc | deceasedcraft.advancement.description.npc | `deceasedcraft:npc` |
+| The Gateway Beyond | Find Alto in the Wasteland | `deceasedcraft:npcs/alto` |
+| The Exhausted Technician | Find Blake in the Highrise Office District | `deceasedcraft:npcs/blake` |
+| The Taste of Freedom | Find Charlie in the Retail District | `deceasedcraft:npcs/charlie` |
+| The Lumberjack Chef | Find Mr Chuck in the Highrise Residential District | `deceasedcraft:npcs/chuck` |
+| The Young Officer | Find Emily Carter in the Suburb Residential District | `deceasedcraft:npcs/emily` |
+| The Long Drive | Find Ford in the Highrise Office District | `deceasedcraft:npcs/ford` |
+| The Old Veteran | Find Gramps Bartley in the Suburb Residential District | `deceasedcraft:npcs/gramps` |
+| The Final Order | Find Jackson in the Wasteland | `deceasedcraft:npcs/jackson` |
+| The Fallen King | Find John Maroon in the Highrise Hotel District | `deceasedcraft:npcs/john` |
+| The Lone Shopkeeper | Find Piko in the Retail District | `deceasedcraft:npcs/piko` |
+| The Curious Doctor | Find Dr.Tyberghein in the Highrise Residential District | `deceasedcraft:npcs/tyberghein` |

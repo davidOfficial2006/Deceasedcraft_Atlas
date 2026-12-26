@@ -1,0 +1,1 @@
+window.WZManual.page(73,"# Blocks and decoration · rocks\n\n[← Back to contents](../../00%20Contents.md)\n\n| Block | How to get | Used in |\n|---|---|---|\n| <a id=\"k-rocks-starfish\"></a>![](../../../../Images/rocks/icons/starfish.webp) **Starfish**<br>`rocks:starfish` | Containers: C-07 Laboratory · basement 1 · Iron Locker 63.71% (×1–3) |  |\n");

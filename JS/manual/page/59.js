@@ -1,0 +1,1 @@
+window.WZManual.page(59,"# Blocks and decoration · lootr\n\n[← Back to contents](../../00%20Contents.md)\n\n| Block | How to get | Used in |\n|---|---|---|\n| <a id=\"k-lootr-lootr-chest\"></a>![](../../../../Images/lootr/icons/lootr_chest.webp) **Loot Chest**<br>`lootr:lootr_chest` | Generates in the world |  |\n");

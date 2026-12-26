@@ -1,0 +1,1 @@
+html,body{margin:0;min-height:100%;background:#f5f8f3;color:#173e35}body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}body:has(dialog[open]){overflow:hidden}#book{display:block}noscript{display:block;padding:25px;font:16px/1.8 system-ui}

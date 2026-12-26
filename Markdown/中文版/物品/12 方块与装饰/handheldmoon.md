@@ -1,0 +1,8 @@
+# 方块与装饰 · handheldmoon
+
+[← 返回目录](../../00%20%E7%9B%AE%E5%BD%95.md)
+
+| 方块 | 获取 | 用途 |
+|---|---|---|
+| <a id="k-handheldmoon-moonlight-lamp"></a>![](../../../../Images/handheldmoon/icons/moonlight_lamp.webp) **月光灯筒**<br>`handheldmoon:moonlight_lamp`<br>槽位： 肩饰 | 工作台（有序）：`A` ![](../../../../Images/minecraft/icons/lapis_lazuli.webp) [青金石](../11%20%E6%9D%90%E6%96%99%E4%B8%8E%E6%9D%82%E9%A1%B9.md#k-minecraft-lapis-lazuli) ×4 + `B` ![](../../../../Images/minecraft/icons/amethyst_shard.webp) [紫水晶碎片](../11%20%E6%9D%90%E6%96%99%E4%B8%8E%E6%9D%82%E9%A1%B9.md#k-minecraft-amethyst-shard) + `C` ![](../../../../Images/handheldmoon/icons/full_moon.webp) [盈月](handheldmoon.md#k-handheldmoon-full-moon) + `D` ![](../../../../Images/minecraft/icons/observer.webp) [侦测器](minecraft.md#k-minecraft-observer) + `E` ![](../../../../Images/minecraft/icons/gold_ingot.webp) [金锭](../11%20%E6%9D%90%E6%96%99%E4%B8%8E%E6%9D%82%E9%A1%B9.md#k-minecraft-gold-ingot) ×2，形状 `ABA/ECE/ADA`<br>箱子：A型公寓 · 地面层 · 橡木抽屉 12.24%、残破的A型公寓 · 地面层 · 橡木抽屉 12.24%、残破的B型公寓 · 地面层 · 橡木抽屉 7.41%、残破的C型公寓 · 地面层 · 白桦木抽屉 7.41%、C型公寓 · 地面层 · 白桦木抽屉 7.41%、B型公寓 · 地面层 · 橡木抽屉 7.41% |  |
+| <a id="k-handheldmoon-full-moon"></a>![](../../../../Images/handheldmoon/icons/full_moon.webp) **盈月**<br>`handheldmoon:full_moon` | 工作台（有序）：`A` ![](../../../../Images/minecraft/icons/quartz.webp) [下界石英](../11%20%E6%9D%90%E6%96%99%E4%B8%8E%E6%9D%82%E9%A1%B9.md#k-minecraft-quartz) ×4 + `B` ![](../../../../Images/minecraft/icons/lapis_lazuli.webp) [青金石](../11%20%E6%9D%90%E6%96%99%E4%B8%8E%E6%9D%82%E9%A1%B9.md#k-minecraft-lapis-lazuli) ×4 + `C` ![](../../../../Images/minecraft/icons/calcite.webp) [方解石](minecraft.md#k-minecraft-calcite)，形状 `ABA/BCB/ABA` | [月光灯筒](handheldmoon.md#k-handheldmoon-moonlight-lamp) |
