@@ -58,6 +58,14 @@ def pack(root,dest):
         if len(names)>6000 or total>1024**3:raise ValueError('超过图鉴上传限制')
         store=name.lower().endswith(('.webp','.png','.jpg','.woff2','.mp4','.m4a','.mp3'))
         z.writestr(name,data,compress_type=zipfile.ZIP_STORED if store else zipfile.ZIP_DEFLATED)
+    # The host frame has an opaque origin. Keep the original audio bytes with
+    # the scene script so playback does not depend on cross-origin media requests.
+    tracks={p.name:p for p in (root/'HTML/media/sounds/story').glob('*.mp3')}
+    embedded=set()
+    def track(match):
+        name=match[1]
+        embedded.add(name)
+        return "'data:audio/mpeg;base64,"+base64.b64encode(tracks[name].read_bytes()).decode('ascii')+"'"
     def source(p):
         return p.read_text(encoding='utf-8-sig')
     catalog=json.loads(source(root/'JS/manual/catalog.js').split('(',1)[1].strip()[:-2])
@@ -70,6 +78,7 @@ def pack(root,dest):
                     if name.startswith(('JS/sync/','Models/Blender/','JS/manual/page/')) or name=='HTML/sw.js':continue
                     if name=='JS/sw.js':continue
                     else:out=next(after+name[len(before):] for before,after in PATHS if name.startswith(before))
+                    if out.startswith('media/sounds/story/') and p.name in tracks:continue
                     if banks.collect(out,p):continue
                     if name=='JS/manual/art.js':
                         art=json.loads(source(p).split('=',1)[1].strip().rstrip(';'))
@@ -79,6 +88,8 @@ def pack(root,dest):
                     elif name.startswith('JS/manual/'):data=p.read_bytes()
                     elif p.suffix in ('.html','.css','.js','.webmanifest','.json'):
                         data=convert(source(p),p.suffix=='.css')
+                        if out.startswith('js/') and './media/sounds/story/' in data:
+                            data=re.sub(r"'\./media/sounds/story/([0-9]+\.mp3)'",track,data)
                         if name=='HTML/index.html':
                             data=data.replace('<script src="./js/app.js">','<script src="./js/asset-loader.js"></script>\n  <script src="./js/app.js">')
                         if './images/' in data:data=banks.inline(data)
@@ -92,6 +103,7 @@ def pack(root,dest):
             # Keep machine-readable source tables with the downloadable package.
             for p in (root/'Markdown/数据源').rglob('*.md'):
                 put(p.relative_to(root).as_posix(),p.read_bytes())
+            if embedded!=tracks.keys() or len(embedded)!=11:raise ValueError('剧情音轨没有与章节一一对应')
             banks.finish()
             # Website revisions are immutable. Use the actual package contents as cache key.
             worker=source(root/'JS/sw.js')
