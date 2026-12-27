@@ -134,7 +134,7 @@ function studio(canvas,readerDrawsFirst=false){
  r.setClearColor(0x050a12);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.shadowMap.autoUpdate=false;
  const group=(parent,x=0,y=0,z=0)=>{const g=new T.Group();g.position.set(x,y,z);parent.add(g);return g};
  const cube=hold(new T.BoxGeometry()),plane=hold(new T.PlaneGeometry()),Vup=V(0,1,0);
- let gone=false,ready=false,t=0,call=0,active=-1,shot=-1,lastShadow=-10,fine=false;
+ let gone=false,ready=false,t=0,call=0,active=-1,shot=-1,fine=false;
  const maps={},materials=new Map(),waits=[],missing=[];
  function refresh(){
   if(!gone&&ready&&!call)call=requestAnimationFrame(()=>{call=0;if(!gone)draw(t,true)})
@@ -399,19 +399,20 @@ function studio(canvas,readerDrawsFirst=false){
   vec3 col=src*count;
   float scale=clamp(size.x/1400.,.43,2.4);
   for(int i=0;i<14;i++){
-   if(lite>1.5||(lite>.5&&i>=5))break;
-   float a=float(i)*2.39996,k=(float(i)+1.)/(lite>.5?5.:14.);
+   if((lite>1.5&&i>=3)||(lite>.5&&i>=5))break;
+   float a=float(i)*2.39996,k=(float(i)+1.)/(lite>1.5?3.:lite>.5?5.:14.);
    vec2 o=vec2(cos(a),sin(a))*px*sqrt(k)*scale;
    float diff=z-depth(u+o*clamp(38./max(.76,z),4.5,19.));
    float w=clamp(z*.024,.05,.38);
    occ+=smoothstep(.11,1.,diff/w)*(1.-smoothstep(1.2,4.7,diff/w));
+   if(blur<.001)continue;
    vec2 at=u+o*blur;
    float f=1.-.91*smoothstep(.16,.84,z-depth(at));
    vec3 smp=texture2D(rgb,at).rgb;
    float a1=f*(1.+min(1.5,max(smp.r,max(smp.g,smp.b)))*.58);
    col+=smp*a1;count+=a1;
   }
-  col=col/count*max(.51,1.-occ*(lite>.5?.108:.043));
+  col=col/count*max(.51,1.-occ*(lite>1.5?.18:lite>.5?.108:.043));
   col+=effect.x*bloom();
   col+=integral(light1,ray,len)*lightTint1+integral(light2,ray,len)*lightTint2;
   if(effect.y>.001)col+=scattering(ray,len)*effect.y;
@@ -1109,7 +1110,7 @@ function studio(canvas,readerDrawsFirst=false){
     const obj=nodes[i];mesh.setMatrixAt(i,matrix.multiplyMatrices(baseInverse,obj.matrixWorld));
     empty.add(obj.parent);obj.removeFromParent()
    }
-   mesh.computeBoundingSphere();root.add(mesh)
+   mesh.computeBoundingSphere();budget.boxes(mesh);root.add(mesh)
   }
   for(const group of empty){
    for(let g=group;g&&g!==root&&!moving.has(g)&&!g.children.length;){
@@ -5052,11 +5053,7 @@ return geometry})();
  if(stagePick.includes(-1))throw Error('Unknown location');
  batches();for(const g of stage)batchSet(g,moving);
  fusePeople();
- // Matrices of off-camera sets and their static children can wait for the next cut.
- for(const g of stage){
-  const update=g.updateMatrixWorld;
-  g.updateMatrixWorld=function(force){if(this.visible)update.call(this,force)}
- }
+ budget.prepare(scene,stage,cube,hold);
  let pendingUpload=null;
  function prepareNext(){
   if(gone||fine)return;
@@ -5111,14 +5108,14 @@ return geometry})();
    if(gone||fine||r.info!==info||r.getContext().isContextLost())return;
    const now=performance.now(),budget=deadline?.timeRemaining()??6;
    const until=now+min(8,max(2.2,budget*.45));
-   if(active!==0||now-start>=2800){draws.length=0;programs.clear()}
+   if(active!==stagePick[0]||now-start>=2800)draws.length=0;
    if(!compiled){
     const view=r.getRenderTarget();r.setRenderTarget(rt);
     try{
      if(first.length)r.compile(first.shift(),cam,scene);
      else{
       compiled=true;
-      if(active===0)prepareDepth();
+      if(active===stagePick[0])prepareDepth();
       for(const p of info.programs)programs.add(p);
       scene.traverse(o=>{if(o.material)for(const mat of [].concat(o.material)){
        add(mat.map);add(mat.emissiveMap);add(mat.alphaMap);
@@ -5138,12 +5135,14 @@ return geometry})();
     if(later.length&&performance.now()<until){
      const view=r.getRenderTarget();r.setRenderTarget(rt);
      try{
-      while(later.length&&performance.now()<until)r.compile(later.shift(),cam,scene)
+      const n=info.programs.length;
+      while(later.length&&performance.now()<until)r.compile(later.shift(),cam,scene);
+      for(let j=n;j<info.programs.length;j++)programs.add(info.programs[j])
      }finally{r.setRenderTarget(view)}
     }
     for(let n=0;n<32&&upcoming.length&&performance.now()<until;n++)r.initTexture(upcoming.shift())
    }
-   if(!compiled||upcoming.length||draws.length||later.length)queue()
+   if(!compiled||upcoming.length||draws.length||later.length||(programs.size&&now-start<9000))queue()
   }
   function queue(){const id=idle(upload);pendingUpload=()=>cancel(id)}
   queue()
@@ -5180,9 +5179,7 @@ return geometry})();
  function draw(sec,forced=false){
   if(gone||r.getContext().isContextLost()||!budget.begin(forced))return;
   const [i,which]=showFrame(sec);
-  const need=fine||forced||active!==which||shot!==i||abs(t-lastShadow)>budget.cadence(.081);
-  r.shadowMap.needsUpdate=need;
-  if(need)lastShadow=t;
+  budget.shadows(r,sun,keyLight,t,.081,fine||forced||active!==which||shot!==i);
   shot=i;active=which;
   budget.cull(r,cam,fine);
   r.setRenderTarget(rt);r.render(scene,cam);expose(which);budget.end()

@@ -2,14 +2,20 @@
 (()=>{
  'use strict';
  const loads=new Map();
+ let failedHint='';
+ function scriptPath(key){
+  const target=key.startsWith('data/')?'../JS/data/'+key.slice(5)+'.js':
+    key==='manual/art'?'../JS/manual/art.js':'../JS/'+key+'.js';
+  const url=target+(window.WZ_STATION?'?wzrev='+window.WZ_STATION.revision:'');
+  // Chromium can reuse a failed preload for the next script with the same URL.
+  return key===failedHint?url+(url.includes('?')?'&':'?')+'wzretry=1':url
+ }
  function load(key){
   if(loads.has(key))return loads.get(key);
   const file=(key.startsWith('data/')?'':'js/')+key+'.js';
-  const target=key.startsWith('data/')?'../JS/data/'+key.slice(5)+'.js':
-    key==='manual/art'?'../JS/manual/art.js':'../JS/'+key+'.js';
   const job=(async()=>{
    const script=document.createElement('script');
-   const url=window.WZPack?await WZPack.script(file):target+(window.WZ_STATION?'?wzrev='+window.WZ_STATION.revision:'');
+   const url=window.WZPack?await WZPack.script(file):scriptPath(key);
    try{
     await new Promise((ok,no)=>{
      script.onload=ok;script.onerror=()=>{window.WZStationCheck?.();no(new Error('无法加载 '+file))};
@@ -29,14 +35,15 @@
    art:['data/beta-art','WZ_ART']
  };
  const mounted=key=>!!window[documents[key][1]];
+ async function readData(k){
+    await load(documents[k][0]);
+    if(!mounted(k)){loads.delete(documents[k][0]);throw Error('无法读取 '+documents[k][0])}
+ }
  function requireData(keys){
     if(keys.includes('craft')&&!keys.includes('manual'))keys=[...keys,'manual'];
     const missing=keys.filter(k=>!mounted(k));
     if(!missing.length)return null;
-    return Promise.all(missing.map(async k=>{
-      await load(documents[k][0]);
-      if(!mounted(k)){loads.delete(documents[k][0]);throw Error('无法读取 '+documents[k][0])}
-    }))
+    return Promise.all(missing.map(readData))
  }
  // Hubs and lists read the bundled guide. Only details that use recipes
  // should wait for the cookbook, vehicle schematics and item art index.
@@ -220,5 +227,54 @@
    try{frame.contentWindow?.wzRetire?.()}catch(_){/* separate file origins */ }
   }
  }
+ // Fetch one script at low priority, then wait for another quiet frame to
+ // execute it. A click can use the browser's preload and load() immediately.
+ async function warmDetails(){
+  const limited=()=>navigator.connection?.saveData||['slow-2g','2g'].includes(navigator.connection?.effectiveType);
+  if(limited())return;
+  const events=new AbortController();
+  let quietAt=performance.now()+900;
+  const hold=()=>{quietAt=performance.now()+550};
+  for(const type of ['pointerdown','keydown','scroll','hashchange']){
+   window.addEventListener(type,hold,{passive:true,capture:true,signal:events.signal})
+  }
+  function busy(){
+   if(active?.isConnected||document.querySelector('#garage-frame,button.film-cover:disabled'))return true;
+   const film=document.querySelector(selectors);
+   return film&&(film.dataset.ready!=='true'||film.shadowRoot?.querySelector('.playing'))
+  }
+  const idle=()=>new Promise(resolve=>{
+   function check(deadline){
+    if(document.hidden){document.addEventListener('visibilitychange',schedule,{once:true});return}
+    if(performance.now()<quietAt||pendingHash||busy()||
+       (deadline&&!deadline.didTimeout&&deadline.timeRemaining()<4)){setTimeout(schedule,350);return}
+    resolve()
+   }
+   function schedule(){
+    if(window.requestIdleCallback)requestIdleCallback(check,{timeout:750});
+    else setTimeout(check,60)
+   }
+   schedule()
+  });
+  try{
+   for(const k of ['craft','cars','manual']){
+    await idle();
+    if(limited()||!navigator.onLine)return;
+    const key=documents[k][0];
+    if(mounted(k)||loads.has(key))continue;
+    const link=document.createElement('link');
+    if(!window.WZPack&&/^https?:$/.test(location.protocol)&&link.relList.supports?.('preload')){
+     link.rel='preload';link.as='script';link.fetchPriority='low';link.href=scriptPath(key);
+     await new Promise((ok,no)=>{link.onload=ok;link.onerror=()=>{failedHint=key;no()};document.head.append(link)})
+       .finally(()=>link.remove());
+     await idle();
+    }
+    if(!mounted(k))await readData(k)
+   }
+  }catch{
+   // Speculative failures are silent. A real navigation will retry normally.
+  }finally{events.abort()}
+ }
+ window.addEventListener('load',warmDetails,{once:true});
  window.WZModules={observe,leave,load,requireData,after};
 })();

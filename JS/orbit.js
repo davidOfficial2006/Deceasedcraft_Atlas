@@ -137,7 +137,7 @@ function studio(canvas){
  r.setClearColor(0x050a12);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.shadowMap.autoUpdate=false;
  const group=(parent,x=0,y=0,z=0)=>{const g=new T.Group();g.position.set(x,y,z);parent.add(g);return g};
  const cube=hold(new T.BoxGeometry()),plane=hold(new T.PlaneGeometry()),Vup=V(0,1,0);
- let gone=false,ready=false,t=0,call=0,active=-1,shot=-1,lastShadow=-10,fine=false;
+ let gone=false,ready=false,t=0,call=0,active=-1,shot=-1,fine=false;
  const maps={},materials=new Map(),waits=[],missing=[];
  function refresh(){
   if(!gone&&ready&&!call)call=requestAnimationFrame(()=>{call=0;if(!gone)draw(t,true)})
@@ -427,19 +427,20 @@ function studio(canvas){
   vec3 col=src*count;
   float scale=clamp(size.x/1400.,.43,2.4);
   for(int i=0;i<14;i++){
-   if(lite>1.5||(lite>.5&&i>=5))break;
-   float a=float(i)*2.39996,k=(float(i)+1.)/(lite>.5?5.:14.);
+   if((lite>1.5&&i>=3)||(lite>.5&&i>=5))break;
+   float a=float(i)*2.39996,k=(float(i)+1.)/(lite>1.5?3.:lite>.5?5.:14.);
    vec2 o=vec2(cos(a),sin(a))*px*sqrt(k)*scale;
    float diff=z-depth(u+o*clamp(38./max(.76,z),4.5,19.));
    float w=clamp(z*.024,.05,.38);
    occ+=smoothstep(.11,1.,diff/w)*(1.-smoothstep(1.2,4.7,diff/w));
+   if(blur<.001)continue;
    vec2 at=u+o*blur;
    float f=1.-.91*smoothstep(.16,.84,z-depth(at));
    vec3 smp=texture2D(rgb,at).rgb;
    float a1=f*(1.+min(1.5,max(smp.r,max(smp.g,smp.b)))*.58);
    col+=smp*a1;count+=a1;
   }
-  col=col/count*max(.51,1.-occ*(lite>.5?.108:.043));
+  col=col/count*max(.51,1.-occ*(lite>1.5?.18:lite>.5?.108:.043));
   col+=effect.x*bloom();
   col+=integral(light1,ray,len)*lightTint1+integral(light2,ray,len)*lightTint2;
   col+=shafts(ray,len)*vec3(.0026,.0065,.0119)*effect.y;
@@ -956,7 +957,7 @@ const lightPos=V(),temp=V();
     const obj=nodes[i];mesh.setMatrixAt(i,matrix.multiplyMatrices(baseInverse,obj.matrixWorld));
     empty.add(obj.parent);obj.removeFromParent()
    }
-   mesh.computeBoundingSphere();root.add(mesh)
+   mesh.computeBoundingSphere();budget.boxes(mesh);root.add(mesh)
   }
   for(const group of empty){
    for(let g=group;g&&g!==root&&!moving.has(g)&&!g.children.length;){
@@ -1597,6 +1598,13 @@ const lightPos=V(),temp=V();
  const controls=(()=>{
   const planeScene=new T.Scene(),obj=new T.OrthographicCamera(-1,1,1,-1,0,2);
   const sheet=document.createElement('canvas');sheet.width=1752;sheet.height=733;
+  // Display the native interface above the film without uploading its entire
+  // canvas into WebGL every frame. Keep the texture path for frame export.
+  const overlay=canvas.closest('.screen');
+  if(overlay){
+   sheet.style.cssText='position:absolute;inset:0;pointer-events:none';
+   sheet.setAttribute('aria-hidden','true');sheet.hidden=true;canvas.after(sheet)
+  }
   const pen=sheet.getContext('2d'),texture=hold(new T.CanvasTexture(sheet));texture.colorSpace=T.SRGBColorSpace;
   texture.magFilter=T.LinearFilter;texture.minFilter=T.LinearFilter;texture.generateMipmaps=false;
   const mat=hold(new T.MeshBasicMaterial({map:texture,transparent:true,depthWrite:false,depthTest:false}));
@@ -1621,6 +1629,8 @@ const lightPos=V(),temp=V();
   }
   return function overlays(){
    const disk=t>=25.83&&t<28.72,grid=t>=32.36&&t<35.59;
+   const composite=overlay&&!fine;
+   if(overlay)sheet.hidden=!composite||(!disk&&!grid);
    if(!disk&&!grid)return;
    const en=window.WZPrefs?.state.lang==='en',u=disk?t-25.83:t-32.36;
    const d=disk?2.89:3.23;
@@ -1659,6 +1669,7 @@ const lightPos=V(),temp=V();
     writeLine(en?'1k Disk':'1k 存储磁盘',103.5,60.3,'#e9fdff',7.43);
     writeLine('0 / 1,000',103.5,70.5,'#89e6ff',6.95)
    }
+   if(composite)return;
    texture.needsUpdate=true;r.autoClear=false;r.render(planeScene,obj);r.autoClear=true
   }
  })();
@@ -1709,6 +1720,7 @@ const lightPos=V(),temp=V();
   un.dist.value=focus||V(...from).distanceTo(V(...to));
   un.strength.value=aperture
  }
+ budget.prepare(scene,stage,cube,hold);
  function draw(sec,forced=false){
   if(gone||r.getContext().isContextLost()||!budget.begin(forced))return;
   t=max(0,min(plan.duration,sec));
@@ -1732,10 +1744,10 @@ const lightPos=V(),temp=V();
   lens(section,run);
   un.white.value=.462*eventFlash(t);
   un.opacity.value=ramp(t,0,.552)*(1-ramp(t,49.56,plan.duration));
-  if(fine||forced||active!==which||shot!==i||abs(t-lastShadow)>budget.cadence(.079)){r.shadowMap.needsUpdate=true;lastShadow=t}
+  budget.shadows(r,sun,keyLight,t,.079,fine||forced||active!==which||shot!==i);
   shot=i;active=which;
   budget.cull(r,cam,fine);
-  r.setRenderTarget(rt);r.render(scene,cam);expose(which===2?4:which===4?5:which);budget.end();controls()
+  r.setRenderTarget(rt);r.render(scene,cam);expose(which===2?4:which===4?5:which);controls();budget.end()
  }
 
  let lastWidth=0,lastHeight=0,lastScale=0,lastLite=null;

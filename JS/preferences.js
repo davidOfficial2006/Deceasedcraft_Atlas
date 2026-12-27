@@ -92,33 +92,39 @@
  // Film quality is per player. Never overwrite a saved choice or the garage settings.
  function filmBudget(gl,resize,T){
   const maxLevel=()=>profile()==='high'?3:profile()==='balanced'?2:1;
-  let selected=state.quality,level=maxLevel(),start=0,count=0,fast=0,fence;
-  function reset(){start=count=fast=0}
-  function release(){if(fence){gl.deleteSync(fence);fence=null}}
+  let selected=state.quality,level=maxLevel(),start=0,count=0,longest=0,last=0,fast=0,slow=0;
+  const queue=[];
+  function reset(){start=last=count=longest=fast=slow=0}
+  function release(){while(queue.length)gl.deleteSync(queue.shift())}
   function begin(forced){
-   if(forced)reset();
-   // Never wait synchronously or enqueue more film frames behind a busy GPU.
-   if(fence&&!forced&&gl.clientWaitSync(fence,0,0)===gl.TIMEOUT_EXPIRED)return false;
-   release();
-   if(forced||selected!=='auto')return true;
+   if(forced){reset();release();return true}
+   // Let the GPU finish the preceding frame while the CPU prepares the next.
+   // If both slots are occupied, keep the audio clock and skip only this draw.
+   if(queue.length===2){
+    if(gl.clientWaitSync(queue[0],0,0)===gl.TIMEOUT_EXPIRED)return false;
+    gl.deleteSync(queue.shift())
+   }
+   if(selected!=='auto')return true;
    const now=performance.now();
-   if(!start){start=now;return true}
+   if(!start){start=last=now;return true}
+   longest=Math.max(longest,now-last);last=now;
    const elapsed=now-start;
-   ++count;
-   if(elapsed<850||count<2)return true;
-   const ms=elapsed/count;
-   fast=ms<23?fast+1:0;
-   const next=ms>38?Math.max(0,level-(ms>70?2:1)):fast>=5?Math.min(maxLevel(),level+1):level;
-   count=0;start=now;
+   if(++count<3||elapsed<900)return true;
+   // Discard one transient shader/scene upload. At a 30 Hz cap a steady
+   // 33 ms interval is sufficient to climb back to the original quality.
+   const ms=(elapsed-longest)/(count-1);
+   fast=ms<35?fast+1:0;
+   slow=ms>39?slow+1:0;
+   const next=slow>=2?Math.max(0,level-1):fast>=4?Math.min(maxLevel(),level+1):level;
+   count=longest=0;start=now;
    if(next!==level){level=next;reset();resize(false)}
    return true
   }
-  // Large static box batches span entire sets. When shadows are off, camera
-  // culling cannot remove an off-screen caster needed by a visible surface.
-  const batches=[],clip=new T.Matrix4(),frustum=new T.Frustum();
-  let clipped=false;
+  // Only opaque, fixed batches register here. Restore the full set for
+  // shadow passes, since offscreen blocks can cast a visible shadow.
+  const batches=[],clip=new T.Matrix4(),matrixView=new T.Matrix4(),frustum=new T.Frustum();
   function boxes(mesh){
-   if(mesh.count<96||mesh.material.transparent)return;
+   if(mesh.count<96||mesh.material.transparent||Array.isArray(mesh.material))return;
    const source=mesh.instanceMatrix.array.slice(),spheres=new Float32Array(mesh.count*4);
    const box=new T.Sphere(),matrix=new T.Matrix4();
    if(!mesh.geometry.boundingSphere)mesh.geometry.computeBoundingSphere();
@@ -127,47 +133,122 @@
     box.copy(mesh.geometry.boundingSphere).applyMatrix4(matrix);
     box.center.toArray(spheres,i*4);spheres[i*4+3]=box.radius
    }
-   batches.push({mesh,source,spheres,box})
+   const indices=new Uint32Array(mesh.count);
+   for(let i=0;i<indices.length;i++)indices[i]=i;
+   batches.push({mesh,source,spheres,box,indices})
+  }
+  function visible(node){
+   while(node&&node.visible)node=node.parent;
+   return !node
   }
   function cull(renderer,camera,fine){
-   const enabled=level===0&&!fine;
-   renderer.shadowMap.enabled=!enabled;
-   if(!enabled&&!clipped)return;
-   clipped=enabled;
-   if(enabled)camera.updateMatrixWorld();
-   for(const {mesh,source,spheres,box} of batches){
+   camera.updateMatrixWorld();
+   clip.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse);
+   for(const {mesh,source,spheres,box,indices} of batches){
+    if(!visible(mesh))continue;
     const attr=mesh.instanceMatrix;
-    if(!enabled){
-     attr.array.set(source);mesh.count=source.length/16;attr.needsUpdate=true;
+    if(fine||(renderer.shadowMap.needsUpdate&&mesh.castShadow)){
+     if(mesh.count!==indices.length){
+      attr.array.set(source);mesh.count=indices.length;attr.needsUpdate=true;
+      for(let i=0;i<indices.length;i++)indices[i]=i
+     }
      continue
     }
-    let parent=mesh;
-    while(parent&&parent.visible)parent=parent.parent;
-    if(parent)continue;
     mesh.updateWorldMatrix(true,false);
-    clip.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse).multiply(mesh.matrixWorld);
-    frustum.setFromProjectionMatrix(clip);
-    let count=0;
-    for(let i=0;i<spheres.length;i+=4){
+    frustum.setFromProjectionMatrix(matrixView.multiplyMatrices(clip,mesh.matrixWorld));
+    let count=0,dirty=false;
+    for(let j=0;j<indices.length;j++){
+     const i=j*4;
      box.center.fromArray(spheres,i);box.radius=spheres[i+3];
      if(!frustum.intersectsSphere(box))continue;
-     for(let k=0;k<16;k++)attr.array[count*16+k]=source[i*4+k];
+     if(indices[count]!==j){
+      indices[count]=j;dirty=true;
+      for(let k=0;k<16;k++)attr.array[count*16+k]=source[j*16+k]
+     }
      count++
     }
-    mesh.count=count;attr.needsUpdate=true
+    mesh.count=count;
+    if(dirty)attr.needsUpdate=true
    }
   }
-  return {begin,reset,release,boxes,cull,
-   end(){if(gl.fenceSync)fence=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0)},
+  // Repeated props (street lamps, debris, machinery) can have animated
+  // parents. Keep their transforms and visibility, draw equal cubes together.
+  function prepare(scene,stage,cube,hold){
+   const groups=[];
+   for(const root of stage){
+    const update=root.updateMatrixWorld;
+    root.updateMatrixWorld=function(force){if(this.visible)update.call(this,force)};
+    const props=new Map();
+    root.traverse(o=>{
+     if(o.geometry!==cube||o.children.length||o.layers.mask!==1||o.renderOrder||
+        o.isSkinnedMesh||o.instanceColor||o.instanceMatrix?.count>16||o.customDepthMaterial)return;
+     const m=o.material;
+     if(!m.isMeshLambertMaterial||m.transparent||m.onBeforeCompile!==T.Material.prototype.onBeforeCompile)return;
+     const key=m.id*4+2*o.castShadow+Number(o.receiveShadow);
+     if(!props.has(key))props.set(key,[]);
+     props.get(key).push(o)
+    });
+    for(const nodes of props.values()){
+     if(nodes.length<8)continue;
+     const n=nodes.reduce((a,o)=>a+(o.isInstancedMesh?o.instanceMatrix.count:1),0);
+     const batch=hold(new T.InstancedMesh(cube,nodes[0].material,n));
+     batch.castShadow=nodes[0].castShadow;batch.receiveShadow=nodes[0].receiveShadow;
+     batch.frustumCulled=false;batch.instanceMatrix.setUsage(T.DynamicDrawUsage);
+     scene.add(batch);groups.push({root,nodes,batch})
+    }
+   }
+   if(!groups.length)return;
+   const local=new T.Matrix4(),world=new T.Matrix4();
+   // Three has already updated the world matrices here, before either pass.
+   scene.onBeforeRender=(renderer,_,camera)=>{
+    frustum.setFromProjectionMatrix(clip.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse));
+    for(const {root,nodes,batch} of groups){
+     batch.visible=false;
+     if(!root.visible)continue;
+     let n=0;
+     const shadows=renderer.shadowMap.needsUpdate&&batch.castShadow;
+     for(const o of nodes){
+      if(o.material!==batch.material){o.layers.enable(0);continue}
+      o.layers.disableAll();
+      if(!visible(o)||(!shadows&&!frustum.intersectsObject(o)))continue;
+      if(!o.isInstancedMesh){batch.setMatrixAt(n++,o.matrixWorld);continue}
+      for(let i=0;i<o.count;i++){
+       o.getMatrixAt(i,local);batch.setMatrixAt(n++,world.multiplyMatrices(o.matrixWorld,local))
+      }
+     }
+     batch.count=n;batch.visible=n>0;
+     if(n)batch.instanceMatrix.needsUpdate=true
+    }
+   }
+  }
+  // Split the two depth passes across different frames. Cuts, seeks,
+  // newly allocated maps and frame export still refresh both immediately.
+  let sunAt=-1,keyAt=-1;
+  function shadows(renderer,sun,key,time,interval,force){
+   const a=sun.shadow,b=key.shadow;
+   a.autoUpdate=b.autoUpdate=false;
+   const full=force||!a.map||!b.map||time<sunAt||time<keyAt;
+   const period=Math.max(interval,[.32,.20,.135,0][level]);
+   // If a frame took longer than an entire cycle, serve the older
+   // light first so the other shadow cannot get stuck on a slow GPU.
+   if(full||(time-sunAt>=period&&(selected!=='auto'||keyAt>=sunAt))){
+    a.needsUpdate=true;sunAt=time;
+    if(full||selected!=='auto'){b.needsUpdate=true;keyAt=time}
+   }else if(selected==='auto'&&keyAt<=sunAt&&time-sunAt>=period*.5){
+    b.needsUpdate=true;keyAt=time
+   }
+   renderer.shadowMap.needsUpdate=a.needsUpdate||b.needsUpdate
+  }
+  return {begin,reset,release,boxes,cull,prepare,shadows,
+   end(){if(gl.fenceSync){const f=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0);if(f)queue.push(f)}},
    get level(){return level},
    ratio(base,w,h){
     if(selected!==state.quality){selected=state.quality;level=maxLevel();reset()}
     if(selected!=='auto')return ratio(base,w,h);
     level=Math.min(level,maxLevel());
-    return Math.min(base,Math.sqrt([155000,330000,610000,990000][level]/(w*h)))
+    return Math.min(devicePixelRatio||1,2.38,Math.sqrt([575000,825000,1150000,1650000][level]/(w*h)))
    },
-   shadow(base){return selected==='auto'?Math.min(base,[256,384,512,1024][level]):shadow(base)},
-   cadence(normal){return Math.max(normal,[.45,.24,.15,0][level])}
+   shadow(base){return selected==='auto'?Math.min(base,[512,640,896,1280][level]):shadow(base)}
   }
  }
  function watchFilm(canvas,stop,signal){
