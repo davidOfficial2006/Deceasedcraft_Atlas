@@ -1,6 +1,7 @@
 """Build interactive data and offline chapters from the Markdown tree. Python 3.10+."""
 import argparse, collections, hashlib, json, os, re, sys, time, zipfile
 from pathlib import Path
+from interactive import load_interactive, place_containers, render_craft
 from archive_vehicles import archive_vehicles
 from schema import load, rows, GROUPS, key, apply_values, update_difficulty, dump, export_docs, GUN, ATTRS
 
@@ -224,7 +225,7 @@ def sync_loot(db,docs,ids,items,excluded,audit,icons):
     for region in regions:
         for b in region['buildings']:
             bus=region['id']=='street' and b['name'].endswith('-校车')
-            by_id[b['id'],bus]=b
+            by_id[b['id'].removesuffix('~bus'),bus]=b
             b['parts']=[]
     seen=set()
     parts={}
@@ -558,7 +559,7 @@ def compile_site(root):
         aliases=json.loads(z.read('art-map.json'))
         old_items=json.loads(z.read('item-ids.json'))
         original=json.loads(z.read('stats.json'))
-        vehicles=z.read('vehicles.json')
+    vehicles,tiles=load_interactive(db,heads)
     excluded={k for k,state in status.items() if state=='已移除'} | (old_items.keys()-items.keys())
     for k,(mode,_) in controls.items():
         if k not in items:audit.note('规则没有物品',k,'','物品表没有该 ID')
@@ -640,7 +641,10 @@ def compile_site(root):
         bench['shareGuns']=[k if k in bench['guns'] else None for k in bench['shareGuns']]
     # DCTweaks 5.11.23 Lost Cities palettes. Table overrides disambiguate identical block names.
     icons=json.loads(read(Path(__file__).with_name('container-blocks.json')))
+    import copy
+    stock=copy.deepcopy(db['loot'])
     sync_loot(db,docs,ids,items,excluded,audit,icons)
+    db['loot']=place_containers(stock,db['loot'])
     excluded.update("gun:"+ident for ident in hidden_guns)
     sync_recipes(db,docs,ids,items,excluded,audit)
     anchors=set()
@@ -695,9 +699,12 @@ def compile_site(root):
     db['guides']['blackRoom']=room
     for file in ('CSS/jei.css','JS/jei.js','HTML/index.html'):
         if (root/file).is_file():digest.update((root/file).read_bytes())
-    digest.update((root/'JS/pages/garage.js').read_bytes())
+    for folder,pattern in [('JS','*.js'),('JS/pages','*.js'),('CSS','*.css')]:
+        for asset in sorted((root/folder).glob(pattern)):
+            if asset.name not in ('sw.js','english.js','app.js'):
+                digest.update(asset.name.encode()+hashlib.sha256(asset.read_bytes()).digest())
     for name,obj in db.items():
-        put('JS/data/'+name+'.js',heads[name]+dump(obj)+';')
+        put('JS/data/'+name+'.js',render_craft(obj,tiles) if name=='craft' else heads[name]+dump(obj)+';')
     put('HTML/枪械数据表.html',gun_table(root,db))
     put('JS/data/vehicle-build.js',vehicle_data(root,db,items,docs,ids,vehicles,audit))
     app=read(root/'JS/app.js')
@@ -772,7 +779,9 @@ def compile_site(root):
     old_art.update(pics)
     put('JS/manual/art.js','window.WZItemArt='+dump(dict(sorted(old_art.items())))+';')
 
+    # The beta ships model renders in Images/web. MD overrides remain under Images/<mod>.
     for old,source in sorted(aliases.items()):
+        if (root/'Images/web'/old.removeprefix('images/')).exists():continue
         p=root/'Images'/source.removeprefix('assets/')
         if p.is_file():put('Images/web/'+old.removeprefix('images/'),p.read_bytes())
         else:audit.note('缺少图片',source,old,'保留现有网页图片')

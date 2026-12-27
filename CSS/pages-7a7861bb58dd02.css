@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'Fusion Pixel';
+  src: url('../CSS/fonts/fusion-pixel-10px-monospaced-latin.otf.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F, U+20A0-20CF;
+}
+@font-face {
+  font-family: 'Fusion Pixel';
+  src: url('../CSS/fonts/fusion-pixel-10px-monospaced-zh_hans.otf.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+}html,body,body *:not(svg,svg *){font-family:"Fusion Pixel","Microsoft YaHei",monospace!important;letter-spacing:0!important;font-synthesis:none!important}

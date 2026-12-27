@@ -1,0 +1,118 @@
+#slotLayer{position:absolute;inset:0;z-index:5;overflow:hidden;pointer-events:none;user-select:none}
+#slotLayer[hidden],#slotPager[hidden],#slotIndex,.pending #slotLines,.pending #slotPins{display:none!important}
+#slotLayer button{pointer-events:auto;touch-action:manipulation;cursor:pointer;margin:0;min-width:0;font-size:calc(14px * var(--wz-k,1))}
+#slotTools{position:absolute;inset:6px 6px auto;display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:calc(13px * var(--wz-k,1));color:#fff}
+#slotTools>span,#slotPager{background:#111b23cd;padding:6px 9px;line-height:1.35;text-shadow:1px 1px #111}
+#slotTools button{background:var(--bar,#362827);color:#fff;height:30px;padding:2px 10px}
+#slotTools #slotPager{display:flex;align-items:center;padding:0;gap:7px}
+#slotPager b{min-width:34px;text-align:center;font-variant-numeric:tabular-nums}
+#slotPager button{font-size:calc(19px * var(--wz-k,1));min-width:33px}
+#slotLines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#slotLines g,.slotTag{--pin:#8bf9dc}
+#slotLayer .out{--pin:#ffd486}
+#slotLayer .fixed{--pin:#c4cfea}
+#slotLayer :is(.selected,.peek,[aria-pressed=true]){--pin:#fff897}
+#slotLines path{fill:none;stroke:var(--pin);stroke-width:1.22;stroke-linejoin:round}
+#slotLines .out path:nth-child(2){stroke-dasharray:3 2}
+#slotLines path:first-child{stroke:#12181896;stroke-width:3}
+#slotLines circle{stroke:var(--pin);fill:#142025cc;stroke-width:1.25}
+#slotLines circle+circle{fill:var(--pin);stroke:none}
+#slotLines :is(.selected,.peek) path:nth-child(2){stroke-width:2;stroke-dasharray:none}
+#slotLines :is(.selected,.peek) circle:first-of-type{r:8px;stroke-width:2}
+#slotLayer:has(.peek) #slotLines g:not(.peek),#slotLayer:has(.selected):not(:has(.peek)) #slotLines g:not(.selected){opacity:.48}
+#slotLayer .slotTag{display:flex;position:absolute;transform:translateY(-50%);align-items:center;justify-content:flex-start;gap:6px;width:var(--pinW);height:33px;background:#102027eb;color:white;font-weight:400;border:1px solid var(--pin);padding:3px 7px;white-space:nowrap}
+.slotTag b{color:var(--pin);font-size:calc(13px * var(--wz-k,1));line-height:1.1;font-variant-numeric:tabular-nums;font-weight:500}
+.slotTag span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+#slotLayer .slotTag:is([aria-pressed=true],:focus-visible,.peek){background:#fff19d;color:#1d2420;border-color:#19242a}
+#slotLayer .slotTag:is([aria-pressed=true],:focus-visible,.peek) b{color:#583f21}
+.slotTag.beyond{opacity:.72}
+body.working #viewer :is(#photoTime,#bayBtn,#driveBar,#windBtn,#craftVehicle,#hint,#status,#powerInfo){display:none!important}
+.working #part,.working #spin{display:none}
+.working #toolbar{font-size:calc(14px * var(--wz-k,1));line-height:1.35}
+.working #toolbar #saved{display:block;overflow-wrap:anywhere}
+#slotIndex{overscroll-behavior:contain;scrollbar-width:thin;overflow:auto}
+#slotIndex button{min-height:34px;width:100%;padding:3px 5px;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:calc(13px * var(--wz-k,1))}
+#slotIndex button[aria-pressed=true]{color:var(--label,#352415);background:var(--tone,#ffb963)}
+#slotIndex{position:relative}
+@media(min-width:951px),(orientation:landscape) and (max-height:550px){
+ #toolbox.pickSlot #slotIndex{display:flex!important;flex:none;gap:4px;padding:6px;overflow-x:auto;overflow-y:hidden;scroll-padding-inline:8px}
+ #toolbox.pickSlot #slotIndex button{flex:none;width:auto;font-size:calc(14px * var(--wz-k,1));min-height:32px;padding-inline:10px}
+ #toolbox.pickSlot #toolbar{padding:7px 9px}
+}
+#mountList .actions{grid-column:1/-1;overflow-wrap:anywhere}
+#mountList .actions button{margin:2px 1px;min-height:30px;white-space:nowrap}
+#toolbox .pPick{overflow:hidden}
+#toolbox:not([hidden]){min-width:0;min-height:0}
+@media(max-width:950px){
+ .working main{gap:5px}
+ .working #workspace{min-height:0}
+ .working #toolbox:not([hidden]){height:47%}
+ #slotLayer .slotTag{padding:3px 4px;gap:4px;font-size:calc(13px * var(--wz-k,1));height:34px}
+ #slotLayer .slotTag.nested span{font-size:calc(12px * var(--wz-k,1))}
+ #slotLayer .slotTag b{font-size:calc(12px * var(--wz-k,1))}
+ .working #toolbar>div{margin:0 3px!important}
+ .working #toolbar button{font-size:calc(13px * var(--wz-k,1));padding:4px 6px}
+ .working #toolbar #saved{font-size:calc(12px * var(--wz-k,1));margin-top:2px}
+ .working #mountList .actions{position:sticky;top:0;font-size:calc(13px * var(--wz-k,1));padding:3px 1px}
+ .working #mountList .actions button{padding:3px 5px;font-size:calc(13px * var(--wz-k,1));min-height:28px}
+}
+@media(max-width:950px) and (orientation:portrait),(max-width:950px) and (min-height:551px){
+ .working #toolbox.pickSlot:not([hidden]){display:grid;grid-template-columns:clamp(80px,25vw,140px) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+ .working #toolbox.pickSlot #toolbar{grid-column:1/-1}
+ #toolbox.pickSlot #slotIndex{display:flex!important;flex-direction:column;gap:3px;padding:4px 2px;min-height:0}
+ #toolbox.pickSlot #mountList{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));padding:0 5px 8px;gap:5px;align-content:start}
+ #toolbox.pickSlot .pPick{padding:4px 3px}
+ #toolbox.pickSlot .pHead{min-height:22px;padding:2px 4px}
+ #toolbox.pickSlot .pPick img,#toolbox.pickSlot .symbol{height:61px}
+ #toolbox.pickSlot .pPick strong{font-size:calc(13px * var(--wz-k,1));overflow-wrap:anywhere}
+}
+@media(max-height:550px) and (max-width:950px) and (orientation:landscape){
+ .working #toolbox:not([hidden]){height:auto;width:39%}
+ .working #toolbar b{display:none}
+ .working #mountList .pPick img{height:62px}
+}
+@media(max-height:640px),(max-width:370px){
+ #slotTools{inset:3px 5px auto;gap:2px}
+ #slotTools>span{font-size:calc(12px * var(--wz-k,1));padding:4px}
+ #slotTools button{height:27px;padding:1px 7px}
+ .working #toolbar b{display:none}
+ .working #slotLayer .slotTag{height:30px}
+ .working #toolbar{padding:3px 5px}
+}
+@media(max-width:345px){
+ #toolbox.pickSlot #mountList{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #slotLayer .slotTag.nested{flex-direction:column;gap:1px;justify-content:center}
+ #slotLayer .slotTag.nested span{max-width:100%;line-height:1}
+}
+#slotTools [hidden]{display:none!important}
+#slotLayer #slotZoom{color:#ffbf74;border-color:#98704b}
+#slotLayer #slotZoom[aria-pressed=true]{background:#ffc06b;color:#181310}
+#slotLayer #mountState{position:absolute;right:7px;bottom:12px;font-size:calc(15px * var(--wz-k,1));line-height:1.4;background:#14201fed;color:#fff8db;border:1px solid #7a8d8b;padding:6px;pointer-events:none}
+#slotLayer #mountState[hidden]{display:none!important}
+#slotLayer.isolate #slotPins button:not([aria-pressed=true]),#slotLayer.isolate #slotLines g:not(.selected){visibility:hidden}
+/* Installed component inspection */
+#slotLayer.isolate #slotPager{display:none!important}
+#slotLayer.isolate #slotTools{justify-content:flex-start}
+#slotLayer.isolate #slotShell{margin-left:auto}
+#slotLayer #slotShell[aria-pressed=true]{background:#a7ebdf;color:#122b28;border-color:#528c84}
+#slotLayer #slotShell{color:#a7ebdf}
+#slotLayer.isolate #slotLines g.selected path:nth-child(2){stroke-width:1.35}
+#slotLayer.isolate #slotLines .selected circle:first-of-type{r:6px;stroke-width:1.5px}
+#slotLayer.isolate #slotLines .selected circle+circle{r:2px}
+#slotLayer.isolate #slotPins .slotTag{width:auto;min-width:var(--pinW);max-width:48%;height:34px}
+#slotTools{z-index:3}
+#slotLayer button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#slotLayer #slotTools button{min-height:34px;font-size:calc(15px * var(--wz-k,1));padding-inline:10px}
+#slotLayer #slotPager button{font-size:calc(20px * var(--wz-k,1));min-width:34px}
+@media(max-width:450px){
+ #slotLayer #slotTools{gap:4px}
+ #slotLayer #slotTools button{padding-inline:7px;font-size:calc(14px * var(--wz-k,1))}
+ #slotLayer #slotPager button{font-size:calc(18px * var(--wz-k,1))}
+ #toolbox.pickSlot .pPick strong{font-size:calc(15px * var(--wz-k,1));line-height:1.33}
+ #toolbox.pickSlot .pPick small{font-size:calc(13px * var(--wz-k,1));line-height:1.35}
+ #slotLayer .slotTag{font-size:calc(14px * var(--wz-k,1))}
+}
+@media(max-width:345px),(max-height:380px){
+ #slotLayer #slotTools button{padding-inline:4px;min-height:29px}
+ #slotLayer #slotPager{gap:2px}
+}

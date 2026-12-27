@@ -4,13 +4,13 @@
 
   const KEY = "wz_music_v1";
   const TRACKS = [
-    { id: "search", title: "搜寻", src: "./media/audio/search.m4a" },
-    { id: "hope", title: "一线生机", src: "./media/audio/hope.m4a" },
-    { id: "forgotten", title: "遗忘", src: "./media/audio/forgotten.m4a" },
-    { id: "silhouettes", title: "曾经的身影", src: "./media/audio/silhouettes.m4a" },
-    { id: "transformation", title: "我们的蜕变", src: "./media/audio/transformation.m4a" },
-    { id: "we", title: "曾经的我们", src: "./media/audio/we.m4a" },
-    { id: "broken", title: "残破", src: "./media/audio/broken.m4a" }
+    { id: "search", title: "搜寻", src: "../HTML/media/audio/search.m4a" },
+    { id: "hope", title: "一线生机", src: "../HTML/media/audio/hope.m4a" },
+    { id: "forgotten", title: "遗忘", src: "../HTML/media/audio/forgotten.m4a" },
+    { id: "silhouettes", title: "曾经的身影", src: "../HTML/media/audio/silhouettes.m4a" },
+    { id: "transformation", title: "我们的蜕变", src: "../HTML/media/audio/transformation.m4a" },
+    { id: "we", title: "曾经的我们", src: "../HTML/media/audio/we.m4a" },
+    { id: "broken", title: "残破", src: "../HTML/media/audio/broken.m4a" }
   ];
   const ARTIST = "TqLxQuanZ";
   const SOURCE_URL = "https://space.bilibili.com/373594976";
@@ -149,7 +149,7 @@
         title: TRACKS[index].title,
         artist: ARTIST,
         album: "亡者世界 DeceasedCraft",
-        artwork: [{ src: "../Images/icons/icon-192.png", sizes: "192x192", type: "image/png" }]
+        artwork: [{ src: location.protocol === "file:" ? "data:image/png;base64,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" : "../Images/icons/icon-192.png", sizes: "192x192", type: "image/png" }]
       });
     } catch (e) {}
   }
@@ -157,8 +157,10 @@
   function loadTrack(i, autoplay) {
     index = (i + TRACKS.length) % TRACKS.length;
     const t = TRACKS[index];
-    audio.src = t.src;
-    audio.load();
+    // Changing the selected track while idle does not prefetch its audio.
+    if(autoplay||open||audio.getAttribute('src')){
+      audio.src=t.src;audio.load()
+    }
     nowTitle.textContent = t.title;
     nowSub.textContent = ARTIST + " · 官方配乐";
     seek.value = "0";
@@ -181,7 +183,25 @@
   function stopRegion() {
     regionPlaylist = null;
   }
+  // A film can temporarily borrow audio focus without rewinding the playlist.
+  let filmFocus = null;
+  function focusFilm(onManualPlay) {
+    const slot = { index: index, resume: !audio.paused && !audio.ended, onManualPlay: onManualPlay };
+    filmFocus = slot;
+    if (slot.resume) audio.pause();
+    return function () {
+      if (filmFocus !== slot) return;
+      filmFocus = null;
+      if (slot.resume && index === slot.index && audio.paused && !document.hidden) play();
+    };
+  }
   function play() {
+    if(!audio.getAttribute('src'))audio.src=TRACKS[index].src;
+    if (filmFocus) {
+      const slot = filmFocus;
+      filmFocus = null;
+      slot.onManualPlay();
+    }
     const p = audio.play();
     if (p && p.catch) {
       p.catch(function () {
@@ -192,6 +212,7 @@
   }
 
   function stop() {
+    if (filmFocus) filmFocus.resume = false;
     audio.pause();
     try { audio.currentTime = 0; } catch (e) {}
     seek.value = "0";
@@ -207,6 +228,7 @@
     backdrop.hidden = !open;
     document.body.classList.toggle("music-open", open);
     if (open) {
+      if(!audio.getAttribute('src'))audio.src=TRACKS[index].src;
       panel.classList.remove("music-in");
       void panel.offsetWidth;
       panel.classList.add("music-in");
@@ -345,6 +367,7 @@
   volumeInput.value = String(Math.round(volume * 100));
   loadTrack(index, false);
   window.WZMusic = {
+    focusFilm: focusFilm,
     play: play,
     stop: stop,
     playRegion: playRegion,

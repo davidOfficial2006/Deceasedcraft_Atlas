@@ -1,0 +1,1 @@
+@font-face{font-family:pixel;src:url(../CSS/fonts/fusion-pixel-10px-monospaced-zh_hans.otf.woff2) format('woff2');font-display:swap}body{margin:0;color:#eef4f5;background:#0d151c;font:16px pixel,monospace;padding:max(10px,env(safe-area-inset-top)) 10px max(20px,env(safe-area-inset-bottom))}main{max-width:1240px;margin:auto}

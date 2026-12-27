@@ -2,9 +2,11 @@
 <html lang="zh-CN" data-theme="light">
 <head>
     <meta charset="utf-8">
+  <meta name="author" content="图鉴主创与项目主导 · gfor14415">
+  <meta name="copyright" content="非官方玩家图鉴。游戏、整合包、建筑、模组与社区素材的权利归各自权利人。">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5">
   <meta name="theme-color" content="#0d110f">
-  <meta name="description" content="亡者世界（DeceasedCraft）离线攻略图鉴：建筑战利品、怪物与 NPC、套装/枪械/饰品、载具、安防与防御工事、剧情与原声音乐。">
+  <meta name="description" content="亡者世界（DeceasedCraft）非官方攻略图鉴，含建筑战利品、怪物与 NPC、套装/枪械/饰品、载具、安防与防御工事、剧情与原声音乐。">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="亡者图鉴">
@@ -14,6 +16,7 @@
   <link rel="icon" href="../Images/icons/icon.svg" type="image/svg+xml">
 
   <link rel="preload" as="image" href="../Images/web/guides/bg_home.webp?v=20261030a" fetchpriority="high">
+  <script src="../JS/preferences.js"></script>
   <link rel="stylesheet" href="../CSS/blocks.css">
   <link rel="stylesheet" href="../CSS/app.css">
   <link rel="stylesheet" href="../CSS/base.css">
@@ -21,7 +24,12 @@
   <link rel="stylesheet" href="../CSS/art.css">
   <link rel="stylesheet" href="../CSS/interaction.css">
   <link rel="stylesheet" href="../CSS/guide.css">
-<link rel="stylesheet" href="../CSS/reader.css">
+  <link rel="stylesheet" href="../CSS/credits.css">
+  <link rel="stylesheet" href="../CSS/field.css">
+  <link rel="stylesheet" href="../CSS/district.css">
+  <link rel="stylesheet" href="../CSS/connections.css">
+  <link rel="stylesheet" href="../CSS/display.css">
+  <link rel="stylesheet" href="../CSS/reader.css">
   <link rel="stylesheet" href="../CSS/jei.css">
 </head>
 <body>
@@ -29,39 +37,53 @@
     <header id="topbar" class="topbar"></header>
     <main id="view" class="view" tabindex="-1"></main>
     <nav id="tabbar" class="tabbar" aria-label="主导航"></nav>
+    <footer id="guide-credits" class="site-watermark" data-no-translate>
+      <details>
+        <summary>非官方制作 · 主创 gfor14415 · 来源与署名</summary>
+        <div class="wz-credit-body">《亡者世界图鉴》由 gfor14415 主创并主导，负责策划、资料整合、内容编排、教程与交互演示。团队共三人。另两位伙伴 ffdkj 和 davidOfficial2006 提供代码仓库和服务器，负责网站部署、紧急维护和问题修复，并参与资料收集、复核和栏目界面适配等工作。网页版由 ffdkj 提供并维护，原署名为「（ &#x27;▿ &#x27; ）」。建筑原作来自 C70 等整合包建筑师。素材归各自权利人。</div>
+      </details>
+    </footer>
   </div>
   <div id="overlay" class="overlay" hidden></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="../JS/data/loot.js"></script>
   <script src="../JS/data/textures.js"></script>
+  <script src="../JS/data/supply.js"></script>
   <script src="../JS/data/guides.js"></script>
-  <script src="../JS/data/craft.js"></script>
+  <script src="../JS/data/connections.js"></script>
+  <script src="../JS/data/people.js"></script>
   <script src="../JS/data/gunsmith.js"></script>
   <script src="../JS/seed.js"></script>
+  <script src="../JS/effects.js"></script>
   <script src="../JS/music.js"></script>
   <script src="../JS/gunsmith.js"></script>
   <script src="../JS/data/building_content.js"></script>
+  <script src="../JS/data/district.js"></script>
   <script src="../JS/data/changelog.js"></script>
   <script src="../JS/data/monsters-difficulty.js"></script>
   <script src="../JS/data/monster-spawn-tiers.js"></script>
   <script src="../JS/data/horde-buildings.js"></script>
-  <script src="../JS/data/beta-art.js"></script>
   <script src="../JS/art.js"></script>
-  <script src="../JS/machine-book.js"></script>
+  <script src="../JS/book-index.js"></script>
+  <script src="../JS/inflate.js"></script>
+  <script src="../JS/reader.js"></script>
   <script src="../JS/data/garage.js"></script>
-  <script src="../JS/data/vehicle-build.js"></script>
   <script src="../JS/data/specimen-index.js"></script>
-  <script src="../JS/data/lab-audio.js"></script>
-  <script src="../JS/data/lab-strikes.js"></script>
-  <script src="../JS/fauna.js"></script>
-  <script src="../JS/armory.js"></script>
-  <script src="../JS/news.js"></script>
-  <script src="../JS/manual/art.js"></script>
+  <script src="../JS/trail.js"></script>
+  <script src="../JS/language.js"></script>
+  <script src="../JS/display.js"></script>
+  <script src="../JS/offline.js"></script>
+  <script src="../JS/pack.js"></script>
+  <script src="../JS/loadouts.js"></script>
+  <script src="../JS/connections.js"></script>
+  <script src="../JS/community-media.js"></script>
   <script src="../JS/manual/reader.js"></script>
   <script src="../JS/jei.js"></script>
-  <script src="../JS/english.js"></script><script src="../JS/locale.js"></script><script src="../JS/app.js"></script>
-  <script src="../JS/community-media.js"></script>
+  <script src="../JS/app.js"></script>
+  <script src="../JS/credits.js"></script>
 
+<meta name="animation-author" content="制作 · gfor14415｜非官方二次创作。游戏、整合包及模组素材归原作者。">
+<script src="../JS/pages/1e934100ee315d.js" data-animation-credit></script><!-- /animation-credit -->
 </body>
 </html>

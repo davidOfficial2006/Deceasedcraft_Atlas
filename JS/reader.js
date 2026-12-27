@@ -1,0 +1,186 @@
+/* Lazy feature modules shared by the file:// guide and the all-in-one edition. */
+(()=>{
+ 'use strict';
+ const loads=new Map();
+ function load(key){
+  if(loads.has(key))return loads.get(key);
+  const file=(key.startsWith('data/')?'':'js/')+key+'.js';
+  const target=key.startsWith('data/')?'../JS/data/'+key.slice(5)+'.js':
+    key==='manual/art'?'../JS/manual/art.js':'../JS/'+key+'.js';
+  const job=(async()=>{
+   const script=document.createElement('script');
+   const url=window.WZPack?await WZPack.script(file):target+(window.WZ_STATION?'?wzrev='+window.WZ_STATION.revision:'');
+   try{
+    await new Promise((ok,no)=>{
+     script.onload=ok;script.onerror=()=>{window.WZStationCheck?.();no(new Error('无法加载 '+file))};
+     script.src=url;document.head.appendChild(script);
+    })
+   }finally{
+    script.remove();script.onload=script.onerror=null;
+    if(url.startsWith('blob:'))URL.revokeObjectURL(url)
+   }
+  })().catch(e=>{loads.delete(key);throw e});
+  loads.set(key,job);return job
+ }
+ // Delay raw recipes, drive parts and attack keyframes until they can be used.
+ const documents={
+   craft:['data/craft','WZ_CRAFT'],manual:['manual/art','WZItemArt'],cars:['data/vehicle-build','VehicleBuild'],
+   strikes:['data/lab-strikes','WZ_STRIKES'],voices:['data/lab-audio','WZ_VOICE_EVENTS'],
+   art:['data/beta-art','WZ_ART']
+ };
+ const mounted=key=>!!window[documents[key][1]];
+ function requireData(keys){
+    if(keys.includes('craft')&&!keys.includes('manual'))keys=[...keys,'manual'];
+    const missing=keys.filter(k=>!mounted(k));
+    if(!missing.length)return null;
+    return Promise.all(missing.map(async k=>{
+      await load(documents[k][0]);
+      if(!mounted(k)){loads.delete(documents[k][0]);throw Error('无法读取 '+documents[k][0])}
+    }))
+ }
+ function page(hash){
+   const p=hash.split('?')[0].replace(/^#\/?/,'').replace(/\/$/,'');
+   const parts=[];
+   if(p&&p!=='loot'&&!['creatures','world','world/story','world/vehicles','world/vehicle-audit','world/changelog','settings','me/radio','world/difficulty'].includes(p)&&
+      !/^(?:loot\/tier\/|world\/(?:story\/|parkour)|creatures\/(?:monsters|lab)|monster\/|world\/(?:machines|tech|build|security)(?:\/|$))/.test(p))parts.push('craft','cars','manual');
+   if(/^(?:monster\/|monsters(?:$|\/)|creatures\/(?:lab|monsters))/.test(p))parts.push('strikes','voices');
+   if(p==='me/textures')parts.push('art');
+   return requireData(parts)
+ }
+ let pendingHash='',serial=0;
+ function after(hash,render){
+    if(pendingHash===hash)return true;
+    const tag=++serial;pendingHash='';
+    const task=page(hash);
+    const el=document.getElementById('wz-load-state');
+    if(el)el.remove();
+    if(!task)return false;
+    const lang=window.WZPrefs?.state.lang;
+    pendingHash=hash;
+    const status=document.createElement('button');
+    status.setAttribute('role','status');status.id='wz-load-state';status.type='button';status.disabled=true;
+    status.textContent=lang==='en'?'Loading guide…':'正在读取图鉴…';
+    const timer=setTimeout(()=>{if(tag===serial&&pendingHash===hash)document.body.append(status)},210);
+    task.then(()=>{
+      clearTimeout(timer);status.remove();if(tag!==serial)return;
+      pendingHash='';
+      if((location.hash||'#/loot')===hash)render()
+    },()=>{
+      clearTimeout(timer);if(tag!==serial)return;
+      pendingHash='';status.disabled=false;
+      status.textContent=lang==='en'?'Data unavailable. Retry':'图鉴资料未能读取，点击重试';
+      status.onclick=()=>{status.remove();render()};document.body.append(status)
+    });
+    return true
+ }
+
+
+ const media={'wz-bulletin':'news','wz-orbit':'orbit','wz-relay':'relay','wz-claims':'claims','wz-ledger':'ledger','wz-prototype':'prototype','wz-sighting':'sighting','wz-breach':'breach','wz-sickness':'sickness','wz-nightfall':'nightfall','wz-missing':'missing','wz-parkour':'parkour','wz-lab':'fauna','wz-entity':'fauna','wz-arms':'armory','wz-building':'district'};
+ const selectors=Object.keys(media).join(',');
+ const pending=new WeakSet();
+ function retry(el,fn,error){
+  if(!el.isConnected)return;
+  console.warn('图鉴资源',error);
+  const button=document.createElement('button');
+  button.className='btn';button.textContent='资源未载入，点此重试';
+  button.onclick=()=>{button.remove();fn()};el.appendChild(button)
+ }
+ async function prepare(el){
+  if(pending.has(el)||customElements.get(el.localName))return;
+  pending.add(el);
+  try{
+   const section=media[el.localName];
+   if(section!=='district')await Promise.all([load('engine'),(section==='fauna'||section==='armory')&&requireData(['strikes','voices'])]);
+   if(!el.isConnected)return;
+   if(section==='armory')await load('fauna');
+   if(el.isConnected)await load(section)
+  }catch(e){retry(el,()=>prepare(el),e)}
+  finally{pending.delete(el)}
+ }
+ // The browser upgrades matching elements when their code arrives. A quick
+ // navigation away never starts a renderer in the detached document.
+ function observe(){
+  const view=document.getElementById('view');
+  if(!view)return;
+  function inspect(node){
+   if(node.nodeType!==1||!node.isConnected)return;
+   if(media[node.localName])prepare(node);
+   else if(node.childElementCount)for(const el of node.querySelectorAll(selectors))prepare(el)
+  }
+  inspect(view);
+  const added=new MutationObserver(records=>{
+   for(const record of records)for(const node of record.addedNodes)inspect(node)
+  });
+  added.observe(view,{childList:true,subtree:true});
+  const overlay=document.getElementById('overlay');
+  if(overlay){inspect(overlay);added.observe(overlay,{childList:true,subtree:true})}
+ }
+ const {rows,links,thumbs}=window.WZBookIndex,index=new Set(rows.map(e=>e.id));
+ let active=null,releaseId,opening;
+ const shell={rows,get stationPanels(){return window.WZOperators?.station?.index},has:id=>index.has(id),fort:id=>links[id],thumb:id=>thumbs[id],
+  mount:(...args)=>mount('mount',args),device:(...args)=>mount('device',args)};
+ window.WorkshopBook=shell;
+ function retire(){
+  clearTimeout(releaseId);
+  releaseId=setTimeout(()=>{
+   if(active?.isConnected)return;
+   const book=window.WorkshopBook;
+   if(book!==shell){
+    book.release();window.WorkshopBook=shell;
+    if(!window.WZOpenWorkshop)loads.delete('machine-book')
+   }
+   if(window.WZSignal&&!active?.isConnected){
+    window.WZSignal.release?.();delete window.WZSignal;loads.delete('signal')
+   }
+   if(window.WZOperators){
+    window.WZOperators.station.release();
+    delete window.WZOperators;loads.delete('operators')
+   }
+  },850)
+ }
+ async function mount(method,args){
+  const host=args[0];
+  active=host;clearTimeout(releaseId);
+  host.setAttribute('aria-busy','true');
+  try{
+   if(method==='mount'&&args[2]?.view==='signal'){
+    await Promise.all([load('engine'),load('operators'),load('signal')]);
+    if(!host.isConnected||host!==active){if(!active?.isConnected)retire();return}
+    window.WZSignal.mount(host,args[2]);return
+   }
+   if(method==='mount'&&args[2]?.view==='operate'){
+    await load('operators');
+    if(!host.isConnected||host!==active){if(!active?.isConnected)retire();return}
+    window.WZOperators.mount(host,args[2]);
+    return
+   }
+   if(window.WorkshopBook===shell){
+    await Promise.all([load('engine'),load('operators')]);if(!host.isConnected||host!==active){if(!active?.isConnected)retire();return}
+    await load('machine-book');
+    if(window.WZOpenWorkshop&&window.WorkshopBook===shell&&active?.isConnected){
+     opening??=window.WZOpenWorkshop().finally(()=>{opening=null});
+     await opening
+    }
+   }
+   if(host!==active||!host.isConnected){if(!active?.isConnected)retire();return}
+   if(window.WorkshopBook===shell)throw Error('机器手册未就绪');
+   window.WorkshopBook[method](...args)
+  }catch(e){retry(host,()=>mount(method,args),e)}
+  finally{host.removeAttribute('aria-busy')}
+ }
+ function leave(){
+  if(active){
+   active=null;
+   window.WZSignal?.release?.();
+   window.WorkshopBook.release?.();
+   window.WZOperators?.station.release();
+   retire()
+  }
+  const frame=document.querySelector('#garage-frame iframe');
+  if(frame){
+   frame.releaseURLs?.();
+   try{frame.contentWindow?.wzRetire?.()}catch(_){/* separate file origins */ }
+  }
+ }
+ window.WZModules={observe,leave,load,requireData,after};
+})();

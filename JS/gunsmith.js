@@ -16,7 +16,7 @@
   const TYPE_ORDER = ["步枪", "冲锋枪", "手枪", "机枪", "狙击枪", "霰弹枪", "精确射手步枪", "重型武器", "特殊武器", "卡宾枪", "枪械"];
 
   const STATS = [
-    { key: "damage", label: "伤害", unit: "", digits: 1, better: "high", max: 100 },
+    { key: "damage", label: "近距直击", unit: "", digits: 1, better: "high", max: 100 },
     { key: "headshot", label: "爆头倍率", unit: "×", digits: 2, better: "high", max: 3 },
     { key: "rpm", label: "射速", unit: "RPM", digits: 0, better: "high", max: 1200 },
     { key: "mag", label: "弹容", unit: "发", digits: 0, better: "high", max: 100 },
@@ -248,14 +248,14 @@
 
   // TaCZ range profile. Base damage for the first distance segment replaces
   // bullet.damage before fire mode adjustments, then attachments are applied.
-  const shotProfiles = {"bf1:liu":{"burst":{"damage":-5,"rpm":240,"head_shot_multiplier":-0.25}},"bf1:vg15":{"semi":{"damage":1,"rpm":-311,"armor_ignore":0.05,"head_shot_multiplier":0.2}},"bf1:zk383":{"burst":{"damage":-1.5,"rpm":206,"armor_ignore":-0.1,"head_shot_multiplier":-0.16},"semi":{"armor_ignore":0.05,"head_shot_multiplier":0.1}},"tacz:b93r":{"semi":{"head_shot_multiplier":0.25}},"tacz:fn_fal":{"auto":{"damage":-2,"rpm":300,"armor_ignore":-0.1,"head_shot_multiplier":-0.3}},"tacz:hcar":{"burst":{"damage":-2,"head_shot_multiplier":-0.25}},"tacz:hk_g3":{"auto":{"damage":-1,"rpm":200,"armor_ignore":-0.2,"head_shot_multiplier":-0.25}},"tacz:hk_mk23":{"burst":{"rpm":250,"head_shot_multiplier":-0.5}},"tacz:mk14":{"auto":{"damage":-3,"rpm":380,"armor_ignore":-0.2,"head_shot_multiplier":-0.25}},"tacz:p90":{"burst":{"damage":0.5,"head_shot_multiplier":-0.25}},"tacz:qr_24":{"burst":{"head_shot_multiplier":-0.25}},"tacz:spas_12":{"burst":{"damage":-8,"armor_ignore":-0.1}},"tacz:spr15hb":{"semi":{"damage":1,"rpm":-400,"head_shot_multiplier":0.25}},"tacz:type_81":{"semi":{"damage":2,"rpm":-330,"head_shot_multiplier":0.25}}};
+  const shotProfiles = GS.tuning.mode;
   const sourceStats = new WeakMap(), selectedModes = new Map();
   function rangeProfile(gun,mode) {
     if(!sourceStats.has(gun)){
       sourceStats.set(gun,{
         damage:Number(gun.damageAdjust?.[0]?.damage??gun.damage??0),
         rpm:Number(gun.rpm??0),armorIgnore:Number(gun.armorIgnore??0),
-        headshot:Number(gun.headshot??1)
+        headshot:Number(gun.headshot??1),speed:Number(gun.speed??0)
       });
     }
     const original=sourceStats.get(gun),which=mode??selectedModes.get(gun.id)??gun.fireModes?.[0];
@@ -264,7 +264,8 @@
       damage:Math.max(0,original.damage+(add.damage??0)),
       rpm:Math.max(1,original.rpm+(add.rpm??0)),
       armorIgnore:original.armorIgnore+(add.armor_ignore??0),
-      headshot:Math.max(0,original.headshot+(add.head_shot_multiplier??0))
+      headshot:Math.max(0,original.headshot+(add.head_shot_multiplier??0)),
+      speed:original.speed+(add.speed??0),aim:add.aim_inaccuracy??0,other:add.other_inaccuracy??0
     };
   }
   const catalog=window.WZ_GUNSMITH?.guns||{};
@@ -273,79 +274,179 @@
     const gun=catalog[entry.id];
     if(gun){entry.damage=gun.damage;entry.rpm=gun.rpm;entry.headshot=gun.headshot;entry.armorIgnore=gun.armorIgnore}
   }
+  // Use the very same distance breakpoints as the target dummy. Right endpoints
+  // are excluded. An extended first breakpoint may entirely cover the next one.
+  function hitAt(stats, distance){
+    if(!(distance>0)||!stats.segments?.length)return stats.damage;
+    for(const [end,damage] of stats.segments)if(distance<end)return damage;
+    return 0;
+  }
+  function bandsOf(stats){
+    const out=[];let from=0;
+    for(const [until,dmg] of stats.segments||[]){
+      if(until<=from)continue;
+      out.push({from,until,dmg});from=until
+    }
+    if(!out.length)out.push({from:0,until:Infinity,dmg:stats.damage});
+    return out
+  }
+  const testedDistances=new Map();
+  const sheetValue=x=>+Number(x||0).toFixed(2);
+  const rangeKey=id=>'wz-shot-range[data-key="'+CSS.escape(id)+'"]';
+  function refreshRange(id){document.querySelector(rangeKey(id))?.refresh?.()}
+  class DistanceSheet extends HTMLElement{
+    connectedCallback(){
+      const id=this.dataset.key,gun=gunData(id),bench=this.hasAttribute('data-bench');
+      if(!gun?.damageAdjust?.length)return;
+      const pair=(a,b)=>window.WZText?.pair(a,b)||esc(a);
+      const label=(a,b)=>window.WZText?.label(a,b)||a;
+      const body=()=>pair('无甲躯干','Unarmored body');
+      const el=k=>this.querySelector(k);
+      const distanceKey=gun.id;
+      this.setAttribute('data-no-translate','');
+      this.innerHTML=`<div class="ds-box">
+       <div class="ds-top"><b>${pair('分段伤害','Damage by distance')}</b><span class="ds-mode"></span></div>
+       <div class="ds-read"><div class="ds-target"><strong></strong><small></small></div>
+        <div class="ds-totals"><span class="ds-original"></span><output></output></div>
+       </div>
+       <div class="ds-track"><button type="button" data-stepper="-1">−</button>
+         <input type="range" min="0" step="0.01" inputmode="decimal">
+         <button type="button" data-stepper="1">+</button></div>
+       <div class="ds-bands"></div>
+      </div>`;
+      const input=el('input'),buttons=el('.ds-bands'),original=el('.ds-original'),reading=el('output'),strong=el('strong'),details=el('small');
+      const decrement=el('[data-stepper="-1"]'),increment=el('[data-stepper="1"]');
+      let distance=testedDistances.get(distanceKey)??Math.min(5,Math.floor(+gun.damageAdjust[0].distance/2)),base,stats,rows;
+      const assign=(dest,value)=>{if(dest.textContent!==String(value))dest.textContent=String(value)};
+      const update=(n,adjust=true)=>{
+        distance=sheetValue(Math.max(0,Math.min(Number(input.max),n)));
+        testedDistances.set(distanceKey,distance);
+        const raw=sheetValue(hitAt(base,distance)),cur=sheetValue(hitAt(stats,distance));
+        if(adjust)input.value=distance;
+        input.setAttribute('aria-valuetext',distance+' m');
+        assign(strong,distance+' m');
+        decrement.disabled=distance<=0;increment.disabled=distance>=+input.max;
+        assign(reading,cur);
+        reading.dataset.change=Math.sign(cur-raw);
+        original.hidden=raw===cur;
+        if(raw!==cur)assign(original,raw+' →');
+        for(const [i,b] of Array.from(buttons.children).entries()){
+          const selected=distance>=rows[i].from&&distance<rows[i].until;
+          if((b.getAttribute('aria-pressed')==='true')!==selected)b.setAttribute('aria-pressed',String(selected))
+        }
+      };
+      this.refresh=()=>{
+        const mode=selectedModes.get(id)||gun.fireModes[0],chosen=bench&&state.gunId===id?state.attachments:{};
+        base=calc(gun,{},mode);
+        stats=bench?calc(gun,chosen,mode):base;
+        rows=bandsOf(stats);
+        const maxStart=Math.max(...rows.map(r=>r.from),...bandsOf(base).map(r=>r.from));
+        input.max=Math.max(10,Math.ceil(maxStart*1.18));
+        const names={auto:['连发','Auto'],semi:['半自动','Semi'],burst:['点射','Burst']};
+        el('.ds-mode').innerHTML=pair(...(names[mode]||[mode,mode]));
+        const count=Math.max(1,gun.bulletAmount||1);
+        const projectiles=chosen.extended_mag==='tacz:ammo_mod_slug'?1:count;
+        details.innerHTML=body()+(projectiles>1?' · '+pair('全中 × '+projectiles,'All '+projectiles+' pellets'):'');
+        const peak=Math.max(.001,...rows.map(r=>r.dmg));
+        buttons.innerHTML=rows.map(({from,until,dmg},i)=>{
+          const begin=sheetValue(from),end=sheetValue(until),caption=Number.isFinite(until)?begin+'–'+end+' m':begin+' m +';
+          return `<button type="button" data-band-index="${i}" aria-pressed="false" style="--ds-amount:${(dmg/peak).toFixed(4)}"><span>${caption}</span><strong>${sheetValue(dmg)}</strong></button>`
+        }).join('');
+        update(distance);this.localize()
+      };
+      this.localize=()=>{
+        input.setAttribute('aria-label',label('命中距离','Hit distance'));
+        decrement.setAttribute('aria-label',label('距离减一米','One meter closer'));
+        increment.setAttribute('aria-label',label('距离加一米','One meter farther'));
+        reading.setAttribute('aria-label',label('直击伤害','Direct damage'));
+        original.title=label('原装伤害','Stock damage')
+      };
+      this.watch=new AbortController();
+      window.addEventListener('wz-display',this.localize,{signal:this.watch.signal});
+      input.oninput=()=>update(Math.round(+input.value));
+      input.onkeydown=e=>{
+        if(['ArrowLeft','ArrowDown','ArrowUp','ArrowRight'].includes(e.key)){
+          e.preventDefault();update(distance+(['ArrowUp','ArrowRight'].includes(e.key)?1:-1))
+        }
+      };
+      decrement.onclick=()=>update(distance-1);increment.onclick=()=>update(distance+1);
+      buttons.onclick=e=>{
+        const b=e.target.closest('[data-band-index]');if(!b)return;
+        const from=rows[+b.dataset.bandIndex].from;update(Math.ceil(from*100)/100);
+      };
+      this.refresh()
+    }
+    disconnectedCallback(){this.watch?.abort()}
+  }
+  if(!customElements.get('wz-shot-range'))customElements.define('wz-shot-range',DistanceSheet);
+
+
   function setRangeMode(id,mode,selected){
     const gun=gunData(id);if(!gun?.fireModes?.includes(mode))return;
-    selectedModes.set(id,mode);
+    selectedModes.set(id,mode);refreshRange(id);
     const bench=document.querySelector('.gs-dock wz-arms'),table=document.querySelector('.gs-stat-table');
     if(!bench||bench.dataset.key!==id||!table)return;
     const header=table.querySelector('.gs-stat-header');if(!header)return;
     table.replaceChildren(header);
     table.insertAdjacentHTML('beforeend',statRows(calc(gun,{},mode),calc(gun,selected||{},mode)));
+    bench.closest(".gs-dock")?.refreshMeters?.();
   }
 
-  function calc(gun, selected, mode) {
+  function calc(gun, selected={}, mode) {
     if (!gun) return { damage: 0, rpm: 0, mag: 0, reload: 0, recoilPitch: 0, recoilYaw: 0,
       inaccStand: 0, inaccAim: 0, aimTime: 0, weight: 0, armorIgnore: 0, pierce: 0, speed: 0, range: 0, silence: 0 };
-    const shot = rangeProfile(gun, mode);
-    let damage = shot.damage;
-    let rpm = shot.rpm;
-    let mag = +gun.mag || 0;
-    let weight = +gun.weight || 0;
-    let adsAdd = 0, adsMult = 1;
-    let recoilPitch = +gun.recoilPitch || 0;
-    let recoilYaw = +gun.recoilYaw || 0;
-    let inaccStand = +((gun.inaccuracy || {}).stand) || 0;
-    let inaccAim = +((gun.inaccuracy || {}).aim) || 0;
-    let armorIgnore = shot.armorIgnore;
-    let pierce = +gun.pierce || 0;
-    let speed = +gun.speed || 0;
-    let range = +gun.range || 0;
-    let headshot = shot.headshot;
-    let silence = 0;
-    let magLevel = 0;
-    let flags = [];
-
-    SLOT_ORDER.forEach(function (slot) {
-      const id = selected[slot];
-      if (!id) return;
-      const a = mergedAtt(gun, attData(id));
-      if (!a) return;
-      weight += +a.weight || 0;
-      adsAdd += +a.adsAdd || 0;
-      adsMult *= +a.adsMult || 1;
-      recoilPitch *= +a.recoilPitchMult || 1;
-      recoilYaw *= +a.recoilYawMult || 1;
-      inaccStand *= +a.inaccMult || 1;
-      inaccAim *= +a.aimInaccMult || 1;
-      damage *= +a.damageMult || 1;
-      rpm *= +a.rpmMult || 1;
-      speed *= +a.ammoSpeedMult || 1;
-      if (a.armorIgnoreMult) armorIgnore *= a.armorIgnoreMult;
-      if (a.armorIgnoreAdd) armorIgnore += a.armorIgnoreAdd;
-      if (a.pierceAdd) pierce += a.pierceAdd;
-      if (a.rangeMult) range *= a.rangeMult;
-      if (a.rangeAdd) range += a.rangeAdd;
-      if (a.headshotMult) headshot *= a.headshotMult;
-      if (a.silenceAdd) silence += a.silenceAdd;
-      if (a.magLevel) magLevel = Math.max(magLevel, a.magLevel);
-      if (a.armorIgnoreSpecial) flags.push("穿甲特殊");
-      if (a.pierceSpecial) flags.push("穿透特殊");
-      if (a.rangeSpecial) flags.push("射程特殊");
-      if (a.headshotSpecial) flags.push("爆头特殊");
-    });
-    if (magLevel && Array.isArray(gun.extendedMag) && gun.extendedMag[magLevel - 1] != null) {
-      mag = +gun.extendedMag[magLevel - 1] || mag;
+    const shot=rangeProfile(gun,mode),tune=GS.tuning;
+    const acc=gun.inaccuracy||{},exclusive=tune.exclusive[gun.id];
+    let mag=+gun.mag||0,weight=+gun.weight||0,silence=0,magLevel=0,flashScale=1,heatRate=0;
+    const cache=Object.create(null);
+    // In this version TaCZ uses an exclusive record in place of the general attachment.
+    // ParameterizedCache sums addends, then percentages, then multiplies the scalars.
+    for(const slot of SLOT_ORDER) {
+      const id=selected?.[slot],a=id&&attData(id);
+      if(!a)continue;
+      const part=exclusive?.[id]??tune.parts[id];
+      if(!part)continue;
+      weight+=Number(part.weight)||0;
+      if(a.magLevel)magLevel=Math.max(magLevel,a.magLevel);
+      if(part.flash_hider!=null)flashScale*=part.flash_hider;
+      if(part.heatRate!=null)heatRate+=part.heatRate;
+      if(a.silenceAdd)silence+=a.silenceAdd;
+      for(const key in part){
+        const p=part[key];if(!Array.isArray(p))continue;
+        const m=cache[key]??=[0,0,1];
+        m[0]+=p[0];m[1]+=p[1];m[2]*=p[2]
+      }
     }
-    armorIgnore = Math.max(0, Math.min(1, armorIgnore));
+    for(const key in cache){
+      const p=cache[key];p[1]=Math.max(0,1+p[1])*p[2]
+    }
+    const mod=(key,v)=>{const p=cache[key];return p?(v+p[0])*p[1]:v};
+    if(magLevel && gun.extendedMag?.[magLevel-1]!=null)mag=+gun.extendedMag[magLevel-1]||mag;
+    let armorIgnore=mod('armor_ignore',shot.armorIgnore),pierce=mod('pierce',+gun.pierce||0),headshot=mod('head_shot',shot.headshot);
+    const ammo=selected?.extended_mag;
+    if(ammo==='tacz:ammo_mod_fmj'){
+      armorIgnore*=armorIgnore>.4?1.5:1.75;
+      if(pierce>2)pierce+=2
+    }else if(ammo==='tacz:ammo_mod_slug')armorIgnore*=armorIgnore>.5?1.5:1.75;
+    else if(ammo==='tacz:ammo_mod_he'){pierce=headshot=1}
+    const baseDistance=Number(gun.damageAdjust?.[0]?.distance);
+    const range=mod('effective_range',Number.isFinite(baseDistance)?baseDistance:+gun.range||0);
+    const segments=(gun.damageAdjust||[]).map(({distance,damage},i)=>[
+      !i?range:distance==='infinite'?Infinity:+distance,
+      Math.max(0,mod('damage',damage+shot.damage-gun.damageAdjust[0].damage))
+    ]);
+    const stance=(type,key)=>Math.max(0,mod(key,(+acc[type]||0)+(type==='aim'?shot.aim:shot.other)));
     return {
-      damage: damage, rpm: rpm, mag: mag, reload: +gun.reloadTactical || 0,
-      recoilPitch: recoilPitch, recoilYaw: recoilYaw,
-      inaccStand: inaccStand, inaccAim: inaccAim,
-      aimTime: (Number(gun.aimTime) || 0) * adsMult + adsAdd,
-      weight: weight, armorIgnore: armorIgnore, pierce: pierce,
-      speed: speed, range: range, headshot: headshot, silence: silence,
-      flags: Array.from(new Set(flags)),
-    };
+      damage:Math.max(0,mod('damage',shot.damage)),rpm:Math.max(1,Math.round(mod('rpm',shot.rpm))),
+      mag,reload:+gun.reloadTactical||0,
+      recoilPitch:mod('pitch',+gun.recoilPitch||0),recoilYaw:mod('yaw',+gun.recoilYaw||0),
+      pitchMod:cache.pitch,yawMod:cache.yaw,flashScale,heatRate,
+      inaccStand:stance('stand','inaccuracy'),inaccMove:stance('move','inaccuracy'),inaccAim:stance('aim','aim_inaccuracy'),
+      inaccSneak:stance('sneak','sneak_inaccuracy'),inaccProne:stance('lie','lie_inaccuracy'),
+      aimTime:Math.max(0,mod('ads',Number(gun.aimTime)||0)),
+      weight,armorIgnore:Math.max(0,Math.min(1,armorIgnore)),pierce,
+      speed:Math.max(0,mod('ammo_speed',shot.speed)),range,segments,headshot,silence,flags:[]
+    }
   }
 
   function statValue(stats, def) {
@@ -489,6 +590,93 @@
       '</button>';
   }
 
+  // One numeric source serves the full table and the floating workshop inspector.
+  function benchMeters(dock) {
+    const host=dock.querySelector("wz-arms");
+    const trigger=()=>document.querySelector('#view [data-gs-action="meters"]');
+    const box=document.createElement('aside');
+    box.className="gs-meter";box.id="bench-meter";box.hidden=true;
+    box.setAttribute("role","region");box.setAttribute("aria-label","改装前后枪械数值");
+    box.innerHTML='<div class="gm-title"><strong>枪械数值</strong><button type="button" data-only aria-pressed="false">只看变化</button><button type="button" data-hide aria-label="关闭数值窗">×</button></div>'+
+      '<div class="gm-caption"></div><div class="gm-line gm-head"><span>项目</span><span>原装</span><span>当前</span><span>变化</span></div><div class="gm-data" tabindex="0"></div>';
+    dock.append(box);
+    const area=box.querySelector(".gm-data"),caption=box.querySelector(".gm-caption"),only=box.querySelector('[data-only]');
+    let tap=null,shift=null,onlyDiff=false,preview=null,side="left";
+    function draw(){
+      const button=trigger();button?.setAttribute("aria-expanded",String(!box.hidden));
+      if(box.hidden)return;
+      const gun=gunData(host.dataset.key),mode=selectedModes.get(gun.id)||gun.fireModes?.[0];
+      const base=calc(gun,{},mode),cur=calc(gun,preview?{...state.attachments,[preview.slot]:preview.attId}:state.attachments,mode);
+      const idx=(gun.fireModes||[]).indexOf(mode),label=gun.fireModeLabels?.[idx];
+      const note=preview?('试装 · '+(attData(preview.attId)?.name||"")):(gun.name+(label?' · '+label:''));
+      if(caption.textContent!==note)caption.textContent=note;
+      caption.classList.toggle("preview",!!preview);
+      const pos=area.scrollTop;
+      const rows=STATS.map(def=>{
+        const a=statValue(base,def),b=statValue(cur,def),delta=statClass(a,b,def.better);
+        const feed=def.key==="mag"&&gun.magLabel==="背包供弹";
+        const changed=fmt(a,def.digits)!==fmt(b,def.digits);
+        if(onlyDiff&&!changed)return "";
+        return '<div data-meter="'+def.key+'" class="gm-line '+(changed?delta:"same")+'"><span>'+esc(def.key==="speed"?"弹速":def.label)+(def.unit&&!feed?'<small> '+def.unit+'</small>':'')+'</span>'+
+          '<span>'+(feed?"背包":fmt(a,def.digits))+'</span><b>'+(feed?"背包":fmt(b,def.digits))+'</b><span>'+(changed?deltaText(a,b,def):"·")+'</span></div>';
+      }).filter(Boolean);
+      area.innerHTML=(rows.join("")||'<p class="gm-none">当前数值与原装相同</p>')+(cur.flags.length?'<p>'+cur.flags.map(esc).join(" · ")+'</p>':'');
+      area.scrollTop=pos
+    }
+    function show(on,fromKey=false){
+      box.hidden=!on;preview=null;
+      box.dataset.side=side;
+      draw();
+      if(fromKey)(on?box.querySelector('[data-hide]'):trigger())?.focus({preventScroll:true})
+    }
+    dock.meters=(on,fromKey=false)=>show(on??box.hidden,fromKey);
+    dock.refreshMeters=()=>{preview=null;draw()};
+    box.querySelector('[data-hide]').onclick=e=>show(false,e.detail===0);
+    only.onclick=()=>{onlyDiff=!onlyDiff;only.setAttribute("aria-pressed",String(onlyDiff));area.scrollTop=0;draw()};
+    // Keep shooting, dragging, multi-touch, and the hit targets on callout labels independent.
+    dock.addEventListener('pointerdown',e=>{
+      if(!e.isPrimary){tap=null;return}
+      tap=e.button===0&&host.dataset.camera==="solo"&&e.target.matches('.aw-stage canvas')?{x:e.clientX,y:e.clientY,t:e.timeStamp,id:e.pointerId}:null
+    },true);
+    dock.addEventListener('pointermove',e=>{if(tap&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)>6)tap=null},true);
+    dock.addEventListener('pointercancel',()=>{tap=shift=null},true);
+    dock.addEventListener('pointerup',e=>{
+      const press=tap;tap=null;
+      if(!press||press.id!==e.pointerId||e.timeStamp-press.t>400||host.dataset.camera!=="solo"||!e.target.matches('.aw-stage canvas'))return;
+      const r=host.getBoundingClientRect();side=e.clientX<(r.left+r.right)*.5?"right":"left";
+      box.style.transform="";
+      show(box.hidden)
+    },true);
+    dock.addEventListener("click",e=>{
+      if(e.target.closest('[data-tool="first"],[data-tool="third"],.field-enter'))show(false)
+    },true);
+    function sample(e){
+      if(box.hidden||e.pointerType==="touch")return;
+      const row=e.target.closest(".gs-rack .gs-att-row");
+      if(!row||row.hidden||!row.dataset.attId||row.classList.contains("active")||row.dataset.attId===preview?.attId)return;
+      preview={attId:row.dataset.attId,slot:row.dataset.slot};draw()
+    }
+    function endSample(e){
+      if(preview&&e.target.closest(".gs-att-row")&&!e.target.closest(".gs-att-row").contains(e.relatedTarget)){preview=null;draw()}
+    }
+    dock.addEventListener("pointerover",sample);dock.addEventListener("focusin",sample);
+    dock.addEventListener("pointerout",endSample);dock.addEventListener("focusout",endSample);
+    const bar=box.querySelector(".gm-title");
+    bar.onpointerdown=e=>{
+      if(e.button!==0||e.target.closest("button"))return;
+      const at=box.getBoundingClientRect();box.style.transform='';
+      const from=box.getBoundingClientRect(),r=host.getBoundingClientRect();
+      shift={x:e.clientX,y:e.clientY,at,from,r};bar.setPointerCapture(e.pointerId)
+    };
+    bar.onpointermove=e=>{
+      if(!shift||!bar.hasPointerCapture(e.pointerId))return;
+      const {x,y,at,from,r}=shift;
+      const dx=Math.max(r.left,Math.min(r.right-at.width,at.left+e.clientX-x))-from.left;
+      const dy=Math.max(r.top,Math.min(r.bottom-at.height,at.top+e.clientY-y))-from.top;
+      box.style.transform="translate("+dx+"px,"+dy+"px)"
+    };
+    bar.onpointerup=bar.onlostpointercapture=()=>{shift=null};
+  }
   function renderWorkspace(gunId, keep=false) {
     const UIx = UI();
     closeModal();
@@ -525,19 +713,20 @@
         '<div class="gs-head-ammo">' + esc((gs && gs.ammoName) || item.ammo || "—") + (gs && gs.bulletAmount > 1 ? " · " + gs.bulletAmount + " 弹丸" : "") + '</div></div>' +
         '<button class="gs-switch" data-gs-action="gun-picker">换枪</button>' +
       '</div>' +
-      '<div class="gs-actions"><button class="gs-btn" data-gs-action="reset">' + icon("trash", 16) + ' 清空配件</button>' +
+      '<div class="gs-actions"><button class="gs-btn gs-meter-toggle" data-gs-action="meters" aria-controls="bench-meter" aria-expanded="false">'+icon("database",16)+' 枪械数值</button><button class="gs-btn" data-gs-action="reset">' + icon("trash", 16) + ' 清空配件</button>' +
         '<button class="gs-btn primary" data-gs-action="save">' + icon("check", 16) + (dirty ? " 保存当前方案" : " 当前已保存") + '</button>' +
         '<button class="gs-btn" data-gs-action="preset" data-preset="recommended">推荐方案</button>' +
         '<button class="gs-btn" data-gs-action="share-code">' + icon("share", 16) + ' 分享码</button>' +
         '<button class="gs-btn" data-gs-action="import-code">' + icon("download", 16) + ' 导入码</button></div>' +
               '<div class="gs-dock'+(slots.length?'':' gs-plain')+'"><wz-arms data-type="guns" data-key="'+esc(gunId)+'" data-build="'+esc(JSON.stringify(state.attachments))+'"></wz-arms>' +
       (slots.length?'<div class="gs-rack" aria-label="兼容配件"></div>':'')+'</div>' +
+(gs.damageAdjust?.length?'<wz-shot-range data-bench data-key="'+esc(gunId)+'"></wz-shot-range>':'')+
 '<div class="gs-bench-grid">' +
         '<div class="gs-bench-col"><div class="section"><div class="section-head"><div class="section-title">配件槽位</div><div class="gs-sub">' + slots.length + ' 个可用槽位</div></div>' +
           (slots.length ? '<div class="gs-slots">' + slots.map(function (s) { return slotCard(gs || {}, s, attData(state.attachments[s])); }).join("") + '</div>' : '<div class="guide-note">' + icon("info", 18) + '<div>这把枪没有可选配件。</div></div>') +
         (slots.some(k=>window.WZ_CRAFT?.recipes[state.attachments[k]])?'<div class="craft-tabs">'+slots.map(k=>{
            const id=state.attachments[k];
-           return window.WZ_CRAFT.recipes[window.WZ_CRAFT.aliases[id]||id]?'<button data-go="#/item/'+encodeURIComponent(id)+'">'+esc(SLOT_NAMES[k]||k)+'配方</button>':'';
+           return window.WZ_CRAFT.recipes[id]?'<button data-go="#/me/recipes/'+encodeURIComponent(id)+'">'+esc(SLOT_NAMES[k]||k)+'配方</button>':'';
          }).join('')+'</div>':'')+
         '</div></div>' +
         '<div class="gs-bench-col"><div class="section"><div class="section-head"><div class="section-title">枪械数值</div><div class="gs-legend"><span class="good">绿=改善</span><span class="bad">红=变差</span></div></div>' +
@@ -569,6 +758,7 @@
       '<div class="section"><div class="guide-note">' + icon("info", 18) + '<div>配件按槽位和标签初筛，转接件、专属修正和实际数值请在游戏内核对。当前方案会保存在本机。</div></div></div>';
     if(keep&&updateDock(gunId,workspaceHTML))return;
     view.innerHTML=workspaceHTML;
+    benchMeters(view.querySelector(".gs-dock"));
     if(slots.length)openAttachPicker(slots[0]);
     if (UIx.mountPageComments) UIx.mountPageComments("gun", item.id);
   }
@@ -796,9 +986,11 @@
       if(selector==='.gs-record-actions')old.closest('.section').replaceWith(fresh.closest('.section'));
       else old.replaceWith(fresh)
     }
-    host.setBuild?.(state.attachments);
+    if(host.setBuild)host.setBuild(state.attachments);
+    else host.dataset.build=JSON.stringify(state.attachments);
     const slot=dock.querySelector('.gs-rack')?.dataset.slot;
     if(slot)openAttachPicker(slot,true);
+    dock.refreshMeters?.();refreshRange(state.gunId);
     return true
   }
 
@@ -933,7 +1125,10 @@
       const el = e.target.closest("[data-gs-action]");
       if (!el) return;
       const action = el.getAttribute("data-gs-action");
-      if (action === "open") {
+      if(action==="meters"){
+        const dock=document.querySelector(".gs-dock");dock?.meters?.(undefined,e.detail===0);
+        if(!dock?.querySelector(".gs-meter")?.hidden)focusDock();
+      } else if (action === "open") {
         e.preventDefault();
         location.hash = "#/gear/gunsmith/" + encodeURIComponent(el.getAttribute("data-gun-id"));
       } else if (action === "gun-type") {
@@ -1027,8 +1222,13 @@
       }
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") closeModal();
-    });
+      if(e.key!=="Escape")return;
+      const dock=document.querySelector(".gs-dock:has(.gs-meter:not([hidden]))");
+      if(dock&&!state.modal&&!document.querySelector("#overlay:not([hidden]),wz-arms[data-field]")){
+        e.preventDefault();e.stopImmediatePropagation();dock.meters(false,true);return
+      }
+      if(state.modal){e.stopImmediatePropagation();e.preventDefault();closeModal()}
+    },true);
   }
 
   function filterAttList(q) {
@@ -1056,7 +1256,7 @@
   window.WZ_GUNSMITH_UI = {
     cleanBuild, installable, fitRisk,
     previewStats: (k,a,mode)=>calc(gunData(k),a,mode),
-    setRangeMode,
+    setRangeMode,hitAt,bandsOf,
     renderHub: renderHub,
     renderWorkspace: function (id) {
       state.gunId = id;

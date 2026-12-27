@@ -422,5 +422,57 @@
   "荒地| 核电站_5": [
     "nuclear_reactor",
     "Reactor Maintenance Frequency [2]"
+  ],
+  "新闻_13": [
+    "generalnews",
+    "JOHN MAROON TO RUN FOR PRESIDENT, PROMISES FREE STORAGE FOR ALL"
+  ],
+  "b23_airforcebase_prototype_1": [
+    "airforcebase",
+    "Prototype X | Report 1"
+  ],
+  "b23_airforcebase_prototype_2": [
+    "airforcebase",
+    "Prototype X | Report 2"
+  ],
+  "b23_airforcebase_prototype_3": [
+    "airforcebase",
+    "Prototype X | Report 3"
+  ],
+  "b23_airforcebase_prototype_4": [
+    "airforcebase",
+    "Prototype X | Report 4"
+  ],
+  "b23_airforcebase_prototype_5": [
+    "airforcebase",
+    "Prototype X | Report 5"
+  ],
+  "b23_airforcebase_transmission_1": [
+    "airforcebase",
+    "Operation Gatekeeper [1]"
+  ],
+  "b23_airforcebase_transmission_2": [
+    "airforcebase",
+    "Operation Gatekeeper [2]"
+  ],
+  "b23_airforcebase_transmission_3": [
+    "airforcebase",
+    "Operation Gatekeeper [3]"
+  ],
+  "b23_airforcebase_transmission_4": [
+    "airforcebase",
+    "Operation Gatekeeper [4]"
+  ],
+  "b23_airforcebase_transmission_5": [
+    "airforcebase",
+    "Operation Gatekeeper [5]"
+  ],
+  "b23_earthcomplex_kane_log_1": [
+    "earthcomplex",
+    "Project HORIZON | Report D-01"
+  ],
+  "b23_militarycomplex_note_7": [
+    "militarycomplex",
+    "Transmission - Automated Priority Message [1]"
   ]
 }

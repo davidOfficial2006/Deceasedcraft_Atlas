@@ -3,12 +3,14 @@ from pathlib import Path
 import base64, json, posixpath, re, zipfile
 from urllib.parse import unquote
 from schema import dump
+from asset_banks import Banks
+import hashlib
 
 # In a published revision the entry lives at the root and all asset URLs are relative to it.
 PATHS = [('JS/manual/','manual/'),('JS/data/','data/'),('JS/','js/'),
          ('Images/web/','images/'),('Images/icons/','icons/'),('Images/textures/','textures/'),
          ('Models/garage/','garage/'),('Models/arms/','data/arms/'),('Models/specimens/','data/specimens/'),
-         ('Models/','Models/'),('CSS/','CSS/'),('HTML/','')]
+         ('Models/district/','data/district/'),('Models/scenes/','data/scenes/'),('Models/','Models/'),('CSS/','CSS/'),('HTML/','')]
 
 
 def convert(src,css=False):
@@ -23,6 +25,9 @@ def pack(root,dest):
         raise ValueError('请选择新的上传包文件名')
     tmp=dest.with_suffix('.zip.building')
     names=set()
+    inventory=[]
+    stamp=hashlib.sha256()
+    banks=Banks(root,lambda k,v:put(k,v))
     total=0
     pics={}
     def image(url):
@@ -48,6 +53,8 @@ def pack(root,dest):
             raise ValueError('资源超限或重复 '+name)
         total+=len(data)
         names.add(name.lower())
+        stamp.update(name.encode()+b'\0'+hashlib.sha256(data).digest())
+        if name not in ('sw.js','offline-index.json'):inventory.append(name)
         if len(names)>6000 or total>1024**3:raise ValueError('超过图鉴上传限制')
         store=name.lower().endswith(('.webp','.png','.jpg','.woff2','.mp4','.m4a','.mp3'))
         z.writestr(name,data,compress_type=zipfile.ZIP_STORED if store else zipfile.ZIP_DEFLATED)
@@ -61,8 +68,9 @@ def pack(root,dest):
                     if not p.is_file():continue
                     name=p.relative_to(root).as_posix()
                     if name.startswith(('JS/sync/','Models/Blender/','JS/manual/page/')) or name=='HTML/sw.js':continue
-                    if name=='JS/sw.js':out='sw.js'
+                    if name=='JS/sw.js':continue
                     else:out=next(after+name[len(before):] for before,after in PATHS if name.startswith(before))
+                    if banks.collect(out,p):continue
                     if name=='JS/manual/art.js':
                         art=json.loads(source(p).split('=',1)[1].strip().rstrip(';'))
                         data='window.WZItemArt='+dump({k:image(v.removeprefix('../')) for k,v in art.items()})+';'
@@ -71,8 +79,9 @@ def pack(root,dest):
                     elif name.startswith('JS/manual/'):data=p.read_bytes()
                     elif p.suffix in ('.html','.css','.js','.webmanifest','.json'):
                         data=convert(source(p),p.suffix=='.css')
-                        if name=='JS/sw.js':
-                            data=data.replace('new URL("../",self.registration.scope).href','self.registration.scope').replace('HTML/media/','media/')
+                        if name=='HTML/index.html':
+                            data=data.replace('<script src="./js/app.js">','<script src="./js/asset-loader.js"></script>\n  <script src="./js/app.js">')
+                        if './images/' in data:data=banks.inline(data)
                     else:data=p.read_bytes()
                     put(out,data)
             for i,(doc,_) in enumerate(catalog):
@@ -83,6 +92,17 @@ def pack(root,dest):
             # Keep machine-readable source tables with the downloadable package.
             for p in (root/'Markdown/数据源').rglob('*.md'):
                 put(p.relative_to(root).as_posix(),p.read_bytes())
+            banks.finish()
+            # Website revisions are immutable. Use the actual package contents as cache key.
+            worker=source(root/'JS/sw.js')
+            stamp.update(worker.encode())
+            version='atlas-'+stamp.hexdigest()[:20]
+            worker=re.sub(r'const CACHE = PREFIX \+ "[^"]+";',f'const CACHE = PREFIX + "{version}";',worker,count=1)
+            core=json.loads(re.search(r'const CORE=(\[.*?\]);',worker)[1])
+            for name in core:
+                if name not in inventory:raise ValueError('离线入口缺少 '+name)
+            put('sw.js',worker)
+            put('offline-index.json',dump(dict(build=version,bytes=total,paths=inventory)))
         with zipfile.ZipFile(tmp) as z:
             if 'index.html' not in z.namelist() or z.testzip():raise ValueError('ZIP 校验失败')
         tmp.replace(dest)

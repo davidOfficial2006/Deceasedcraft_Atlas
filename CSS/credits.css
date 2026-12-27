@@ -1,0 +1,68 @@
+/* Inline only at the end of the active page. Keep controls and 3D scenes clear. */
+body #guide-credits.site-watermark {
+  position: static !important;
+  z-index: auto;
+  margin: 0 0 env(safe-area-inset-bottom,0px);
+  padding: 0 16px 24px !important;
+  pointer-events: auto;
+  user-select: text;
+  backdrop-filter: none;
+  font-size: calc(15px * var(--wz-k,1)) !important;
+  color: var(--camp-note, var(--text)) !important;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+body.garage-active #guide-credits, body.community-page #guide-credits { display: none; }
+#guide-credits details { border-top: 1px solid var(--camp-border,var(--line)); }
+#guide-credits summary {
+  display: flex;
+  gap: .45em 1em;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  cursor: pointer;
+  min-height: 48px;
+  padding: .75em 0;
+  list-style: none;
+}
+#guide-credits summary::-webkit-details-marker { display:none; }
+#guide-credits summary > b { color: var(--camp-text,var(--text)); }
+#guide-credits summary > strong { display:flex; align-items:center; gap:.5em; color: var(--camp-green,var(--text)); }
+#guide-credits summary > strong::after { content:''; width:.47em; height:.47em; border:solid;border-width:0 2px 2px 0; transform:translateY(-15%) rotate(45deg); }
+#guide-credits details[open] summary > strong::after { transform:translateY(15%) rotate(225deg); }
+#guide-credits span[lang],.wz-credit-body span[lang] { display:block; }
+#guide-credits span[lang]+span[lang],.wz-credit-body span[lang]+span[lang] { font-size:.94em; margin-top:.15em; }
+.wz-credit-body { color:var(--camp-text,var(--text)); font-size:calc(16px * var(--wz-k,1)); text-align:left; line-height:1.65; overflow-wrap:anywhere; }
+.wz-credit-body p { margin:.52em 0; }
+.wz-credit-body .wz-credit-links { display:flex; flex-wrap:wrap; gap:.4em 1em; padding-bottom:.5em; }
+.wz-credit-body a { display:inline-flex; flex-direction:column; justify-content:center; color:var(--camp-green,var(--text)); text-decoration:underline; text-underline-offset:.24em; min-height:44px; }
+.wz-credit-body a:focus-visible,#guide-credits summary:focus-visible {outline:2px solid currentColor;outline-offset:3px;}
+@media(max-width:640px) {
+  #guide-credits summary { justify-content:space-between;text-align:left; }
+  #guide-credits summary > b { max-width:100%; }
+  #guide-credits summary > strong { order:1;max-width:100%; }
+  #guide-credits summary > strong::after { flex-shrink:0; }
+  body #guide-credits.site-watermark {padding:0 16px calc(86px + env(safe-area-inset-bottom,0px)) !important;}
+}
+.wz-credit-history { margin:.75em 0 1em; }
+.wz-credit-history button {
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+  width:100%; min-height:44px; gap:.2em .65em; padding:.55em .75em; border:1px solid var(--camp-border,var(--line));
+  border-left:4px solid var(--camp-green,var(--text)); background:transparent;
+  font:inherit; font-weight:bold; color:inherit; text-align:left; cursor:pointer;
+}
+.wz-credit-history button::after {content:'+';margin-inline-start:auto}
+.wz-credit-history button[aria-expanded=true]::after {content:'−'}
+.wz-credit-history button:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+.wz-credit-history button:hover {background:color-mix(in srgb,currentColor 6%,transparent)}
+.wz-credit-history .wz-commit-list {padding:.6em .25em .25em}
+.wz-credit-history .wz-commit-list[hidden] {display:none!important}
+.wz-credit-history ul {padding:0;list-style:none;margin:.15em 0 .8em}
+.wz-credit-history li + li {border-top:1px solid var(--camp-border,var(--line))}
+.wz-credit-history li a {width:100%;min-width:0;display:flex;flex-flow:row wrap;justify-content:space-between;gap:.2em .65em;align-items:center;padding:.4em 0;text-decoration:none}
+.wz-credit-history li a > span {flex:1 1 190px;min-width:0;text-decoration:underline;text-underline-offset:.22em}
+.wz-credit-history li code {font:inherit;font-size:.94em;white-space:nowrap;color:var(--camp-text,var(--text))}
+
+.wz-credit-history .wz-history-heading {flex:1 0 70%;min-width:0}
+.wz-credit-history .wz-credit-person {font-weight:bold;color:inherit;max-width:100%;font-size:1.02em}
+.wz-credit-history li code {letter-spacing:.03em}

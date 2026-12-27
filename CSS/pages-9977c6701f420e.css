@@ -1,0 +1,33 @@
+html[data-face] body,html[data-face] body :where(*:not(svg,svg *)){font-family:var(--wz-font)!important}
+    #slotLayer,#tools,#toolbar,.dr-hotkeys,.key,#hud{--wz-k:clamp(.98,var(--wz-ratio),1.18)}
+    #slotIndex{--wz-k:clamp(.98,var(--wz-ratio),1.15)}
+    @media(max-width:470px){body{--wz-k:clamp(.96,var(--wz-ratio),1.22)}}
+    html:not([data-lang=zh]) body :is(button,select,option){--wz-k:clamp(.94,var(--wz-ratio),1.09);overflow-wrap:anywhere;min-width:0}
+    html[data-lang=both] body button[data-wz-lines],html[data-lang=both] body button [data-wz-lines]{white-space:pre-line!important;line-height:1.14!important;font-size:clamp(14px,3.78vw,16px)!important;padding-inline:3px!important;height:auto!important;min-height:40px!important;overflow-wrap:normal}
+    html[data-lang=both] #driveBar{width:calc(100% - 12px)!important;max-width:560px!important}
+    html[data-lang=both] #driveBar button{flex:1;min-width:0!important}
+    html[data-lang=both] #driveBar button:not(#motorSound) svg{display:none}
+    html[data-lang=both] #driveBar #motorSound{flex:none!important;width:38px!important;max-width:38px!important;padding-inline:2px!important;min-width:34px!important}
+    html[data-lang=both] #driveBar #motorSound svg{display:block!important;margin:auto}
+    html[data-lang=both] #driveBar :is(#cockpit,#chase){flex:1.18!important}
+    html[data-lang=both] #driveBar #cruise{flex:.8!important}
+    html[data-lang=both] #toolbar>b{display:none}
+    html[data-lang=both] #toolbar #total{font-size:14px!important;line-height:1.2!important}
+    html[data-lang=both] #info{font-size:14px!important;max-width:41%!important;white-space:normal!important;line-height:1.18!important}
+    html[data-lang=both] #toolbar>div{display:flex;gap:5px}
+    html[data-lang=both] #toolbar button{font-size:14px!important}
+    html[data-lang=both] select{max-width:100%}
+    html[data-lang=both] #viewer #photoTime{max-width:23%!important}
+    html[data-lang=both] #viewer #bayBtn{max-width:26%!important;white-space:nowrap!important;font-size:14px!important}
+    html[data-lang=both] #viewer :is(#photoTime,#bayBtn)[data-wz-lines]{min-height:28px!important}
+    html[data-lang=both] #toolbar button{min-width:0!important}
+    html:not([data-lang=zh]) #close{height:auto!important;white-space:normal!important;max-width:24%}
+    
+    html:not([data-lang=zh]) #toolbar button{padding-inline:2px!important}
+    @media(max-width:540px){
+     html:not([data-lang=zh]) body button{font-size:14px!important}
+     html:not([data-lang=zh]) #toolbar,html:not([data-lang=zh]) #toolbar button{gap:3px!important}
+     html[data-lang=both] #driveBar button[data-wz-lines]{line-height:1.16!important;font-size:14px!important;min-width:0!important}
+     html:not([data-lang=zh]) #driveBar{gap:3px!important;max-width:calc(100% - 10px)!important;box-sizing:border-box;left:50%!important}
+    }
+    

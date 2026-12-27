@@ -1,0 +1,6752 @@
+{
+ "building_apartmentsmalla/floor1/light_fridge": [
+  "building_apartmentsmalla",
+  0,
+  1,
+  0
+ ],
+ "building_apartmentsmalla/floor1/light_gray_kitchen_drawer": [
+  "building_apartmentsmalla",
+  0,
+  1,
+  1
+ ],
+ "building_apartmentsmalla/floor1/lootr_chest": [
+  "building_apartmentsmalla",
+  0,
+  1,
+  2
+ ],
+ "building_apartmentsmalla/floor1/oak_drawer": [
+  "building_apartmentsmalla",
+  0,
+  1,
+  3
+ ],
+ "building_apartmentsmalla/floor1/refurbished_furniture_oak_drawer": [
+  "building_apartmentsmalla",
+  0,
+  1,
+  4
+ ],
+ "building_apartmentsmalla/floor2/lootr_chest": [
+  "building_apartmentsmalla",
+  0,
+  2,
+  0
+ ],
+ "building_apartmentsmalla/ground/oak_drawer": [
+  "building_apartmentsmalla",
+  0,
+  0,
+  0
+ ],
+ "building_apartmentsmalla/ground/post_box": [
+  "building_apartmentsmalla",
+  0,
+  0,
+  1
+ ],
+ "building_apartmentsmallabroken/ground/oak_drawer": [
+  "building_apartmentsmallabroken",
+  0,
+  0,
+  0
+ ],
+ "building_apartmentsmallabroken/top/gray_cooler": [
+  "building_apartmentsmallabroken",
+  0,
+  1,
+  6
+ ],
+ "building_apartmentsmallabroken/top/light_fridge": [
+  "building_apartmentsmallabroken",
+  0,
+  1,
+  0
+ ],
+ "building_apartmentsmallabroken/top/light_gray_kitchen_drawer": [
+  "building_apartmentsmallabroken",
+  0,
+  1,
+  1
+ ],
+ "building_apartmentsmallabroken/top/lootr_chest": [
+  "building_apartmentsmallabroken",
+  0,
+  1,
+  2
+ ],
+ "building_apartmentsmallabroken/top/medical_storage": [
+  "building_apartmentsmallabroken",
+  0,
+  1,
+  3
+ ],
+ "building_apartmentsmallabroken/top/oak_crate": [
+  "building_apartmentsmallabroken",
+  0,
+  1,
+  4
+ ],
+ "building_apartmentsmallabroken/top/oak_drawer": [
+  "building_apartmentsmallabroken",
+  0,
+  1,
+  5
+ ],
+ "building_apartmentsmallabroken/top/refurbished_furniture_oak_drawer": [
+  "building_apartmentsmallabroken",
+  0,
+  1,
+  7
+ ],
+ "building_apartmentsmallb/floor1/birch_drawers": [
+  "building_apartmentsmallb",
+  0,
+  1,
+  0
+ ],
+ "building_apartmentsmallb/floor1/birch_kitchen_drawer": [
+  "building_apartmentsmallb",
+  0,
+  1,
+  1
+ ],
+ "building_apartmentsmallb/floor1/light_fridge": [
+  "building_apartmentsmallb",
+  0,
+  1,
+  2
+ ],
+ "building_apartmentsmallb/floor1/lootr_chest": [
+  "building_apartmentsmallb",
+  0,
+  1,
+  3
+ ],
+ "building_apartmentsmallb/floor2/lootr_chest": [
+  "building_apartmentsmallb",
+  0,
+  2,
+  0
+ ],
+ "building_apartmentsmallb/ground/oak_drawer": [
+  "building_apartmentsmallb",
+  0,
+  0,
+  0
+ ],
+ "building_apartmentsmallb/ground/post_box": [
+  "building_apartmentsmallb",
+  0,
+  0,
+  2
+ ],
+ "building_apartmentsmallb/ground/vending_machine": [
+  "building_apartmentsmallb",
+  0,
+  0,
+  1
+ ],
+ "building_apartmentsmallb/top/lootr_chest": [
+  "building_apartmentsmallb",
+  0,
+  3,
+  0
+ ],
+ "building_apartmentsmallbbroken/ground/oak_drawer": [
+  "building_apartmentsmallbbroken",
+  0,
+  0,
+  0
+ ],
+ "building_apartmentsmallbbroken/ground/vending_machine": [
+  "building_apartmentsmallbbroken",
+  0,
+  0,
+  1
+ ],
+ "building_apartmentsmallbbroken/top/birch_drawers": [
+  "building_apartmentsmallbbroken",
+  0,
+  1,
+  0
+ ],
+ "building_apartmentsmallbbroken/top/birch_kitchen_drawer": [
+  "building_apartmentsmallbbroken",
+  0,
+  1,
+  1
+ ],
+ "building_apartmentsmallbbroken/top/light_fridge": [
+  "building_apartmentsmallbbroken",
+  0,
+  1,
+  2
+ ],
+ "building_apartmentsmallbbroken/top/lootr_chest": [
+  "building_apartmentsmallbbroken",
+  0,
+  1,
+  3
+ ],
+ "building_apartmentsmallc/floor1/birch_drawer": [
+  "building_apartmentsmallc",
+  0,
+  1,
+  0
+ ],
+ "building_apartmentsmallc/floor1/cardboard_box": [
+  "building_apartmentsmallc",
+  0,
+  1,
+  1
+ ],
+ "building_apartmentsmallc/floor1/light_fridge": [
+  "building_apartmentsmallc",
+  0,
+  1,
+  2
+ ],
+ "building_apartmentsmallc/floor1/light_gray_kitchen_drawer": [
+  "building_apartmentsmallc",
+  0,
+  1,
+  3
+ ],
+ "building_apartmentsmallc/floor1/light_gray_kitchen_storage_cabinet": [
+  "building_apartmentsmallc",
+  0,
+  1,
+  4
+ ],
+ "building_apartmentsmallc/floor1/lootr_chest": [
+  "building_apartmentsmallc",
+  0,
+  1,
+  5
+ ],
+ "building_apartmentsmallc/floor2/lootr_chest": [
+  "building_apartmentsmallc",
+  0,
+  2,
+  0
+ ],
+ "building_apartmentsmallc/ground/birch_cabinet": [
+  "building_apartmentsmallc",
+  0,
+  0,
+  0
+ ],
+ "building_apartmentsmallc/ground/birch_drawer": [
+  "building_apartmentsmallc",
+  0,
+  0,
+  4
+ ],
+ "building_apartmentsmallc/ground/coke_vending_machine": [
+  "building_apartmentsmallc",
+  0,
+  0,
+  1
+ ],
+ "building_apartmentsmallc/ground/lootr_chest": [
+  "building_apartmentsmallc",
+  0,
+  0,
+  2
+ ],
+ "building_apartmentsmallc/ground/porpsi_vending_machine": [
+  "building_apartmentsmallc",
+  0,
+  0,
+  3
+ ],
+ "building_apartmentsmallc/ground/post_box": [
+  "building_apartmentsmallc",
+  0,
+  0,
+  5
+ ],
+ "building_apartmentsmallcbroken/ground/birch_cabinet": [
+  "building_apartmentsmallcbroken",
+  0,
+  0,
+  0
+ ],
+ "building_apartmentsmallcbroken/ground/birch_drawer": [
+  "building_apartmentsmallcbroken",
+  0,
+  0,
+  4
+ ],
+ "building_apartmentsmallcbroken/ground/coke_vending_machine": [
+  "building_apartmentsmallcbroken",
+  0,
+  0,
+  1
+ ],
+ "building_apartmentsmallcbroken/ground/lootr_chest": [
+  "building_apartmentsmallcbroken",
+  0,
+  0,
+  2
+ ],
+ "building_apartmentsmallcbroken/ground/porpsi_vending_machine": [
+  "building_apartmentsmallcbroken",
+  0,
+  0,
+  3
+ ],
+ "building_apartmentsmallcbroken/top/birch_drawer": [
+  "building_apartmentsmallcbroken",
+  0,
+  1,
+  0
+ ],
+ "building_apartmentsmallcbroken/top/light_fridge": [
+  "building_apartmentsmallcbroken",
+  0,
+  1,
+  1
+ ],
+ "building_apartmentsmallcbroken/top/light_gray_kitchen_drawer": [
+  "building_apartmentsmallcbroken",
+  0,
+  1,
+  2
+ ],
+ "building_apartmentsmallcbroken/top/light_gray_kitchen_storage_cabinet": [
+  "building_apartmentsmallcbroken",
+  0,
+  1,
+  3
+ ],
+ "building_apartmentsmallcbroken/top/safe": [
+  "building_apartmentsmallcbroken",
+  0,
+  1,
+  4
+ ],
+ "building_apartmentsmalld/floor1/jungle_cabinet": [
+  "building_apartmentsmalld",
+  0,
+  1,
+  0
+ ],
+ "building_apartmentsmalld/floor1/jungle_drawer": [
+  "building_apartmentsmalld",
+  0,
+  1,
+  1
+ ],
+ "building_apartmentsmalld/floor1/jungle_kitchen_drawer": [
+  "building_apartmentsmalld",
+  0,
+  1,
+  2
+ ],
+ "building_apartmentsmalld/floor1/light_fridge": [
+  "building_apartmentsmalld",
+  0,
+  1,
+  3
+ ],
+ "building_apartmentsmalld/floor1/lootr_chest": [
+  "building_apartmentsmalld",
+  0,
+  1,
+  4
+ ],
+ "building_apartmentsmalld/floor2/lootr_chest": [
+  "building_apartmentsmalld",
+  0,
+  2,
+  0
+ ],
+ "building_apartmentsmalld/ground/coke_vending_machine": [
+  "building_apartmentsmalld",
+  0,
+  0,
+  0
+ ],
+ "building_apartmentsmalld/ground/jungle_drawer": [
+  "building_apartmentsmalld",
+  0,
+  0,
+  1
+ ],
+ "building_apartmentsmalld/ground/lootr_chest": [
+  "building_apartmentsmalld",
+  0,
+  0,
+  2
+ ],
+ "building_apartmentsmalld/ground/porpsi_vending_machine": [
+  "building_apartmentsmalld",
+  0,
+  0,
+  3
+ ],
+ "building_apartmentsmalld/ground/vending_machine": [
+  "building_apartmentsmalld",
+  0,
+  0,
+  4
+ ],
+ "building_clothstore/ground/dark_oak_drawer": [
+  "building_clothstore",
+  0,
+  0,
+  0
+ ],
+ "building_clothstore/ground/lootr_chest": [
+  "building_clothstore",
+  0,
+  0,
+  1
+ ],
+ "building_factorya/ground/iron_locker": [
+  "building_factorya",
+  0,
+  0,
+  0
+ ],
+ "building_factorya/ground/spruce_crate": [
+  "building_factorya",
+  0,
+  0,
+  1
+ ],
+ "building_factoryb/ground/magazine_boxes": [
+  "building_factoryb",
+  0,
+  0,
+  0
+ ],
+ "building_factorycdamaged/ground/magazine_boxes": [
+  "building_factorycdamaged",
+  0,
+  0,
+  0
+ ],
+ "building_fastfood/ground/dark_fridge": [
+  "building_fastfood",
+  0,
+  0,
+  0
+ ],
+ "building_fastfood/ground/dark_oak_kitchen_drawer": [
+  "building_fastfood",
+  0,
+  0,
+  1
+ ],
+ "building_fastfood/ground/dark_oak_storage_cabinet": [
+  "building_fastfood",
+  0,
+  0,
+  2
+ ],
+ "building_fastfood/ground/ice": [
+  "building_fastfood",
+  0,
+  0,
+  3
+ ],
+ "building_fastfood/ground/lootr_chest": [
+  "building_fastfood",
+  0,
+  0,
+  4
+ ],
+ "building_fastfood/ground/wall_cabinet": [
+  "building_fastfood",
+  0,
+  0,
+  5
+ ],
+ "building_flowershop/ground/cherry_crate": [
+  "building_flowershop",
+  0,
+  0,
+  0
+ ],
+ "building_flowershop/ground/jungle_drawer": [
+  "building_flowershop",
+  0,
+  0,
+  1
+ ],
+ "building_flowershop/ground/lootr_chest": [
+  "building_flowershop",
+  0,
+  0,
+  2
+ ],
+ "building_gasstation/ground/large_shelves_fill": [
+  "building_gasstation",
+  0,
+  0,
+  0
+ ],
+ "building_gasstation/ground/lootr_chest": [
+  "building_gasstation",
+  0,
+  0,
+  1
+ ],
+ "building_gasstation/ground/market_shelves": [
+  "building_gasstation",
+  0,
+  0,
+  2
+ ],
+ "building_gasstation/ground/marketfridge": [
+  "building_gasstation",
+  0,
+  0,
+  3
+ ],
+ "building_gasstation/ground/yellow_kitchen_drawer": [
+  "building_gasstation",
+  0,
+  0,
+  4
+ ],
+ "building_hardwarestorece/ground/cardboard_box": [
+  "building_hardwarestorece",
+  0,
+  0,
+  0
+ ],
+ "building_hardwarestorece/ground/large_shelves_fill": [
+  "building_hardwarestorece",
+  0,
+  0,
+  1
+ ],
+ "building_hardwarestorece/ground/lootr_chest": [
+  "building_hardwarestorece",
+  0,
+  0,
+  2
+ ],
+ "building_hardwarestorecedamaged/ground/cardboard_box": [
+  "building_hardwarestorecedamaged",
+  0,
+  0,
+  0
+ ],
+ "building_hardwarestorecedamaged/ground/large_shelves_fill": [
+  "building_hardwarestorecedamaged",
+  0,
+  0,
+  1
+ ],
+ "building_hardwarestorecedamaged/ground/lootr_chest": [
+  "building_hardwarestorecedamaged",
+  0,
+  0,
+  2
+ ],
+ "building_hardwarestorecedamaged/ground/magazine_boxes": [
+  "building_hardwarestorecedamaged",
+  0,
+  0,
+  3
+ ],
+ "building_hardwarestoreie/base1/iron_locker": [
+  "building_hardwarestoreie",
+  0,
+  1,
+  0
+ ],
+ "building_hardwarestoreie/base2/iron_locker": [
+  "building_hardwarestoreie",
+  0,
+  0,
+  0
+ ],
+ "building_hardwarestoreie/ground/lootr_chest": [
+  "building_hardwarestoreie",
+  0,
+  2,
+  0
+ ],
+ "building_hotela/base2/dark_fridge": [
+  "building_hotela",
+  0,
+  0,
+  0
+ ],
+ "building_hotela/base2/ice": [
+  "building_hotela",
+  0,
+  0,
+  1
+ ],
+ "building_hotela/base2/lootr_chest": [
+  "building_hotela",
+  0,
+  0,
+  2
+ ],
+ "building_hotela/base2/spruce_crate": [
+  "building_hotela",
+  0,
+  0,
+  3
+ ],
+ "building_hotela/base2/spruce_drawer": [
+  "building_hotela",
+  0,
+  0,
+  5
+ ],
+ "building_hotela/base2/spruce_storage_cabinet": [
+  "building_hotela",
+  0,
+  0,
+  4
+ ],
+ "building_hotela/floor1/spruce_storage_cabinet": [
+  "building_hotela",
+  0,
+  1,
+  0
+ ],
+ "building_hotela/floor2/light_fridge": [
+  "building_hotela",
+  0,
+  2,
+  0
+ ],
+ "building_hotela/floor2/lootr_chest": [
+  "building_hotela",
+  0,
+  2,
+  1
+ ],
+ "building_hotela/floor2/safe": [
+  "building_hotela",
+  0,
+  2,
+  2
+ ],
+ "building_hotela/floor2/spruce_cabinet": [
+  "building_hotela",
+  0,
+  2,
+  3
+ ],
+ "building_hotela/floor2/spruce_crate": [
+  "building_hotela",
+  0,
+  2,
+  4
+ ],
+ "building_hotela/floor2/spruce_drawer": [
+  "building_hotela",
+  0,
+  2,
+  5
+ ],
+ "building_hotela/floor2/spruce_kitchen_drawer": [
+  "building_hotela",
+  0,
+  2,
+  6
+ ],
+ "building_hotela/floor2/white_cooler": [
+  "building_hotela",
+  0,
+  2,
+  7
+ ],
+ "building_hotela/floor3/white_cooler": [
+  "building_hotela",
+  0,
+  3,
+  0
+ ],
+ "building_hotelb/floor2/dark_oak_drawer": [
+  "building_hotelb",
+  0,
+  1,
+  0
+ ],
+ "building_hotelb/floor3/dark_fridge": [
+  "building_hotelb",
+  0,
+  2,
+  0
+ ],
+ "building_hotelb/floor3/dark_oak_cabinet": [
+  "building_hotelb",
+  0,
+  2,
+  1
+ ],
+ "building_hotelb/floor3/dark_oak_drawer": [
+  "building_hotelb",
+  0,
+  2,
+  2
+ ],
+ "building_hotelb/floor3/dark_oak_kitchen_drawer": [
+  "building_hotelb",
+  0,
+  2,
+  3
+ ],
+ "building_hotelb/floor3/lootr_chest": [
+  "building_hotelb",
+  0,
+  2,
+  4
+ ],
+ "building_hotelb/floor3/safe": [
+  "building_hotelb",
+  0,
+  2,
+  5
+ ],
+ "building_hotelb/floor3/stripped_dark_oak_kitchen_drawer": [
+  "building_hotelb",
+  0,
+  2,
+  6
+ ],
+ "building_hotelb/ground/black_kitchen_drawer": [
+  "building_hotelb",
+  0,
+  0,
+  0
+ ],
+ "building_hotelb/ground/dark_fridge": [
+  "building_hotelb",
+  0,
+  0,
+  1
+ ],
+ "building_hotelb/ground/dark_oak_crate": [
+  "building_hotelb",
+  0,
+  0,
+  2
+ ],
+ "building_hotelb/ground/lootr_chest": [
+  "building_hotelb",
+  0,
+  0,
+  3
+ ],
+ "building_hotelb/top/dead_body": [
+  "building_hotelb",
+  0,
+  3,
+  0
+ ],
+ "building_hotelc/base2/mechanics_tool_chest": [
+  "building_hotelc",
+  0,
+  0,
+  0
+ ],
+ "building_hotelc/floor1/another_furniture_dark_oak_drawer": [
+  "building_hotelc",
+  0,
+  2,
+  4
+ ],
+ "building_hotelc/floor1/dark_oak_drawer": [
+  "building_hotelc",
+  0,
+  2,
+  0
+ ],
+ "building_hotelc/floor1/gray_kitchen_drawer": [
+  "building_hotelc",
+  0,
+  2,
+  1
+ ],
+ "building_hotelc/floor1/light_fridge": [
+  "building_hotelc",
+  0,
+  2,
+  2
+ ],
+ "building_hotelc/floor1/lootr_chest": [
+  "building_hotelc",
+  0,
+  2,
+  3
+ ],
+ "building_hotelc/ground/gray_kitchen_storage_cabinet": [
+  "building_hotelc",
+  0,
+  1,
+  0
+ ],
+ "building_hotelc/top/dark_fridge": [
+  "building_hotelc",
+  0,
+  3,
+  0
+ ],
+ "building_hotelc/top/dark_oak_crate": [
+  "building_hotelc",
+  0,
+  3,
+  1
+ ],
+ "building_hotelc/top/dark_oak_kitchen_drawer": [
+  "building_hotelc",
+  0,
+  3,
+  2
+ ],
+ "building_hotelc/top/dark_oak_kitchen_storage_cabinet": [
+  "building_hotelc",
+  0,
+  3,
+  3
+ ],
+ "building_hotelc/top/lootr_chest": [
+  "building_hotelc",
+  0,
+  3,
+  4
+ ],
+ "building_hoteld/base2/dark_oak_kitchen_drawer": [
+  "building_hoteld",
+  0,
+  0,
+  0
+ ],
+ "building_hoteld/base2/dark_oak_kitchen_storage_cabinet": [
+  "building_hoteld",
+  0,
+  0,
+  1
+ ],
+ "building_hoteld/base2/ice": [
+  "building_hoteld",
+  0,
+  0,
+  2
+ ],
+ "building_hoteld/base2/lootr_chest": [
+  "building_hoteld",
+  0,
+  0,
+  3
+ ],
+ "building_hoteld/floor1/cyan_cooler": [
+  "building_hoteld",
+  0,
+  1,
+  0
+ ],
+ "building_hoteld/floor1/dark_fridge": [
+  "building_hoteld",
+  0,
+  1,
+  1
+ ],
+ "building_hoteld/floor1/dark_oak_cabinet": [
+  "building_hoteld",
+  0,
+  1,
+  2
+ ],
+ "building_hoteld/floor1/dark_oak_drawer": [
+  "building_hoteld",
+  0,
+  1,
+  3
+ ],
+ "building_hoteld/floor1/lootr_chest": [
+  "building_hoteld",
+  0,
+  1,
+  4
+ ],
+ "building_hoteld/floor1/safe": [
+  "building_hoteld",
+  0,
+  1,
+  5
+ ],
+ "building_hoteld/floor1/spruce_kitchen_drawer": [
+  "building_hoteld",
+  0,
+  1,
+  6
+ ],
+ "building_hoteld/top/iron_locker": [
+  "building_hoteld",
+  0,
+  2,
+  0
+ ],
+ "building_hoteld/top/lootr_chest": [
+  "building_hoteld",
+  0,
+  2,
+  1
+ ],
+ "building_hoteld/top/medical_storage": [
+  "building_hoteld",
+  0,
+  2,
+  2
+ ],
+ "building_office1a/floor1/light_fridge": [
+  "building_office1a",
+  0,
+  1,
+  0
+ ],
+ "building_office1a/floor1/spruce_drawer": [
+  "building_office1a",
+  0,
+  1,
+  1
+ ],
+ "building_office1a/floor1/spruce_kitchen_drawer": [
+  "building_office1a",
+  0,
+  1,
+  2
+ ],
+ "building_office1a/floor1/wall_cabinet": [
+  "building_office1a",
+  0,
+  1,
+  3
+ ],
+ "building_office1a/floor3/spruce_drawer": [
+  "building_office1a",
+  0,
+  2,
+  0
+ ],
+ "building_office1a/floor3/wall_cabinet": [
+  "building_office1a",
+  0,
+  2,
+  1
+ ],
+ "building_office1a/ground/spruce_drawer": [
+  "building_office1a",
+  0,
+  0,
+  0
+ ],
+ "building_office1a/top/spruce_crate": [
+  "building_office1a",
+  0,
+  3,
+  0
+ ],
+ "building_office1b/base1/lootr_chest": [
+  "building_office1b",
+  0,
+  0,
+  0
+ ],
+ "building_office1b/base1/metalshelvesone": [
+  "building_office1b",
+  0,
+  0,
+  1
+ ],
+ "building_office1b/base1/safe": [
+  "building_office1b",
+  0,
+  0,
+  2
+ ],
+ "building_office1b/floor1/black_kitchen_drawer": [
+  "building_office1b",
+  0,
+  2,
+  0
+ ],
+ "building_office1b/floor1/dark_fridge": [
+  "building_office1b",
+  0,
+  2,
+  1
+ ],
+ "building_office1b/floor1/dark_oak_drawer": [
+  "building_office1b",
+  0,
+  2,
+  2
+ ],
+ "building_office1b/floor1/wall_cabinet": [
+  "building_office1b",
+  0,
+  2,
+  3
+ ],
+ "building_office1b/floor3/dark_oak_drawer": [
+  "building_office1b",
+  0,
+  3,
+  0
+ ],
+ "building_office1b/floor3/dark_oak_storage_cabinet": [
+  "building_office1b",
+  0,
+  3,
+  1
+ ],
+ "building_office1b/floor3/wall_cabinet": [
+  "building_office1b",
+  0,
+  3,
+  2
+ ],
+ "building_office1b/ground/dark_oak_drawer": [
+  "building_office1b",
+  0,
+  1,
+  0
+ ],
+ "building_office1b/top/dark_fridge": [
+  "building_office1b",
+  0,
+  4,
+  0
+ ],
+ "building_office2a/floor1/dark_fridge": [
+  "building_office2a",
+  0,
+  0,
+  0
+ ],
+ "building_office2a/floor1/dark_oak_drawer": [
+  "building_office2a",
+  0,
+  0,
+  1
+ ],
+ "building_office2a/floor1/dark_oak_kitchen_storage_cabinet": [
+  "building_office2a",
+  0,
+  0,
+  2
+ ],
+ "building_office2a/floor1/dark_oak_storage_cabinet": [
+  "building_office2a",
+  0,
+  0,
+  3
+ ],
+ "building_office2a/floor1/lrobleoscsc": [
+  "building_office2a",
+  0,
+  0,
+  4
+ ],
+ "building_office2a/floor2/dark_oak_crate": [
+  "building_office2a",
+  0,
+  1,
+  0
+ ],
+ "building_office2a/floor2/lootr_chest": [
+  "building_office2a",
+  0,
+  1,
+  1
+ ],
+ "building_office2a/floor3/coke_vending_machine": [
+  "building_office2a",
+  0,
+  2,
+  0
+ ],
+ "building_office2a/floor3/dark_oak_drawer": [
+  "building_office2a",
+  0,
+  2,
+  1
+ ],
+ "building_office2a/top/dark_oak_crate": [
+  "building_office2a",
+  0,
+  3,
+  0
+ ],
+ "building_office2a/top/medical_storage": [
+  "building_office2a",
+  0,
+  3,
+  1
+ ],
+ "building_office2a/top/safe": [
+  "building_office2a",
+  0,
+  3,
+  2
+ ],
+ "building_office2a/top/stripped_dark_oak_desk_cabinet": [
+  "building_office2a",
+  0,
+  3,
+  3
+ ],
+ "building_office2b/base1/oak_crate": [
+  "building_office2b",
+  0,
+  0,
+  0
+ ],
+ "building_office2b/floor1/light_fridge": [
+  "building_office2b",
+  0,
+  1,
+  0
+ ],
+ "building_office2b/floor1/lootr_chest": [
+  "building_office2b",
+  0,
+  1,
+  1
+ ],
+ "building_office2b/floor1/lrobleoscsc": [
+  "building_office2b",
+  0,
+  1,
+  4
+ ],
+ "building_office2b/floor1/stripped_dark_oak_desk_cabinet": [
+  "building_office2b",
+  0,
+  1,
+  2
+ ],
+ "building_office2b/floor1/white_kitchen_drawer": [
+  "building_office2b",
+  0,
+  1,
+  3
+ ],
+ "building_office2b/floor2/lootr_chest": [
+  "building_office2b",
+  0,
+  2,
+  0
+ ],
+ "building_office2b/floor3/dark_oak_drawer": [
+  "building_office2b",
+  0,
+  3,
+  0
+ ],
+ "building_office2b/top/stripped_dark_oak_desk_cabinet": [
+  "building_office2b",
+  0,
+  4,
+  0
+ ],
+ "building_office3a/floor3/black_kitchen_storage_cabinet": [
+  "building_office3a",
+  0,
+  1,
+  0
+ ],
+ "building_office3a/floor3/dark_fridge": [
+  "building_office3a",
+  0,
+  1,
+  1
+ ],
+ "building_office3a/floor3/lootr_chest": [
+  "building_office3a",
+  0,
+  1,
+  2
+ ],
+ "building_office3a/floor3/oak_drawer": [
+  "building_office3a",
+  0,
+  1,
+  3
+ ],
+ "building_office3a/floor4/lootr_chest": [
+  "building_office3a",
+  0,
+  2,
+  0
+ ],
+ "building_office3a/ground/coke_vending_machine": [
+  "building_office3a",
+  0,
+  0,
+  0
+ ],
+ "building_office3a/ground/ice": [
+  "building_office3a",
+  0,
+  0,
+  1
+ ],
+ "building_office3a/ground/large_shelves_fill": [
+  "building_office3a",
+  0,
+  0,
+  2
+ ],
+ "building_office3a/ground/lootr_chest": [
+  "building_office3a",
+  0,
+  0,
+  3
+ ],
+ "building_office3a/ground/market_shelves": [
+  "building_office3a",
+  0,
+  0,
+  4
+ ],
+ "building_office3a/ground/marketfridge": [
+  "building_office3a",
+  0,
+  0,
+  5
+ ],
+ "building_office3a/ground/porpsi_vending_machine": [
+  "building_office3a",
+  0,
+  0,
+  6
+ ],
+ "building_office3a/top/iron_locker": [
+  "building_office3a",
+  0,
+  3,
+  0
+ ],
+ "building_office3b/floor1/light_fridge": [
+  "building_office3b",
+  0,
+  1,
+  0
+ ],
+ "building_office3b/floor1/lootr_chest": [
+  "building_office3b",
+  0,
+  1,
+  1
+ ],
+ "building_office3b/floor1/oak_drawer": [
+  "building_office3b",
+  0,
+  1,
+  2
+ ],
+ "building_office3b/floor1/oak_kitchen_storage_cabinet": [
+  "building_office3b",
+  0,
+  1,
+  3
+ ],
+ "building_office3b/floor2/lootr_chest": [
+  "building_office3b",
+  0,
+  2,
+  0
+ ],
+ "building_office3b/floor3/lootr_chest": [
+  "building_office3b",
+  0,
+  3,
+  0
+ ],
+ "building_office3b/floor3/oak_crate": [
+  "building_office3b",
+  0,
+  3,
+  1
+ ],
+ "building_office3b/ground/vending_machine": [
+  "building_office3b",
+  0,
+  0,
+  0
+ ],
+ "building_office3b/top/oak_drawer": [
+  "building_office3b",
+  0,
+  4,
+  0
+ ],
+ "building_office3b/top/safe": [
+  "building_office3b",
+  0,
+  4,
+  1
+ ],
+ "building_office3c/floor1/dark_oak_crate": [
+  "building_office3c",
+  0,
+  1,
+  0
+ ],
+ "building_office3c/floor1/dark_oak_storage_cabinet": [
+  "building_office3c",
+  0,
+  1,
+  1
+ ],
+ "building_office3c/floor2/dark_oak_drawer": [
+  "building_office3c",
+  0,
+  2,
+  0
+ ],
+ "building_office3c/floor2/wall_cabinet": [
+  "building_office3c",
+  0,
+  2,
+  1
+ ],
+ "building_office3c/floor3/wall_cabinet": [
+  "building_office3c",
+  0,
+  3,
+  0
+ ],
+ "building_office3c/floor4/dark_oak_crate": [
+  "building_office3c",
+  0,
+  4,
+  0
+ ],
+ "building_office3c/ground/dark_fridge": [
+  "building_office3c",
+  0,
+  0,
+  0
+ ],
+ "building_office3c/ground/dark_oak_kitchen_drawer": [
+  "building_office3c",
+  0,
+  0,
+  1
+ ],
+ "building_office3c/ground/lootr_chest": [
+  "building_office3c",
+  0,
+  0,
+  2
+ ],
+ "building_office3c/top/dark_oak_drawer": [
+  "building_office3c",
+  0,
+  5,
+  0
+ ],
+ "building_office3c/top/safe": [
+  "building_office3c",
+  0,
+  5,
+  1
+ ],
+ "building_office4/base2/dead_body": [
+  "building_office4",
+  0,
+  0,
+  0
+ ],
+ "building_office4/base2/stripped_spruce_desk_cabinet": [
+  "building_office4",
+  0,
+  0,
+  1
+ ],
+ "building_office4/floor2/light_fridge": [
+  "building_office4",
+  0,
+  1,
+  0
+ ],
+ "building_office4/floor2/spruce_drawer": [
+  "building_office4",
+  0,
+  1,
+  1
+ ],
+ "building_office5/floor1/dark_oak_storage_cabinet": [
+  "building_office5",
+  0,
+  0,
+  0
+ ],
+ "building_office5/floor1/lrobleoscsc": [
+  "building_office5",
+  0,
+  0,
+  1
+ ],
+ "building_office5/floor2/dark_fridge": [
+  "building_office5",
+  0,
+  1,
+  0
+ ],
+ "building_office5/floor2/dark_oak_drawer": [
+  "building_office5",
+  0,
+  1,
+  1
+ ],
+ "building_office5/floor2/lootr_chest": [
+  "building_office5",
+  0,
+  1,
+  2
+ ],
+ "building_office5/floor3/lootr_chest": [
+  "building_office5",
+  0,
+  2,
+  0
+ ],
+ "building_office5/floor4/safe": [
+  "building_office5",
+  0,
+  3,
+  0
+ ],
+ "building_officebank/base2/cyan_kitchen_drawer": [
+  "building_officebank",
+  0,
+  0,
+  0
+ ],
+ "building_officebank/base2/safe": [
+  "building_officebank",
+  0,
+  0,
+  1
+ ],
+ "building_officebank/floor1/stripped_spruce_desk_cabinet": [
+  "building_officebank",
+  0,
+  2,
+  0
+ ],
+ "building_officebank/ground/spruce_storage_cabinet": [
+  "building_officebank",
+  0,
+  1,
+  0
+ ],
+ "building_officebank/top/iron_locker": [
+  "building_officebank",
+  0,
+  3,
+  0
+ ],
+ "building_officebank/top/spruce_drawer": [
+  "building_officebank",
+  0,
+  3,
+  1
+ ],
+ "building_policeoffice1/base1/safe": [
+  "building_policeoffice1",
+  0,
+  1,
+  0
+ ],
+ "building_policeoffice1/base2/iron_locker": [
+  "building_policeoffice1",
+  0,
+  0,
+  0
+ ],
+ "building_policeoffice1/base2/large_shelves_fill": [
+  "building_policeoffice1",
+  0,
+  0,
+  1
+ ],
+ "building_policeoffice1/base2/lootr_chest": [
+  "building_policeoffice1",
+  0,
+  0,
+  2
+ ],
+ "building_policeoffice1/base2/oak_storage_cabinet": [
+  "building_policeoffice1",
+  0,
+  0,
+  3
+ ],
+ "building_policeoffice1/floor1/light_fridge": [
+  "building_policeoffice1",
+  0,
+  3,
+  0
+ ],
+ "building_policeoffice1/floor1/oak_drawer": [
+  "building_policeoffice1",
+  0,
+  3,
+  1
+ ],
+ "building_policeoffice1/floor1/oak_kitchen_drawer": [
+  "building_policeoffice1",
+  0,
+  3,
+  2
+ ],
+ "building_policeoffice1/floor2/light_fridge": [
+  "building_policeoffice1",
+  0,
+  4,
+  0
+ ],
+ "building_policeoffice1/floor2/oak_drawer": [
+  "building_policeoffice1",
+  0,
+  4,
+  1
+ ],
+ "building_policeoffice1/floor2/oak_kitchen_drawer": [
+  "building_policeoffice1",
+  0,
+  4,
+  2
+ ],
+ "building_policeoffice1/floor3/iron_locker": [
+  "building_policeoffice1",
+  0,
+  5,
+  0
+ ],
+ "building_policeoffice1/ground/medical_storage": [
+  "building_policeoffice1",
+  0,
+  2,
+  0
+ ],
+ "building_premiumclothstore/base1/dark_oak_cabinet": [
+  "building_premiumclothstore",
+  0,
+  0,
+  0
+ ],
+ "building_premiumclothstore/base1/lootr_chest": [
+  "building_premiumclothstore",
+  0,
+  0,
+  1
+ ],
+ "building_processingunita/ground/barrel": [
+  "building_processingunita",
+  0,
+  0,
+  1
+ ],
+ "building_processingunita/ground/lootr_chest": [
+  "building_processingunita",
+  0,
+  0,
+  0
+ ],
+ "building_residentiala/floor1/dark_oak_drawer": [
+  "building_residentiala",
+  0,
+  1,
+  0
+ ],
+ "building_residentiala/floor1/lootr_chest": [
+  "building_residentiala",
+  0,
+  1,
+  1
+ ],
+ "building_residentiala/ground/dark_oak_drawer": [
+  "building_residentiala",
+  0,
+  0,
+  0
+ ],
+ "building_residentiala/ground/light_fridge": [
+  "building_residentiala",
+  0,
+  0,
+  1
+ ],
+ "building_residentiala/ground/light_gray_kitchen_drawer": [
+  "building_residentiala",
+  0,
+  0,
+  2
+ ],
+ "building_residentiala/ground/oak_crate": [
+  "building_residentiala",
+  0,
+  0,
+  3
+ ],
+ "building_residentiala/ground/stripped_dark_oak_cabinet": [
+  "building_residentiala",
+  0,
+  0,
+  4
+ ],
+ "building_residentialb/floor1/brown_cooler": [
+  "building_residentialb",
+  0,
+  1,
+  0
+ ],
+ "building_residentialb/floor1/dark_oak_drawer": [
+  "building_residentialb",
+  0,
+  1,
+  1
+ ],
+ "building_residentialb/floor1/lootr_chest": [
+  "building_residentialb",
+  0,
+  1,
+  2
+ ],
+ "building_residentialb/floor1/stripped_dark_oak_cabinet": [
+  "building_residentialb",
+  0,
+  1,
+  3
+ ],
+ "building_residentialb/ground/brown_cooler": [
+  "building_residentialb",
+  0,
+  0,
+  0
+ ],
+ "building_residentialb/ground/dark_oak_drawer": [
+  "building_residentialb",
+  0,
+  0,
+  1
+ ],
+ "building_residentialb/ground/gray_kitchen_drawer": [
+  "building_residentialb",
+  0,
+  0,
+  2
+ ],
+ "building_residentialb/ground/light_fridge": [
+  "building_residentialb",
+  0,
+  0,
+  3
+ ],
+ "building_residentialb/ground/oak_crate": [
+  "building_residentialb",
+  0,
+  0,
+  4
+ ],
+ "building_residentialc/floor1/lootr_chest": [
+  "building_residentialc",
+  0,
+  1,
+  0
+ ],
+ "building_residentialc/ground/dark_oak_drawer": [
+  "building_residentialc",
+  0,
+  0,
+  0
+ ],
+ "building_residentialc/ground/dark_oak_kitchen_drawer": [
+  "building_residentialc",
+  0,
+  0,
+  1
+ ],
+ "building_residentialc/ground/light_fridge": [
+  "building_residentialc",
+  0,
+  0,
+  2
+ ],
+ "building_residentialc/ground/oak_crate": [
+  "building_residentialc",
+  0,
+  0,
+  3
+ ],
+ "building_residentialc/ground/stripped_dark_oak_bedside_cabinet": [
+  "building_residentialc",
+  0,
+  0,
+  4
+ ],
+ "building_residentialc/ground/stripped_dark_oak_cabinet": [
+  "building_residentialc",
+  0,
+  0,
+  5
+ ],
+ "building_residentiald/floor1/safe": [
+  "building_residentiald",
+  0,
+  1,
+  0
+ ],
+ "building_residentiald/floor2/lootr_chest": [
+  "building_residentiald",
+  0,
+  2,
+  0
+ ],
+ "building_residentiald/floor2/safe": [
+  "building_residentiald",
+  0,
+  2,
+  1
+ ],
+ "building_residentiald/ground/dark_oak_drawer": [
+  "building_residentiald",
+  0,
+  0,
+  0
+ ],
+ "building_residentiald/ground/light_fridge": [
+  "building_residentiald",
+  0,
+  0,
+  1
+ ],
+ "building_residentiald/ground/light_gray_kitchen_drawer": [
+  "building_residentiald",
+  0,
+  0,
+  2
+ ],
+ "building_residentiald/ground/oak_crate": [
+  "building_residentiald",
+  0,
+  0,
+  3
+ ],
+ "building_residentiald/ground/stripped_dark_oak_cabinet": [
+  "building_residentiald",
+  0,
+  0,
+  4
+ ],
+ "building_restaurantsushi/ground/birch_cabinet": [
+  "building_restaurantsushi",
+  0,
+  0,
+  0
+ ],
+ "building_restaurantsushi/ground/birch_kitchen_drawer": [
+  "building_restaurantsushi",
+  0,
+  0,
+  1
+ ],
+ "building_restaurantsushi/ground/light_fridge": [
+  "building_restaurantsushi",
+  0,
+  0,
+  2
+ ],
+ "building_restaurantsushi/ground/lootr_chest": [
+  "building_restaurantsushi",
+  0,
+  0,
+  3
+ ],
+ "building_warehousea/ground/oak_crate": [
+  "building_warehousea",
+  0,
+  0,
+  0
+ ],
+ "building_warehouseadamaged/ground/lootr_chest": [
+  "building_warehouseadamaged",
+  0,
+  0,
+  0
+ ],
+ "building_warehouseb/ground/sedexbox": [
+  "building_warehouseb",
+  0,
+  0,
+  0
+ ],
+ "building_warehousebdamaged/ground/magazine_boxes": [
+  "building_warehousebdamaged",
+  0,
+  0,
+  0
+ ],
+ "building_wastelandgasstation/ground/coke_vending_machine": [
+  "building_wastelandgasstation",
+  0,
+  0,
+  0
+ ],
+ "building_wastelandgasstation/ground/lootr_chest": [
+  "building_wastelandgasstation",
+  0,
+  0,
+  1
+ ],
+ "building_wastelandgasstation/ground/porpsi_vending_machine": [
+  "building_wastelandgasstation",
+  0,
+  0,
+  2
+ ],
+ "building_wastelandgasstation/ground/tool_box": [
+  "building_wastelandgasstation",
+  0,
+  0,
+  3
+ ],
+ "fountain/ambulance/dead_body": [
+  "fountain",
+  0,
+  0,
+  0
+ ],
+ "fountain_highrise_residential/ambulance/medical_storage": [
+  "fountain_highrise_residential",
+  0,
+  0,
+  0
+ ],
+ "fountain_highrise_residential/bus/lootr_chest": [
+  "fountain_highrise_residential~bus",
+  0,
+  0,
+  0
+ ],
+ "fountain_wasteland/3/lootr_chest": [
+  "fountain_wasteland",
+  0,
+  0,
+  0
+ ],
+ "front_highrise_office/vending/coke_vending_machine": [
+  "front_highrise_office",
+  0,
+  0,
+  0
+ ],
+ "front_highrise_office/vending/porpsi_vending_machine": [
+  "front_highrise_office",
+  0,
+  0,
+  1
+ ],
+ "front_suburb_residential/3/trashcann": [
+  "front_suburb_residential",
+  0,
+  0,
+  0
+ ],
+ "multi_airforcebase_0/base11/cyan_kitchen_drawer": [
+  "multi_airforcebase",
+  0,
+  1,
+  0
+ ],
+ "multi_airforcebase_0/base14/iron_locker": [
+  "multi_airforcebase",
+  0,
+  0,
+  0
+ ],
+ "multi_airforcebase_10/base2/stripped_dark_oak_desk_cabinet": [
+  "multi_airforcebase",
+  6,
+  0,
+  0
+ ],
+ "multi_airforcebase_11/ground/stripped_dark_oak_desk_cabinet": [
+  "multi_airforcebase",
+  7,
+  0,
+  0
+ ],
+ "multi_airforcebase_12/base17/lootr_chest": [
+  "multi_airforcebase",
+  8,
+  0,
+  0
+ ],
+ "multi_airforcebase_13/base13/metelshelvesfour": [
+  "multi_airforcebase",
+  9,
+  0,
+  0
+ ],
+ "multi_airforcebase_14/base14/cyan_kitchen_drawer": [
+  "multi_airforcebase",
+  10,
+  0,
+  0
+ ],
+ "multi_airforcebase_15/base2/metalshelvesfive": [
+  "multi_airforcebase",
+  11,
+  0,
+  0
+ ],
+ "multi_airforcebase_2/base4/iron_locker": [
+  "multi_airforcebase",
+  1,
+  0,
+  0
+ ],
+ "multi_airforcebase_24/base9/dead_body": [
+  "multi_airforcebase",
+  12,
+  0,
+  0
+ ],
+ "multi_airforcebase_26/base14/cyan_kitchen_drawer": [
+  "multi_airforcebase",
+  13,
+  0,
+  0
+ ],
+ "multi_airforcebase_3/base2/medical_storage": [
+  "multi_airforcebase",
+  2,
+  0,
+  0
+ ],
+ "multi_airforcebase_3/base2/metelshelvesfour": [
+  "multi_airforcebase",
+  2,
+  0,
+  1
+ ],
+ "multi_airforcebase_30/base11/cyan_kitchen_drawer": [
+  "multi_airforcebase",
+  14,
+  1,
+  0
+ ],
+ "multi_airforcebase_30/base14/iron_locker": [
+  "multi_airforcebase",
+  14,
+  0,
+  0
+ ],
+ "multi_airforcebase_30/base14/medical_storage": [
+  "multi_airforcebase",
+  14,
+  0,
+  1
+ ],
+ "multi_airforcebase_38/base18/lootr_chest": [
+  "multi_airforcebase",
+  15,
+  0,
+  0
+ ],
+ "multi_airforcebase_40/base2/iron_locker": [
+  "multi_airforcebase",
+  16,
+  0,
+  0
+ ],
+ "multi_airforcebase_40/base2/metelshelvesfour": [
+  "multi_airforcebase",
+  16,
+  0,
+  1
+ ],
+ "multi_airforcebase_40/base2/safe": [
+  "multi_airforcebase",
+  16,
+  0,
+  2
+ ],
+ "multi_airforcebase_41/base2/metelshelvesfour": [
+  "multi_airforcebase",
+  17,
+  0,
+  0
+ ],
+ "multi_airforcebase_5/base8/dead_body": [
+  "multi_airforcebase",
+  3,
+  0,
+  0
+ ],
+ "multi_airforcebase_5/base8/medical_storage": [
+  "multi_airforcebase",
+  3,
+  0,
+  1
+ ],
+ "multi_airforcebase_7/base14/metelshelvesfour": [
+  "multi_airforcebase",
+  4,
+  0,
+  0
+ ],
+ "multi_airforcebase_9/base2/gray_kitchen_drawer": [
+  "multi_airforcebase",
+  5,
+  0,
+  0
+ ],
+ "multi_airforcebase_9/base2/iron_locker": [
+  "multi_airforcebase",
+  5,
+  0,
+  1
+ ],
+ "multi_airforcebase_9/top/coke_vending_machine": [
+  "multi_airforcebase",
+  5,
+  1,
+  0
+ ],
+ "multi_airforcebase_9/top/dark_fridge": [
+  "multi_airforcebase",
+  5,
+  1,
+  1
+ ],
+ "multi_airforcebase_9/top/dark_oak_kitchen_storage_cabinet": [
+  "multi_airforcebase",
+  5,
+  1,
+  2
+ ],
+ "multi_airforcebase_9/top/lootr_chest": [
+  "multi_airforcebase",
+  5,
+  1,
+  3
+ ],
+ "multi_airforcebase_9/top/porpsi_vending_machine": [
+  "multi_airforcebase",
+  5,
+  1,
+  4
+ ],
+ "multi_alienresearch_10/base8/medical_storage": [
+  "multi_alienresearch",
+  3,
+  0,
+  0
+ ],
+ "multi_alienresearch_11/base8/black_kitchen_drawer": [
+  "multi_alienresearch",
+  4,
+  0,
+  0
+ ],
+ "multi_alienresearch_11/base8/light_fridge": [
+  "multi_alienresearch",
+  4,
+  0,
+  1
+ ],
+ "multi_alienresearch_11/base8/metelshelvesfour": [
+  "multi_alienresearch",
+  4,
+  0,
+  2
+ ],
+ "multi_alienresearch_15/base1/lootr_chest": [
+  "multi_alienresearch",
+  5,
+  1,
+  0
+ ],
+ "multi_alienresearch_15/base9/corpsesack": [
+  "multi_alienresearch",
+  5,
+  0,
+  0
+ ],
+ "multi_alienresearch_5/base8/dark_oak_drawer": [
+  "multi_alienresearch",
+  0,
+  0,
+  0
+ ],
+ "multi_alienresearch_5/base8/lootr_chest": [
+  "multi_alienresearch",
+  0,
+  0,
+  1
+ ],
+ "multi_alienresearch_5/base8/metelshelvesfour": [
+  "multi_alienresearch",
+  0,
+  0,
+  2
+ ],
+ "multi_alienresearch_5/base8/tool_box": [
+  "multi_alienresearch",
+  0,
+  0,
+  3
+ ],
+ "multi_alienresearch_7/base3/gray_kitchen_drawer": [
+  "multi_alienresearch",
+  1,
+  2,
+  0
+ ],
+ "multi_alienresearch_7/base6/lootr_chest": [
+  "multi_alienresearch",
+  1,
+  1,
+  0
+ ],
+ "multi_alienresearch_7/base6/oak_drawer": [
+  "multi_alienresearch",
+  1,
+  1,
+  1
+ ],
+ "multi_alienresearch_7/base6/white_kitchen_drawer": [
+  "multi_alienresearch",
+  1,
+  1,
+  2
+ ],
+ "multi_alienresearch_7/base8/iron_locker": [
+  "multi_alienresearch",
+  1,
+  0,
+  0
+ ],
+ "multi_alienresearch_7/base8/lootr_chest": [
+  "multi_alienresearch",
+  1,
+  0,
+  1
+ ],
+ "multi_alienresearch_7/base8/medical_storage": [
+  "multi_alienresearch",
+  1,
+  0,
+  2
+ ],
+ "multi_alienresearch_7/base8/metelshelvesfour": [
+  "multi_alienresearch",
+  1,
+  0,
+  3
+ ],
+ "multi_alienresearch_9/base3/gray_kitchen_drawer": [
+  "multi_alienresearch",
+  2,
+  0,
+  0
+ ],
+ "multi_arcfurnace_0/ground/lootr_chest": [
+  "multi_arcfurnace",
+  0,
+  0,
+  0
+ ],
+ "multi_arcfurnace_1/ground/lootr_chest": [
+  "multi_arcfurnace",
+  1,
+  0,
+  0
+ ],
+ "multi_cabin1_1/floor1/lootr_chest": [
+  "multi_cabin1",
+  0,
+  0,
+  0
+ ],
+ "multi_cabin2_0/floor1/lootr_chest": [
+  "multi_cabin2",
+  0,
+  0,
+  0
+ ],
+ "multi_cabin2_1/floor1/brown_kitchen_drawer": [
+  "multi_cabin2",
+  1,
+  0,
+  0
+ ],
+ "multi_cabin2_1/floor1/light_fridge": [
+  "multi_cabin2",
+  1,
+  0,
+  1
+ ],
+ "multi_cabin3_1/floor1/lootr_chest": [
+  "multi_cabin3",
+  0,
+  0,
+  0
+ ],
+ "multi_cafe_2/floor1/dark_oak_crate": [
+  "multi_cafe",
+  0,
+  1,
+  0
+ ],
+ "multi_cafe_2/ground/dark_oak_storage_cabinet": [
+  "multi_cafe",
+  0,
+  0,
+  0
+ ],
+ "multi_cafe_3/ground/dark_fridge": [
+  "multi_cafe",
+  1,
+  0,
+  0
+ ],
+ "multi_cafe_3/ground/dark_oak_kitchen_drawer": [
+  "multi_cafe",
+  1,
+  0,
+  1
+ ],
+ "multi_cafe_3/ground/lootr_chest": [
+  "multi_cafe",
+  1,
+  0,
+  2
+ ],
+ "multi_campsite1_0/floor1/lootr_chest": [
+  "multi_campsite1",
+  0,
+  0,
+  0
+ ],
+ "multi_casino_11/base2/lootr_chest": [
+  "multi_casino",
+  8,
+  1,
+  0
+ ],
+ "multi_casino_11/base4/lootr_chest": [
+  "multi_casino",
+  8,
+  0,
+  0
+ ],
+ "multi_casino_13/base2/vending_machine": [
+  "multi_casino",
+  9,
+  0,
+  0
+ ],
+ "multi_casino_14/ground/lootr_chest": [
+  "multi_casino",
+  10,
+  0,
+  0
+ ],
+ "multi_casino_2/base7/brown_kitchen_drawer": [
+  "multi_casino",
+  0,
+  1,
+  0
+ ],
+ "multi_casino_2/base7/dark_oak_drawer": [
+  "multi_casino",
+  0,
+  1,
+  1
+ ],
+ "multi_casino_2/base7/lootr_chest": [
+  "multi_casino",
+  0,
+  1,
+  2
+ ],
+ "multi_casino_2/base7/safe": [
+  "multi_casino",
+  0,
+  1,
+  3
+ ],
+ "multi_casino_2/base9/brown_kitchen_drawer": [
+  "multi_casino",
+  0,
+  0,
+  0
+ ],
+ "multi_casino_2/base9/iron_locker": [
+  "multi_casino",
+  0,
+  0,
+  1
+ ],
+ "multi_casino_2/base9/lootr_chest": [
+  "multi_casino",
+  0,
+  0,
+  2
+ ],
+ "multi_casino_2/base9/metalshelvesfive": [
+  "multi_casino",
+  0,
+  0,
+  3
+ ],
+ "multi_casino_2/floor18/another_furniture_dark_oak_drawer": [
+  "multi_casino",
+  0,
+  4,
+  5
+ ],
+ "multi_casino_2/floor18/dark_fridge": [
+  "multi_casino",
+  0,
+  4,
+  0
+ ],
+ "multi_casino_2/floor18/dark_oak_drawer": [
+  "multi_casino",
+  0,
+  4,
+  1
+ ],
+ "multi_casino_2/floor18/dark_oak_kitchen_drawer": [
+  "multi_casino",
+  0,
+  4,
+  2
+ ],
+ "multi_casino_2/floor18/lootr_chest": [
+  "multi_casino",
+  0,
+  4,
+  3
+ ],
+ "multi_casino_2/floor18/safe": [
+  "multi_casino",
+  0,
+  4,
+  4
+ ],
+ "multi_casino_2/floor24/safe": [
+  "multi_casino",
+  0,
+  5,
+  0
+ ],
+ "multi_casino_2/floor6/medical_storage": [
+  "multi_casino",
+  0,
+  2,
+  0
+ ],
+ "multi_casino_2/floor8/lootr_chest": [
+  "multi_casino",
+  0,
+  3,
+  0
+ ],
+ "multi_casino_2/floor8/metelshelvesfour": [
+  "multi_casino",
+  0,
+  3,
+  1
+ ],
+ "multi_casino_2/floor8/safe": [
+  "multi_casino",
+  0,
+  3,
+  2
+ ],
+ "multi_casino_3/base1/medical_storage": [
+  "multi_casino",
+  1,
+  1,
+  0
+ ],
+ "multi_casino_3/base8/medical_storage": [
+  "multi_casino",
+  1,
+  0,
+  0
+ ],
+ "multi_casino_3/floor10/lootr_chest": [
+  "multi_casino",
+  1,
+  2,
+  0
+ ],
+ "multi_casino_4/base2/lootr_chest": [
+  "multi_casino",
+  2,
+  0,
+  0
+ ],
+ "multi_casino_5/base2/lootr_chest": [
+  "multi_casino",
+  3,
+  1,
+  0
+ ],
+ "multi_casino_5/base8/ice": [
+  "multi_casino",
+  3,
+  0,
+  0
+ ],
+ "multi_casino_6/base9/safe": [
+  "multi_casino",
+  4,
+  0,
+  0
+ ],
+ "multi_casino_6/floor16/dark_fridge": [
+  "multi_casino",
+  4,
+  1,
+  0
+ ],
+ "multi_casino_6/floor16/dark_oak_kitchen_drawer": [
+  "multi_casino",
+  4,
+  1,
+  1
+ ],
+ "multi_casino_6/floor16/ice": [
+  "multi_casino",
+  4,
+  1,
+  2
+ ],
+ "multi_casino_6/floor16/lootr_chest": [
+  "multi_casino",
+  4,
+  1,
+  3
+ ],
+ "multi_casino_6/floor22/dark_fridge": [
+  "multi_casino",
+  4,
+  2,
+  0
+ ],
+ "multi_casino_6/floor22/dark_oak_kitchen_storage_cabinet": [
+  "multi_casino",
+  4,
+  2,
+  1
+ ],
+ "multi_casino_6/floor23/dark_oak_drawer": [
+  "multi_casino",
+  4,
+  3,
+  0
+ ],
+ "multi_casino_7/base7/iron_locker": [
+  "multi_casino",
+  5,
+  0,
+  0
+ ],
+ "multi_casino_7/floor18/lrobleoscsc": [
+  "multi_casino",
+  5,
+  2,
+  0
+ ],
+ "multi_casino_7/floor22/dark_oak_drawer": [
+  "multi_casino",
+  5,
+  3,
+  0
+ ],
+ "multi_casino_7/floor27/safe": [
+  "multi_casino",
+  5,
+  4,
+  0
+ ],
+ "multi_casino_7/floor6/dark_fridge": [
+  "multi_casino",
+  5,
+  1,
+  0
+ ],
+ "multi_casino_7/floor6/dark_oak_storage_cabinet": [
+  "multi_casino",
+  5,
+  1,
+  1
+ ],
+ "multi_casino_7/floor6/lootr_chest": [
+  "multi_casino",
+  5,
+  1,
+  2
+ ],
+ "multi_casino_8/base6/dark_oak_storage_cabinet": [
+  "multi_casino",
+  6,
+  1,
+  0
+ ],
+ "multi_casino_8/base8/dark_oak_drawer": [
+  "multi_casino",
+  6,
+  0,
+  0
+ ],
+ "multi_casino_8/base8/dark_oak_kitchen_drawer": [
+  "multi_casino",
+  6,
+  0,
+  1
+ ],
+ "multi_casino_9/base9/safe": [
+  "multi_casino",
+  7,
+  0,
+  0
+ ],
+ "multi_communitycenter_0/ground/oak_kitchen_drawer": [
+  "multi_communitycenter",
+  0,
+  0,
+  0
+ ],
+ "multi_communitycenter_2/ground/birch_drawer": [
+  "multi_communitycenter",
+  1,
+  0,
+  0
+ ],
+ "multi_communitycenter_5/ground/birch_drawer": [
+  "multi_communitycenter",
+  2,
+  0,
+  0
+ ],
+ "multi_communitycenter_7/base1/lootr_chest": [
+  "multi_communitycenter",
+  3,
+  0,
+  0
+ ],
+ "multi_communitycenter_7/ground/light_fridge": [
+  "multi_communitycenter",
+  3,
+  1,
+  0
+ ],
+ "multi_communitycenter_7/ground/oak_kitchen_drawer": [
+  "multi_communitycenter",
+  3,
+  1,
+  1
+ ],
+ "multi_communitycenter_8/ground/coke_vending_machine": [
+  "multi_communitycenter",
+  4,
+  0,
+  0
+ ],
+ "multi_communitycenter_8/ground/porpsi_vending_machine": [
+  "multi_communitycenter",
+  4,
+  0,
+  1
+ ],
+ "multi_convenientstore_1/ground/ice": [
+  "multi_convenientstore",
+  0,
+  0,
+  0
+ ],
+ "multi_convenientstore_1/ground/lootr_chest": [
+  "multi_convenientstore",
+  0,
+  0,
+  1
+ ],
+ "multi_convenientstore_1/ground/market_shelves": [
+  "multi_convenientstore",
+  0,
+  0,
+  2
+ ],
+ "multi_convenientstore_1/ground/marketfridge": [
+  "multi_convenientstore",
+  0,
+  0,
+  3
+ ],
+ "multi_convenientstore_2/ground/metalshelvesone": [
+  "multi_convenientstore",
+  1,
+  0,
+  0
+ ],
+ "multi_convenientstore_3/ground/dark_oak_drawer": [
+  "multi_convenientstore",
+  2,
+  0,
+  0
+ ],
+ "multi_convenientstore_3/ground/oak_crate": [
+  "multi_convenientstore",
+  2,
+  0,
+  1
+ ],
+ "multi_courtyardofficetower_10/floor5/lootr_chest": [
+  "multi_courtyardofficetower",
+  3,
+  0,
+  0
+ ],
+ "multi_courtyardofficetower_10/floor5/magazine_boxes": [
+  "multi_courtyardofficetower",
+  3,
+  0,
+  1
+ ],
+ "multi_courtyardofficetower_10/floor5/medicine_boxes": [
+  "multi_courtyardofficetower",
+  3,
+  0,
+  2
+ ],
+ "multi_courtyardofficetower_14/base1/iron_locker": [
+  "multi_courtyardofficetower",
+  4,
+  0,
+  0
+ ],
+ "multi_courtyardofficetower_2/floor15/lootr_chest": [
+  "multi_courtyardofficetower",
+  0,
+  0,
+  0
+ ],
+ "multi_courtyardofficetower_2/floor15/safe": [
+  "multi_courtyardofficetower",
+  0,
+  0,
+  1
+ ],
+ "multi_courtyardofficetower_2/floor15/spruce_drawer": [
+  "multi_courtyardofficetower",
+  0,
+  0,
+  2
+ ],
+ "multi_courtyardofficetower_6/floor13/spruce_crate": [
+  "multi_courtyardofficetower",
+  1,
+  4,
+  0
+ ],
+ "multi_courtyardofficetower_6/floor15/spruce_drawer": [
+  "multi_courtyardofficetower",
+  1,
+  5,
+  0
+ ],
+ "multi_courtyardofficetower_6/floor17/dead_body": [
+  "multi_courtyardofficetower",
+  1,
+  6,
+  0
+ ],
+ "multi_courtyardofficetower_6/floor17/magazine_boxes": [
+  "multi_courtyardofficetower",
+  1,
+  6,
+  1
+ ],
+ "multi_courtyardofficetower_6/floor17/medicine_boxes": [
+  "multi_courtyardofficetower",
+  1,
+  6,
+  2
+ ],
+ "multi_courtyardofficetower_6/floor18/dark_oak_storage_cabinet": [
+  "multi_courtyardofficetower",
+  1,
+  7,
+  0
+ ],
+ "multi_courtyardofficetower_6/floor18/light_fridge": [
+  "multi_courtyardofficetower",
+  1,
+  7,
+  1
+ ],
+ "multi_courtyardofficetower_6/floor18/lootr_chest": [
+  "multi_courtyardofficetower",
+  1,
+  7,
+  2
+ ],
+ "multi_courtyardofficetower_6/floor2/spruce_drawer": [
+  "multi_courtyardofficetower",
+  1,
+  0,
+  0
+ ],
+ "multi_courtyardofficetower_6/floor4/birch_drawer": [
+  "multi_courtyardofficetower",
+  1,
+  1,
+  0
+ ],
+ "multi_courtyardofficetower_6/floor7/dead_body": [
+  "multi_courtyardofficetower",
+  1,
+  2,
+  0
+ ],
+ "multi_courtyardofficetower_6/floor8/spruce_drawer": [
+  "multi_courtyardofficetower",
+  1,
+  3,
+  0
+ ],
+ "multi_courtyardofficetower_9/floor18/lootr_chest": [
+  "multi_courtyardofficetower",
+  2,
+  3,
+  0
+ ],
+ "multi_courtyardofficetower_9/floor4/light_fridge": [
+  "multi_courtyardofficetower",
+  2,
+  0,
+  0
+ ],
+ "multi_courtyardofficetower_9/floor4/spruce_kitchen_drawer": [
+  "multi_courtyardofficetower",
+  2,
+  0,
+  1
+ ],
+ "multi_courtyardofficetower_9/floor5/lootr_chest": [
+  "multi_courtyardofficetower",
+  2,
+  1,
+  0
+ ],
+ "multi_courtyardofficetower_9/floor5/medical_storage": [
+  "multi_courtyardofficetower",
+  2,
+  1,
+  1
+ ],
+ "multi_courtyardofficetower_9/floor8/spruce_kitchen_storage_cabinet": [
+  "multi_courtyardofficetower",
+  2,
+  2,
+  0
+ ],
+ "multi_farmhouse1_4/floor1/lootr_chest": [
+  "multi_farmhouse1",
+  0,
+  0,
+  0
+ ],
+ "multi_farmhouse1_4/floor2/dark_oak_drawer": [
+  "multi_farmhouse1",
+  0,
+  1,
+  0
+ ],
+ "multi_farmhouse1_4/top/dark_oak_drawer": [
+  "multi_farmhouse1",
+  0,
+  2,
+  0
+ ],
+ "multi_filmworkstower_0/base2/lootr_chest": [
+  "multi_filmworkstower",
+  0,
+  0,
+  0
+ ],
+ "multi_filmworkstower_1/base2/dark_oak_drawer": [
+  "multi_filmworkstower",
+  1,
+  0,
+  0
+ ],
+ "multi_filmworkstower_1/base2/lootr_chest": [
+  "multi_filmworkstower",
+  1,
+  0,
+  1
+ ],
+ "multi_filmworkstower_1/ground/dark_oak_storage_cabinet": [
+  "multi_filmworkstower",
+  1,
+  1,
+  0
+ ],
+ "multi_filmworkstower_12/base2/dark_oak_storage_cabinet": [
+  "multi_filmworkstower",
+  9,
+  0,
+  0
+ ],
+ "multi_filmworkstower_12/base2/lootr_chest": [
+  "multi_filmworkstower",
+  9,
+  0,
+  1
+ ],
+ "multi_filmworkstower_12/base2/medical_storage": [
+  "multi_filmworkstower",
+  9,
+  0,
+  2
+ ],
+ "multi_filmworkstower_13/base2/dark_oak_drawer": [
+  "multi_filmworkstower",
+  10,
+  0,
+  0
+ ],
+ "multi_filmworkstower_13/base2/iron_locker": [
+  "multi_filmworkstower",
+  10,
+  0,
+  1
+ ],
+ "multi_filmworkstower_13/base2/safe": [
+  "multi_filmworkstower",
+  10,
+  0,
+  2
+ ],
+ "multi_filmworkstower_13/base2/safe_1": [
+  "multi_filmworkstower",
+  10,
+  0,
+  3
+ ],
+ "multi_filmworkstower_17/base3/dead_body": [
+  "multi_filmworkstower",
+  11,
+  0,
+  0
+ ],
+ "multi_filmworkstower_18/base3/lootr_chest": [
+  "multi_filmworkstower",
+  12,
+  0,
+  0
+ ],
+ "multi_filmworkstower_2/base2/lootr_chest": [
+  "multi_filmworkstower",
+  2,
+  0,
+  0
+ ],
+ "multi_filmworkstower_20/base2/market_shelves": [
+  "multi_filmworkstower",
+  13,
+  0,
+  0
+ ],
+ "multi_filmworkstower_3/base2/dark_oak_crate": [
+  "multi_filmworkstower",
+  3,
+  0,
+  0
+ ],
+ "multi_filmworkstower_4/base2/dark_oak_kitchen_drawer": [
+  "multi_filmworkstower",
+  4,
+  0,
+  0
+ ],
+ "multi_filmworkstower_4/floor4/dark_fridge": [
+  "multi_filmworkstower",
+  4,
+  1,
+  0
+ ],
+ "multi_filmworkstower_4/floor4/dark_oak_kitchen_drawer": [
+  "multi_filmworkstower",
+  4,
+  1,
+  1
+ ],
+ "multi_filmworkstower_4/floor4/lootr_chest": [
+  "multi_filmworkstower",
+  4,
+  1,
+  2
+ ],
+ "multi_filmworkstower_4/floor5/black_kitchen_storage_cabinet": [
+  "multi_filmworkstower",
+  4,
+  2,
+  0
+ ],
+ "multi_filmworkstower_4/floor5/dark_fridge": [
+  "multi_filmworkstower",
+  4,
+  2,
+  1
+ ],
+ "multi_filmworkstower_4/floor5/dark_oak_crate": [
+  "multi_filmworkstower",
+  4,
+  2,
+  2
+ ],
+ "multi_filmworkstower_4/floor5/dark_oak_drawer": [
+  "multi_filmworkstower",
+  4,
+  2,
+  3
+ ],
+ "multi_filmworkstower_4/floor5/lootr_chest": [
+  "multi_filmworkstower",
+  4,
+  2,
+  4
+ ],
+ "multi_filmworkstower_4/floor8/dark_oak_crate": [
+  "multi_filmworkstower",
+  4,
+  3,
+  0
+ ],
+ "multi_filmworkstower_4/floor8/dark_oak_drawer": [
+  "multi_filmworkstower",
+  4,
+  3,
+  1
+ ],
+ "multi_filmworkstower_4/floor9/dark_oak_drawer": [
+  "multi_filmworkstower",
+  4,
+  4,
+  0
+ ],
+ "multi_filmworkstower_4/top/dark_oak_drawer": [
+  "multi_filmworkstower",
+  4,
+  5,
+  0
+ ],
+ "multi_filmworkstower_4/top/safe": [
+  "multi_filmworkstower",
+  4,
+  5,
+  1
+ ],
+ "multi_filmworkstower_5/base2/dark_oak_drawer": [
+  "multi_filmworkstower",
+  5,
+  0,
+  0
+ ],
+ "multi_filmworkstower_5/floor11/dark_oak_drawer": [
+  "multi_filmworkstower",
+  5,
+  2,
+  0
+ ],
+ "multi_filmworkstower_5/floor11/dead_body": [
+  "multi_filmworkstower",
+  5,
+  2,
+  1
+ ],
+ "multi_filmworkstower_5/floor11/lootr_chest": [
+  "multi_filmworkstower",
+  5,
+  2,
+  2
+ ],
+ "multi_filmworkstower_5/floor11/magazine_boxes": [
+  "multi_filmworkstower",
+  5,
+  2,
+  3
+ ],
+ "multi_filmworkstower_5/floor2/dark_oak_drawer": [
+  "multi_filmworkstower",
+  5,
+  1,
+  0
+ ],
+ "multi_filmworkstower_6/base2/lootr_chest": [
+  "multi_filmworkstower",
+  6,
+  0,
+  0
+ ],
+ "multi_filmworkstower_8/base2/coke_vending_machine": [
+  "multi_filmworkstower",
+  7,
+  0,
+  0
+ ],
+ "multi_filmworkstower_8/base2/dark_fridge": [
+  "multi_filmworkstower",
+  7,
+  0,
+  1
+ ],
+ "multi_filmworkstower_8/base2/dead_body": [
+  "multi_filmworkstower",
+  7,
+  0,
+  2
+ ],
+ "multi_filmworkstower_8/base2/marketfridge": [
+  "multi_filmworkstower",
+  7,
+  0,
+  3
+ ],
+ "multi_filmworkstower_8/base2/porpsi_vending_machine": [
+  "multi_filmworkstower",
+  7,
+  0,
+  4
+ ],
+ "multi_filmworkstower_9/base2/lootr_chest": [
+  "multi_filmworkstower",
+  8,
+  0,
+  0
+ ],
+ "multi_flatapartment_0/floor1/lootr_chest": [
+  "multi_flatapartment",
+  0,
+  0,
+  0
+ ],
+ "multi_flatapartment_0/floor1/spruce_drawer": [
+  "multi_flatapartment",
+  0,
+  0,
+  1
+ ],
+ "multi_flatapartment_0/floor2/lootr_chest": [
+  "multi_flatapartment",
+  0,
+  1,
+  0
+ ],
+ "multi_flatapartment_0/floor2/magazine_boxes": [
+  "multi_flatapartment",
+  0,
+  1,
+  1
+ ],
+ "multi_flatapartment_0/floor2/medicine_boxes": [
+  "multi_flatapartment",
+  0,
+  1,
+  2
+ ],
+ "multi_flatapartment_1/floor1/light_fridge": [
+  "multi_flatapartment",
+  1,
+  1,
+  0
+ ],
+ "multi_flatapartment_1/floor1/lootr_chest": [
+  "multi_flatapartment",
+  1,
+  1,
+  1
+ ],
+ "multi_flatapartment_1/floor1/spruce_crate": [
+  "multi_flatapartment",
+  1,
+  1,
+  2
+ ],
+ "multi_flatapartment_1/floor1/white_kitchen_drawer": [
+  "multi_flatapartment",
+  1,
+  1,
+  3
+ ],
+ "multi_flatapartment_1/floor2/lootr_chest": [
+  "multi_flatapartment",
+  1,
+  2,
+  0
+ ],
+ "multi_flatapartment_1/floor2/spruce_crate": [
+  "multi_flatapartment",
+  1,
+  2,
+  1
+ ],
+ "multi_flatapartment_1/ground/spruce_drawer": [
+  "multi_flatapartment",
+  1,
+  0,
+  0
+ ],
+ "multi_flatmedium_0/floor1/light_fridge": [
+  "multi_flatmedium",
+  0,
+  1,
+  0
+ ],
+ "multi_flatmedium_0/floor1/lootr_chest": [
+  "multi_flatmedium",
+  0,
+  1,
+  1
+ ],
+ "multi_flatmedium_0/floor1/stripped_spruce_kitchen_drawer": [
+  "multi_flatmedium",
+  0,
+  1,
+  2
+ ],
+ "multi_flatmedium_0/floor1/white_kitchen_drawer": [
+  "multi_flatmedium",
+  0,
+  1,
+  3
+ ],
+ "multi_flatmedium_0/ground/spruce_drawer": [
+  "multi_flatmedium",
+  0,
+  0,
+  0
+ ],
+ "multi_flatmedium_0/top/spruce_cabinet": [
+  "multi_flatmedium",
+  0,
+  2,
+  0
+ ],
+ "multi_flatmedium_0/top/spruce_crate": [
+  "multi_flatmedium",
+  0,
+  2,
+  1
+ ],
+ "multi_flatmedium_1/floor2/spruce_crate": [
+  "multi_flatmedium",
+  1,
+  0,
+  0
+ ],
+ "multi_flatmedium_1/floor3/spruce_cabinet": [
+  "multi_flatmedium",
+  1,
+  1,
+  0
+ ],
+ "multi_flatmedium_1/floor4/lootr_chest": [
+  "multi_flatmedium",
+  1,
+  2,
+  0
+ ],
+ "multi_flatmedium_2/floor1/medicine_boxes": [
+  "multi_flatmedium",
+  2,
+  0,
+  0
+ ],
+ "multi_flatmedium_3/floor1/lootr_chest": [
+  "multi_flatmedium",
+  3,
+  0,
+  0
+ ],
+ "multi_flatmedium_3/floor1/magazine_boxes": [
+  "multi_flatmedium",
+  3,
+  0,
+  1
+ ],
+ "multi_flatmedium_3/floor1/medicine_boxes": [
+  "multi_flatmedium",
+  3,
+  0,
+  2
+ ],
+ "multi_flatmedium_3/floor2/lootr_chest": [
+  "multi_flatmedium",
+  3,
+  1,
+  0
+ ],
+ "multi_flatmedium_3/floor4/spruce_cabinet": [
+  "multi_flatmedium",
+  3,
+  2,
+  0
+ ],
+ "multi_gallery_0/base1/oak_crate": [
+  "multi_gallery",
+  0,
+  1,
+  0
+ ],
+ "multi_gallery_0/base2/medical_storage": [
+  "multi_gallery",
+  0,
+  0,
+  0
+ ],
+ "multi_gallery_4/floor1/nether_brick_chest": [
+  "multi_gallery",
+  1,
+  0,
+  0
+ ],
+ "multi_gallery_5/floor1/purpur_chest": [
+  "multi_gallery",
+  2,
+  0,
+  0
+ ],
+ "multi_gallery_7/base2/spruce_drawer": [
+  "multi_gallery",
+  3,
+  0,
+  0
+ ],
+ "multi_gallery_9/base2/brown_kitchen_drawer": [
+  "multi_gallery",
+  4,
+  0,
+  0
+ ],
+ "multi_gallery_9/base2/iron_locker": [
+  "multi_gallery",
+  4,
+  0,
+  1
+ ],
+ "multi_gasstation_0/ground/lootr_chest": [
+  "multi_gasstation",
+  0,
+  0,
+  0
+ ],
+ "multi_gasstation_0/ground/marketfridge": [
+  "multi_gasstation",
+  0,
+  0,
+  1
+ ],
+ "multi_gasstation_0/ground/medical_storage": [
+  "multi_gasstation",
+  0,
+  0,
+  2
+ ],
+ "multi_gasstation_1/ground/coke_vending_machine": [
+  "multi_gasstation",
+  1,
+  0,
+  0
+ ],
+ "multi_gasstation_1/ground/large_shelves_fill": [
+  "multi_gasstation",
+  1,
+  0,
+  1
+ ],
+ "multi_gasstation_1/ground/lootr_chest": [
+  "multi_gasstation",
+  1,
+  0,
+  2
+ ],
+ "multi_gasstation_1/ground/market_shelves": [
+  "multi_gasstation",
+  1,
+  0,
+  3
+ ],
+ "multi_gasstation_1/ground/porpsi_vending_machine": [
+  "multi_gasstation",
+  1,
+  0,
+  4
+ ],
+ "multi_gasstation_1/ground/red_kitchen_drawer": [
+  "multi_gasstation",
+  1,
+  0,
+  5
+ ],
+ "multi_gunstore_0/base1/safe": [
+  "multi_gunstore",
+  0,
+  0,
+  0
+ ],
+ "multi_gunstore_1/base1/metal_shelvels_two": [
+  "multi_gunstore",
+  1,
+  0,
+  0
+ ],
+ "multi_gunstore_2/base1/dark_oak_drawer": [
+  "multi_gunstore",
+  2,
+  0,
+  0
+ ],
+ "multi_gunstore_2/base1/lootr_chest": [
+  "multi_gunstore",
+  2,
+  0,
+  1
+ ],
+ "multi_gunstore_3/base1/dark_oak_drawer": [
+  "multi_gunstore",
+  3,
+  0,
+  0
+ ],
+ "multi_gunstore_3/base1/lootr_chest": [
+  "multi_gunstore",
+  3,
+  0,
+  1
+ ],
+ "multi_hospital_0/base5/white_kitchen_drawer": [
+  "multi_hospital",
+  0,
+  0,
+  0
+ ],
+ "multi_hospital_1/ground/coke_vending_machine": [
+  "multi_hospital",
+  1,
+  0,
+  0
+ ],
+ "multi_hospital_1/ground/market_shelves": [
+  "multi_hospital",
+  1,
+  0,
+  1
+ ],
+ "multi_hospital_1/ground/porpsi_vending_machine": [
+  "multi_hospital",
+  1,
+  0,
+  2
+ ],
+ "multi_hospital_2/base4/market_shelves": [
+  "multi_hospital",
+  2,
+  0,
+  0
+ ],
+ "multi_hospital_2/top/light_gray_kitchen_storage_cabinet": [
+  "multi_hospital",
+  2,
+  1,
+  0
+ ],
+ "multi_hospital_2/top/vending_machine": [
+  "multi_hospital",
+  2,
+  1,
+  1
+ ],
+ "multi_hospital_3/base3/birch_crate": [
+  "multi_hospital",
+  3,
+  1,
+  0
+ ],
+ "multi_hospital_3/base5/iron_locker": [
+  "multi_hospital",
+  3,
+  0,
+  0
+ ],
+ "multi_hospital_4/base1/cyan_kitchen_drawer": [
+  "multi_hospital",
+  4,
+  1,
+  0
+ ],
+ "multi_hospital_4/base2/birch_drawer": [
+  "multi_hospital",
+  4,
+  0,
+  0
+ ],
+ "multi_hospital_4/base2/medicine_boxes": [
+  "multi_hospital",
+  4,
+  0,
+  1
+ ],
+ "multi_hospital_4/base2/white_kitchen_drawer": [
+  "multi_hospital",
+  4,
+  0,
+  2
+ ],
+ "multi_hospital_4/top/safe": [
+  "multi_hospital",
+  4,
+  2,
+  0
+ ],
+ "multi_hospital_5/ground/medical_storage": [
+  "multi_hospital",
+  5,
+  0,
+  0
+ ],
+ "multi_hospitaldamaged_0/base1/cyan_kitchen_drawer": [
+  "multi_hospitaldamaged",
+  0,
+  1,
+  0
+ ],
+ "multi_hospitaldamaged_0/base2/white_kitchen_drawer": [
+  "multi_hospitaldamaged",
+  0,
+  0,
+  0
+ ],
+ "multi_hospitaldamaged_0/top/safe": [
+  "multi_hospitaldamaged",
+  0,
+  2,
+  0
+ ],
+ "multi_hospitaldamaged_1/top/light_gray_kitchen_storage_cabinet": [
+  "multi_hospitaldamaged",
+  1,
+  0,
+  0
+ ],
+ "multi_hospitaldamaged_2/ground/market_shelves": [
+  "multi_hospitaldamaged",
+  2,
+  0,
+  0
+ ],
+ "multi_hospitaldamaged_2/ground/vending_machine": [
+  "multi_hospitaldamaged",
+  2,
+  0,
+  1
+ ],
+ "multi_hospitaldamaged_3/base2/birch_drawer": [
+  "multi_hospitaldamaged",
+  3,
+  0,
+  0
+ ],
+ "multi_hospitaldamaged_3/base2/medicine_boxes": [
+  "multi_hospitaldamaged",
+  3,
+  0,
+  1
+ ],
+ "multi_hospitaldamaged_3/ground/medical_storage": [
+  "multi_hospitaldamaged",
+  3,
+  1,
+  0
+ ],
+ "multi_laboratory_0/base1/iron_locker": [
+  "multi_laboratory",
+  0,
+  2,
+  0
+ ],
+ "multi_laboratory_0/base1/metal_shelves_three": [
+  "multi_laboratory",
+  0,
+  2,
+  1
+ ],
+ "multi_laboratory_0/base6/vending_machine": [
+  "multi_laboratory",
+  0,
+  1,
+  0
+ ],
+ "multi_laboratory_0/base7/dark_oak_crate": [
+  "multi_laboratory",
+  0,
+  0,
+  0
+ ],
+ "multi_laboratory_0/top/lootr_chest": [
+  "multi_laboratory",
+  0,
+  3,
+  0
+ ],
+ "multi_laboratory_1/base1/iron_locker": [
+  "multi_laboratory",
+  1,
+  3,
+  0
+ ],
+ "multi_laboratory_1/base10/lootr_chest": [
+  "multi_laboratory",
+  1,
+  0,
+  0
+ ],
+ "multi_laboratory_1/base2/metal_shelvels_two": [
+  "multi_laboratory",
+  1,
+  2,
+  0
+ ],
+ "multi_laboratory_1/base2/safe": [
+  "multi_laboratory",
+  1,
+  2,
+  1
+ ],
+ "multi_laboratory_1/base3/tool_box": [
+  "multi_laboratory",
+  1,
+  1,
+  0
+ ],
+ "multi_laboratory_10/base1/iron_locker": [
+  "multi_laboratory",
+  8,
+  2,
+  0
+ ],
+ "multi_laboratory_10/base5/iron_locker": [
+  "multi_laboratory",
+  8,
+  1,
+  0
+ ],
+ "multi_laboratory_10/base6/lootr_chest": [
+  "multi_laboratory",
+  8,
+  0,
+  0
+ ],
+ "multi_laboratory_10/base6/white_kitchen_drawer": [
+  "multi_laboratory",
+  8,
+  0,
+  1
+ ],
+ "multi_laboratory_11/base1/spruce_desk_cabinet": [
+  "multi_laboratory",
+  9,
+  2,
+  0
+ ],
+ "multi_laboratory_11/base10/cyan_kitchen_drawer": [
+  "multi_laboratory",
+  9,
+  0,
+  0
+ ],
+ "multi_laboratory_11/base2/white_kitchen_drawer": [
+  "multi_laboratory",
+  9,
+  1,
+  0
+ ],
+ "multi_laboratory_12/base2/white_kitchen_drawer": [
+  "multi_laboratory",
+  10,
+  0,
+  0
+ ],
+ "multi_laboratory_13/base1/cyan_kitchen_drawer": [
+  "multi_laboratory",
+  11,
+  1,
+  0
+ ],
+ "multi_laboratory_13/base6/iron_locker": [
+  "multi_laboratory",
+  11,
+  0,
+  0
+ ],
+ "multi_laboratory_13/ground/pallet_storage": [
+  "multi_laboratory",
+  11,
+  2,
+  0
+ ],
+ "multi_laboratory_14/base6/metal_shelvels_two": [
+  "multi_laboratory",
+  12,
+  0,
+  0
+ ],
+ "multi_laboratory_2/base1/iron_locker": [
+  "multi_laboratory",
+  2,
+  1,
+  0
+ ],
+ "multi_laboratory_2/base2/medical_storage": [
+  "multi_laboratory",
+  2,
+  0,
+  0
+ ],
+ "multi_laboratory_3/base1/iron_locker": [
+  "multi_laboratory",
+  3,
+  2,
+  0
+ ],
+ "multi_laboratory_3/base2/medical_storage": [
+  "multi_laboratory",
+  3,
+  1,
+  0
+ ],
+ "multi_laboratory_3/base5/iron_locker": [
+  "multi_laboratory",
+  3,
+  0,
+  0
+ ],
+ "multi_laboratory_3/base5/medical_storage": [
+  "multi_laboratory",
+  3,
+  0,
+  1
+ ],
+ "multi_laboratory_3/ground/dark_oak_crate": [
+  "multi_laboratory",
+  3,
+  3,
+  0
+ ],
+ "multi_laboratory_4/base2/white_kitchen_storage_cabinet": [
+  "multi_laboratory",
+  4,
+  2,
+  0
+ ],
+ "multi_laboratory_4/base3/metal_shelves_three": [
+  "multi_laboratory",
+  4,
+  1,
+  0
+ ],
+ "multi_laboratory_4/base5/white_kitchen_drawer": [
+  "multi_laboratory",
+  4,
+  0,
+  0
+ ],
+ "multi_laboratory_5/base6/dark_oak_crate": [
+  "multi_laboratory",
+  5,
+  0,
+  0
+ ],
+ "multi_laboratory_7/base10/iron_locker": [
+  "multi_laboratory",
+  6,
+  0,
+  0
+ ],
+ "multi_laboratory_7/ground/metal_shelves_three": [
+  "multi_laboratory",
+  6,
+  1,
+  0
+ ],
+ "multi_laboratory_9/base2/white_kitchen_drawer_open_false_facing_north": [
+  "multi_laboratory",
+  7,
+  0,
+  1
+ ],
+ "multi_laboratory_9/base2/white_kitchen_drawer_open_false_facing_south": [
+  "multi_laboratory",
+  7,
+  0,
+  0
+ ],
+ "multi_laboratory_9/top/oak_kitchen_drawer": [
+  "multi_laboratory",
+  7,
+  1,
+  0
+ ],
+ "multi_militarybase_0/base1/medical_storage": [
+  "multi_militarybase",
+  0,
+  3,
+  0
+ ],
+ "multi_militarybase_0/base2/iron_locker": [
+  "multi_militarybase",
+  0,
+  2,
+  0
+ ],
+ "multi_militarybase_0/base2/lootr_chest": [
+  "multi_militarybase",
+  0,
+  2,
+  1
+ ],
+ "multi_militarybase_0/base2/spruce_drawer": [
+  "multi_militarybase",
+  0,
+  2,
+  2
+ ],
+ "multi_militarybase_0/base3/another_furniture_spruce_drawer": [
+  "multi_militarybase",
+  0,
+  1,
+  2
+ ],
+ "multi_militarybase_0/base3/light_gray_kitchen_drawer": [
+  "multi_militarybase",
+  0,
+  1,
+  0
+ ],
+ "multi_militarybase_0/base3/spruce_drawer": [
+  "multi_militarybase",
+  0,
+  1,
+  1
+ ],
+ "multi_militarybase_0/base4/metelshelvesfour": [
+  "multi_militarybase",
+  0,
+  0,
+  0
+ ],
+ "multi_militarybase_0/top/metal_shelves_three": [
+  "multi_militarybase",
+  0,
+  4,
+  0
+ ],
+ "multi_militarybase_1/base2/dark_oak_drawer": [
+  "multi_militarybase",
+  1,
+  1,
+  0
+ ],
+ "multi_militarybase_1/base2/iron_locker": [
+  "multi_militarybase",
+  1,
+  1,
+  1
+ ],
+ "multi_militarybase_1/base3/light_gray_kitchen_drawer": [
+  "multi_militarybase",
+  1,
+  0,
+  1
+ ],
+ "multi_militarybase_1/base3/magazine_boxes": [
+  "multi_militarybase",
+  1,
+  0,
+  0
+ ],
+ "multi_militarybase_2/base4/iron_locker": [
+  "multi_militarybase",
+  2,
+  0,
+  0
+ ],
+ "multi_militarybase_2/ground/iron_locker": [
+  "multi_militarybase",
+  2,
+  1,
+  0
+ ],
+ "multi_militarybase_4/base4/metelshelvesfour": [
+  "multi_militarybase",
+  3,
+  0,
+  0
+ ],
+ "multi_militarybase_5/base1/cyan_kitchen_drawer": [
+  "multi_militarybase",
+  4,
+  1,
+  0
+ ],
+ "multi_militarybase_5/base3/light_fridge": [
+  "multi_militarybase",
+  4,
+  0,
+  1
+ ],
+ "multi_militarybase_5/base3/light_gray_kitchen_drawer": [
+  "multi_militarybase",
+  4,
+  0,
+  0
+ ],
+ "multi_militarybase_5/base3/vending_machine": [
+  "multi_militarybase",
+  4,
+  0,
+  2
+ ],
+ "multi_militaryradiocamp_0/ground/crate": [
+  "multi_militaryradiocamp",
+  0,
+  0,
+  0
+ ],
+ "multi_militaryradiocamp_0/ground/metal_shelves_three": [
+  "multi_militaryradiocamp",
+  0,
+  0,
+  1
+ ],
+ "multi_militaryradiocamp_1/ground/crate": [
+  "multi_militaryradiocamp",
+  1,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_14/base3/metelshelvesfour": [
+  "multi_nuclearpowerplant",
+  1,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_14/base3/white_kitchen_drawer": [
+  "multi_nuclearpowerplant",
+  1,
+  0,
+  1
+ ],
+ "multi_nuclearpowerplant_15/base12/lootr_chest": [
+  "multi_nuclearpowerplant",
+  2,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_15/base5/dead_body": [
+  "multi_nuclearpowerplant",
+  2,
+  1,
+  0
+ ],
+ "multi_nuclearpowerplant_2/base12/dark_oak_drawer": [
+  "multi_nuclearpowerplant",
+  0,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_2/base12/iron_locker": [
+  "multi_nuclearpowerplant",
+  0,
+  0,
+  1
+ ],
+ "multi_nuclearpowerplant_21/base3/coke_vending_machine": [
+  "multi_nuclearpowerplant",
+  3,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_21/base3/vending_machine": [
+  "multi_nuclearpowerplant",
+  3,
+  0,
+  1
+ ],
+ "multi_nuclearpowerplant_27/base3/gray_kitchen_storage_cabinet": [
+  "multi_nuclearpowerplant",
+  4,
+  0,
+  1
+ ],
+ "multi_nuclearpowerplant_27/base3/porpsi_vending_machine": [
+  "multi_nuclearpowerplant",
+  4,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_30/base3/light_fridge": [
+  "multi_nuclearpowerplant",
+  5,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_30/base3/oak_drawer": [
+  "multi_nuclearpowerplant",
+  5,
+  0,
+  1
+ ],
+ "multi_nuclearpowerplant_30/base3/oak_kitchen_drawer": [
+  "multi_nuclearpowerplant",
+  5,
+  0,
+  2
+ ],
+ "multi_nuclearpowerplant_31/base3/birch_crate": [
+  "multi_nuclearpowerplant",
+  6,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_32/base3/cabinet": [
+  "multi_nuclearpowerplant",
+  7,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_35/base10/metalshelvesone": [
+  "multi_nuclearpowerplant",
+  8,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_35/base7/lootr_chest": [
+  "multi_nuclearpowerplant",
+  8,
+  1,
+  0
+ ],
+ "multi_nuclearpowerplant_37/base1/lootr_chest": [
+  "multi_nuclearpowerplant",
+  9,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_37/base1/stripped_dark_oak_desk_cabinet": [
+  "multi_nuclearpowerplant",
+  9,
+  0,
+  1
+ ],
+ "multi_nuclearpowerplant_43/base10/lootr_chest": [
+  "multi_nuclearpowerplant",
+  10,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_44/base2/lootr_chest": [
+  "multi_nuclearpowerplant",
+  11,
+  1,
+  0
+ ],
+ "multi_nuclearpowerplant_44/base3/iron_locker": [
+  "multi_nuclearpowerplant",
+  11,
+  0,
+  0
+ ],
+ "multi_nuclearpowerplant_45/base2/lootr_chest": [
+  "multi_nuclearpowerplant",
+  12,
+  0,
+  0
+ ],
+ "multi_oasiscondo_0/floor2/iron_locker": [
+  "multi_oasiscondo",
+  0,
+  0,
+  0
+ ],
+ "multi_oasiscondo_0/floor2/oak_cabinet": [
+  "multi_oasiscondo",
+  0,
+  0,
+  1
+ ],
+ "multi_oasiscondo_1/floor2/light_fridge": [
+  "multi_oasiscondo",
+  1,
+  0,
+  0
+ ],
+ "multi_oasiscondo_1/floor2/lootr_chest": [
+  "multi_oasiscondo",
+  1,
+  0,
+  1
+ ],
+ "multi_oasiscondo_1/floor2/oak_drawers": [
+  "multi_oasiscondo",
+  1,
+  0,
+  2
+ ],
+ "multi_oasiscondo_1/floor2/oak_kitchen_drawer": [
+  "multi_oasiscondo",
+  1,
+  0,
+  3
+ ],
+ "multi_oasiscondo_1/floor2/oak_storage_cabinet": [
+  "multi_oasiscondo",
+  1,
+  0,
+  4
+ ],
+ "multi_oasiscondo_1/floor2/stripped_oak_crate": [
+  "multi_oasiscondo",
+  1,
+  0,
+  5
+ ],
+ "multi_oasiscondo_1/floor4/ice": [
+  "multi_oasiscondo",
+  1,
+  1,
+  0
+ ],
+ "multi_oasiscondo_1/floor4/lootr_chest": [
+  "multi_oasiscondo",
+  1,
+  1,
+  1
+ ],
+ "multi_oasiscondo_1/floor4/spruce_kitchen_storage_cabinet": [
+  "multi_oasiscondo",
+  1,
+  1,
+  2
+ ],
+ "multi_oasiscondo_1/floor6/cardboard_box": [
+  "multi_oasiscondo",
+  1,
+  2,
+  0
+ ],
+ "multi_oasiscondo_1/floor9/oak_drawer": [
+  "multi_oasiscondo",
+  1,
+  3,
+  0
+ ],
+ "multi_oasiscondo_11/top/dark_fridge": [
+  "multi_oasiscondo",
+  6,
+  0,
+  0
+ ],
+ "multi_oasiscondo_11/top/dark_oak_kitchen_drawer": [
+  "multi_oasiscondo",
+  6,
+  0,
+  1
+ ],
+ "multi_oasiscondo_11/top/ice": [
+  "multi_oasiscondo",
+  6,
+  0,
+  2
+ ],
+ "multi_oasiscondo_12/top/lootr_chest": [
+  "multi_oasiscondo",
+  7,
+  0,
+  0
+ ],
+ "multi_oasiscondo_13/floor4/cardboard_box": [
+  "multi_oasiscondo",
+  8,
+  0,
+  0
+ ],
+ "multi_oasiscondo_13/floor9/oak_drawer": [
+  "multi_oasiscondo",
+  8,
+  1,
+  0
+ ],
+ "multi_oasiscondo_13/floor9/washing_machine": [
+  "multi_oasiscondo",
+  8,
+  1,
+  1
+ ],
+ "multi_oasiscondo_14/floor3/safe": [
+  "multi_oasiscondo",
+  9,
+  0,
+  0
+ ],
+ "multi_oasiscondo_14/floor7/lootr_chest": [
+  "multi_oasiscondo",
+  9,
+  1,
+  0
+ ],
+ "multi_oasiscondo_2/floor6/ice": [
+  "multi_oasiscondo",
+  2,
+  0,
+  2
+ ],
+ "multi_oasiscondo_2/floor6/lootr_chest": [
+  "multi_oasiscondo",
+  2,
+  0,
+  0
+ ],
+ "multi_oasiscondo_2/floor6/safe": [
+  "multi_oasiscondo",
+  2,
+  0,
+  1
+ ],
+ "multi_oasiscondo_2/floor9/ice": [
+  "multi_oasiscondo",
+  2,
+  1,
+  0
+ ],
+ "multi_oasiscondo_2/floor9/lootr_chest": [
+  "multi_oasiscondo",
+  2,
+  1,
+  1
+ ],
+ "multi_oasiscondo_2/floor9/marketfridge": [
+  "multi_oasiscondo",
+  2,
+  1,
+  2
+ ],
+ "multi_oasiscondo_3/floor10/coke_vending_machine": [
+  "multi_oasiscondo",
+  3,
+  0,
+  0
+ ],
+ "multi_oasiscondo_3/floor10/large_shelves_fill": [
+  "multi_oasiscondo",
+  3,
+  0,
+  1
+ ],
+ "multi_oasiscondo_3/floor10/lootr_chest": [
+  "multi_oasiscondo",
+  3,
+  0,
+  2
+ ],
+ "multi_oasiscondo_3/floor10/porpsi_vending_machine": [
+  "multi_oasiscondo",
+  3,
+  0,
+  3
+ ],
+ "multi_oasiscondo_7/floor11/light_fridge": [
+  "multi_oasiscondo",
+  4,
+  4,
+  1
+ ],
+ "multi_oasiscondo_7/floor11/market_shelves": [
+  "multi_oasiscondo",
+  4,
+  4,
+  0
+ ],
+ "multi_oasiscondo_7/floor2/medical_storage": [
+  "multi_oasiscondo",
+  4,
+  0,
+  0
+ ],
+ "multi_oasiscondo_7/floor2/metalshelvesone": [
+  "multi_oasiscondo",
+  4,
+  0,
+  1
+ ],
+ "multi_oasiscondo_7/floor3/light_gray_cooler": [
+  "multi_oasiscondo",
+  4,
+  1,
+  0
+ ],
+ "multi_oasiscondo_7/floor6/oak_kitchen_drawer": [
+  "multi_oasiscondo",
+  4,
+  2,
+  0
+ ],
+ "multi_oasiscondo_7/floor7/drawer": [
+  "multi_oasiscondo",
+  4,
+  3,
+  0
+ ],
+ "multi_oasiscondo_7/top/light_fridge": [
+  "multi_oasiscondo",
+  4,
+  5,
+  0
+ ],
+ "multi_oasiscondo_7/top/light_gray_kitchen_drawer": [
+  "multi_oasiscondo",
+  4,
+  5,
+  1
+ ],
+ "multi_oasiscondo_8/floor11/oak_drawer": [
+  "multi_oasiscondo",
+  5,
+  0,
+  0
+ ],
+ "multi_officethefirst_0/base4/iron_locker": [
+  "multi_officethefirst",
+  0,
+  0,
+  0
+ ],
+ "multi_officethefirst_0/base4/ironcrate": [
+  "multi_officethefirst",
+  0,
+  0,
+  1
+ ],
+ "multi_officethefirst_0/base4/oak_drawer": [
+  "multi_officethefirst",
+  0,
+  0,
+  2
+ ],
+ "multi_officethefirst_0/base4/tool_box": [
+  "multi_officethefirst",
+  0,
+  0,
+  3
+ ],
+ "multi_officethefirst_0/floor2/dark_oak_drawer": [
+  "multi_officethefirst",
+  0,
+  1,
+  0
+ ],
+ "multi_officethefirst_0/floor3/dark_oak_drawer": [
+  "multi_officethefirst",
+  0,
+  2,
+  0
+ ],
+ "multi_officethefirst_1/base4/corpsesack": [
+  "multi_officethefirst",
+  1,
+  0,
+  0
+ ],
+ "multi_officethefirst_1/floor11/dark_oak_drawer": [
+  "multi_officethefirst",
+  1,
+  6,
+  0
+ ],
+ "multi_officethefirst_1/floor3/dark_fridge": [
+  "multi_officethefirst",
+  1,
+  2,
+  0
+ ],
+ "multi_officethefirst_1/floor3/dark_oak_kitchen_drawer": [
+  "multi_officethefirst",
+  1,
+  2,
+  1
+ ],
+ "multi_officethefirst_1/floor6/dark_oak_kitchen_drawer": [
+  "multi_officethefirst",
+  1,
+  3,
+  0
+ ],
+ "multi_officethefirst_1/floor6/dark_oak_kitchen_storage_cabinet": [
+  "multi_officethefirst",
+  1,
+  3,
+  1
+ ],
+ "multi_officethefirst_1/floor7/dark_oak_drawer": [
+  "multi_officethefirst",
+  1,
+  4,
+  0
+ ],
+ "multi_officethefirst_1/floor7/medical_storage": [
+  "multi_officethefirst",
+  1,
+  4,
+  1
+ ],
+ "multi_officethefirst_1/floor8/iron_locker": [
+  "multi_officethefirst",
+  1,
+  5,
+  0
+ ],
+ "multi_officethefirst_1/ground/cyan_kitchen_drawer": [
+  "multi_officethefirst",
+  1,
+  1,
+  0
+ ],
+ "multi_officethefirst_2/base4/safe": [
+  "multi_officethefirst",
+  2,
+  0,
+  0
+ ],
+ "multi_officethefirst_2/floor6/lootr_chest": [
+  "multi_officethefirst",
+  2,
+  1,
+  0
+ ],
+ "multi_officethefirst_3/base4/oak_drawer": [
+  "multi_officethefirst",
+  3,
+  0,
+  0
+ ],
+ "multi_officethefirst_3/floor6/lootr_chest": [
+  "multi_officethefirst",
+  3,
+  1,
+  0
+ ],
+ "multi_officethefirst_3/floor8/metalshelvesone": [
+  "multi_officethefirst",
+  3,
+  2,
+  0
+ ],
+ "multi_planecrash1_4/floor1/dark_oak_drawer": [
+  "multi_planecrash1",
+  0,
+  0,
+  0
+ ],
+ "multi_planecrash1_4/floor1/dead_body": [
+  "multi_planecrash1",
+  0,
+  0,
+  1
+ ],
+ "multi_planecrash1_5/ground/medical_storage": [
+  "multi_planecrash1",
+  1,
+  0,
+  0
+ ],
+ "multi_policeapartment_0/floor2/black_kitchen_drawer": [
+  "multi_policeapartment",
+  0,
+  1,
+  0
+ ],
+ "multi_policeapartment_0/floor2/dark_fridge": [
+  "multi_policeapartment",
+  0,
+  1,
+  1
+ ],
+ "multi_policeapartment_0/floor2/lootr_chest": [
+  "multi_policeapartment",
+  0,
+  1,
+  2
+ ],
+ "multi_policeapartment_0/floor2/medical_storage": [
+  "multi_policeapartment",
+  0,
+  1,
+  3
+ ],
+ "multi_policeapartment_0/floor2/oak_cabinet": [
+  "multi_policeapartment",
+  0,
+  1,
+  4
+ ],
+ "multi_policeapartment_0/floor2/oak_drawers": [
+  "multi_policeapartment",
+  0,
+  1,
+  5
+ ],
+ "multi_policeapartment_0/floor3/lootr_chest": [
+  "multi_policeapartment",
+  0,
+  2,
+  0
+ ],
+ "multi_policeapartment_0/ground/iron_locker": [
+  "multi_policeapartment",
+  0,
+  0,
+  0
+ ],
+ "multi_policeapartment_0/ground/lootr_chest": [
+  "multi_policeapartment",
+  0,
+  0,
+  1
+ ],
+ "multi_policeapartment_0/ground/tool_box": [
+  "multi_policeapartment",
+  0,
+  0,
+  2
+ ],
+ "multi_policeapartment_1/base1/metal_shelvels_two": [
+  "multi_policeapartment",
+  1,
+  0,
+  0
+ ],
+ "multi_policeapartment_1/base1/oak_drawer": [
+  "multi_policeapartment",
+  1,
+  0,
+  1
+ ],
+ "multi_policeapartment_1/ground/oak_drawer": [
+  "multi_policeapartment",
+  1,
+  1,
+  0
+ ],
+ "multi_policeapartment_2/floor2/lootr_chest": [
+  "multi_policeapartment",
+  2,
+  0,
+  0
+ ],
+ "multi_policeapartment_2/top/iron_locker": [
+  "multi_policeapartment",
+  2,
+  1,
+  0
+ ],
+ "multi_policeapartment_2/top/lootr_chest": [
+  "multi_policeapartment",
+  2,
+  1,
+  1
+ ],
+ "multi_policeapartment_2/top/magazine_boxes": [
+  "multi_policeapartment",
+  2,
+  1,
+  2
+ ],
+ "multi_policeapartment_2/top/tool_box": [
+  "multi_policeapartment",
+  2,
+  1,
+  3
+ ],
+ "multi_policestation_0/ground/iron_locker": [
+  "multi_policestation",
+  0,
+  0,
+  0
+ ],
+ "multi_policestation_1/base1/iron_locker": [
+  "multi_policestation",
+  1,
+  0,
+  0
+ ],
+ "multi_policestation_1/base1/metelshelvesfour": [
+  "multi_policestation",
+  1,
+  0,
+  1
+ ],
+ "multi_policestation_1/base1/oak_storage_cabinet": [
+  "multi_policestation",
+  1,
+  0,
+  2
+ ],
+ "multi_policestation_1/base1/safe": [
+  "multi_policestation",
+  1,
+  0,
+  3
+ ],
+ "multi_policestation_1/ground/medical_storage": [
+  "multi_policestation",
+  1,
+  1,
+  0
+ ],
+ "multi_polyclinic_0/ground/market_shelves": [
+  "multi_polyclinic",
+  0,
+  0,
+  0
+ ],
+ "multi_polyclinic_0/ground/oak_drawer": [
+  "multi_polyclinic",
+  0,
+  0,
+  1
+ ],
+ "multi_polyclinic_1/ground/market_shelves": [
+  "multi_polyclinic",
+  1,
+  0,
+  0
+ ],
+ "multi_polyclinic_1/ground/red_cooler": [
+  "multi_polyclinic",
+  1,
+  0,
+  1
+ ],
+ "multi_pumpjack_0/ground/iron_locker": [
+  "multi_pumpjack",
+  0,
+  0,
+  0
+ ],
+ "multi_pumpjack_0/top/stripped_dark_oak_kitchen_drawer": [
+  "multi_pumpjack",
+  0,
+  1,
+  0
+ ],
+ "multi_pumpjack_1/ground/dark_oak_crate": [
+  "multi_pumpjack",
+  1,
+  0,
+  0
+ ],
+ "multi_pumpjack_1/ground/pallet_storage": [
+  "multi_pumpjack",
+  1,
+  0,
+  1
+ ],
+ "multi_pumpjack_1/top/stripped_dark_oak_cabinet": [
+  "multi_pumpjack",
+  1,
+  1,
+  0
+ ],
+ "multi_residentiale_0/floor1/stripped_dark_oak_cabinet": [
+  "multi_residentiale",
+  0,
+  1,
+  0
+ ],
+ "multi_residentiale_0/ground/dark_oak_drawer": [
+  "multi_residentiale",
+  0,
+  0,
+  0
+ ],
+ "multi_residentiale_0/ground/dark_oak_kitchen_drawer": [
+  "multi_residentiale",
+  0,
+  0,
+  1
+ ],
+ "multi_residentiale_0/ground/light_fridge": [
+  "multi_residentiale",
+  0,
+  0,
+  2
+ ],
+ "multi_residentiale_0/ground/light_gray_kitchen_drawer": [
+  "multi_residentiale",
+  0,
+  0,
+  3
+ ],
+ "multi_residentiale_0/ground/oak_crate": [
+  "multi_residentiale",
+  0,
+  0,
+  4
+ ],
+ "multi_residentiale_0/ground/stripped_dark_oak_bedside_cabinet": [
+  "multi_residentiale",
+  0,
+  0,
+  5
+ ],
+ "multi_residentiale_1/ground/lootr_chest": [
+  "multi_residentiale",
+  1,
+  0,
+  0
+ ],
+ "multi_residentialf_0/floor1/stripped_dark_oak_cabinet": [
+  "multi_residentialf",
+  0,
+  1,
+  0
+ ],
+ "multi_residentialf_0/ground/light_fridge": [
+  "multi_residentialf",
+  0,
+  0,
+  0
+ ],
+ "multi_residentialf_0/ground/light_gray_kitchen_drawer": [
+  "multi_residentialf",
+  0,
+  0,
+  1
+ ],
+ "multi_residentialf_0/ground/oak_crate": [
+  "multi_residentialf",
+  0,
+  0,
+  2
+ ],
+ "multi_residentialf_1/floor1/safe": [
+  "multi_residentialf",
+  1,
+  1,
+  0
+ ],
+ "multi_residentialf_1/ground/dark_oak_drawer": [
+  "multi_residentialf",
+  1,
+  0,
+  0
+ ],
+ "multi_residentialf_1/ground/stripped_dark_oak_desk_cabinet": [
+  "multi_residentialf",
+  1,
+  0,
+  1
+ ],
+ "multi_residentialsurvivor_0/ground/dark_oak_drawer": [
+  "multi_residentialsurvivor",
+  0,
+  0,
+  0
+ ],
+ "multi_residentialsurvivor_0/ground/dark_oak_kitchen_drawer": [
+  "multi_residentialsurvivor",
+  0,
+  0,
+  1
+ ],
+ "multi_residentialsurvivor_0/ground/fridge": [
+  "multi_residentialsurvivor",
+  0,
+  0,
+  2
+ ],
+ "multi_residentialsurvivor_0/ground/light_gray_kitchen_drawer": [
+  "multi_residentialsurvivor",
+  0,
+  0,
+  3
+ ],
+ "multi_residentialsurvivor_0/ground/oak_crate": [
+  "multi_residentialsurvivor",
+  0,
+  0,
+  4
+ ],
+ "multi_residentialsurvivor_1/base1/lootr_chest": [
+  "multi_residentialsurvivor",
+  1,
+  0,
+  0
+ ],
+ "multi_residentialsurvivor_1/floor1/medical_storage": [
+  "multi_residentialsurvivor",
+  1,
+  2,
+  0
+ ],
+ "multi_residentialsurvivor_1/ground/safe": [
+  "multi_residentialsurvivor",
+  1,
+  1,
+  0
+ ],
+ "multi_residentialsurvivor_1/ground/stripped_dark_oak_cabinet": [
+  "multi_residentialsurvivor",
+  1,
+  1,
+  1
+ ],
+ "multi_residentialsurvivor_1/ground/stripped_dark_oak_desk_cabinet": [
+  "multi_residentialsurvivor",
+  1,
+  1,
+  2
+ ],
+ "multi_storageyard_0/ground/lootr_chest": [
+  "multi_storageyard",
+  0,
+  0,
+  0
+ ],
+ "multi_storageyard_1/ground/lootr_chest": [
+  "multi_storageyard",
+  1,
+  0,
+  0
+ ],
+ "multi_sunkenclub_1/base2/spruce_cabinet": [
+  "multi_sunkenclub",
+  0,
+  0,
+  0
+ ],
+ "multi_sunkenclub_2/base1/spruce_cabinet": [
+  "multi_sunkenclub",
+  1,
+  0,
+  0
+ ],
+ "multi_sunkenclub_6/base1/spruce_kitchen_drawer": [
+  "multi_sunkenclub",
+  2,
+  0,
+  0
+ ],
+ "multi_sunkenclub_8/base1/coke_vending_machine": [
+  "multi_sunkenclub",
+  3,
+  0,
+  0
+ ],
+ "multi_sunkenclub_8/base1/light_fridge": [
+  "multi_sunkenclub",
+  3,
+  0,
+  1
+ ],
+ "multi_sunkenclub_8/base1/lootr_chest": [
+  "multi_sunkenclub",
+  3,
+  0,
+  2
+ ],
+ "multi_sunkenclub_8/base1/porpsi_vending_machine": [
+  "multi_sunkenclub",
+  3,
+  0,
+  3
+ ],
+ "multi_sunkenclub_8/base1/spruce_kitchen_drawer": [
+  "multi_sunkenclub",
+  3,
+  0,
+  4
+ ],
+ "multi_taigaresidence_0/floor2/lootr_chest": [
+  "multi_taigaresidence",
+  0,
+  0,
+  0
+ ],
+ "multi_taigaresidence_0/floor3/light_fridge": [
+  "multi_taigaresidence",
+  0,
+  1,
+  0
+ ],
+ "multi_taigaresidence_0/floor3/lootr_chest": [
+  "multi_taigaresidence",
+  0,
+  1,
+  1
+ ],
+ "multi_taigaresidence_0/floor3/oak_kitchen_drawer": [
+  "multi_taigaresidence",
+  0,
+  1,
+  2
+ ],
+ "multi_taigaresidence_0/floor3/stripped_oak_bedside_cabinet": [
+  "multi_taigaresidence",
+  0,
+  1,
+  3
+ ],
+ "multi_taigaresidence_0/floor4/lootr_chest": [
+  "multi_taigaresidence",
+  0,
+  2,
+  0
+ ],
+ "multi_taigaresidence_0/floor4/safe": [
+  "multi_taigaresidence",
+  0,
+  2,
+  1
+ ],
+ "multi_taigaresidence_0/floor4/stripped_oak_cabinet": [
+  "multi_taigaresidence",
+  0,
+  2,
+  2
+ ],
+ "multi_taigaresidence_0/floor5/magazine_boxes": [
+  "multi_taigaresidence",
+  0,
+  3,
+  0
+ ],
+ "multi_taigaresidence_0/floor5/medicine_boxes": [
+  "multi_taigaresidence",
+  0,
+  3,
+  1
+ ],
+ "multi_taigaresidence_0/floor5/safe": [
+  "multi_taigaresidence",
+  0,
+  3,
+  2
+ ],
+ "multi_taigaresidence_0/floor6/light_fridge": [
+  "multi_taigaresidence",
+  0,
+  4,
+  0
+ ],
+ "multi_taigaresidence_0/floor6/lootr_chest": [
+  "multi_taigaresidence",
+  0,
+  4,
+  1
+ ],
+ "multi_taigaresidence_0/floor6/oak_kitchen_drawer": [
+  "multi_taigaresidence",
+  0,
+  4,
+  2
+ ],
+ "multi_taigaresidence_0/floor6/safe": [
+  "multi_taigaresidence",
+  0,
+  4,
+  3
+ ],
+ "multi_taigaresidence_0/floor6/stripped_oak_bedside_cabinet": [
+  "multi_taigaresidence",
+  0,
+  4,
+  4
+ ],
+ "multi_taigaresidence_0/floor6/stripped_oak_cabinet": [
+  "multi_taigaresidence",
+  0,
+  4,
+  5
+ ],
+ "multi_taigaresidence_2/floor2/iron_locker": [
+  "multi_taigaresidence",
+  1,
+  1,
+  0
+ ],
+ "multi_taigaresidence_2/ground/lootr_chest": [
+  "multi_taigaresidence",
+  1,
+  0,
+  0
+ ],
+ "multi_taigaresidence_2/ground/marketfridge": [
+  "multi_taigaresidence",
+  1,
+  0,
+  1
+ ],
+ "multi_taigaresidence_2/ground/spruce_cabinet": [
+  "multi_taigaresidence",
+  1,
+  0,
+  2
+ ],
+ "multi_taigaresidence_2/ground/white_cooler": [
+  "multi_taigaresidence",
+  1,
+  0,
+  3
+ ],
+ "multi_taigaresidence_3/floor3/lootr_chest": [
+  "multi_taigaresidence",
+  2,
+  1,
+  0
+ ],
+ "multi_taigaresidence_3/floor5/spruce_crate": [
+  "multi_taigaresidence",
+  2,
+  2,
+  0
+ ],
+ "multi_taigaresidence_3/floor6/lootr_chest": [
+  "multi_taigaresidence",
+  2,
+  3,
+  0
+ ],
+ "multi_taigaresidence_3/ground/light_fridge": [
+  "multi_taigaresidence",
+  2,
+  0,
+  0
+ ],
+ "multi_taigaresidence_3/ground/lootr_chest": [
+  "multi_taigaresidence",
+  2,
+  0,
+  1
+ ],
+ "multi_taigaresidence_3/ground/stripped_spruce_kitchen_drawer": [
+  "multi_taigaresidence",
+  2,
+  0,
+  2
+ ],
+ "multi_taigaresidence_4/ground/metal_shelves_three": [
+  "multi_taigaresidence",
+  3,
+  0,
+  0
+ ],
+ "multi_taigaresidence_5/floor5/spruce_crate": [
+  "multi_taigaresidence",
+  4,
+  0,
+  0
+ ],
+ "multi_terraceplaza_1/base1/dark_oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  0,
+  1,
+  0
+ ],
+ "multi_terraceplaza_1/base2/oak_crate": [
+  "multi_terraceplaza",
+  0,
+  0,
+  0
+ ],
+ "multi_terraceplaza_1/floor1/lootr_chest": [
+  "multi_terraceplaza",
+  0,
+  2,
+  0
+ ],
+ "multi_terraceplaza_10/floor1/oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  8,
+  1,
+  0
+ ],
+ "multi_terraceplaza_10/floor2/birch_crate": [
+  "multi_terraceplaza",
+  8,
+  2,
+  0
+ ],
+ "multi_terraceplaza_10/ground/stripped_dark_oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  8,
+  0,
+  0
+ ],
+ "multi_terraceplaza_11/ground/spruce_crate": [
+  "multi_terraceplaza",
+  9,
+  0,
+  0
+ ],
+ "multi_terraceplaza_18/base2/coke_vending_machine": [
+  "multi_terraceplaza",
+  10,
+  0,
+  0
+ ],
+ "multi_terraceplaza_18/base2/porpsi_vending_machine": [
+  "multi_terraceplaza",
+  10,
+  0,
+  1
+ ],
+ "multi_terraceplaza_19/base2/ice": [
+  "multi_terraceplaza",
+  11,
+  0,
+  0
+ ],
+ "multi_terraceplaza_19/base2/light_fridge": [
+  "multi_terraceplaza",
+  11,
+  0,
+  2
+ ],
+ "multi_terraceplaza_19/base2/stripped_dark_oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  11,
+  0,
+  1
+ ],
+ "multi_terraceplaza_2/base2/dark_oak_drawer": [
+  "multi_terraceplaza",
+  1,
+  0,
+  0
+ ],
+ "multi_terraceplaza_2/base2/wall_cabinet": [
+  "multi_terraceplaza",
+  1,
+  0,
+  1
+ ],
+ "multi_terraceplaza_2/floor1/birch_kitchen_drawer": [
+  "multi_terraceplaza",
+  1,
+  1,
+  0
+ ],
+ "multi_terraceplaza_2/floor1/lootr_chest": [
+  "multi_terraceplaza",
+  1,
+  1,
+  1
+ ],
+ "multi_terraceplaza_2/floor1/oak_crate": [
+  "multi_terraceplaza",
+  1,
+  1,
+  2
+ ],
+ "multi_terraceplaza_20/base2/dark_oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  12,
+  0,
+  0
+ ],
+ "multi_terraceplaza_20/base2/light_fridge": [
+  "multi_terraceplaza",
+  12,
+  0,
+  1
+ ],
+ "multi_terraceplaza_20/base2/stripped_dark_oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  12,
+  0,
+  2
+ ],
+ "multi_terraceplaza_22/floor1/oak_crate": [
+  "multi_terraceplaza",
+  13,
+  0,
+  0
+ ],
+ "multi_terraceplaza_22/floor1/safe": [
+  "multi_terraceplaza",
+  13,
+  0,
+  1
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box": [
+  "multi_terraceplaza",
+  13,
+  1,
+  0
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_1": [
+  "multi_terraceplaza",
+  13,
+  1,
+  1
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_10": [
+  "multi_terraceplaza",
+  13,
+  1,
+  2
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_11": [
+  "multi_terraceplaza",
+  13,
+  1,
+  3
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_12": [
+  "multi_terraceplaza",
+  13,
+  1,
+  4
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_2": [
+  "multi_terraceplaza",
+  13,
+  1,
+  5
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_3": [
+  "multi_terraceplaza",
+  13,
+  1,
+  6
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_4": [
+  "multi_terraceplaza",
+  13,
+  1,
+  7
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_5": [
+  "multi_terraceplaza",
+  13,
+  1,
+  8
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_6": [
+  "multi_terraceplaza",
+  13,
+  1,
+  9
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_7": [
+  "multi_terraceplaza",
+  13,
+  1,
+  10
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_8": [
+  "multi_terraceplaza",
+  13,
+  1,
+  11
+ ],
+ "multi_terraceplaza_22/floor2/cardboard_box_9": [
+  "multi_terraceplaza",
+  13,
+  1,
+  12
+ ],
+ "multi_terraceplaza_23/floor2/lootr_chest": [
+  "multi_terraceplaza",
+  14,
+  1,
+  0
+ ],
+ "multi_terraceplaza_23/ground/lootr_chest": [
+  "multi_terraceplaza",
+  14,
+  0,
+  0
+ ],
+ "multi_terraceplaza_23/ground/market_shelves": [
+  "multi_terraceplaza",
+  14,
+  0,
+  1
+ ],
+ "multi_terraceplaza_23/ground/white_kitchen_storage_cabinet": [
+  "multi_terraceplaza",
+  14,
+  0,
+  2
+ ],
+ "multi_terraceplaza_24/base2/lootr_chest": [
+  "multi_terraceplaza",
+  15,
+  0,
+  0
+ ],
+ "multi_terraceplaza_24/base2/market_shelves_waterlogged_false_facing_east": [
+  "multi_terraceplaza",
+  15,
+  0,
+  2
+ ],
+ "multi_terraceplaza_24/base2/market_shelves_waterlogged_false_facing_south": [
+  "multi_terraceplaza",
+  15,
+  0,
+  1
+ ],
+ "multi_terraceplaza_24/base2/market_shelves_waterlogged_false_facing_west": [
+  "multi_terraceplaza",
+  15,
+  0,
+  3
+ ],
+ "multi_terraceplaza_24/floor2/dark_oak_crate": [
+  "multi_terraceplaza",
+  15,
+  2,
+  0
+ ],
+ "multi_terraceplaza_24/ground/wall_cabinet": [
+  "multi_terraceplaza",
+  15,
+  1,
+  0
+ ],
+ "multi_terraceplaza_25/base2/lootr_chest": [
+  "multi_terraceplaza",
+  16,
+  0,
+  0
+ ],
+ "multi_terraceplaza_25/base2/market_shelves_waterlogged_false_facing_east": [
+  "multi_terraceplaza",
+  16,
+  0,
+  2
+ ],
+ "multi_terraceplaza_25/base2/market_shelves_waterlogged_false_facing_north": [
+  "multi_terraceplaza",
+  16,
+  0,
+  1
+ ],
+ "multi_terraceplaza_25/ground/dark_oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  16,
+  1,
+  0
+ ],
+ "multi_terraceplaza_25/ground/light_fridge": [
+  "multi_terraceplaza",
+  16,
+  1,
+  1
+ ],
+ "multi_terraceplaza_25/ground/lootr_chest_type_single_waterlogged_false_facing_south": [
+  "multi_terraceplaza",
+  16,
+  1,
+  2
+ ],
+ "multi_terraceplaza_26/base2/lootr_chest_type_single_waterlogged_false_facing_north": [
+  "multi_terraceplaza",
+  17,
+  0,
+  2
+ ],
+ "multi_terraceplaza_26/base2/lootr_chest_type_single_waterlogged_false_facing_south": [
+  "multi_terraceplaza",
+  17,
+  0,
+  0
+ ],
+ "multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_east": [
+  "multi_terraceplaza",
+  17,
+  0,
+  3
+ ],
+ "multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_north": [
+  "multi_terraceplaza",
+  17,
+  0,
+  4
+ ],
+ "multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_south": [
+  "multi_terraceplaza",
+  17,
+  0,
+  1
+ ],
+ "multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_west": [
+  "multi_terraceplaza",
+  17,
+  0,
+  5
+ ],
+ "multi_terraceplaza_27/base2/ice": [
+  "multi_terraceplaza",
+  18,
+  0,
+  0
+ ],
+ "multi_terraceplaza_27/base2/marketfridge": [
+  "multi_terraceplaza",
+  18,
+  0,
+  1
+ ],
+ "multi_terraceplaza_28/base2/iron_locker": [
+  "multi_terraceplaza",
+  19,
+  0,
+  0
+ ],
+ "multi_terraceplaza_29/base2/cardboard_box": [
+  "multi_terraceplaza",
+  20,
+  0,
+  0
+ ],
+ "multi_terraceplaza_3/base2/dark_oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  2,
+  0,
+  0
+ ],
+ "multi_terraceplaza_3/base2/large_shelves_fill": [
+  "multi_terraceplaza",
+  2,
+  0,
+  1
+ ],
+ "multi_terraceplaza_3/floor1/birch_drawer": [
+  "multi_terraceplaza",
+  2,
+  2,
+  0
+ ],
+ "multi_terraceplaza_3/floor1/oak_drawer": [
+  "multi_terraceplaza",
+  2,
+  2,
+  1
+ ],
+ "multi_terraceplaza_3/ground/brown_cooler": [
+  "multi_terraceplaza",
+  2,
+  1,
+  0
+ ],
+ "multi_terraceplaza_3/ground/ice": [
+  "multi_terraceplaza",
+  2,
+  1,
+  1
+ ],
+ "multi_terraceplaza_3/ground/light_fridge": [
+  "multi_terraceplaza",
+  2,
+  1,
+  2
+ ],
+ "multi_terraceplaza_3/ground/spruce_crate": [
+  "multi_terraceplaza",
+  2,
+  1,
+  3
+ ],
+ "multi_terraceplaza_30/floor1/metalshelvesfive": [
+  "multi_terraceplaza",
+  21,
+  1,
+  0
+ ],
+ "multi_terraceplaza_30/ground/medical_storage": [
+  "multi_terraceplaza",
+  21,
+  0,
+  0
+ ],
+ "multi_terraceplaza_30/ground/white_kitchen_drawer": [
+  "multi_terraceplaza",
+  21,
+  0,
+  1
+ ],
+ "multi_terraceplaza_31/base2/brown_kitchen_drawer": [
+  "multi_terraceplaza",
+  22,
+  0,
+  0
+ ],
+ "multi_terraceplaza_31/base2/lootr_chest": [
+  "multi_terraceplaza",
+  22,
+  0,
+  1
+ ],
+ "multi_terraceplaza_31/base2/safe": [
+  "multi_terraceplaza",
+  22,
+  0,
+  2
+ ],
+ "multi_terraceplaza_31/floor1/dark_oak_drawer": [
+  "multi_terraceplaza",
+  22,
+  2,
+  0
+ ],
+ "multi_terraceplaza_31/floor1/safe": [
+  "multi_terraceplaza",
+  22,
+  2,
+  1
+ ],
+ "multi_terraceplaza_31/ground/dark_fridge": [
+  "multi_terraceplaza",
+  22,
+  1,
+  0
+ ],
+ "multi_terraceplaza_31/ground/ice": [
+  "multi_terraceplaza",
+  22,
+  1,
+  1
+ ],
+ "multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_east": [
+  "multi_terraceplaza",
+  22,
+  1,
+  2
+ ],
+ "multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_north": [
+  "multi_terraceplaza",
+  22,
+  1,
+  5
+ ],
+ "multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_south": [
+  "multi_terraceplaza",
+  22,
+  1,
+  6
+ ],
+ "multi_terraceplaza_31/ground/mangrove_kitchen_drawer": [
+  "multi_terraceplaza",
+  22,
+  1,
+  3
+ ],
+ "multi_terraceplaza_31/ground/white_cooler": [
+  "multi_terraceplaza",
+  22,
+  1,
+  4
+ ],
+ "multi_terraceplaza_32/base2/lootr_chest_type_single_waterlogged_false_facing_north": [
+  "multi_terraceplaza",
+  23,
+  0,
+  0
+ ],
+ "multi_terraceplaza_32/base2/lootr_chest_type_single_waterlogged_false_facing_west": [
+  "multi_terraceplaza",
+  23,
+  0,
+  1
+ ],
+ "multi_terraceplaza_32/floor1/dark_oak_kitchen_drawer": [
+  "multi_terraceplaza",
+  23,
+  2,
+  0
+ ],
+ "multi_terraceplaza_32/ground/lootr_chest_type_single_waterlogged_false_facing_east": [
+  "multi_terraceplaza",
+  23,
+  1,
+  0
+ ],
+ "multi_terraceplaza_32/ground/lootr_chest_type_single_waterlogged_false_facing_south": [
+  "multi_terraceplaza",
+  23,
+  1,
+  1
+ ],
+ "multi_terraceplaza_33/base2/lootr_chest": [
+  "multi_terraceplaza",
+  24,
+  0,
+  0
+ ],
+ "multi_terraceplaza_34/base2/lootr_chest": [
+  "multi_terraceplaza",
+  25,
+  0,
+  0
+ ],
+ "multi_terraceplaza_4/base2/lootr_chest": [
+  "multi_terraceplaza",
+  3,
+  0,
+  0
+ ],
+ "multi_terraceplaza_4/ground/cardboard_box": [
+  "multi_terraceplaza",
+  3,
+  1,
+  4
+ ],
+ "multi_terraceplaza_4/ground/dark_fridge": [
+  "multi_terraceplaza",
+  3,
+  1,
+  0
+ ],
+ "multi_terraceplaza_4/ground/lootr_chest": [
+  "multi_terraceplaza",
+  3,
+  1,
+  1
+ ],
+ "multi_terraceplaza_4/ground/spruce_cabinet": [
+  "multi_terraceplaza",
+  3,
+  1,
+  2
+ ],
+ "multi_terraceplaza_4/ground/stripped_spruce_kitchen_drawer": [
+  "multi_terraceplaza",
+  3,
+  1,
+  3
+ ],
+ "multi_terraceplaza_5/base2/light_fridge": [
+  "multi_terraceplaza",
+  4,
+  0,
+  1
+ ],
+ "multi_terraceplaza_5/base2/lootr_chest": [
+  "multi_terraceplaza",
+  4,
+  0,
+  0
+ ],
+ "multi_terraceplaza_7/floor3/safe": [
+  "multi_terraceplaza",
+  5,
+  0,
+  0
+ ],
+ "multi_terraceplaza_8/floor3/safe": [
+  "multi_terraceplaza",
+  6,
+  0,
+  0
+ ],
+ "multi_terraceplaza_8/floor4/brown_cooler": [
+  "multi_terraceplaza",
+  6,
+  1,
+  4
+ ],
+ "multi_terraceplaza_8/floor4/dead_body": [
+  "multi_terraceplaza",
+  6,
+  1,
+  0
+ ],
+ "multi_terraceplaza_8/floor4/medical_storage": [
+  "multi_terraceplaza",
+  6,
+  1,
+  1
+ ],
+ "multi_terraceplaza_8/floor4/safe": [
+  "multi_terraceplaza",
+  6,
+  1,
+  2
+ ],
+ "multi_terraceplaza_8/floor4/tool_box": [
+  "multi_terraceplaza",
+  6,
+  1,
+  3
+ ],
+ "multi_terraceplaza_9/base2/trashcann": [
+  "multi_terraceplaza",
+  7,
+  0,
+  0
+ ],
+ "multi_thering_0/base2/dead_body": [
+  "multi_thering",
+  0,
+  0,
+  0
+ ],
+ "multi_thering_1/base1/lootr_chest": [
+  "multi_thering",
+  1,
+  0,
+  0
+ ],
+ "multi_thering_14/floor6/lootr_chest": [
+  "multi_thering",
+  7,
+  0,
+  0
+ ],
+ "multi_thering_14/floor7/lootr_chest": [
+  "multi_thering",
+  7,
+  1,
+  0
+ ],
+ "multi_thering_16/floor13/birch_drawer": [
+  "multi_thering",
+  8,
+  2,
+  0
+ ],
+ "multi_thering_16/floor13/lootr_chest": [
+  "multi_thering",
+  8,
+  2,
+  1
+ ],
+ "multi_thering_16/floor13/safe": [
+  "multi_thering",
+  8,
+  2,
+  2
+ ],
+ "multi_thering_16/floor5/iron_locker": [
+  "multi_thering",
+  8,
+  0,
+  0
+ ],
+ "multi_thering_16/floor5/oak_kitchen_drawer": [
+  "multi_thering",
+  8,
+  0,
+  1
+ ],
+ "multi_thering_16/floor9/lootr_chest": [
+  "multi_thering",
+  8,
+  1,
+  0
+ ],
+ "multi_thering_2/base2/dark_oak_kitchen_storage_cabinet": [
+  "multi_thering",
+  2,
+  0,
+  0
+ ],
+ "multi_thering_3/base2/lootr_chest": [
+  "multi_thering",
+  3,
+  0,
+  0
+ ],
+ "multi_thering_5/base2/lootr_chest": [
+  "multi_thering",
+  4,
+  0,
+  0
+ ],
+ "multi_thering_6/base2/dark_oak_drawer": [
+  "multi_thering",
+  5,
+  0,
+  0
+ ],
+ "multi_thering_6/floor14/brown_cooler": [
+  "multi_thering",
+  5,
+  4,
+  0
+ ],
+ "multi_thering_6/floor14/dark_oak_kitchen_drawer": [
+  "multi_thering",
+  5,
+  4,
+  1
+ ],
+ "multi_thering_6/floor14/lootr_chest": [
+  "multi_thering",
+  5,
+  4,
+  2
+ ],
+ "multi_thering_6/floor16/light_gray_cooler": [
+  "multi_thering",
+  5,
+  5,
+  0
+ ],
+ "multi_thering_6/floor16/lootr_chest": [
+  "multi_thering",
+  5,
+  5,
+  1
+ ],
+ "multi_thering_6/floor16/medical_storage": [
+  "multi_thering",
+  5,
+  5,
+  2
+ ],
+ "multi_thering_6/floor18/another_furniture_spruce_drawer": [
+  "multi_thering",
+  5,
+  6,
+  6
+ ],
+ "multi_thering_6/floor18/labetosc": [
+  "multi_thering",
+  5,
+  6,
+  0
+ ],
+ "multi_thering_6/floor18/light_fridge": [
+  "multi_thering",
+  5,
+  6,
+  1
+ ],
+ "multi_thering_6/floor18/lootr_chest": [
+  "multi_thering",
+  5,
+  6,
+  2
+ ],
+ "multi_thering_6/floor18/safe": [
+  "multi_thering",
+  5,
+  6,
+  3
+ ],
+ "multi_thering_6/floor18/spruce_drawer": [
+  "multi_thering",
+  5,
+  6,
+  4
+ ],
+ "multi_thering_6/floor18/spruce_kitchen_drawer": [
+  "multi_thering",
+  5,
+  6,
+  5
+ ],
+ "multi_thering_6/floor2/birch_kitchen_storage_cabinet": [
+  "multi_thering",
+  5,
+  1,
+  0
+ ],
+ "multi_thering_6/floor2/gray_cooler": [
+  "multi_thering",
+  5,
+  1,
+  1
+ ],
+ "multi_thering_6/floor2/lootr_chest": [
+  "multi_thering",
+  5,
+  1,
+  2
+ ],
+ "multi_thering_6/floor2/safe": [
+  "multi_thering",
+  5,
+  1,
+  3
+ ],
+ "multi_thering_6/floor2/spruce_drawer": [
+  "multi_thering",
+  5,
+  1,
+  4
+ ],
+ "multi_thering_6/floor20/dead_body": [
+  "multi_thering",
+  5,
+  7,
+  0
+ ],
+ "multi_thering_6/floor20/light_fridge": [
+  "multi_thering",
+  5,
+  7,
+  1
+ ],
+ "multi_thering_6/floor20/lootr_chest": [
+  "multi_thering",
+  5,
+  7,
+  2
+ ],
+ "multi_thering_6/floor20/magazine_boxes": [
+  "multi_thering",
+  5,
+  7,
+  3
+ ],
+ "multi_thering_6/floor20/medical_storage": [
+  "multi_thering",
+  5,
+  7,
+  4
+ ],
+ "multi_thering_6/floor20/safe": [
+  "multi_thering",
+  5,
+  7,
+  5
+ ],
+ "multi_thering_6/floor20/spruce_drawer": [
+  "multi_thering",
+  5,
+  7,
+  6
+ ],
+ "multi_thering_6/floor23/light_fridge": [
+  "multi_thering",
+  5,
+  8,
+  0
+ ],
+ "multi_thering_6/floor23/spruce_drawer": [
+  "multi_thering",
+  5,
+  8,
+  1
+ ],
+ "multi_thering_6/floor24/iron_locker": [
+  "multi_thering",
+  5,
+  9,
+  0
+ ],
+ "multi_thering_6/floor24/labetosc": [
+  "multi_thering",
+  5,
+  9,
+  1
+ ],
+ "multi_thering_6/floor5/spruce_storage_cabinet": [
+  "multi_thering",
+  5,
+  2,
+  0
+ ],
+ "multi_thering_6/floor9/cyan_kitchen_drawer": [
+  "multi_thering",
+  5,
+  3,
+  0
+ ],
+ "multi_thering_6/floor9/dark_oak_kitchen_storage_cabinet": [
+  "multi_thering",
+  5,
+  3,
+  1
+ ],
+ "multi_thering_6/floor9/ice": [
+  "multi_thering",
+  5,
+  3,
+  2
+ ],
+ "multi_thering_6/floor9/light_fridge": [
+  "multi_thering",
+  5,
+  3,
+  3
+ ],
+ "multi_thering_6/floor9/lootr_chest": [
+  "multi_thering",
+  5,
+  3,
+  4
+ ],
+ "multi_thering_6/floor9/marketfridge": [
+  "multi_thering",
+  5,
+  3,
+  5
+ ],
+ "multi_thering_6/top/dark_fridge": [
+  "multi_thering",
+  5,
+  10,
+  3
+ ],
+ "multi_thering_6/top/dark_oak_kitchen_drawer": [
+  "multi_thering",
+  5,
+  10,
+  0
+ ],
+ "multi_thering_6/top/ice": [
+  "multi_thering",
+  5,
+  10,
+  1
+ ],
+ "multi_thering_6/top/lootr_chest": [
+  "multi_thering",
+  5,
+  10,
+  2
+ ],
+ "multi_thering_8/base2/coke_vending_machine": [
+  "multi_thering",
+  6,
+  0,
+  0
+ ],
+ "multi_thering_8/base2/cyan_kitchen_drawer": [
+  "multi_thering",
+  6,
+  0,
+  1
+ ],
+ "multi_thering_8/base2/ice": [
+  "multi_thering",
+  6,
+  0,
+  2
+ ],
+ "multi_thering_8/base2/large_shelves_fill": [
+  "multi_thering",
+  6,
+  0,
+  3
+ ],
+ "multi_thering_8/base2/lootr_chest": [
+  "multi_thering",
+  6,
+  0,
+  4
+ ],
+ "multi_thering_8/base2/market_shelves": [
+  "multi_thering",
+  6,
+  0,
+  5
+ ],
+ "multi_thering_8/base2/marketfridge": [
+  "multi_thering",
+  6,
+  0,
+  6
+ ],
+ "multi_thering_8/base2/porpsi_vending_machine": [
+  "multi_thering",
+  6,
+  0,
+  7
+ ],
+ "multi_thering_8/floor5/birch_drawer": [
+  "multi_thering",
+  6,
+  1,
+  0
+ ],
+ "multi_thering_8/floor5/lootr_chest": [
+  "multi_thering",
+  6,
+  1,
+  1
+ ],
+ "multi_thering_8/floor5/safe": [
+  "multi_thering",
+  6,
+  1,
+  2
+ ],
+ "multi_timbertower_0/ground/cyan_kitchen_drawer": [
+  "multi_timbertower",
+  0,
+  0,
+  0
+ ],
+ "multi_timbertower_0/ground/iron_locker": [
+  "multi_timbertower",
+  0,
+  0,
+  1
+ ],
+ "multi_timbertower_0/ground/medical_storage": [
+  "multi_timbertower",
+  0,
+  0,
+  2
+ ],
+ "multi_timbertower_0/ground/spruce_crate": [
+  "multi_timbertower",
+  0,
+  0,
+  3
+ ],
+ "multi_timbertower_1/floor11/cyan_cooler": [
+  "multi_timbertower",
+  1,
+  1,
+  0
+ ],
+ "multi_timbertower_1/floor11/spruce_cabinet": [
+  "multi_timbertower",
+  1,
+  1,
+  1
+ ],
+ "multi_timbertower_1/floor14/orange_cooler": [
+  "multi_timbertower",
+  1,
+  2,
+  0
+ ],
+ "multi_timbertower_1/floor3/oak_drawer": [
+  "multi_timbertower",
+  1,
+  0,
+  0
+ ],
+ "multi_timbertower_3/floor10/oak_drawer": [
+  "multi_timbertower",
+  2,
+  1,
+  0
+ ],
+ "multi_timbertower_3/floor6/light_fridge": [
+  "multi_timbertower",
+  2,
+  0,
+  0
+ ],
+ "multi_timbertower_4/floor13/iron_locker": [
+  "multi_timbertower",
+  3,
+  3,
+  0
+ ],
+ "multi_timbertower_4/floor14/medical_storage": [
+  "multi_timbertower",
+  3,
+  4,
+  0
+ ],
+ "multi_timbertower_4/floor6/cyan_kitchen_drawer": [
+  "multi_timbertower",
+  3,
+  0,
+  0
+ ],
+ "multi_timbertower_4/floor6/oak_cabinet": [
+  "multi_timbertower",
+  3,
+  0,
+  1
+ ],
+ "multi_timbertower_4/floor6/vending_machine": [
+  "multi_timbertower",
+  3,
+  0,
+  2
+ ],
+ "multi_timbertower_4/floor7/spruce_crate": [
+  "multi_timbertower",
+  3,
+  1,
+  0
+ ],
+ "multi_timbertower_4/floor9/oak_drawer": [
+  "multi_timbertower",
+  3,
+  2,
+  0
+ ],
+ "multi_timbertower_5/floor3/light_fridge": [
+  "multi_timbertower",
+  4,
+  0,
+  0
+ ],
+ "multi_timbertower_5/floor7/safe": [
+  "multi_timbertower",
+  4,
+  1,
+  0
+ ],
+ "multi_timbertower_5/floor9/oak_drawer": [
+  "multi_timbertower",
+  4,
+  2,
+  0
+ ],
+ "multi_timbertower_7/floor3/dead_body": [
+  "multi_timbertower",
+  5,
+  0,
+  0
+ ],
+ "multi_timbertower_7/floor3/lootr_chest": [
+  "multi_timbertower",
+  5,
+  0,
+  1
+ ],
+ "multi_timbertower_7/floor3/oak_drawer": [
+  "multi_timbertower",
+  5,
+  0,
+  2
+ ],
+ "multi_timbertower_7/floor3/safe": [
+  "multi_timbertower",
+  5,
+  0,
+  3
+ ],
+ "multi_timbertower_7/floor6/lootr_chest": [
+  "multi_timbertower",
+  5,
+  1,
+  0
+ ],
+ "multi_timbertower_8/floor3/cyan_kitchen_drawer": [
+  "multi_timbertower",
+  6,
+  0,
+  0
+ ],
+ "multi_verticalschool_0/floor13/large_shelves_fill": [
+  "multi_verticalschool",
+  0,
+  0,
+  0
+ ],
+ "multi_verticalschool_1/floor13/oak_crate": [
+  "multi_verticalschool",
+  1,
+  0,
+  0
+ ],
+ "multi_verticalschool_1/floor22/oak_drawer": [
+  "multi_verticalschool",
+  1,
+  1,
+  0
+ ],
+ "multi_verticalschool_10/floor13/large_shelves_fill": [
+  "multi_verticalschool",
+  6,
+  0,
+  0
+ ],
+ "multi_verticalschool_11/floor13/lootr_chest": [
+  "multi_verticalschool",
+  7,
+  0,
+  0
+ ],
+ "multi_verticalschool_11/floor13/market_shelves": [
+  "multi_verticalschool",
+  7,
+  0,
+  1
+ ],
+ "multi_verticalschool_11/floor13/medical_storage": [
+  "multi_verticalschool",
+  7,
+  0,
+  2
+ ],
+ "multi_verticalschool_11/floor13/white_kitchen_drawer": [
+  "multi_verticalschool",
+  7,
+  0,
+  3
+ ],
+ "multi_verticalschool_11/floor25/oak_drawer": [
+  "multi_verticalschool",
+  7,
+  1,
+  0
+ ],
+ "multi_verticalschool_11/floor27/tool_box": [
+  "multi_verticalschool",
+  7,
+  2,
+  0
+ ],
+ "multi_verticalschool_11/floor28/ice": [
+  "multi_verticalschool",
+  7,
+  3,
+  0
+ ],
+ "multi_verticalschool_11/floor28/light_fridge": [
+  "multi_verticalschool",
+  7,
+  3,
+  1
+ ],
+ "multi_verticalschool_11/floor28/lootr_chest": [
+  "multi_verticalschool",
+  7,
+  3,
+  2
+ ],
+ "multi_verticalschool_11/floor28/oak_kitchen_drawer": [
+  "multi_verticalschool",
+  7,
+  3,
+  3
+ ],
+ "multi_verticalschool_12/floor2/spruce_drawer": [
+  "multi_verticalschool",
+  8,
+  0,
+  0
+ ],
+ "multi_verticalschool_12/floor25/large_shelves_fill": [
+  "multi_verticalschool",
+  8,
+  1,
+  0
+ ],
+ "multi_verticalschool_12/floor27/dead_body": [
+  "multi_verticalschool",
+  8,
+  2,
+  0
+ ],
+ "multi_verticalschool_12/floor27/lootr_chest": [
+  "multi_verticalschool",
+  8,
+  2,
+  1
+ ],
+ "multi_verticalschool_12/floor27/oak_drawer": [
+  "multi_verticalschool",
+  8,
+  2,
+  2
+ ],
+ "multi_verticalschool_12/floor27/refurbished_furniture_oak_drawer": [
+  "multi_verticalschool",
+  8,
+  2,
+  3
+ ],
+ "multi_verticalschool_12/floor28/oak_drawer": [
+  "multi_verticalschool",
+  8,
+  3,
+  0
+ ],
+ "multi_verticalschool_12/floor30/iron_locker": [
+  "multi_verticalschool",
+  8,
+  4,
+  0
+ ],
+ "multi_verticalschool_13/floor25/dark_oak_drawer": [
+  "multi_verticalschool",
+  9,
+  0,
+  0
+ ],
+ "multi_verticalschool_13/floor28/oak_drawer": [
+  "multi_verticalschool",
+  9,
+  1,
+  0
+ ],
+ "multi_verticalschool_15/base2/lootr_chest": [
+  "multi_verticalschool",
+  10,
+  0,
+  0
+ ],
+ "multi_verticalschool_16/floor11/lootr_chest": [
+  "multi_verticalschool",
+  11,
+  1,
+  0
+ ],
+ "multi_verticalschool_16/ground/oak_drawer": [
+  "multi_verticalschool",
+  11,
+  0,
+  0
+ ],
+ "multi_verticalschool_17/floor13/iron_locker": [
+  "multi_verticalschool",
+  12,
+  1,
+  0
+ ],
+ "multi_verticalschool_17/floor7/dark_oak_drawer": [
+  "multi_verticalschool",
+  12,
+  0,
+  0
+ ],
+ "multi_verticalschool_17/floor7/iron_locker": [
+  "multi_verticalschool",
+  12,
+  0,
+  1
+ ],
+ "multi_verticalschool_17/floor7/lootr_chest": [
+  "multi_verticalschool",
+  12,
+  0,
+  2
+ ],
+ "multi_verticalschool_2/base2/trashcann": [
+  "multi_verticalschool",
+  2,
+  0,
+  0
+ ],
+ "multi_verticalschool_2/floor7/medical_storage": [
+  "multi_verticalschool",
+  2,
+  1,
+  0
+ ],
+ "multi_verticalschool_6/floor23/stripped_jungle_bedside_cabinet": [
+  "multi_verticalschool",
+  3,
+  1,
+  0
+ ],
+ "multi_verticalschool_6/floor26/safe": [
+  "multi_verticalschool",
+  3,
+  2,
+  0
+ ],
+ "multi_verticalschool_6/floor28/iron_locker": [
+  "multi_verticalschool",
+  3,
+  3,
+  0
+ ],
+ "multi_verticalschool_6/floor30/medical_storage": [
+  "multi_verticalschool",
+  3,
+  4,
+  0
+ ],
+ "multi_verticalschool_6/floor5/iron_locker": [
+  "multi_verticalschool",
+  3,
+  0,
+  0
+ ],
+ "multi_verticalschool_6/floor5/lootr_chest": [
+  "multi_verticalschool",
+  3,
+  0,
+  1
+ ],
+ "multi_verticalschool_6/floor5/medical_storage": [
+  "multi_verticalschool",
+  3,
+  0,
+  2
+ ],
+ "multi_verticalschool_7/floor13/mechanics_tool_chest": [
+  "multi_verticalschool",
+  4,
+  0,
+  0
+ ],
+ "multi_verticalschool_7/floor21/iron_locker": [
+  "multi_verticalschool",
+  4,
+  1,
+  0
+ ],
+ "multi_verticalschool_7/floor21/oak_storage_cabinet": [
+  "multi_verticalschool",
+  4,
+  1,
+  1
+ ],
+ "multi_verticalschool_7/floor30/iron_locker": [
+  "multi_verticalschool",
+  4,
+  2,
+  0
+ ],
+ "multi_verticalschool_7/floor31/lootr_chest": [
+  "multi_verticalschool",
+  4,
+  3,
+  0
+ ],
+ "multi_verticalschool_8/base2/cyan_kitchen_drawer": [
+  "multi_verticalschool",
+  5,
+  0,
+  0
+ ],
+ "multi_verticalschool_8/base2/iron_locker": [
+  "multi_verticalschool",
+  5,
+  0,
+  1
+ ],
+ "multi_verticalschool_8/base2/lootr_chest": [
+  "multi_verticalschool",
+  5,
+  0,
+  2
+ ],
+ "multi_verticalschool_8/base2/safe": [
+  "multi_verticalschool",
+  5,
+  0,
+  3
+ ],
+ "multi_verticalschool_8/base2/vending_machine": [
+  "multi_verticalschool",
+  5,
+  0,
+  4
+ ],
+ "multi_verticalschool_8/floor12/coke_vending_machine": [
+  "multi_verticalschool",
+  5,
+  4,
+  0
+ ],
+ "multi_verticalschool_8/floor12/lootr_chest": [
+  "multi_verticalschool",
+  5,
+  4,
+  1
+ ],
+ "multi_verticalschool_8/floor12/marketfridge": [
+  "multi_verticalschool",
+  5,
+  4,
+  2
+ ],
+ "multi_verticalschool_8/floor12/porpsi_vending_machine": [
+  "multi_verticalschool",
+  5,
+  4,
+  3
+ ],
+ "multi_verticalschool_8/floor15/light_fridge": [
+  "multi_verticalschool",
+  5,
+  5,
+  0
+ ],
+ "multi_verticalschool_8/floor15/lootr_chest": [
+  "multi_verticalschool",
+  5,
+  5,
+  1
+ ],
+ "multi_verticalschool_8/floor15/oak_crate": [
+  "multi_verticalschool",
+  5,
+  5,
+  2
+ ],
+ "multi_verticalschool_8/floor15/oak_kitchen_drawer": [
+  "multi_verticalschool",
+  5,
+  5,
+  3
+ ],
+ "multi_verticalschool_8/floor15/white_cooler": [
+  "multi_verticalschool",
+  5,
+  5,
+  4
+ ],
+ "multi_verticalschool_8/floor17/iron_locker": [
+  "multi_verticalschool",
+  5,
+  6,
+  0
+ ],
+ "multi_verticalschool_8/floor17/lootr_chest": [
+  "multi_verticalschool",
+  5,
+  6,
+  1
+ ],
+ "multi_verticalschool_8/floor17/oak_crate": [
+  "multi_verticalschool",
+  5,
+  6,
+  2
+ ],
+ "multi_verticalschool_8/floor2/spruce_drawer": [
+  "multi_verticalschool",
+  5,
+  1,
+  0
+ ],
+ "multi_verticalschool_8/floor25/oak_drawer": [
+  "multi_verticalschool",
+  5,
+  7,
+  0
+ ],
+ "multi_verticalschool_8/floor7/jungle_drawer": [
+  "multi_verticalschool",
+  5,
+  2,
+  0
+ ],
+ "multi_verticalschool_8/floor9/iron_locker": [
+  "multi_verticalschool",
+  5,
+  3,
+  0
+ ],
+ "multi_workerquarters_0/ground/iron_locker": [
+  "multi_workerquarters",
+  0,
+  0,
+  0
+ ],
+ "multi_workerquarters_0/top/iron_locker": [
+  "multi_workerquarters",
+  0,
+  1,
+  0
+ ],
+ "multi_workerquarters_0/top/stripped_spruce_bedside_cabinet": [
+  "multi_workerquarters",
+  0,
+  1,
+  1
+ ],
+ "multi_workerquarters_1/ground/dark_oak_crate": [
+  "multi_workerquarters",
+  1,
+  0,
+  2
+ ],
+ "multi_workerquarters_1/ground/gray_kitchen_drawer": [
+  "multi_workerquarters",
+  1,
+  0,
+  0
+ ],
+ "multi_workerquarters_1/ground/light_fridge": [
+  "multi_workerquarters",
+  1,
+  0,
+  1
+ ],
+ "multi_workshop_0/base2/lootr_chest": [
+  "multi_workshop",
+  0,
+  0,
+  0
+ ],
+ "multi_workshop_0/floor1/light_gray_kitchen_drawer": [
+  "multi_workshop",
+  0,
+  1,
+  0
+ ],
+ "multi_workshop_0/floor2/light_gray_kitchen_drawer": [
+  "multi_workshop",
+  0,
+  2,
+  0
+ ],
+ "multi_workshop_0/floor3/light_gray_kitchen_drawer": [
+  "multi_workshop",
+  0,
+  3,
+  0
+ ],
+ "multi_workshop_0/top/safe": [
+  "multi_workshop",
+  0,
+  4,
+  0
+ ],
+ "multi_workshop_0/top/spruce_drawer": [
+  "multi_workshop",
+  0,
+  4,
+  1
+ ],
+ "multi_workshop_1/base2/apocalypsenow_iron_locker": [
+  "multi_workshop",
+  1,
+  0,
+  2
+ ],
+ "multi_workshop_1/base2/iron_locker": [
+  "multi_workshop",
+  1,
+  0,
+  0
+ ],
+ "multi_workshop_1/base2/medical_storage": [
+  "multi_workshop",
+  1,
+  0,
+  1
+ ],
+ "multi_workshop_1/ground/iron_locker": [
+  "multi_workshop",
+  1,
+  1,
+  0
+ ],
+ "multi_workshop_1/top/lootr_chest": [
+  "multi_workshop",
+  1,
+  2,
+  0
+ ],
+ "scattered_cabin_1/floor1/lootr_chest": [
+  "scattered_cabin_1",
+  0,
+  0,
+  0
+ ],
+ "scattered_cabin_2/floor1/lootr_chest": [
+  "scattered_cabin_2",
+  0,
+  0,
+  0
+ ],
+ "scattered_foodtruck_1/floor1/cyan_cooler": [
+  "scattered_foodtruck_1",
+  0,
+  0,
+  0
+ ],
+ "scattered_foodtruck_1/floor1/cyan_kitchen_drawer": [
+  "scattered_foodtruck_1",
+  0,
+  0,
+  1
+ ],
+ "scattered_foodtruck_1/floor1/lootr_chest": [
+  "scattered_foodtruck_1",
+  0,
+  0,
+  2
+ ],
+ "scattered_hideout_1/floor1/lootr_chest": [
+  "scattered_hideout_1",
+  0,
+  0,
+  0
+ ],
+ "scattered_seahouse/ground/barrel": [
+  "scattered_seahouse",
+  0,
+  0,
+  0
+ ],
+ "scattered_seahouse/ground/lootr_chest": [
+  "scattered_seahouse",
+  0,
+  0,
+  1
+ ],
+ "scattered_seahouse/ground/spruce_cabinet": [
+  "scattered_seahouse",
+  0,
+  0,
+  2
+ ],
+ "scattered_treehouse_1/floor1/lootr_chest": [
+  "scattered_treehouse_1",
+  0,
+  0,
+  0
+ ],
+ "street_highrise_office_all/police/lootr_chest": [
+  "street_highrise_office_all",
+  0,
+  0,
+  0
+ ],
+ "street_highrise_office_secondary_all/police/lootr_chest": [
+  "street_highrise_office_secondary_all",
+  0,
+  0,
+  0
+ ],
+ "street_highrise_residential_primary_straight/ambulance/medical_storage": [
+  "street_highrise_residential_primary_straight",
+  0,
+  0,
+  0
+ ],
+ "street_highrise_residential_primary_straight/bus/lootr_chest": [
+  "street_highrise_residential_primary_straight~bus",
+  0,
+  0,
+  0
+ ]
+}
