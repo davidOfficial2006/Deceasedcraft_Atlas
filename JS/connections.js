@@ -700,7 +700,10 @@ window.WZConnect=function createAtlas(A) {
  }
  function player(item){
    const f=films.get(item.id);if(!f)return '';
-   let s=`<${f.tag} data-book="${esc(item.id)}"></${f.tag}>`;
+   let s=`<div class="wire-slots film-slot"><button type="button" class="wire-card film-cover" data-film="${f.tag}" data-story="${esc(item.id)}">
+    ${frame(f)}<span class="wire-rule"><span>${show(...f.name)}</span><span>${f.length}</span></span>
+    <span class="wire-play"><i aria-hidden="true">▶</i><strong>${show('播放剧情动画','Play animation')}</strong></span>
+   </button></div>`;
    if(item.id==='新闻_1'){
      const course=(path,cn,en)=>btn('#/world/build/'+path+'?world=1',show(cn,en)+icon('chevron',14),'link-chip');
      s+='<div class="wire-lessons inline-links">'+course('rs/network','搭建存储网络','Build the network')+course('course/stock','仓库联网','Connect a warehouse')+course('signal/4','无线停带','Stop the belt')+'</div>'

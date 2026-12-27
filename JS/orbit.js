@@ -202,7 +202,7 @@ function studio(canvas){
    for(let i=0;i<cells.length;i++)obj.setMatrixAt(i,cells[i]);
    obj.castShadow=!mat.transparent&&!g.userData.skyline;obj.receiveShadow=!mat.transparent;
    if(g.userData.skyline)obj.receiveShadow=false;
-   obj.computeBoundingSphere();g.add(obj)
+   obj.computeBoundingSphere();budget.boxes(obj);g.add(obj)
   }groupBatches.clear()
  }
  function shape(g,x,y,z,w,h,d,tex,c,em=0){
@@ -291,7 +291,8 @@ function studio(canvas){
  // A single HDR scene. The bloom chain and the light shaft integrator read the
  // actual scene depth. Actors and frame geometry therefore occlude light.
  const canFloat=!!r.extensions.has('EXT_color_buffer_float');
- const smallDevice=()=>window.WZPrefs?.light??(phone()&&navigator.hardwareConcurrency<=4);
+ const budget=window.WZPrefs.filmBudget(r.getContext(),resize,T);
+ const smallDevice=()=>budget.level<=1;
  const filmType=canFloat?T.HalfFloatType:T.UnsignedByteType;
  const rt=hold(new T.WebGLRenderTarget(1,1,{type:filmType,depthBuffer:true}));
  rt.depthTexture=hold(new T.DepthTexture(1,1,T.UnsignedIntType));
@@ -426,7 +427,7 @@ function studio(canvas){
   vec3 col=src*count;
   float scale=clamp(size.x/1400.,.43,2.4);
   for(int i=0;i<14;i++){
-   if(lite>.5&&i>=5)break;
+   if(lite>1.5||(lite>.5&&i>=5))break;
    float a=float(i)*2.39996,k=(float(i)+1.)/(lite>.5?5.:14.);
    vec2 o=vec2(cos(a),sin(a))*px*sqrt(k)*scale;
    float diff=z-depth(u+o*clamp(38./max(.76,z),4.5,19.));
@@ -470,7 +471,7 @@ function studio(canvas){
  }
  function expose(which){
   const lite=smallDevice()&&!fine;
-  un.lite.value=lite?1:0;
+  un.lite.value=lite?(budget.level===0?2:1):0;
   const tan=Math.tan(cam.fov*PI/360);
   un.lens.value.set(2*tan*cam.aspect,2*tan);
   un.rotation.value.setFromMatrix4(cam.matrixWorld);
@@ -1709,7 +1710,7 @@ const lightPos=V(),temp=V();
   un.strength.value=aperture
  }
  function draw(sec,forced=false){
-  if(gone||r.getContext().isContextLost())return;
+  if(gone||r.getContext().isContextLost()||!budget.begin(forced))return;
   t=max(0,min(plan.duration,sec));
   const i=plan.shots.filter(s=>s<=t).length-1;
   const [start,section]=plan.cuts[i],which=i===0?1:i<3?4:i===18?3:2;
@@ -1731,22 +1732,45 @@ const lightPos=V(),temp=V();
   lens(section,run);
   un.white.value=.462*eventFlash(t);
   un.opacity.value=ramp(t,0,.552)*(1-ramp(t,49.56,plan.duration));
-  if(fine||forced||active!==which||shot!==i||abs(t-lastShadow)>.079){r.shadowMap.needsUpdate=true;lastShadow=t}
+  if(fine||forced||active!==which||shot!==i||abs(t-lastShadow)>budget.cadence(.079)){r.shadowMap.needsUpdate=true;lastShadow=t}
   shot=i;active=which;
-  r.setRenderTarget(rt);r.render(scene,cam);expose(which===2?4:which===4?5:which);controls()
+  budget.cull(r,cam,fine);
+  r.setRenderTarget(rt);r.render(scene,cam);expose(which===2?4:which===4?5:which);budget.end();controls()
  }
 
- function resize(){
-  const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
+ let lastWidth=0,lastHeight=0,lastScale=0,lastLite=null;
+ function resize(redraw=true){
+  if(gone)return;
+  const w=canvas.clientWidth,h=canvas.clientHeight;
+  if(!w||!h)return;
   const ratio=min(devicePixelRatio||1,2.38,sqrt((fine?6200000:1220000)/(w*h)));
-  r.setPixelRatio(fine?ratio:(window.WZPrefs?.ratio(ratio,w,h)||ratio));r.setSize(w,h,false);cam.aspect=w/h;
-  const v=r.getDrawingBufferSize(un.size.value);rt.setSize(v.x,v.y);sizeOptics(v.x,v.y);refresh()
+  const scale=fine?ratio:budget.ratio(ratio,w,h);
+  const lite=smallDevice()&&!fine;
+  let shadows=false;
+  for(const source of [sun,keyLight]){
+   const sh=source.shadow,base=source===sun?1536:1024;
+   const size=fine?1536:budget.shadow(base);
+   if(sh.mapSize.x===size)continue;
+   sh.mapSize.setScalar(size);
+   sh.dispose();sh.map=null;sh.mapPass=null;
+   sh.needsUpdate=true;shadows=true
+  }
+  if(lastWidth===w&&lastHeight===h&&lastScale===scale&&lastLite===lite){
+   if(shadows&&redraw)refresh();
+   return
+  }
+  if(r.getPixelRatio()!==scale)r.setPixelRatio(scale);
+  if(w!==lastWidth||h!==lastHeight)r.setSize(w,h,false);
+  lastWidth=w;lastHeight=h;lastScale=scale;lastLite=lite;
+  cam.aspect=w/h;
+  const v=r.getDrawingBufferSize(un.size.value);
+  rt.setSize(v.x,v.y);sizeOptics(v.x,v.y);if(redraw)refresh()
  }
  const ob=new ResizeObserver(resize);
  ob.observe(canvas);const detachSize=window.WZPrefs?.track(canvas,resize);
  resize();
- const loaded=Promise.all(waits).then(()=>{if(missing.length)throw Error('Image decode '+missing.join(','));if(!gone){ready=true;draw(t,true)}});
- return {draw,loaded,hq(){fine=true;resize()},
+ const loaded=Promise.all(waits).then(()=>{if(missing.length)throw Error('Image decode '+missing.join(','));if(!gone)ready=true});
+ return {draw,loaded,resetTiming:budget.reset,hq(){fine=true;resize()},
  // Detach r160's disposal callbacks before the next GL context owns these resources.
  // Keep the meshes and image data for the renderer's automatic re-upload.
  releaseDevice(){
@@ -1755,7 +1779,7 @@ const lightPos=V(),temp=V();
   sun.shadow.dispose();keyLight.shadow.dispose()
  },
  /*TEST_HOOK*/
- free(){if(gone)return;gone=true;detachSize?.();ob.disconnect();cancelAnimationFrame(call);for(const m of res)m.dispose?.();sun.shadow.dispose();keyLight.shadow.dispose();r.dispose();r.forceContextLoss()}}
+ free(){if(gone)return;gone=true;detachSize?.();ob.disconnect();cancelAnimationFrame(call);for(const m of res)m.dispose?.();sun.shadow.dispose();keyLight.shadow.dispose();budget.release();r.dispose();r.forceContextLoss()}}
 }
 
  return reel={plan,cast,studio};
@@ -1918,7 +1942,7 @@ class LaunchReport extends HTMLElement{
    if(playing)return stop();
    if(dead||!ready||failed)return;
    if(t>=duration-.019)seek(0);
-   playing=true;musicFocus();clock=performance.now()-t*1000;stamp=-1;
+   this.movie.resetTiming();playing=true;musicFocus();clock=performance.now()-t*1000;stamp=-1;
    if(!silent){
     if(Math.abs(t-audio.currentTime)>.035)audio.currentTime=t;
     audio.play().catch(e=>{if(playing&&!dead&&e.name!=='AbortError')fallback()})
@@ -1950,6 +1974,7 @@ class LaunchReport extends HTMLElement{
    try{await panel.requestFullscreen()}catch{if(!dead)panel.classList.add('full')}
    label()
   };
+  window.WZPrefs.watchFilm(canvas,stop,scope.signal);
   events(document,'visibilitychange',()=>{if(document.hidden)stop()});
   events(document,'fullscreenchange',label);
   events(window,'pagehide',stop);
@@ -1990,7 +2015,12 @@ class LaunchReport extends HTMLElement{
    events(canvas,'webglcontextrestored',()=>{wait.hidden=true;show(t,true)});
    this.movie.loaded.then(()=>{
     if(dead)return;
-    ready=true;show(t,true);wait.hidden=true;sync();this.dataset.ready='true'
+    ready=true;show(t,true);wait.hidden=true;sync();this.dataset.ready='true';
+    if(this.hasAttribute('data-play-requested')){
+     this.removeAttribute('data-play-requested');
+     const bounds=canvas.getBoundingClientRect();
+     if(!document.hidden&&bounds.bottom>0&&bounds.top<innerHeight)start()
+    }
    }).catch(error)
   }catch(e){error(e)}
  }

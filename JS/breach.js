@@ -199,7 +199,7 @@ function studio(canvas,readerDrawsFirst=false){
    for(let i=0;i<cells.length;i++)obj.setMatrixAt(i,cells[i]);
    obj.castShadow=!mat.transparent&&!g.userData.skyline;obj.receiveShadow=!mat.transparent;
    if(g.userData.skyline)obj.receiveShadow=false;
-   obj.computeBoundingSphere();g.add(obj)
+   obj.computeBoundingSphere();budget.boxes(obj);g.add(obj)
   }groupBatches.clear()
  }
  function shape(g,x,y,z,w,h,d,tex,c,em=0){
@@ -288,7 +288,8 @@ function studio(canvas,readerDrawsFirst=false){
  // A single HDR scene. The bloom chain and the light shaft integrator read the
  // actual scene depth. Actors and frame geometry therefore occlude light.
  const canFloat=!!r.extensions.has('EXT_color_buffer_float');
- const smallDevice=()=>window.WZPrefs?.light??(phone()&&navigator.hardwareConcurrency<=4);
+ const budget=window.WZPrefs.filmBudget(r.getContext(),resize,T);
+ const smallDevice=()=>budget.level<=1;
  const filmType=canFloat?T.HalfFloatType:T.UnsignedByteType;
  const rt=hold(new T.WebGLRenderTarget(1,1,{type:filmType,depthBuffer:true}));
  rt.depthTexture=hold(new T.DepthTexture(1,1,T.UnsignedIntType));
@@ -398,7 +399,7 @@ function studio(canvas,readerDrawsFirst=false){
   vec3 col=src*count;
   float scale=clamp(size.x/1400.,.43,2.4);
   for(int i=0;i<14;i++){
-   if(lite>.5&&i>=5)break;
+   if(lite>1.5||(lite>.5&&i>=5))break;
    float a=float(i)*2.39996,k=(float(i)+1.)/(lite>.5?5.:14.);
    vec2 o=vec2(cos(a),sin(a))*px*sqrt(k)*scale;
    float diff=z-depth(u+o*clamp(38./max(.76,z),4.5,19.));
@@ -437,7 +438,7 @@ function studio(canvas,readerDrawsFirst=false){
  }
  function expose(which){
   const lite=smallDevice()&&!fine;
-  un.lite.value=lite?1:0;
+  un.lite.value=lite?(budget.level===0?2:1):0;
   const tan=Math.tan(cam.fov*PI/360);
   un.lens.value.set(2*tan*cam.aspect,2*tan);
   un.rotation.value.setFromMatrix4(cam.matrixWorld);
@@ -5177,37 +5178,38 @@ return geometry})();
   return [i,which]
  }
  function draw(sec,forced=false){
-  if(gone||r.getContext().isContextLost())return;
+  if(gone||r.getContext().isContextLost()||!budget.begin(forced))return;
   const [i,which]=showFrame(sec);
-  const need=fine||forced||active!==which||shot!==i||abs(t-lastShadow)>.081;
+  const need=fine||forced||active!==which||shot!==i||abs(t-lastShadow)>budget.cadence(.081);
   r.shadowMap.needsUpdate=need;
   if(need)lastShadow=t;
   shot=i;active=which;
-  r.setRenderTarget(rt);r.render(scene,cam);expose(which)
+  budget.cull(r,cam,fine);
+  r.setRenderTarget(rt);r.render(scene,cam);expose(which);budget.end()
  }
 
 
  // Only resize physical targets when the output resolution really changes.
  // Language, captions and text size can invalidate the reader without changing the canvas.
  let lastWidth=0,lastHeight=0,lastScale=0,lastLite=null;
- function resize(){
+ function resize(redraw=true){
   if(gone)return;
   const w=canvas.clientWidth,h=canvas.clientHeight;
   if(!w||!h)return;
   const ratio=min(devicePixelRatio||1,2.38,sqrt((fine?6200000:1220000)/(w*h)));
-  const scale=fine?ratio:(window.WZPrefs?.ratio(ratio,w,h)||ratio);
+  const scale=fine?ratio:budget.ratio(ratio,w,h);
   const lite=smallDevice()&&!fine;
   let shadows=false;
   for(const source of [sun,keyLight]){
    const sh=source.shadow,base=source===sun?1536:1024;
-   const size=fine?1536:(window.WZPrefs?.shadow(base)||base);
+   const size=fine?1536:budget.shadow(base);
    if(sh.mapSize.x===size)continue;
    sh.mapSize.setScalar(size);
    sh.dispose();sh.map=null;sh.mapPass=null;
    sh.needsUpdate=true;shadows=true
   }
   if(lastWidth===w&&lastHeight===h&&lastScale===scale&&lastLite===lite){
-   if(shadows)refresh();
+   if(shadows&&redraw)refresh();
    return
   }
   if(r.getPixelRatio()!==scale)r.setPixelRatio(scale);
@@ -5215,7 +5217,7 @@ return geometry})();
   lastWidth=w;lastHeight=h;lastScale=scale;lastLite=lite;
   cam.aspect=w/h;
   const v=r.getDrawingBufferSize(un.size.value);
-  rt.setSize(v.x,v.y);sizeOptics(v.x,v.y);refresh()
+  rt.setSize(v.x,v.y);sizeOptics(v.x,v.y);if(redraw)refresh()
  }
  const ob=new ResizeObserver(resize);
  ob.observe(canvas);
@@ -5228,7 +5230,7 @@ return geometry})();
   if(!readerDrawsFirst)draw(t,true);
   prepareNext()
  });
- return {draw,loaded,hq(){fine=true;resize()},
+ return {draw,loaded,resetTiming:budget.reset,hq(){fine=true;resize()},
  // Detach r160's disposal callbacks before the next GL context owns these resources.
  // Keep the meshes and image data for the renderer's automatic re-upload.
  releaseDevice(){
@@ -5241,7 +5243,7 @@ return geometry})();
   if(gone)return;
   gone=true;pendingUpload?.();untrack?.();ob.disconnect();cancelAnimationFrame(call);
   for(const m of res)m.dispose?.();
-  res.clear();sun.shadow.dispose();keyLight.shadow.dispose();r.dispose();r.forceContextLoss()
+  res.clear();sun.shadow.dispose();keyLight.shadow.dispose();budget.release();r.dispose();r.forceContextLoss()
  }}
 }
 
@@ -5435,7 +5437,7 @@ class BreachReport extends HTMLElement{
    if(playing)return stop();
    if(dead||!ready||failed)return;
    if(t>=duration-.019)seek(0);
-   playing=true;musicFocus();clock=performance.now()-t*1000;stamp=-1;
+   this.movie.resetTiming();playing=true;musicFocus();clock=performance.now()-t*1000;stamp=-1;
    if(!silent){
     if(Math.abs(t-audio.currentTime)>.035)audio.currentTime=t;
     audio.play().catch(e=>{if(playing&&!dead&&e.name!=='AbortError')fallback()})
@@ -5467,6 +5469,7 @@ class BreachReport extends HTMLElement{
    try{await panel.requestFullscreen()}catch{if(!dead)panel.classList.add('full')}
    label()
   };
+  window.WZPrefs.watchFilm(canvas,stop,scope.signal);
   events(document,'visibilitychange',()=>{if(document.hidden)stop()});
   events(document,'fullscreenchange',label);
   events(window,'pagehide',stop);
@@ -5507,7 +5510,12 @@ class BreachReport extends HTMLElement{
    events(canvas,'webglcontextrestored',()=>{wait.hidden=true;show(t,true)});
    this.movie.loaded.then(()=>{
     if(dead)return;
-    ready=true;show(t,true);wait.hidden=true;sync();this.dataset.ready='true'
+    ready=true;show(t,true);wait.hidden=true;sync();this.dataset.ready='true';
+    if(this.hasAttribute('data-play-requested')){
+     this.removeAttribute('data-play-requested');
+     const bounds=canvas.getBoundingClientRect();
+     if(!document.hidden&&bounds.bottom>0&&bounds.top<innerHeight)start()
+    }
    }).catch(error)
   }catch(e){error(e)}
  }

@@ -76,6 +76,30 @@
 
 
  const media={'wz-bulletin':'news','wz-orbit':'orbit','wz-relay':'relay','wz-claims':'claims','wz-ledger':'ledger','wz-prototype':'prototype','wz-sighting':'sighting','wz-breach':'breach','wz-sickness':'sickness','wz-nightfall':'nightfall','wz-missing':'missing','wz-parkour':'parkour','wz-lab':'fauna','wz-entity':'fauna','wz-arms':'armory','wz-building':'district'};
+ // Leave text-only visits lightweight even after a previous visit registered the player.
+ document.addEventListener('click',async event=>{
+  const cover=event.target.closest?.('button.film-cover');
+  if(!cover||cover.disabled)return;
+  const {film,story}=cover.dataset;
+  if(!Object.hasOwn(media,film)||!/^新闻_[0-9]+$/.test(story))return;
+  const label=cover.querySelector('strong'),english=window.WZPrefs?.state.lang==='en';
+  cover.disabled=true;
+  label.textContent=english?'Loading scene…':'正在加载场景…';
+  try{
+   await load('engine');
+   if(!cover.isConnected)return;
+   await load(media[film]);
+   if(!cover.isConnected)return;
+   if(!customElements.get(film))throw Error(film);
+   const player=document.createElement(film);
+   player.dataset.book=story;
+   player.dataset.playRequested='';
+   cover.parentElement.replaceWith(player)
+  }catch(error){
+   console.warn('Story player',error);cover.disabled=false;
+   label.textContent=english?'Load failed · Retry':'加载失败 · 重新播放'
+  }
+ });
  const selectors=Object.keys(media).join(',');
  const pending=new WeakSet();
  function retry(el,fn,error){

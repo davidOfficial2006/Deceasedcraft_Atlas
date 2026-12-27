@@ -89,7 +89,96 @@
    relay();if(dirty.some(k=>k!=='lang'))refresh()
  }
  styles();
- const api=window.WZPrefs={state,defaults,apply,profile,detail,ratio,shadow,track,refresh,relay,
+ // Film quality is per player. Never overwrite a saved choice or the garage settings.
+ function filmBudget(gl,resize,T){
+  const maxLevel=()=>profile()==='high'?3:profile()==='balanced'?2:1;
+  let selected=state.quality,level=maxLevel(),start=0,count=0,fast=0,fence;
+  function reset(){start=count=fast=0}
+  function release(){if(fence){gl.deleteSync(fence);fence=null}}
+  function begin(forced){
+   if(forced)reset();
+   // Never wait synchronously or enqueue more film frames behind a busy GPU.
+   if(fence&&!forced&&gl.clientWaitSync(fence,0,0)===gl.TIMEOUT_EXPIRED)return false;
+   release();
+   if(forced||selected!=='auto')return true;
+   const now=performance.now();
+   if(!start){start=now;return true}
+   const elapsed=now-start;
+   ++count;
+   if(elapsed<850||count<2)return true;
+   const ms=elapsed/count;
+   fast=ms<23?fast+1:0;
+   const next=ms>38?Math.max(0,level-(ms>70?2:1)):fast>=5?Math.min(maxLevel(),level+1):level;
+   count=0;start=now;
+   if(next!==level){level=next;reset();resize(false)}
+   return true
+  }
+  // Large static box batches span entire sets. When shadows are off, camera
+  // culling cannot remove an off-screen caster needed by a visible surface.
+  const batches=[],clip=new T.Matrix4(),frustum=new T.Frustum();
+  let clipped=false;
+  function boxes(mesh){
+   if(mesh.count<96||mesh.material.transparent)return;
+   const source=mesh.instanceMatrix.array.slice(),spheres=new Float32Array(mesh.count*4);
+   const box=new T.Sphere(),matrix=new T.Matrix4();
+   if(!mesh.geometry.boundingSphere)mesh.geometry.computeBoundingSphere();
+   for(let i=0;i<mesh.count;i++){
+    matrix.fromArray(source,i*16);
+    box.copy(mesh.geometry.boundingSphere).applyMatrix4(matrix);
+    box.center.toArray(spheres,i*4);spheres[i*4+3]=box.radius
+   }
+   batches.push({mesh,source,spheres,box})
+  }
+  function cull(renderer,camera,fine){
+   const enabled=level===0&&!fine;
+   renderer.shadowMap.enabled=!enabled;
+   if(!enabled&&!clipped)return;
+   clipped=enabled;
+   if(enabled)camera.updateMatrixWorld();
+   for(const {mesh,source,spheres,box} of batches){
+    const attr=mesh.instanceMatrix;
+    if(!enabled){
+     attr.array.set(source);mesh.count=source.length/16;attr.needsUpdate=true;
+     continue
+    }
+    let parent=mesh;
+    while(parent&&parent.visible)parent=parent.parent;
+    if(parent)continue;
+    mesh.updateWorldMatrix(true,false);
+    clip.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse).multiply(mesh.matrixWorld);
+    frustum.setFromProjectionMatrix(clip);
+    let count=0;
+    for(let i=0;i<spheres.length;i+=4){
+     box.center.fromArray(spheres,i);box.radius=spheres[i+3];
+     if(!frustum.intersectsSphere(box))continue;
+     for(let k=0;k<16;k++)attr.array[count*16+k]=source[i*4+k];
+     count++
+    }
+    mesh.count=count;attr.needsUpdate=true
+   }
+  }
+  return {begin,reset,release,boxes,cull,
+   end(){if(gl.fenceSync)fence=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0)},
+   get level(){return level},
+   ratio(base,w,h){
+    if(selected!==state.quality){selected=state.quality;level=maxLevel();reset()}
+    if(selected!=='auto')return ratio(base,w,h);
+    level=Math.min(level,maxLevel());
+    return Math.min(base,Math.sqrt([155000,330000,610000,990000][level]/(w*h)))
+   },
+   shadow(base){return selected==='auto'?Math.min(base,[256,384,512,1024][level]):shadow(base)},
+   cadence(normal){return Math.max(normal,[.45,.24,.15,0][level])}
+  }
+ }
+ function watchFilm(canvas,stop,signal){
+  if(!window.IntersectionObserver)return;
+  const observer=new IntersectionObserver(([entry])=>{
+   if(!entry.isIntersecting)stop()
+  });
+  observer.observe(canvas);
+  signal.addEventListener('abort',()=>observer.disconnect(),{once:true})
+ }
+ const api=window.WZPrefs={filmBudget,watchFilm,state,defaults,apply,profile,detail,ratio,shadow,track,refresh,relay,
    get balanced(){return profile()==='balanced'},get light(){return profile()==='lite'},
    get high(){return profile()==='high'},get mobile(){return mobile}};
  window.addEventListener('message',e=>{

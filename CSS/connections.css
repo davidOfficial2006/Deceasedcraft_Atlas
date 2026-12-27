@@ -633,3 +633,8 @@
  @media(max-width:359px){.wire-slots{grid-template-columns:minmax(0,1fr)}}
  @media(max-width:398px){.dispatch .dispatch-label svg{display:none}.dispatch .dispatch-more{padding:4px 0}.rb-tools{gap:10px}}
 }
+@layer blockUI {
+ .wire-slots.film-slot{grid-template-columns:minmax(0,1fr)}
+ .wire-slots.film-slot .film-cover{grid-column:1/-1;min-height:clamp(160px,30vw,350px)}
+ .film-cover:disabled{cursor:progress}
+}
