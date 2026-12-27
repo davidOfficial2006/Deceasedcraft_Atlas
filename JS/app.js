@@ -427,7 +427,10 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     const refs=stockRefs(id,nbt,partKey);
     if(refs.length)return stockPicture(refs[0],name,cls,size);
     const manualArt=window.WZItemArt?.[id]||window.WZItemArt?.[window.WZ_CRAFT?.aliases?.[id]];
-    if(manualArt&&!nbt)return '<img class="'+cls+'" width="'+size+'" height="'+size+'" src="'+esc(manualArt)+'" loading="lazy" alt="'+esc(name||'')+'">';
+    if(manualArt&&!nbt){
+      const attr=manualArt.startsWith('md/')?'data-atlas-img':'src';
+      return '<img class="'+cls+'" width="'+size+'" height="'+size+'" '+attr+'="'+esc(manualArt)+'" loading="lazy" decoding="async" alt="'+esc(name||'')+'">';
+    }
     const ref=nbt&&GUIDE.lootRefs?.[id]?.[nbt];
     const fromLoot=ref&&(ref[0]==="ammo"?ammoTexture(ref[1]):window.WZ_GUNSMITH?.[ref[0]]?.[ref[1]]?.image);
     let nativeStock='';
@@ -876,7 +879,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         hubCard({ href: "#/gear/armor", image: bannerFor("armor"), icon: "shield", title: "护甲套装", sub: "护甲部件与套装效果", count: GUIDE_TYPES.armor.data.length, unit: "套", accent: "#e0a94a" }) +
         hubCard({ href: "#/gear/melee", image: bannerFor("melee"), icon: "sword", title: "近战兵器库", sub: "棒球棒 / 斧 / 刀 / 特殊武器", count: GUIDE_TYPES.melee.data.length, unit: "件", accent: "#e07a5f" }) +
         hubCard({ href: "#/gear/trinkets", image: "../Images/web/covers/hotel.webp", icon: "gem", title: "饰品收藏", sub: "饰品、徽章与收藏", count: GUIDE_TYPES.trinkets.data.length, unit: "件", accent: "#b09acb" }) +
-        hubCard({ href: "#/me/recipes", image: "../Images/web/workshop/formula.webp", icon: "recipe", title: "合成配方库", sub: "按成品或工作站查配方", count: BOOK.outputs.length, unit: "种", accent: "#e0a94a" })) +
+        hubCard({ href: "#/me/recipes", image: "../Images/web/workshop/formula.webp", icon: "recipe", title: "合成配方库", sub: "按成品或工作站查配方", count: GUIDE.meta.recipeCount, unit: "种", accent: "#e0a94a" })) +
       '<div class="section"><div class="guide-note">' + icon("info", 18) + "<div>装好配件后可直接进入靶场试枪。用 WZG2- 分享码，可以在改枪台导入相同配置。</div></div></div>";
   }
 
@@ -2688,7 +2691,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   function route() {
     const nextHash = currentHash();
     if(window.WZPack?.defer(nextHash,route))return;
-    if(window.WZModules.after(nextHash,route))return;
+    if(window.WZModules.after(nextHash,route,state.favorites))return;
     if(ui._posterTimer){clearInterval(ui._posterTimer);ui._posterTimer=null}
     const fromHistory=visits.enter(nextHash);
     window.WZModules?.leave();

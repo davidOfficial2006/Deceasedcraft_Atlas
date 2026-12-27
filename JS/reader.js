@@ -38,20 +38,34 @@
       if(!mounted(k)){loads.delete(documents[k][0]);throw Error('无法读取 '+documents[k][0])}
     }))
  }
- function page(hash){
+ // Hubs and lists read the bundled guide. Only details that use recipes
+ // should wait for the cookbook, vehicle schematics and item art index.
+ const instant=new Set([
+   '', 'loot','creatures','creatures/monsters','creatures/monsters/stats','monsters',
+   'gear','gear/guns','gear/gun','gear/ammo','gear/guntable','gear/gunsmith',
+   'world','world/vehicles','world/vehicle','world/vehicle-audit','world/changelog','world/difficulty',
+   'settings','community','me/radio','me/faq'
+ ]);
+ function page(hash,favorites){
    const p=hash.split('?')[0].replace(/^#\/?/,'').replace(/\/$/,'');
-   const parts=[];
-   if(p&&p!=='loot'&&!['creatures','world','world/story','world/vehicles','world/vehicle-audit','world/changelog','settings','me/radio','world/difficulty'].includes(p)&&
-      !/^(?:loot\/tier\/|world\/(?:story\/|parkour)|creatures\/(?:monsters|lab)|monster\/|world\/(?:machines|tech|build|security)(?:\/|$))/.test(p))parts.push('craft','cars','manual');
-   if(/^(?:monster\/|monsters(?:$|\/)|creatures\/(?:lab|monsters))/.test(p))parts.push('strikes','voices');
-   if(p==='me/textures')parts.push('art');
-   return requireData(parts)
+   if(instant.has(p)||/^(?:loot\/tier|blackroom|world\/vehicles?\/group|world\/(?:story|garage|parkour|machines|tech|build|security|defense))(?:\/|$)/.test(p))return null;
+   if(/^(?:monster\/|creatures\/lab(?:\/|$))/.test(p))return requireData(['strikes','voices']);
+   if(p==='me/textures')return requireData(['art']);
+   if(/^loot\/(?:region|building|search)(?:\/|$)/.test(p)||
+      /^gear\/(?:armor|trinkets?|melee|melee\/compare|melee\/cat\/[^/]+)$/.test(p))return requireData(['manual']);
+   if(p==='me'||/^me\/favorites(?:\/|$)/.test(p)){
+     const has=k=>favorites?.[k]?.length;
+     if(!['items','materials','trades'].some(has)){
+       return ['pieces','armor','trinkets','melee','variants','machines','attachments'].some(has)?requireData(['manual']):null
+     }
+   }
+   return requireData(['craft','cars'])
  }
  let pendingHash='',serial=0;
- function after(hash,render){
+ function after(hash,render,favorites){
     if(pendingHash===hash)return true;
     const tag=++serial;pendingHash='';
-    const task=page(hash);
+    const task=page(hash,favorites);
     const el=document.getElementById('wz-load-state');
     if(el)el.remove();
     if(!task)return false;

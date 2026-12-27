@@ -82,7 +82,7 @@ def pack(root,dest):
                     if banks.collect(out,p):continue
                     if name=='JS/manual/art.js':
                         art=json.loads(source(p).split('=',1)[1].strip().rstrip(';'))
-                        data='window.WZItemArt='+dump({k:image(v.removeprefix('../')) for k,v in art.items()})+';'
+                        data='window.WZItemArt=window.AtlasBanks.manual('+dump(banks.manual(art,image))+');'
                     elif name=='JS/manual/reader.js':
                         data=source(Path(__file__).with_name('portable-reader.js'))
                     elif name.startswith('JS/manual/'):data=p.read_bytes()

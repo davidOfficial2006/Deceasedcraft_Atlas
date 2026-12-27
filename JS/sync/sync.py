@@ -697,6 +697,8 @@ def compile_site(root):
             room.append(['other' if group=='defense' else group,'noEntry',ident,title,'未收录于当前版本正常物品章节'])
             known.add(ident)
     db['guides']['blackRoom']=room
+    # Match Object.keys(rows) in recipe-reader.js without opening the cookbook.
+    db['guides']['meta']['recipeCount']=len(db['craft']['recipes'])
     for file in ('CSS/jei.css','JS/jei.js','HTML/index.html'):
         if (root/file).is_file():digest.update((root/file).read_bytes())
     for folder,pattern in [('JS','*.js'),('JS/pages','*.js'),('CSS','*.css')]:
