@@ -1,5 +1,7 @@
 # 亡者世界图鉴 · DeceasedCraft Atlas
 
+**Allegiance 版共同开发** · [gfor14415](https://github.com/gfor14415) & [davidOfficial2006](https://github.com/davidOfficial2006) · [署名与许可](LICENSE.md)
+
 [查看未匹配清单](未匹配清单.md) · **[打开中文图鉴](Markdown/中文版/00%20目录.md) · [English guide](Markdown/English/00%20Contents.md) · [维护说明](Markdown/README.md)**
 
 查物品配方、建筑战利品和怪物属性，可以直接在 GitHub 上读图鉴。想试装枪械、查看 3D 载具或开车试驾，可以下载完整仓库，在浏览器里离线使用。
@@ -29,7 +31,15 @@
 
 交互版已更新至 **5.11.23 · v0.3.0 beta**，包含 119 本剧情书及 11 篇新闻动画。中英文手册、可获取物品、配方及数值仍按仓库的 Markdown 表同步。旧载具保留在「小黑屋」供查阅。
 
-《亡者世界图鉴》由 gfor14415 主创并主导。ffdkj 与 davidOfficial2006 参与项目维护、部署、资料收集与复核、界面适配等工作。本图鉴为非官方制作，游戏、模组、C70 等作者的建筑和其他素材归各自权利人所有，详见各栏「来源与署名」及基地「资料来源」。
+## 项目署名与许可
+
+- **图鉴主创与项目主导** · [gfor14415](https://github.com/gfor14415) 负责策划、内容编排、教程、交互演示和剧情动画。
+- **Allegiance 版开发与维护** · [davidOfficial2006](https://github.com/davidOfficial2006) 负责 [Markdown 同步、配方、战利品和 3D 车库](https://github.com/davidOfficial2006/Deceasedcraft_Atlas/commit/43edac498779574aeee5f5625bedb7749ccc10bc)、[中英文图鉴与网站语言联动](https://github.com/davidOfficial2006/Deceasedcraft_Atlas/commit/793bc88cc2fd6e77c617e38c0db56c1c471709f2)及[自动构建与发布](https://github.com/davidOfficial2006/Deceasedcraft_Atlas/commit/2da3cc72d9546aba0fce363c2bac3cd2824d1af5)。
+- **原网页版维护** · [ffdkj](https://github.com/ffdkj) 提供并维护[原网页版](https://github.com/ffdkj/DeceasedCraftLllustratedGuide/tree/main/public/guide)，与 davidOfficial2006 共同参与部署、维护、资料收集与复核及界面适配。
+
+这是玩家制作的非官方图鉴。游戏、模组、C70 等作者的建筑及其他素材归各自权利人。各栏「来源与署名」及基地「资料来源」列有具体出处。
+
+[署名与许可说明 · Credits and licensing](LICENSE.md) · [Git 提交记录](https://github.com/davidOfficial2006/Deceasedcraft_Atlas/commits/main/)
 
 - 配方旁的 🆕 表示整合包新增，✏️ 表示整合包修改。掉落概率表示开一次容器或击杀一次时，至少得到一件该物品的概率。
 - 「小黑屋」也收录了资料缺失、尚未查到正常获取途径的物品。仅凭物品出现在这里，无法断定它只能靠作弊获得。

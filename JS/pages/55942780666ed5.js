@@ -1,7 +1,13 @@
 // Personal credit for the non-official fan animation, independent of the source attribution.
 (()=>{
  if(window.__wzPersonalCredit)return;
- const palette={"green":["#b1e985","#ccf1b0"],"teal":["#72e5d8","#a3eee6"],"orange":["#ffab58","#ffc892"],"sky":["#8cd3ff","#b4e2ff"],"blue":["#9cbcff","#bfd3ff"],"amber":["#ffce60","#ffdf98"],"red":["#ff9580","#ffbaac"],"violet":["#c9abff","#dcc8ff"]},label='制作 · gfor14415';
+ const palette={"green":["#b1e985","#ccf1b0"],"teal":["#72e5d8","#a3eee6"],"orange":["#ffab58","#ffc892"],"sky":["#8cd3ff","#b4e2ff"],"blue":["#9cbcff","#bfd3ff"],"amber":["#ffce60","#ffdf98"],"red":["#ff9580","#ffbaac"],"violet":["#c9abff","#dcc8ff"]};
+ const maintainer=document.querySelector('meta[name="atlas-maintainer"]')?.content;
+ function caption(){
+  const en=(window.WZPrefs?.state.lang||document.documentElement.lang).startsWith('en');
+  const artist=en?'Animation · gfor14415':'动画制作 · gfor14415';
+  return maintainer?artist+'\n'+(en?'Atlas · ':'图鉴维护 · ')+maintainer:artist;
+ }
  const watched=new WeakSet(),slots=new WeakMap();
  const selectors='canvas,svg[data-animate],svg:has(animate),svg:has(animateTransform)';
  const color=document.documentElement,low=matchMedia('(prefers-reduced-motion:reduce)');
@@ -16,11 +22,12 @@
    if(getComputedStyle(p).position==='static')p.style.position='relative';
    ink=document.createElement('span');
    ink.setAttribute('aria-hidden','true');ink.dataset.fanCredit='';ink.setAttribute('translate','no');
-   ink.textContent=label;ink.lang='zh-Hans';
-   ink.style.cssText='all:initial;position:absolute!important;inset:auto!important;overflow:visible!important;pointer-events:none!important;user-select:none!important;white-space:nowrap!important;z-index:4!important;text-shadow:0 1px 1px #081017,1px 0 1px #09172091,-1px 0 1px #09172066!important;opacity:.52!important;letter-spacing:0!important;font-weight:400!important;border:0!important;background:transparent!important;box-shadow:none!important';
+   ink.style.cssText='all:initial;position:absolute!important;inset:auto!important;overflow:visible!important;pointer-events:none!important;user-select:none!important;white-space:pre!important;z-index:4!important;text-shadow:0 1px 1px #081017,1px 0 1px #09172091,-1px 0 1px #09172066!important;opacity:.52!important;letter-spacing:0!important;font-weight:400!important;border:0!important;background:transparent!important;box-shadow:none!important';
    ink.style.setProperty('font-family','"Fusion Pixel","FusionPixel","Minecraft","Microsoft YaHei",monospace','important');
    slots.set(p,ink);p.appendChild(ink)
   }
+  const label=caption();
+  if(ink.textContent!==label)ink.textContent=label;
   ink.target=c;
   ink.style.setProperty('display','block','important');
   const px=Math.min(21,Math.max(10,Math.floor(w/(w>h?83:48))));
@@ -35,8 +42,9 @@
    if(ink.anim)ink.anim.cancel();
    if(!low.matches)ink.anim=ink.animate([{color:tone},{color:lit}],{duration:6000,direction:'alternate',easing:'ease-in-out',iterations:Infinity});
   }
-  let ix=Math.ceil(ink.getBoundingClientRect().width),iy=Math.ceil(px*1.21);
   const x=c.offsetLeft,y=c.offsetTop,m=Math.max(5,Math.round(w*.018)),gap=Math.max(5,Math.round(h*.036));
+  const box=ink.getBoundingClientRect(),ix=Math.ceil(box.width),iy=Math.ceil(box.height);
+  if(ix>w-2*m||iy>h-2*gap){ink.style.setProperty('display','none','important');return}
   const left=w-m-ix;
   const candidates=[[left,gap],[m,gap],[left,h-gap-iy],[m,h-gap-iy]];
   const bounds=c.getBoundingClientRect(),blocks=[];
@@ -54,7 +62,9 @@
    if(below+iy<h*.6)candidates.unshift([left,below])
   }
   for(const [,t,,bottom]of blocks)if(bottom>=gap&&bottom<h*.55)candidates.push([left,bottom+4],[m,bottom+4]);
-  const [a,b]=candidates.find(([left,top])=>blocks.every(([x1,y1,x2,y2])=>left>=x2+2||top>=y2+2||left+ix<=x1-2||top+iy<=y1-2))||candidates[0];
+  const spot=candidates.find(([left,top])=>top+iy<=h-gap&&blocks.every(([x1,y1,x2,y2])=>left>=x2+2||top>=y2+2||left+ix<=x1-2||top+iy<=y1-2));
+  if(!spot){ink.style.setProperty('display','none','important');return}
+  const [a,b]=spot;
   ink.style.setProperty('left',Math.round(x+a)+'px','important');ink.style.setProperty('top',Math.round(y+b)+'px','important')
  }
  const sizes=new ResizeObserver(entries=>{for(const e of entries)layout(e.target)});
@@ -92,7 +102,8 @@
   }
  }
  const mount=()=>{observe(document);mutations.observe(color,{attributes:true,subtree:true,attributeFilter:['data-scene']})};
- window.__wzPersonalCredit=label;
+ window.__wzPersonalCredit=caption();
+ window.addEventListener('wz-display',()=>{window.__wzPersonalCredit=caption();visit(document)});
  if(document.readyState==='loading')addEventListener('DOMContentLoaded',mount,{once:true});else mount()
 })();
 

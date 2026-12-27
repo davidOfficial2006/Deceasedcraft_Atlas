@@ -4,7 +4,8 @@
   const footer = document.getElementById('guide-credits');
   if (!footer) return;
   const artist = 'gfor14415';
-  const teamRecord = {"tasks":["负责图鉴策划、资料整合、内容编排、教程与交互演示。","Plans the guide, brings together and edits source material, and creates tutorials and interactive demonstrations."],"team":["团队共三人。另两位伙伴 ffdkj 和 davidOfficial2006 提供代码仓库和服务器，负责网站部署、紧急维护和问题修复，并参与资料收集、复核和栏目界面适配等工作。网页版由 ffdkj 提供并维护，原署名为「（ '▿ ' ）」。","On this three-person team, ffdkj and davidOfficial2006 provide the repository and server, deploy the website, and handle emergency maintenance and bug fixes. They also collect and verify material and adapt section layouts, among other tasks. ffdkj, originally credited as “（ '▿ ' ）”, provides and maintains the web edition."],"authors":[{"name":"gfor14415","repo":"https://github.com/ffdkj/DeceasedCraftLllustratedGuide","history":"https://github.com/ffdkj/DeceasedCraftLllustratedGuide/commits?author=gfor14415","work":[["3f6cb5fb440b2031afc92989a2b55077e018304c","物品变体搜索与建筑定位","Item variant search and building lookup"],["1303ad4eae09df06563741158e9788cc11cd01f6","三档难度数值更新","Difficulty values for all three levels"],["0875d9cb2cb28c3a020536e824ec8840922323ac","全站英文翻译功能","English translation across the site"],["532210264090d9a682f29cc228078529e45e1592","首页图片预加载优化","Home page image preloading"]]},{"name":"ffdkj","repo":"https://github.com/ffdkj/DeceasedCraftLllustratedGuide","history":"https://github.com/ffdkj/DeceasedCraftLllustratedGuide/commits?author=ffdkj","work":[["810cfd503ffe9ce4e67a00dbfe8d405e035a931e","网站部署与媒体分发","Site deployment and media delivery"],["a56038a62b59fed2ec0fef1d8ce00049f030027b","怪物区域血量规则复核","Regional monster health checks"],["830a61d2d2d989598cabe8cbf55f8e3ec7eb3c50","弹药图标、数值条和长列表适配","Ammo icons, stat bars and scrolling lists"],["cbd4f1e23aae5ab61b0f43a64b424d3fdcaf25af","改枪台配件兼容与枪托数值修正","Attachment compatibility and stock stats"]]},{"name":"davidOfficial2006","repo":"https://github.com/davidOfficial2006/Deceasedcraft_Atlas","history":"https://github.com/davidOfficial2006/Deceasedcraft_Atlas/commits?author=davidOfficial2006","work":[["43edac498779574aeee5f5625bedb7749ccc10bc","配方与战利品图标统一、车库更新","Recipe and loot icons, garage updates"],["793bc88cc2fd6e77c617e38c0db56c1c471709f2","双语资料同步与站内语言联动","Bilingual Markdown and language switching"],["86cca63dd2a72c66aad0167d3d6d0e49a06c412d","详情页、合成提示与英文搜索","Detail views, crafting hints and English search"],["2da3cc72d9546aba0fce363c2bac3cd2824d1af5","图鉴构建、核验与发布","Atlas builds, validation and release"]]}]};
+  const teamRecord = {"tasks":["负责图鉴策划、资料整合、内容编排、教程与交互演示。","Plans the guide, brings together and edits source material, and creates tutorials and interactive demonstrations."],"team":["ffdkj 提供并维护原网页版，原署名为「（ '▿ ' ）」。ffdkj 和 davidOfficial2006 共同参与网站部署、紧急维护、问题修复、资料收集与复核及界面适配。","ffdkj, originally credited as “（ '▿ ' ）”, provides and maintains the original web edition. ffdkj and davidOfficial2006 also deploy and maintain the site, fix bugs, collect and verify material, and adapt the interface."],"authors":[{"name":"gfor14415","repo":"https://github.com/ffdkj/DeceasedCraftLllustratedGuide","history":"https://github.com/ffdkj/DeceasedCraftLllustratedGuide/commits?author=gfor14415","work":[["3f6cb5fb440b2031afc92989a2b55077e018304c","物品变体搜索与建筑定位","Item variant search and building lookup"],["1303ad4eae09df06563741158e9788cc11cd01f6","三档难度数值更新","Difficulty values for all three levels"],["0875d9cb2cb28c3a020536e824ec8840922323ac","全站英文翻译功能","English translation across the site"],["532210264090d9a682f29cc228078529e45e1592","首页图片预加载优化","Home page image preloading"]]},{"name":"ffdkj","repo":"https://github.com/ffdkj/DeceasedCraftLllustratedGuide","history":"https://github.com/ffdkj/DeceasedCraftLllustratedGuide/commits?author=ffdkj","work":[["810cfd503ffe9ce4e67a00dbfe8d405e035a931e","网站部署与媒体分发","Site deployment and media delivery"],["a56038a62b59fed2ec0fef1d8ce00049f030027b","怪物区域血量规则复核","Regional monster health checks"],["830a61d2d2d989598cabe8cbf55f8e3ec7eb3c50","弹药图标、数值条和长列表适配","Ammo icons, stat bars and scrolling lists"],["cbd4f1e23aae5ab61b0f43a64b424d3fdcaf25af","改枪台配件兼容与枪托数值修正","Attachment compatibility and stock stats"]]},{"name":"davidOfficial2006","repo":"https://github.com/davidOfficial2006/Deceasedcraft_Atlas","history":"https://github.com/davidOfficial2006/Deceasedcraft_Atlas/commits?author=davidOfficial2006","work":[["6a3b3457eb7321083458fe2ebb613464cd9de812","英文手册、剧情原文与专题页翻译","English handbook, story transcripts and feature pages"],["43edac498779574aeee5f5625bedb7749ccc10bc","配方与战利品图标统一、车库更新","Recipe and loot icons, garage updates"],["793bc88cc2fd6e77c617e38c0db56c1c471709f2","双语资料同步与站内语言联动","Bilingual Markdown and language switching"],["86cca63dd2a72c66aad0167d3d6d0e49a06c412d","详情页、合成提示与英文搜索","Detail views, crafting hints and English search"],["2da3cc72d9546aba0fce363c2bac3cd2824d1af5","图鉴构建、核验与发布","Atlas builds, validation and release"]]}],"edition":["负责 Markdown 数据同步、配方与战利品展示、3D 车库更新、中英文手册、网站语言联动及自动构建发布。","Maintains Markdown sync, recipe and loot views, and the 3D garage. Develops the bilingual handbook, website language integration and automated releases."]};
+  const maintainer = teamRecord.authors.find(a => a.name === 'davidOfficial2006');
   const historyOpen = new WeakSet();
   const categories = {
     city: ['区域与建筑', 'Areas & buildings', '城市建筑原作 · C70 等', 'City builds by C70 and other builders',
@@ -47,7 +48,9 @@
     ['整合包发布页','Modpack','https://www.curseforge.com/minecraft/modpacks/deceasedcraft'],
     ['建筑师 C70','Builder C70','https://deceasedcraft.wiki.gg/wiki/C70'],
     ['字体 · TakWolf','Font · TakWolf','https://github.com/TakWolf/fusion-pixel-font/blob/master/LICENSE-OFL'],
-    ['图鉴代码仓库','Guide repository','https://github.com/ffdkj/DeceasedCraftLllustratedGuide/tree/main/public/guide']
+    ['Allegiance 图鉴仓库','Allegiance repository',maintainer.repo],
+    ['署名与许可','Credits and licensing',maintainer.repo+'/blob/main/LICENSE.md'],
+    ['原网页版仓库','Original web repository','https://github.com/ffdkj/DeceasedCraftLllustratedGuide/tree/main/public/guide']
   ];
   function language() {
     if (window.WZPrefs) return window.WZPrefs.state.lang;
@@ -116,12 +119,15 @@
       sources.append(a);
     }
     target.replaceChildren(
+      node('strong','Allegiance 版共同开发 · '+artist+' & '+maintainer.name,'Allegiance edition co-developed by '+artist+' & '+maintainer.name),
       node('strong','图鉴主创与项目主导 · '+artist,'Guide creator and project lead · '+artist),
       node('p',...teamRecord.tasks),
+      node('strong','Allegiance 版开发与维护 · '+maintainer.name,'Allegiance development and maintenance · '+maintainer.name),
+      node('p',...teamRecord.edition),
       node('p',...teamRecord.team), historyPanel(target),
       node('strong',zh,en), node('p',body,english),
-      node('p','本图鉴由玩家制作，与 Mojang、Microsoft 及 DeceasedCraft 官方团队无隶属或背书关系。整合包由 TqLxQuanZ 主导。各项素材的权利归原权利人，代码许可不代替素材授权。',
-        'An unofficial community guide, unaffiliated with and not endorsed by Mojang, Microsoft or the DeceasedCraft team. TqLxQuanZ leads the modpack. Rights to assets remain with their respective holders. The code license does not grant asset permissions.'),
+      node('p','本图鉴由玩家制作，与 Mojang、Microsoft 及 DeceasedCraft 官方团队无隶属或背书关系。整合包由 TqLxQuanZ 主导。各项素材的权利归原权利人，本仓库暂无统一许可证，各组件沿用原有许可。',
+        'An unofficial community guide, unaffiliated with and not endorsed by Mojang, Microsoft or the DeceasedCraft team. TqLxQuanZ leads the modpack. Rights to assets remain with their respective holders. The repository has no project-wide license. Individual components retain their existing licenses.'),
       node('p','补充署名或反馈权属问题时，请向项目维护者提供页面、物品或建筑名称和原始出处。','For attribution corrections, please tell the maintainers the page, item or building name and original source.'), sources);
   }
   const label = footer.querySelector('summary'), box = footer.querySelector('.wz-credit-body');
@@ -131,7 +137,7 @@
   });
   function refresh() {
     const [, , cn, en] = categories[section()];
-    label.replaceChildren(node('b','非官方制作 · 主创 '+artist,'Unofficial · Creator '+artist), node('span',cn,en), node('strong','来源与署名','Credits'));
+    label.replaceChildren(node('b','非官方图鉴 · 共同开发 · '+artist+' & '+maintainer.name,'Fan guide · Co-developed by '+artist+' & '+maintainer.name), node('span',cn,en), node('strong','来源与署名','Credits'));
     content(box);
     const panel = document.querySelector('#overlay .wz-credit-body');
     if (panel) content(panel);
