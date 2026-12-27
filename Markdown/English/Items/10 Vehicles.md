@@ -11,7 +11,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_ambulance_green_yellow` · Stack 1
 
-> 病人绝对不会忘记这趟医院之旅。这辆搭载经典大V8发动机的救护车转眼就能把你送到目的地！
+> Your patients will never forget their ride to the hospital. This ambulance with its big ol V8 engine will get you places in a blink of the eye!
 > ⚒ Scrappable
 
 - **How to get**
@@ -24,7 +24,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_ambulance_orange` · Stack 1
 
-> 病人绝对不会忘记这趟医院之旅。这辆搭载经典大V8发动机的救护车转眼就能把你送到目的地！
+> Your patients will never forget their ride to the hospital. This ambulance with its big ol V8 engine will get you places in a blink of the eye!
 > ⚒ Scrappable
 
 - **How to get**
@@ -37,7 +37,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_ambulance_red` · Stack 1
 
-> 病人绝对不会忘记这趟医院之旅。这辆搭载经典大V8发动机的救护车转眼就能把你送到目的地！
+> Your patients will never forget their ride to the hospital. This ambulance with its big ol V8 engine will get you places in a blink of the eye!
 > ⚒ Scrappable
 
 - **How to get**
@@ -50,7 +50,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_black` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -63,7 +63,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_black_gray` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -76,7 +76,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_blue` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -89,7 +89,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_blue_white` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -102,7 +102,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_brown` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -115,7 +115,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_cherry_red` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -128,7 +128,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_cherry_tan` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -141,7 +141,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_copper` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -154,7 +154,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_cyan` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -167,7 +167,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_gray` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -180,7 +180,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_gray_brown` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -193,7 +193,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_black` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -206,7 +206,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_black_white` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -219,7 +219,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_blue` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -232,7 +232,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_blue_white` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -245,7 +245,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_green` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -258,7 +258,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_green_white` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -271,7 +271,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_marine` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -284,7 +284,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_marine_white` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -297,7 +297,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_police_white` · Stack 1
 
-> 警用车队里的得力干将。运送车、突击车、巡逻车……你想怎么用它都行！
+> A valuable asset in your police fleet. Squad car, raid vehicle, patrol van, you name it. This bad boy will serve you well!
 > ⚒ Scrappable
 
 - **How to get**
@@ -310,7 +310,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_purple` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -323,7 +323,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_red` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -336,7 +336,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_tan` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -349,7 +349,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_white` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -362,7 +362,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_yellow` · Stack 1
 
-> 探险者或许是有史以来用途最广的汽车。你可以把它改成客车、货车，也可以既载人又载货。就算住在里面也行，任凭你选！最棒的是，它搭载的还是那台经典V8;)
+> The Adventure is probably the most versatile car ever. You can turn it into a bus, or a cargo hauler, or both. Or just straight up live in it, the choice is yours! And the best part: it runs on good ol' V8 ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -375,7 +375,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_american` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -401,7 +401,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_black` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -414,7 +414,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_blackstripe` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -427,7 +427,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_blue` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -440,7 +440,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_brown` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -453,7 +453,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_festive` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -466,7 +466,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_gray` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -479,7 +479,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_green` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -492,7 +492,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_olive` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -505,7 +505,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_orange` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -518,7 +518,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_police` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -531,7 +531,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_red` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -544,7 +544,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_seagreen` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -557,7 +557,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_skyblue` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -570,7 +570,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell206_yellow` · Stack 1
 
-> 贝尔206是一款中型通用直升机，非常适合快速运输与支援任务。它可以搭载适量货物，以及最多五名乘员，还可加装吊运装置与探照灯以执行特殊任务。
+> The Bell206 is a medium sized utility helicopter perfect for quick transport and support roles. It can carry moderate cargo loads, up to five passengers, and can be equipped with a hoist and a spotlight for specialized missions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -583,7 +583,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell47g` · Stack 1
 
-> 贝尔47G是一款结构简单但用途广泛的直升机。虽然只能乘坐两人，但可通过选装外部容器携带货物或额外燃油，因此既适合短途货运，也适合前往偏远基地的中程飞行。机身上还可安装小型枪械或火箭发射巢，不过这些武器只能往直升机面朝的方向射击，因此不建议用来对付地面目标。
+> The Bell 47G is a simple, yet versatile helicopter.  While it only seats two, it can carry cargo or extra fuel in optional external containers, making it ideal for either short cargo flights or medium trips to remote bases.  Small guns or rocket pods may also be mounted to the fuselage, though these can only fire the direction the helicopter is facing.  As such, they are not recommended against 'hot' ground targets.
 > ⚒ Scrappable
 
 - **How to get**
@@ -596,7 +596,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell47g_black` · Stack 1
 
-> 贝尔47G是一款结构简单但用途广泛的直升机。虽然只能乘坐两人，但可通过选装外部容器携带货物或额外燃油，因此既适合短途货运，也适合前往偏远基地的中程飞行。机身上还可安装小型枪械或火箭发射巢，不过这些武器只能往直升机面朝的方向射击，因此不建议用来对付地面目标。
+> The Bell 47G is a simple, yet versatile helicopter.  While it only seats two, it can carry cargo or extra fuel in optional external containers, making it ideal for either short cargo flights or medium trips to remote bases.  Small guns or rocket pods may also be mounted to the fuselage, though these can only fire the direction the helicopter is facing.  As such, they are not recommended against 'hot' ground targets.
 > ⚒ Scrappable
 
 - **How to get**
@@ -609,7 +609,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell47g_blue` · Stack 1
 
-> 贝尔47G是一款结构简单但用途广泛的直升机。虽然只能乘坐两人，但可通过选装外部容器携带货物或额外燃油，因此既适合短途货运，也适合前往偏远基地的中程飞行。机身上还可安装小型枪械或火箭发射巢，不过这些武器只能往直升机面朝的方向射击，因此不建议用来对付地面目标。
+> The Bell 47G is a simple, yet versatile helicopter.  While it only seats two, it can carry cargo or extra fuel in optional external containers, making it ideal for either short cargo flights or medium trips to remote bases.  Small guns or rocket pods may also be mounted to the fuselage, though these can only fire the direction the helicopter is facing.  As such, they are not recommended against 'hot' ground targets.
 > ⚒ Scrappable
 
 - **How to get**
@@ -622,7 +622,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bell47g_olive` · Stack 1
 
-> 贝尔47G是一款结构简单但用途广泛的直升机。虽然只能乘坐两人，但可通过选装外部容器携带货物或额外燃油，因此既适合短途货运，也适合前往偏远基地的中程飞行。机身上还可安装小型枪械或火箭发射巢，不过这些武器只能往直升机面朝的方向射击，因此不建议用来对付地面目标。
+> The Bell 47G is a simple, yet versatile helicopter.  While it only seats two, it can carry cargo or extra fuel in optional external containers, making it ideal for either short cargo flights or medium trips to remote bases.  Small guns or rocket pods may also be mounted to the fuselage, though these can only fire the direction the helicopter is facing.  As such, they are not recommended against 'hot' ground targets.
 > ⚒ Scrappable
 
 - **How to get**
@@ -635,7 +635,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_black` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -661,7 +661,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.boat_trailer` · Stack 1
 
-> 标准的船艇拖车，需要连接M89牵引钩。可运输珊瑚号或兼容的菲斯克船艇。
+> Standard boat trailer. Attaches to M89 tow hitch. Can tow Corallum or Fiskers.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×6, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×12, [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×4, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×12, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×24, [Recoil Spring](11%20Materials%20and%20misc.md#k-createbigcannons-recoil-spring) ×4, [Lever](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-lever) ×1, [Redstone Lamp](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone-lamp) ×6, [Black Wool](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-black-wool) ×12
@@ -672,7 +672,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_black` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -685,7 +685,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_blue` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -698,7 +698,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_brown` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -711,7 +711,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_cherry_red` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -724,7 +724,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_copper` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -737,7 +737,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_cyan` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -750,7 +750,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_emerald` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -763,7 +763,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_gray` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -776,7 +776,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_green` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -789,7 +789,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_khaki` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -802,7 +802,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_marine` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -815,7 +815,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_olive` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -828,7 +828,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_purple` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -841,7 +841,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_red` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -854,7 +854,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_tan` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -867,7 +867,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_white` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -880,7 +880,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_yellow` · Stack 1
 
-> 圆面包轿车是一辆几乎人人都造得起的入门汽车，实用性与制造成本之间达到了绝妙的平衡。
+> Brotchen was designed as a starter car that can be made by almost anyone. It is unmatched for its balance of utility and production cost.
 > ⚒ Scrappable
 
 - **How to get**
@@ -893,7 +893,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_brown` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -906,7 +906,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_blue` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -919,7 +919,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_cyan` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -932,7 +932,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_emerald` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -945,7 +945,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_gray` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -958,7 +958,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_gray_classy` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -971,7 +971,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_gray_classy_red` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -984,7 +984,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_green` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -997,7 +997,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_legacy_blue` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1010,7 +1010,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_orange` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1023,7 +1023,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_purple` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1036,7 +1036,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_red` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1049,7 +1049,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bullfrog_yellow` · Stack 1
 
-> 经典款肌肉车，由Belroft在1971年推出，能舒舒服服地载上四个人连带行李。无论买菜还是驰骋公路，它都很合适。
+> Classic muscle car developed by Belroft in 1971. Comfortably seats 4 people and their luggage. Perfect for anything from getting groceries to flying through highways.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1089,7 +1089,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.cagouille_brown` · Stack 1
 
 > The Cagouille is the predecessor to the Luxorama coupe series. A long, low cruiser built for gliding through town, carrying your crew in comfort while smoking a cigar or two, and letting the road stretch out ahead. Seats four up front and one where complaints don’t matter.
-> 使用喷漆枪来改变它的颜色！
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1310,7 +1310,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_black` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1323,7 +1323,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_blue` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1336,7 +1336,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_bluestriped` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1349,7 +1349,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_brown` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1362,7 +1362,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_extravagant` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1375,7 +1375,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_gray` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1388,7 +1388,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_lime` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1401,7 +1401,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_maroon` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1414,7 +1414,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_orange` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1427,7 +1427,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_red` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1440,7 +1440,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_seagreen` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1453,7 +1453,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_skyblue` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1466,8 +1466,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_white` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
-> 使用喷漆枪来改变它的颜色！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1480,7 +1480,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.camaro_yellow` · Stack 1
 
-> 科迈罗是一款80年代的轻量化运动轿跑车，专为极速公路行驶打造。它可容纳四人，带一个小后备箱，引擎盖下是一台强劲的V8发动机，简直就是为高速公路飙车而生的利器！
+> The Camaro, a lightweight 80s sports coupe built for blazing fast road travel. Seats 4 with a small trunk with a powerful v8 under the hood, perfect for burning rubber on the highway!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1493,7 +1493,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_cherry` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1506,7 +1506,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_black` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1519,7 +1519,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_blue` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1532,7 +1532,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_brown` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1545,7 +1545,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_cherry_red` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1558,7 +1558,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_copper` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1571,7 +1571,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_cyan` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1584,7 +1584,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_emerald` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1597,7 +1597,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_gray` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1610,7 +1610,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_green` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1623,7 +1623,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_khaki` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1636,7 +1636,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_marine` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1649,7 +1649,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_olive` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1662,7 +1662,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_purple` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1675,7 +1675,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_red` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1688,7 +1688,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_tan` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1701,7 +1701,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_white` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1714,7 +1714,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.citadel_yellow` · Stack 1
 
-> 堡垒是Belroft北方工业分部在80年代打造的杰作。这头巨兽能拖着大型挂车陪你跨越大陆！
+> The Citadel is a genius of the 80's. Developed by the Belroft North Industrial division this behemoth will haul large trailers across continents for you!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1727,7 +1727,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.comanche_blackred` · Stack 1
 
-> 科曼奇是一款小巧、迅捷的双发飞机。虽然低置机翼在杂草丛生的跑道上可能有些碍事，但它比同级别的其他飞机更快、更灵活，足以弥补这一点。
+> The Comanche is a small, swift, twin-engine craft.  While the lower wing might pose a hazard on overgrown runways, it makes up for it by being faster and nimbler than other planes of its size.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1740,7 +1740,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.comanche_blackredstripe` · Stack 1
 
-> 科曼奇是一款小巧、迅捷的双发飞机。虽然低置机翼在杂草丛生的跑道上可能有些碍事，但它比同级别的其他飞机更快、更灵活，足以弥补这一点。
+> The Comanche is a small, swift, twin-engine craft.  While the lower wing might pose a hazard on overgrown runways, it makes up for it by being faster and nimbler than other planes of its size.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1753,7 +1753,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.comanche_blue` · Stack 1
 
-> 科曼奇是一款小巧、迅捷的双发飞机。虽然低置机翼在杂草丛生的跑道上可能有些碍事，但它比同级别的其他飞机更快、更灵活，足以弥补这一点。
+> The Comanche is a small, swift, twin-engine craft.  While the lower wing might pose a hazard on overgrown runways, it makes up for it by being faster and nimbler than other planes of its size.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1766,7 +1766,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.comanche_orangebrown` · Stack 1
 
-> 科曼奇是一款小巧、迅捷的双发飞机。虽然低置机翼在杂草丛生的跑道上可能有些碍事，但它比同级别的其他飞机更快、更灵活，足以弥补这一点。
+> The Comanche is a small, swift, twin-engine craft.  While the lower wing might pose a hazard on overgrown runways, it makes up for it by being faster and nimbler than other planes of its size.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1779,7 +1779,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.comanche_red` · Stack 1
 
-> 科曼奇是一款小巧、迅捷的双发飞机。虽然低置机翼在杂草丛生的跑道上可能有些碍事，但它比同级别的其他飞机更快、更灵活，足以弥补这一点。
+> The Comanche is a small, swift, twin-engine craft.  While the lower wing might pose a hazard on overgrown runways, it makes up for it by being faster and nimbler than other planes of its size.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1792,7 +1792,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.comanche_seagreen` · Stack 1
 
-> 科曼奇是一款小巧、迅捷的双发飞机。虽然低置机翼在杂草丛生的跑道上可能有些碍事，但它比同级别的其他飞机更快、更灵活，足以弥补这一点。
+> The Comanche is a small, swift, twin-engine craft.  While the lower wing might pose a hazard on overgrown runways, it makes up for it by being faster and nimbler than other planes of its size.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1805,7 +1805,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.comanche_yellow` · Stack 1
 
-> 科曼奇是一款小巧、迅捷的双发飞机。虽然低置机翼在杂草丛生的跑道上可能有些碍事，但它比同级别的其他飞机更快、更灵活，足以弥补这一点。
+> The Comanche is a small, swift, twin-engine craft.  While the lower wing might pose a hazard on overgrown runways, it makes up for it by being faster and nimbler than other planes of its size.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1818,7 +1818,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_black` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1831,7 +1831,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_blue` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1844,7 +1844,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_brown` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1857,7 +1857,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_cherry_red` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1870,7 +1870,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_copper` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1883,7 +1883,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_cyan` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1896,7 +1896,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_emerald` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1909,7 +1909,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_gray` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1922,7 +1922,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_green` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1935,7 +1935,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_khaki` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1948,7 +1948,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_marine` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1961,7 +1961,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_olive` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -1974,7 +1974,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_police_black` · Stack 1
 
-> 不管谁看见会喷火的警车，都绝对不敢再在服务器里违法了。
+> Ain't nobody gonna break laws on your server when they see a police cruiser breathing fire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -1987,7 +1987,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_police_black_white` · Stack 1
 
-> 不管谁看见会喷火的警车，都绝对不敢再在服务器里违法了。
+> Ain't nobody gonna break laws on your server when they see a police cruiser breathing fire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2000,7 +2000,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_police_blue_white` · Stack 1
 
-> 不管谁看见会喷火的警车，都绝对不敢再在服务器里违法了。
+> Ain't nobody gonna break laws on your server when they see a police cruiser breathing fire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2013,7 +2013,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_police_green_white` · Stack 1
 
-> 不管谁看见会喷火的警车，都绝对不敢再在服务器里违法了。
+> Ain't nobody gonna break laws on your server when they see a police cruiser breathing fire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2026,7 +2026,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_police_marine_white` · Stack 1
 
-> 不管谁看见会喷火的警车，都绝对不敢再在服务器里违法了。
+> Ain't nobody gonna break laws on your server when they see a police cruiser breathing fire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2039,7 +2039,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_police_olive_white` · Stack 1
 
-> 不管谁看见会喷火的警车，都绝对不敢再在服务器里违法了。
+> Ain't nobody gonna break laws on your server when they see a police cruiser breathing fire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2052,7 +2052,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_police_white` · Stack 1
 
-> 不管谁看见会喷火的警车，都绝对不敢再在服务器里违法了。
+> Ain't nobody gonna break laws on your server when they see a police cruiser breathing fire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2065,7 +2065,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_purple` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2078,7 +2078,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_red` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2091,7 +2091,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_tan` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2104,7 +2104,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_white` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2117,7 +2117,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.conquest_yellow` · Stack 1
 
-> 想证明自己能闯过任何挑战？这辆皮卡就是为你准备的。征服者诞生于挑战，也终将成为传奇……按下红色按钮，它还能喷火！
+> If you wish to prove that there is no challenge that will break you - this truck is just for you. The Conquest was born as a challenge, but lives on as a legend... And also you can push the red button to make it breathe fire!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2130,7 +2130,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_black` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2143,7 +2143,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_black_phantom` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2156,7 +2156,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_blue` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2169,7 +2169,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_brown` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2182,7 +2182,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_cherry_red` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2195,7 +2195,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_copper` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2208,7 +2208,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_coral` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2221,7 +2221,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_coralius` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2234,7 +2234,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_cyan` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2247,7 +2247,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_emerald` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2260,7 +2260,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_gray` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2273,7 +2273,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_khaki` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2286,7 +2286,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_khaki_steelie` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2299,7 +2299,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_marine` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2312,7 +2312,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_olive` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2325,7 +2325,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_olive_steelie` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2338,7 +2338,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_police_black` · Stack 1
 
-> Belroft对执法可是认真的。所以我们为你提供这些警用船艇。你的水域将更加安全！
+> Belroft takes law enforcement very seriously. That's why we supply those police boats. Your waters shall be safe!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2351,7 +2351,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_police_blue` · Stack 1
 
-> Belroft对执法可是认真的。所以我们为你提供这些警用船艇。你的水域将更加安全！
+> Belroft takes law enforcement very seriously. That's why we supply those police boats. Your waters shall be safe!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2364,7 +2364,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_police_green` · Stack 1
 
-> Belroft对执法可是认真的。所以我们为你提供这些警用船艇。你的水域将更加安全！
+> Belroft takes law enforcement very seriously. That's why we supply those police boats. Your waters shall be safe!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2377,7 +2377,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_police_orange` · Stack 1
 
-> Belroft对执法可是认真的。所以我们为你提供这些警用船艇。你的水域将更加安全！
+> Belroft takes law enforcement very seriously. That's why we supply those police boats. Your waters shall be safe!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2390,7 +2390,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_purple` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2403,7 +2403,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_red` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2416,7 +2416,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_steelie` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2429,7 +2429,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_tan` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2442,7 +2442,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_white` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2455,7 +2455,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.corallum_yellow` · Stack 1
 
-> 忘掉木船吧！珊瑚号才是你梦想中的海上座驾。还有哪艘船能装下九个人，或者九个货箱？没错，没有！
+> Forget those wooden rafts! Corallum is your ultimate maritime dream! What other boat can fit 9 passengers or 9 crates? Exactly - none other!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2468,7 +2468,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_black` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2481,7 +2481,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_blue` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2494,7 +2494,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_brown` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2507,7 +2507,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_cherry_red` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2520,7 +2520,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_copper` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2533,7 +2533,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_cyan` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2546,7 +2546,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_emerald` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2559,7 +2559,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_gray` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2572,7 +2572,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_green` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2585,7 +2585,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_khaki` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2598,7 +2598,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_marine` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2611,7 +2611,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_olive` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2624,7 +2624,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_purple` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2637,7 +2637,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_red` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2650,7 +2650,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_tan` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2663,7 +2663,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_white` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2676,7 +2676,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.cosmos_yellow` · Stack 1
 
-> 90年代是个有意思的年代，对Belroft尤其如此。科斯莫跑车诞生于日本，自从Belroft汽车销往各国后，它很快就成了传奇。
+> The 90's were an interesting decade, especially for Belroft. Born in Japan, Cosmos quickly became a legend in every country Belroft has export in.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2689,7 +2689,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.e500_blackred` · Stack 1
 
-> 日食500于2002年首飞，开创了一个全新的飞机类别：超轻型喷气机。沉浸载具中的版本设有六个座位，前排两名飞行员，后排四名乘客。它是私人机场的绝佳补充，以其载客量和速度而言，效率也相当不错。
+> The Eclipse 500, first flown in 2002, created a new class of aircraft: the very light jet, or VLJ. The MTS version is configured to seat six, with two pilot in the front and four passengers behind them. A great addition to any private airport, and quite efficient for its capacity and speed as well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2702,7 +2702,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.e500_blue` · Stack 1
 
-> 日食500于2002年首飞，开创了一个全新的飞机类别：超轻型喷气机。沉浸载具中的版本设有六个座位，前排两名飞行员，后排四名乘客。它是私人机场的绝佳补充，以其载客量和速度而言，效率也相当不错。
+> The Eclipse 500, first flown in 2002, created a new class of aircraft: the very light jet, or VLJ. The MTS version is configured to seat six, with two pilot in the front and four passengers behind them. A great addition to any private airport, and quite efficient for its capacity and speed as well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2715,7 +2715,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.e500_extravagant` · Stack 1
 
-> 日食500于2002年首飞，开创了一个全新的飞机类别：超轻型喷气机。沉浸载具中的版本设有六个座位，前排两名飞行员，后排四名乘客。它是私人机场的绝佳补充，以其载客量和速度而言，效率也相当不错。
+> The Eclipse 500, first flown in 2002, created a new class of aircraft: the very light jet, or VLJ. The MTS version is configured to seat six, with two pilot in the front and four passengers behind them. A great addition to any private airport, and quite efficient for its capacity and speed as well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2728,7 +2728,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.e500_green` · Stack 1
 
-> 日食500于2002年首飞，开创了一个全新的飞机类别：超轻型喷气机。沉浸载具中的版本设有六个座位，前排两名飞行员，后排四名乘客。它是私人机场的绝佳补充，以其载客量和速度而言，效率也相当不错。
+> The Eclipse 500, first flown in 2002, created a new class of aircraft: the very light jet, or VLJ. The MTS version is configured to seat six, with two pilot in the front and four passengers behind them. A great addition to any private airport, and quite efficient for its capacity and speed as well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2741,7 +2741,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.e500_red` · Stack 1
 
-> 日食500于2002年首飞，开创了一个全新的飞机类别：超轻型喷气机。沉浸载具中的版本设有六个座位，前排两名飞行员，后排四名乘客。它是私人机场的绝佳补充，以其载客量和速度而言，效率也相当不错。
+> The Eclipse 500, first flown in 2002, created a new class of aircraft: the very light jet, or VLJ. The MTS version is configured to seat six, with two pilot in the front and four passengers behind them. A great addition to any private airport, and quite efficient for its capacity and speed as well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2754,7 +2754,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.e500_silver` · Stack 1
 
-> 日食500于2002年首飞，开创了一个全新的飞机类别：超轻型喷气机。沉浸载具中的版本设有六个座位，前排两名飞行员，后排四名乘客。它是私人机场的绝佳补充，以其载客量和速度而言，效率也相当不错。
+> The Eclipse 500, first flown in 2002, created a new class of aircraft: the very light jet, or VLJ. The MTS version is configured to seat six, with two pilot in the front and four passengers behind them. A great addition to any private airport, and quite efficient for its capacity and speed as well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2767,7 +2767,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.e500_yellow` · Stack 1
 
-> 日食500于2002年首飞，开创了一个全新的飞机类别：超轻型喷气机。沉浸载具中的版本设有六个座位，前排两名飞行员，后排四名乘客。它是私人机场的绝佳补充，以其载客量和速度而言，效率也相当不错。
+> The Eclipse 500, first flown in 2002, created a new class of aircraft: the very light jet, or VLJ. The MTS version is configured to seat six, with two pilot in the front and four passengers behind them. A great addition to any private airport, and quite efficient for its capacity and speed as well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2780,7 +2780,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_black` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2793,7 +2793,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_blue` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2806,7 +2806,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_brown` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2819,7 +2819,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_cherry_red` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2832,7 +2832,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_copper` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2845,7 +2845,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_cyan` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2858,7 +2858,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_emerald` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2871,7 +2871,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_fire_chief` · Stack 1
 
-> 每场事故都需要消防指挥员到场，而指挥员当然得坐一辆气派的商务级消防指挥车！
+> Every accident must have a Fire Chief on site. And the Fire Chief must be seated in a fancy business class fire command vehicle!
 > ⚒ Scrappable
 
 - **How to get**
@@ -2884,7 +2884,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_gray` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2897,7 +2897,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_green` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2910,7 +2910,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_khaki` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2923,7 +2923,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_marine` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2936,7 +2936,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_olive` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2949,7 +2949,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_black` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2962,7 +2962,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_black_white` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2975,7 +2975,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_blue` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -2988,7 +2988,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_blue_white` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3001,7 +3001,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_green` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3014,7 +3014,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_green_white` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3027,7 +3027,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_marine` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3040,7 +3040,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_marine_white` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3053,7 +3053,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_police_white` · Stack 1
 
-> 日常巡逻的首选座驾。这辆气派的家伙，走到哪座城市的街头都能尽显威风。
+> Your go-to patrol vehicle. This fancy stud knows how to command respect on the streets of any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3066,7 +3066,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_purple` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3079,7 +3079,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_red` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3092,7 +3092,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_tan` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3105,7 +3105,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_white` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3118,7 +3118,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_yellow` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3131,7 +3131,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.emperor_yellow_checkers` · Stack 1
 
-> Belroft的顶级商务轿车。它外表或许朴素，但气场却丝毫不差。穿上体面的西装，让帝皇载你华丽地出席下一场活动吧。
+> Belroft's finest business class sedan. It may look simple, but its bold and posh nonetheless. Put a good suit on and pull up to your next event in style with the Emperor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3144,7 +3144,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_black` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3157,7 +3157,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_blue` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3170,7 +3170,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_brown` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3183,7 +3183,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_gray` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3196,7 +3196,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_joepeach` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3209,7 +3209,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_lightyellow` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3222,7 +3222,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_maroon` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3235,7 +3235,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_mascar` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3248,7 +3248,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_mint` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3261,7 +3261,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_pink` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3274,7 +3274,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_red` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3287,7 +3287,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_salmon` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3300,7 +3300,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_seagreen` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3313,8 +3313,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_skyblue` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
-> 使用喷漆枪来改变它的颜色！
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -3327,7 +3327,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_white` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3340,7 +3340,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.escargot_yellow` · Stack 1
 
-> 埃斯卡戈，一款50年代的豪华轿跑车，专为那些喜欢在城镇间优雅巡游、在本地村庄出风头、或者载着好友在高速公路上兜风的人而设计！驾驶室可坐四人，后备箱里还能再塞一个倒霉蛋。呃，我是说……货物。
+> The Escargot is a 50s luxury coupe for those who like to take a stylish cruise between towns, show off at the local village or take their friends for a spin on the highway! Seats four people in the cab and a fifth unlucky individual in the trunk. Uh I mean.. cargo.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3353,7 +3353,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.firetruck` · Stack 1
 
-> 美国拉法兰西泵浦消防车（ALF）是一款广受欢迎的小型消防车，自1832年起不断生产和改进。本模组中的版本可乘坐五人，并配有可用的警报器、应急灯、灭火器和水炮。任何城镇都值得配上一辆！
+> The American LaFrance Pumper is a popular small fire truck, built and iterated since 1832. This rendition seats five, and comes equipped with a working siren, emergency lights, fire extinguishers and a water cannon.  A must-have for any town!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×64, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×32, [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×16, ![](../../../Images/forge/tags/plates/iron.webp) [Iron Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) / [Iron Plate](../Black%20Room.md#k-mapperbase-iron-plate) `#forge:plates/iron` ×32, ![](../../../Images/forge/tags/plates/aluminum.webp) [Aluminium Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) `#forge:plates/aluminum` ×16, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×14, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×58, [Recoil Spring](11%20Materials%20and%20misc.md#k-createbigcannons-recoil-spring) ×8, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×10, [Lever](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-lever) ×1, [Tripwire Hook](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-tripwire-hook) ×3, [Headlight](10%20Vehicles.md#k-mts-mtsofficialpack-headlight) ×6, [Gunfireextinguisher](10%20Vehicles.md#k-mts-mtsofficialpack-gunfireextinguisher) ×2, [Watercannon](10%20Vehicles.md#k-mts-mtsofficialpack-watercannon) ×1, [Enginedetroitdiesel](10%20Vehicles.md#k-mts-mtsofficialpack-enginedetroitdiesel) ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×5
@@ -3364,7 +3364,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_black` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3377,7 +3377,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_blue` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3390,7 +3390,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_brown` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3403,7 +3403,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_cherry_red` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3416,7 +3416,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_copper` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3429,7 +3429,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_cyan` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3442,7 +3442,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_emerald` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3455,7 +3455,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_gray` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3468,7 +3468,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_khaki` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3481,7 +3481,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_marine` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3494,7 +3494,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_olive` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3507,7 +3507,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_purple` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3520,7 +3520,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_red` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3533,7 +3533,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_tan` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3546,7 +3546,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_white` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3559,7 +3559,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_a_yellow` · Stack 1
 
-> 菲斯克虽说称不上最快，但拿来出门钓鱼正合适 ;)
+> Fisker's not the fastest hull on the waves, but she's good for a fishing trip ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3572,7 +3572,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_black` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3585,7 +3585,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_blue` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3598,7 +3598,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_brown` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3611,7 +3611,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_cherry_red` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3624,7 +3624,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_copper` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3637,7 +3637,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_cyan` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3650,7 +3650,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_emerald` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3663,7 +3663,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_gray` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3676,7 +3676,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_khaki` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3689,7 +3689,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_marine` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3702,7 +3702,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_olive` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3715,7 +3715,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_purple` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3728,7 +3728,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_red` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3741,7 +3741,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_tan` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3754,7 +3754,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_white` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3767,7 +3767,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.fisker_type_b_yellow` · Stack 1
 
-> B型专为那些连钓上来的鱼都要时刻盯着的掌控狂设计。当然，也很适合出门钓鱼 ;)
+> Type B was developed for control freaks who must have their eyes on the prize at all times, even when its caught. Still good for fishing tho ;)
 > ⚒ Scrappable
 
 - **How to get**
@@ -3780,7 +3780,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_black` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3793,7 +3793,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_bluestripe` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3806,7 +3806,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_extravagant` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3819,7 +3819,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_lime` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3832,7 +3832,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_orange` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3845,7 +3845,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_police` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3858,7 +3858,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_red` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3871,7 +3871,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_redstripe` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3884,7 +3884,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_seagreen` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3897,7 +3897,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_silver` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3910,7 +3910,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_white` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3923,7 +3923,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_whitestripe` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3936,7 +3936,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fordmustang69_yellow` · Stack 1
 
-> 1969年款福特野马Mach 1是一辆真正的经典车型。它不仅以强劲的动力和速度闻名，也以其气派著称。从实用角度看它或许并不出色，但只要有像样的道路，用它炫耀身家、迅速赶路再合适不过了。
+> The Ford Mustang Mach 1 1969 is a true classic. Not only is it known for its raw power and speed, but also for its prestiege. While this vehicle might not be superb from a utility perspective, its perfect for showing off your net worth and getting from A to B quickly, given that you have proper roads.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3949,7 +3949,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ft17_blue` · Stack 1
 
-> 雷诺FT（第一次世界大战后的文献中常被称为 FT-17、FT17 等）是一款法国轻型坦克，也是历史上最具革命性和影响力的坦克设计之一。虽然面对现代坦克时已经完全落伍，但FT17对步兵和轻型装甲载具而言仍是相当可怕的威胁。
+> The Renault FT (frequently referred to in post-World War I literature as the FT-17, FT17, or similar) was a French light tank that was among the most revolutionary and influential tank designs in history.  Although hoplessly outclassed by modern tanks, the FT17 is still a formidable threat against infantry and lightly-armored vehicles.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3962,7 +3962,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ft17_gray` · Stack 1
 
-> 雷诺FT（第一次世界大战后的文献中常被称为 FT-17、FT17 等）是一款法国轻型坦克，也是历史上最具革命性和影响力的坦克设计之一。虽然面对现代坦克时已经完全落伍，但FT17对步兵和轻型装甲载具而言仍是相当可怕的威胁。
+> The Renault FT (frequently referred to in post-World War I literature as the FT-17, FT17, or similar) was a French light tank that was among the most revolutionary and influential tank designs in history.  Although hoplessly outclassed by modern tanks, the FT17 is still a formidable threat against infantry and lightly-armored vehicles.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3975,7 +3975,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ft17_olive` · Stack 1
 
-> 雷诺FT（第一次世界大战后的文献中常被称为 FT-17、FT17 等）是一款法国轻型坦克，也是历史上最具革命性和影响力的坦克设计之一。虽然面对现代坦克时已经完全落伍，但FT17对步兵和轻型装甲载具而言仍是相当可怕的威胁。
+> The Renault FT (frequently referred to in post-World War I literature as the FT-17, FT17, or similar) was a French light tank that was among the most revolutionary and influential tank designs in history.  Although hoplessly outclassed by modern tanks, the FT17 is still a formidable threat against infantry and lightly-armored vehicles.
 > ⚒ Scrappable
 
 - **How to get**
@@ -3988,7 +3988,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ft17_tan` · Stack 1
 
-> 雷诺FT（第一次世界大战后的文献中常被称为 FT-17、FT17 等）是一款法国轻型坦克，也是历史上最具革命性和影响力的坦克设计之一。虽然面对现代坦克时已经完全落伍，但FT17对步兵和轻型装甲载具而言仍是相当可怕的威胁。
+> The Renault FT (frequently referred to in post-World War I literature as the FT-17, FT17, or similar) was a French light tank that was among the most revolutionary and influential tank designs in history.  Although hoplessly outclassed by modern tanks, the FT17 is still a formidable threat against infantry and lightly-armored vehicles.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4001,7 +4001,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_black` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4014,7 +4014,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_blue` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4027,7 +4027,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_brown` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4040,7 +4040,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_cherry_red` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4053,7 +4053,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_copper` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4066,7 +4066,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_cyan` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4079,7 +4079,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_dark_cherry` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4092,7 +4092,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_emerald` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4105,7 +4105,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_gray` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4118,7 +4118,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_green` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4131,7 +4131,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_khaki` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4144,7 +4144,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_marine` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4157,7 +4157,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_olive` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4170,7 +4170,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_purple` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4183,7 +4183,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_red` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4196,7 +4196,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_tan` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4209,7 +4209,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_white` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4222,7 +4222,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.galore_yellow` · Stack 1
 
-> 等到燃油危机终于结束，人们买车时的侧重点已经变了。我们大多只好舍弃那些动力强劲的大车，转而选购小巧省油的车型。
+> When the fuel crisis was finally over, the priorities have already shifted. Most of us had to walk away from big and powerful cars to settle on small and economic options.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4235,7 +4235,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_black` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4248,7 +4248,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_blackwhite` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4261,7 +4261,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_blue` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4274,7 +4274,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_brown` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4287,7 +4287,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_cream` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4300,7 +4300,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_gray` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4313,7 +4313,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_green` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4326,7 +4326,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_maroon` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4339,7 +4339,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_red` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4352,7 +4352,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_tan` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4365,7 +4365,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gmcbrig_white` · Stack 1
 
-> GMC准将是GMC于1978至1988年间生产的一款重型卡车。坚固的车架加上可搭配多种货厢的能力，使它成为任何城市中都很实用的一员。
+> The GMC Brigadier is a Heavy-Duty truck made by GMC produced from 1978 to 1988.  Its solid frame combined with its ability to be equipped with a variety of beds makes it a solid addition to any city.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4378,7 +4378,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_gray` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4392,7 +4392,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.crocodile_green` · Stack 1
 
 > The Crocodile is a classic European SUV from the 1960s, designed specifically for the countryside. It has only two seats, but offers big cargo capacity and the option to install a roof rack!
-> 使用喷漆枪来改变它的颜色！
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4405,7 +4405,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_black` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4418,7 +4418,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_blue` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4431,7 +4431,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_brown` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4444,7 +4444,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_cherry_red` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4457,7 +4457,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_copper` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4470,7 +4470,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_cyan` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4483,7 +4483,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_emerald` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4496,7 +4496,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_gray` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4509,7 +4509,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_green` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4522,7 +4522,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_khaki` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4535,7 +4535,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_marine` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4548,7 +4548,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_olive` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4561,7 +4561,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_purple` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4574,7 +4574,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_red` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4587,7 +4587,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_tan` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4600,7 +4600,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_white` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4613,7 +4613,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_yellow` · Stack 1
 
-> 哈比是一款紧凑型货运卡车，能运汽车、冷冻食品和各种杂物。如果需要，它甚至还能拖上一整辆半挂车！
+> Harpy was developed as a compact cargo transport. It can transport a car, frozen groceries and stuff. But if you really need it, it will even pull a whole trailer!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4626,7 +4626,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_blue` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4639,7 +4639,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_jadegreen` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4652,7 +4652,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_lightblue` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4665,7 +4665,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_pink` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4678,7 +4678,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_purple` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4691,8 +4691,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_red` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
-> 使用喷漆枪来改变它的颜色！
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -4705,7 +4705,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_salmon` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4718,7 +4718,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_seagreen` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4731,7 +4731,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_white` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4744,7 +4744,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_black` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4757,7 +4757,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_black_red` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4770,7 +4770,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_blue` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4783,7 +4783,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_brown` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4796,7 +4796,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_cherry_red` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4809,7 +4809,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_copper` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4822,7 +4822,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_cyan` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4835,7 +4835,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_emerald` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4848,7 +4848,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_gray` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4861,7 +4861,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_green` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4874,7 +4874,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_khaki` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4887,7 +4887,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_marine` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4900,7 +4900,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_olive` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4913,7 +4913,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_purple` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4926,7 +4926,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_red` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4939,7 +4939,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_tan` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4952,7 +4952,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_white` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4965,7 +4965,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.horizon_yellow` · Stack 1
 
-> 地平线，宛如一场伟大冒险的新起点。找条长长的公路，潇洒地朝着落日一路驶去。
+> Horizon, like a new beginning to a great adventure. Get on a nice long highway and drive into the sunset like a true badass.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4978,7 +4978,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_jadegreenstripe` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -4991,7 +4991,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_black` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5004,7 +5004,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_blue` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5017,7 +5017,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_brown` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5030,7 +5030,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_cherry_red` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5043,7 +5043,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_copper` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5056,7 +5056,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_cyan` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5069,7 +5069,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_emerald` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5082,7 +5082,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_fire_chief` · Stack 1
 
-> 如果火势蔓延到了荒野，就开上卫士消防指挥车，追过去吧！
+> In case your fire is escaping off-road, catch 'em with the Keeper Fire Command Vehicle!
 > ⚒ Scrappable
 
 - **How to get**
@@ -5095,7 +5095,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_gray` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5108,7 +5108,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_green` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5121,7 +5121,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_khaki` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5134,7 +5134,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_marine` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5147,7 +5147,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_olive` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5160,7 +5160,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_police_black` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5173,7 +5173,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_police_blue` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5186,7 +5186,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_police_green` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5199,7 +5199,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_purple` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5212,7 +5212,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_red` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5225,7 +5225,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_tan` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5238,7 +5238,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_white` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5251,7 +5251,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_yellow` · Stack 1
 
-> Belroft懂你的需求：一辆兼顾座驾、卧室、客厅和移动仓库的车。卫士正是如此。
+> Belroft knows exactly what you need. A vehicle which will be your car, bedroom, living room and portable storage all in one. The Keeper is just that.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5277,7 +5277,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_lime` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5290,7 +5290,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_limestripe` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5303,7 +5303,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_black` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5316,7 +5316,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_blue` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5329,7 +5329,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_desertglow` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5342,7 +5342,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_jadegreen` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5355,7 +5355,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_joepeach` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5368,7 +5368,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_lightblue` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5381,7 +5381,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_maroon` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5394,7 +5394,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_mint` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5407,7 +5407,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_pink` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5420,7 +5420,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_police` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5433,7 +5433,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_purple` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5446,8 +5446,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_red` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
-> 使用喷漆枪来改变它的颜色！
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -5460,7 +5460,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_royal` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5473,7 +5473,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_salmon` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5486,7 +5486,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_seagreen` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5499,7 +5499,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_white` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5512,7 +5512,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_yellow` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5525,8 +5525,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mc172_bamboo` · Stack 1
 
-> 塞斯纳172并不花哨，但廉价而坚固的机体非常适合任何野外基地。高置机翼与良好的功重比让它成为一款相当全面的入门飞机。
-> 咕咕嘎嘎，测试测试，呜嘎布嘎
+> The MC-172 is not fancy, but its cheap and sturdy airframe is at home on any rural Minecraft base.  High wings and a good power-to-weight ratio make this a good all-around starter.
+> Goo-ga-ga, test, moo-ga-buga
 > ⚒ Scrappable
 
 - **How to get**
@@ -5539,7 +5539,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mc172_cherry` · Stack 1
 
-> 塞斯纳172并不花哨，但廉价而坚固的机体非常适合任何野外基地。高置机翼与良好的功重比让它成为一款相当全面的入门飞机。
+> The MC-172 is not fancy, but its cheap and sturdy airframe is at home on any rural Minecraft base.  High wings and a good power-to-weight ratio make this a good all-around starter.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5552,7 +5552,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mc172_crimson` · Stack 1
 
-> 塞斯纳172并不花哨，但廉价而坚固的机体非常适合任何野外基地。高置机翼与良好的功重比让它成为一款相当全面的入门飞机。
+> The MC-172 is not fancy, but its cheap and sturdy airframe is at home on any rural Minecraft base.  High wings and a good power-to-weight ratio make this a good all-around starter.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5565,7 +5565,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mc172_mangrove` · Stack 1
 
-> 塞斯纳172并不花哨，但廉价而坚固的机体非常适合任何野外基地。高置机翼与良好的功重比让它成为一款相当全面的入门飞机。
+> The MC-172 is not fancy, but its cheap and sturdy airframe is at home on any rural Minecraft base.  High wings and a good power-to-weight ratio make this a good all-around starter.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5578,7 +5578,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_beige` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5591,7 +5591,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_black` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5604,7 +5604,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_blue` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5617,7 +5617,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_brown` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5630,7 +5630,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_extravagant` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5643,7 +5643,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_gray` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5656,7 +5656,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_green` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5669,7 +5669,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_maroon` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5682,7 +5682,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_olive` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5695,7 +5695,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_police` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5708,7 +5708,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_police2` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5721,7 +5721,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_red` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5734,7 +5734,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_salmon` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5747,7 +5747,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_seagreen` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5760,7 +5760,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_silver` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5773,7 +5773,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_white` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5786,7 +5786,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.merc230_yellow` · Stack 1
 
-> 梅赛德斯230CE是一款很有格调的双门轿跑车，在侦察兵的实用性与野马的速度之间取得了不错的平衡。自动变速箱带来平顺的驾驶体验，后备箱也很适合装些货物……只要别理会里面传来的闷声惨叫。
+> The Mercedes 230CE is a coupe with class, creating a good middle ground between the Scouts utility and the Mustangs Speed. Its automatic transmission makes for a smooth driving experience and the trunk is perfect for some cargo... Just ignore the muffled screams.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5799,7 +5799,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_mint` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5812,7 +5812,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_netherite` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5825,7 +5825,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_black` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5838,7 +5838,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_blue` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5851,7 +5851,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_brown` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5864,7 +5864,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_cherry_red` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5877,7 +5877,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_copper` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5890,7 +5890,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_cyan` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5903,7 +5903,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_emerald` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5916,7 +5916,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_gray` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5929,7 +5929,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_green` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5942,7 +5942,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_police_black` · Stack 1
 
-> 如果你的城市缺油又缺备用轮胎，不妨给当地警局配上这些小家伙！它们虽然跑得不算快，却能穿行于各种街道。
+> If you're city happens to run out of fuel or spare wheels, consider populating your local police station with these bad boys! While they are not the fastest, they sure will fit on any street.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5955,7 +5955,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_police_blue` · Stack 1
 
-> 如果你的城市缺油又缺备用轮胎，不妨给当地警局配上这些小家伙！它们虽然跑得不算快，却能穿行于各种街道。
+> If you're city happens to run out of fuel or spare wheels, consider populating your local police station with these bad boys! While they are not the fastest, they sure will fit on any street.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5968,7 +5968,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_police_green` · Stack 1
 
-> 如果你的城市缺油又缺备用轮胎，不妨给当地警局配上这些小家伙！它们虽然跑得不算快，却能穿行于各种街道。
+> If you're city happens to run out of fuel or spare wheels, consider populating your local police station with these bad boys! While they are not the fastest, they sure will fit on any street.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5981,7 +5981,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_purple` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -5994,7 +5994,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_red` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6007,7 +6007,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_tan` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6020,7 +6020,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_white` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6033,7 +6033,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_white_sport` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6046,7 +6046,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.nugget_yellow` · Stack 1
 
-> 金粒是为了应对又一次燃料危机而生的。不过看来当时轮胎生产也出现了危机……它比普通汽车便宜得多，日常代步也依然可靠。只是记得勤加油。
+> Nugget was made to fight another fuel crisis. And wheel production crisis too, apparently... It is much cheaper than regular cars, but is good a daily driver nonetheless! Just remember to refuel often.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6086,7 +6086,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_andesite` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6099,7 +6099,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_black` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6112,7 +6112,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_blue` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6125,7 +6125,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_brown` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6138,7 +6138,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_cherry_red` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6151,7 +6151,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_copper` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6164,7 +6164,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_cyan` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6177,7 +6177,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_dandelion` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6190,7 +6190,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_emerald` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6203,7 +6203,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_gray` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6216,7 +6216,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_green` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6229,7 +6229,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_khaki` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6242,7 +6242,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_marine` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6255,7 +6255,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_morning_grass` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6268,7 +6268,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_olive` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6281,7 +6281,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_purple` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6294,7 +6294,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_red` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6307,7 +6307,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_sea_breeze` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6320,7 +6320,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_sunrise` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6333,7 +6333,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_tan` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6346,7 +6346,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_white` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6359,7 +6359,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.paragon_yellow` · Stack 1
 
-> Belroft波兰分部的一大贡献，就是造出了楷模客车。在那之前，我们只好拿探险者厢式车当公交车用。
+> Belroft Polska made a great contribution by creating the Paragon bus. Before that we had to resort to Adventures as public buses.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6399,7 +6399,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_purple` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6412,7 +6412,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzl37los` · Stack 1
 
-> PZL.37 麋鹿是OCP的专用双发轰炸机。它一次最多可携带 8 枚炸弹，把瞄准范围内的一切炸个稀烂。你甚至还能在机身中央加装额外炸弹挂架以携带更多炸弹！机上的三挺机枪可从各个方向保护机体免受敌机攻击，不过你需要额外乘员来操作它们……如果你打算“调整”村民人口（以及砍价），PZL.37 麋鹿是最佳选择。
+> The PZL.37 Los is the dedicated twin-engined bomber of OCP. It can carry up to 8 bombs at once, bringing devastation upon anything in its sights. You can even install additional racks in the center of the plane for extra bombs! Three onboard machine-guns protect its hull from enemy aircraft at every angle, although you'll need a crew to operate those... The PZL.37 Los is the best choice if you're looking to 'adjust' villager population (and prices).
 > ⚒ Scrappable
 
 - **How to get**
@@ -6425,7 +6425,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzl37los_arctic` · Stack 1
 
-> PZL.37 麋鹿是OCP的专用双发轰炸机。它一次最多可携带 8 枚炸弹，把瞄准范围内的一切炸个稀烂。你甚至还能在机身中央加装额外炸弹挂架以携带更多炸弹！机上的三挺机枪可从各个方向保护机体免受敌机攻击，不过你需要额外乘员来操作它们……如果你打算“调整”村民人口（以及砍价），PZL.37 麋鹿是最佳选择。
+> The PZL.37 Los is the dedicated twin-engined bomber of OCP. It can carry up to 8 bombs at once, bringing devastation upon anything in its sights. You can even install additional racks in the center of the plane for extra bombs! Three onboard machine-guns protect its hull from enemy aircraft at every angle, although you'll need a crew to operate those... The PZL.37 Los is the best choice if you're looking to 'adjust' villager population (and prices).
 > ⚒ Scrappable
 
 - **How to get**
@@ -6438,7 +6438,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzl37los_brown` · Stack 1
 
-> PZL.37 麋鹿是OCP的专用双发轰炸机。它一次最多可携带 8 枚炸弹，把瞄准范围内的一切炸个稀烂。你甚至还能在机身中央加装额外炸弹挂架以携带更多炸弹！机上的三挺机枪可从各个方向保护机体免受敌机攻击，不过你需要额外乘员来操作它们……如果你打算“调整”村民人口（以及砍价），PZL.37 麋鹿是最佳选择。
+> The PZL.37 Los is the dedicated twin-engined bomber of OCP. It can carry up to 8 bombs at once, bringing devastation upon anything in its sights. You can even install additional racks in the center of the plane for extra bombs! Three onboard machine-guns protect its hull from enemy aircraft at every angle, although you'll need a crew to operate those... The PZL.37 Los is the best choice if you're looking to 'adjust' villager population (and prices).
 > ⚒ Scrappable
 
 - **How to get**
@@ -6451,7 +6451,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzl37los_green` · Stack 1
 
-> PZL.37 麋鹿是OCP的专用双发轰炸机。它一次最多可携带 8 枚炸弹，把瞄准范围内的一切炸个稀烂。你甚至还能在机身中央加装额外炸弹挂架以携带更多炸弹！机上的三挺机枪可从各个方向保护机体免受敌机攻击，不过你需要额外乘员来操作它们……如果你打算“调整”村民人口（以及砍价），PZL.37 麋鹿是最佳选择。
+> The PZL.37 Los is the dedicated twin-engined bomber of OCP. It can carry up to 8 bombs at once, bringing devastation upon anything in its sights. You can even install additional racks in the center of the plane for extra bombs! Three onboard machine-guns protect its hull from enemy aircraft at every angle, although you'll need a crew to operate those... The PZL.37 Los is the best choice if you're looking to 'adjust' villager population (and prices).
 > ⚒ Scrappable
 
 - **How to get**
@@ -6464,7 +6464,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzl37los_tan` · Stack 1
 
-> PZL.37 麋鹿是OCP的专用双发轰炸机。它一次最多可携带 8 枚炸弹，把瞄准范围内的一切炸个稀烂。你甚至还能在机身中央加装额外炸弹挂架以携带更多炸弹！机上的三挺机枪可从各个方向保护机体免受敌机攻击，不过你需要额外乘员来操作它们……如果你打算“调整”村民人口（以及砍价），PZL.37 麋鹿是最佳选择。
+> The PZL.37 Los is the dedicated twin-engined bomber of OCP. It can carry up to 8 bombs at once, bringing devastation upon anything in its sights. You can even install additional racks in the center of the plane for extra bombs! Three onboard machine-guns protect its hull from enemy aircraft at every angle, although you'll need a crew to operate those... The PZL.37 Los is the best choice if you're looking to 'adjust' villager population (and prices).
 > ⚒ Scrappable
 
 - **How to get**
@@ -6477,7 +6477,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzlp11` · Stack 1
 
-> PZL P11.c 是一款血统纯正的战斗机。其肩置翼单翼布局为飞行员提供了极佳的天地视野，同时也让 PZL P11.c 比同时代的双翼战斗机快得多。
+> The PZL P11.c is a born and bred fighter aircraft. Its shoulder wing monoplane configuration provides the pilot with exceptional visibility of the sky and ground, and makes the PZL P11.c much faster than it's biplane fighter counterparts.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6490,7 +6490,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzlp11_brown` · Stack 1
 
-> PZL P11.c 是一款血统纯正的战斗机。其肩置翼单翼布局为飞行员提供了极佳的天地视野，同时也让 PZL P11.c 比同时代的双翼战斗机快得多。
+> The PZL P11.c is a born and bred fighter aircraft. Its shoulder wing monoplane configuration provides the pilot with exceptional visibility of the sky and ground, and makes the PZL P11.c much faster than it's biplane fighter counterparts.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6503,7 +6503,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzlp11_green` · Stack 1
 
-> PZL P11.c 是一款血统纯正的战斗机。其肩置翼单翼布局为飞行员提供了极佳的天地视野，同时也让 PZL P11.c 比同时代的双翼战斗机快得多。
+> The PZL P11.c is a born and bred fighter aircraft. Its shoulder wing monoplane configuration provides the pilot with exceptional visibility of the sky and ground, and makes the PZL P11.c much faster than it's biplane fighter counterparts.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6516,7 +6516,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pzlp11_tan` · Stack 1
 
-> PZL P11.c 是一款血统纯正的战斗机。其肩置翼单翼布局为飞行员提供了极佳的天地视野，同时也让 PZL P11.c 比同时代的双翼战斗机快得多。
+> The PZL P11.c is a born and bred fighter aircraft. Its shoulder wing monoplane configuration provides the pilot with exceptional visibility of the sky and ground, and makes the PZL P11.c much faster than it's biplane fighter counterparts.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6529,7 +6529,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.quad_gray` · Stack 1
 
-> 四轮全地形车是一款小型全地形车，为一名骑手和少量货物而设计。由于体积小巧，它无需组装。往地上一放，就能直接骑走！
+> The Quad is a small all terrain vehicle, designed for one rider and a small amount of cargo. Due to its small size, it does not require assembly. Pop it down and ride away!
 > ⚒ Scrappable
 
 - **How to get**
@@ -6542,7 +6542,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.quad_green` · Stack 1
 
-> 四轮全地形车是一款小型全地形车，为一名骑手和少量货物而设计。由于体积小巧，它无需组装。往地上一放，就能直接骑走！
+> The Quad is a small all terrain vehicle, designed for one rider and a small amount of cargo. Due to its small size, it does not require assembly. Pop it down and ride away!
 > ⚒ Scrappable
 
 - **How to get**
@@ -6555,7 +6555,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.quad_olive` · Stack 1
 
-> 四轮全地形车是一款小型全地形车，为一名骑手和少量货物而设计。由于体积小巧，它无需组装。往地上一放，就能直接骑走！
+> The Quad is a small all terrain vehicle, designed for one rider and a small amount of cargo. Due to its small size, it does not require assembly. Pop it down and ride away!
 > ⚒ Scrappable
 
 - **How to get**
@@ -6568,7 +6568,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.quad_orange` · Stack 1
 
-> 四轮全地形车是一款小型全地形车，为一名骑手和少量货物而设计。由于体积小巧，它无需组装。往地上一放，就能直接骑走！
+> The Quad is a small all terrain vehicle, designed for one rider and a small amount of cargo. Due to its small size, it does not require assembly. Pop it down and ride away!
 > ⚒ Scrappable
 
 - **How to get**
@@ -6581,7 +6581,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.quad_red` · Stack 1
 
-> 四轮全地形车是一款小型全地形车，为一名骑手和少量货物而设计。由于体积小巧，它无需组装。往地上一放，就能直接骑走！
+> The Quad is a small all terrain vehicle, designed for one rider and a small amount of cargo. Due to its small size, it does not require assembly. Pop it down and ride away!
 > ⚒ Scrappable
 
 - **How to get**
@@ -6594,7 +6594,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.quad_tan` · Stack 1
 
-> 四轮全地形车是一款小型全地形车，为一名骑手和少量货物而设计。由于体积小巧，它无需组装。往地上一放，就能直接骑走！
+> The Quad is a small all terrain vehicle, designed for one rider and a small amount of cargo. Due to its small size, it does not require assembly. Pop it down and ride away!
 > ⚒ Scrappable
 
 - **How to get**
@@ -6607,7 +6607,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.quad_white` · Stack 1
 
-> 四轮全地形车是一款小型全地形车，为一名骑手和少量货物而设计。由于体积小巧，它无需组装。往地上一放，就能直接骑走！
+> The Quad is a small all terrain vehicle, designed for one rider and a small amount of cargo. Due to its small size, it does not require assembly. Pop it down and ride away!
 > ⚒ Scrappable
 
 - **How to get**
@@ -6620,7 +6620,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.quad_yellow` · Stack 1
 
-> 四轮全地形车是一款小型全地形车，为一名骑手和少量货物而设计。由于体积小巧，它无需组装。往地上一放，就能直接骑走！
+> The Quad is a small all terrain vehicle, designed for one rider and a small amount of cargo. Due to its small size, it does not require assembly. Pop it down and ride away!
 > ⚒ Scrappable
 
 - **How to get**
@@ -6646,7 +6646,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_redstripe` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6672,7 +6672,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_salmonstripe` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6685,7 +6685,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_black` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6698,7 +6698,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_blue` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6711,7 +6711,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_brown` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6724,7 +6724,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_gold` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6737,7 +6737,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_gray` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6750,7 +6750,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_maroon` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6763,7 +6763,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_olive` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6776,7 +6776,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_orange` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6789,7 +6789,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_red` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6802,7 +6802,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_seagreen` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6815,7 +6815,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_tan` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6828,7 +6828,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_white` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6841,7 +6841,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_yellow` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6854,7 +6854,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scout_yellowwhite` · Stack 1
 
-> 美国万国联合收割机-侦察兵是一款于 1961—1980 年生产的双门越野 SUV。本车为侦察兵 II，生产于1971—1980年，可乘坐两人，后部还留有载货空间。
+> The International Harvester Scout is an offroad two door SUV made from 1961-1980. This SUV, the Scout II, was produced from 1971-1980. It seats two, with area for cargo in the back.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6867,7 +6867,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_seagreenstripe` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -6880,7 +6880,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_black` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6893,7 +6893,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_blue` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6906,7 +6906,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_cherry_red` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6919,7 +6919,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_copper` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6932,7 +6932,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_green` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6945,7 +6945,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_khaki` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6958,7 +6958,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_marine` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6971,7 +6971,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_olive` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6984,7 +6984,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_purple` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -6997,7 +6997,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_red` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -7010,7 +7010,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_white` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -7023,7 +7023,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.silver_yellow` · Stack 1
 
-> 夏日里骑着爱车悠闲兜风，还有比这更惬意的吗？雪银就是你的不二之选。（感谢MrSilverhand 提供灵感 <3）
+> Nothing better than a chill summer ride on a good bike. Silver is your definite choice. (TY MrSilverhand for inspiration <3)
 > ⚒ Scrappable
 
 - **How to get**
@@ -7036,7 +7036,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_blackorange` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7049,7 +7049,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_blackred` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7062,7 +7062,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_blackyellow` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7075,7 +7075,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_blue` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7088,7 +7088,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_bluered` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7101,7 +7101,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_bluestripe` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7114,7 +7114,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_brown` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7127,8 +7127,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_butter` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
-> 它还散发着过期黄油的臭味。恶心！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
+> It also smells of out-of-date butter. Disgusting!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7141,7 +7141,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_coffee` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7154,7 +7154,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_green` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7167,7 +7167,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_red` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7180,7 +7180,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skyhawk_red2` · Stack 1
 
-> 天鹰是MC-172的后继机型，更舒适、更快速，也没那么容易扎你一身木刺，同时仍和它的木制前辈一样灵活易飞。为你的飞行旅程开启完美续篇！
+> The Skyhawk is the MC-172s successor, being more comfortable, faster and less splinter inducing, all whilst being just as maneuverable and easy to fly as its wooden counterpart. A perfect sequel to your flight journey!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7193,7 +7193,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_black` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7206,7 +7206,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_black_red` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7219,7 +7219,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_blue` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7232,7 +7232,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_brown` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7245,7 +7245,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_cherry_red` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7258,7 +7258,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_copper` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7271,7 +7271,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_coral` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7284,7 +7284,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_cyan` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7297,7 +7297,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_emerald` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7310,7 +7310,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_gray` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7323,7 +7323,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_green` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7336,7 +7336,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_khaki` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7349,7 +7349,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_marine` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7362,7 +7362,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_olive` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7375,7 +7375,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_phantom` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7388,7 +7388,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_purple` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7401,8 +7401,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_purple_black` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
-> 应Laura Darkez要求设计的颜色款式。
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
+> shouldLaura DarkezColour style for design.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7415,7 +7415,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_red` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7428,7 +7428,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_tan` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7441,7 +7441,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_white` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7454,7 +7454,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.starfish_yellow` · Stack 1
 
-> 这艘船兼顾了优雅与实用。开着它带全家去度假，能把整间屋子装在船上！
+> This boat proves that elegancy and utility can be found in the same thing. With this boat you can take your family on vacation, and get your entire house in that boat too!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7467,8 +7467,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_beige` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
-> 使用喷漆枪来改变它的颜色！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7481,7 +7481,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_black` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7494,7 +7494,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_blue` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7507,7 +7507,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_brown` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7520,7 +7520,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_gray` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7533,7 +7533,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_green` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7546,7 +7546,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_maroon` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7559,7 +7559,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_olive` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7572,7 +7572,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_red` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7585,7 +7585,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_salmon` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7598,7 +7598,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_seagreen` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7611,7 +7611,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_silver` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7624,7 +7624,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_white` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7637,7 +7637,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.stationmerc_yellow` · Stack 1
 
-> 梅赛德斯旅行车是一辆实用巡航车，牺牲了轿跑车的一些速度，换来了实用性。超长的后车厢可以装载大量旅途货物。如果仍然不够，还能拆掉后排座椅获得额外空间。载具后面甚至能装一个油桶或辅助油箱，用来储存更多燃油！
+> The Mercedes station wagon is a practical cruiser, trading some of the coupe’s speed for utility. The long rear bay can hold plenty of cargo for the road. If thats not enough, remove the rear seats for extra room. It’ll even take a barrel or auxiliary tanks in the back for extra fuel!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7650,7 +7650,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_black` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7663,7 +7663,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_blue` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7676,7 +7676,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_brown` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7689,7 +7689,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_cherry_red` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7702,7 +7702,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_copper` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7715,7 +7715,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_cyan` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7728,7 +7728,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_emerald` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7741,7 +7741,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_gray` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7754,7 +7754,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_green` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7767,7 +7767,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_khaki` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7780,7 +7780,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_marine` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7793,7 +7793,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_olive` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7806,7 +7806,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_purple` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7819,7 +7819,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_red` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7832,7 +7832,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_tan` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7845,7 +7845,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_white` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7858,7 +7858,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_yellow` · Stack 1
 
-> 声名狼藉的传奇级车型。落日最初是辆实用型皮卡，后来却成了黑帮们的标志性座驾。它和地平线是近亲，在黑帮界也一样。
+> The infamous legend. Built as a utility vehicle, but remembered as an iconic gangster ride. Very close relative to the Horizon. In gangster world too.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7871,7 +7871,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.luxorama_taxi` · Stack 1
 
-> 华览号是一款50年代的经典美国豪华轿车，外观令人惊叹，专为平稳巡航打造。车内可舒适容纳四人，后备箱还有空间放置一些货物。虽不是路上最快的车，但论登场派头，没几辆车能比。
+> The Luxorama is a classic 50s American luxury sedan built for smooth cruising and dazzling looks. Seats four in comfort with room for some cargo in the trunk. Not the fastest on the road, but few rides make an entrance like this one.
 > ⚒ Scrappable
 
 - **How to get**
@@ -7884,7 +7884,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_cars` · Stack 1
 
-> 如果你不想一辆一辆手动转移车，就试试这个吧。注意：必须把汽车沿坡板开上半挂车，才能连接固定。
+> In case you don't want to transport cars one by one. NOTE: You need to DRIVE the cars up the ramp ONTO the trailer to attach them.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×12, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×24, [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×6, ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×12, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×12, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×32, [Redstone Lamp](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone-lamp) ×2
@@ -7895,7 +7895,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_black` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7908,7 +7908,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_blue` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7921,7 +7921,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_brown` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7934,7 +7934,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_cherry_red` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7947,7 +7947,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_copper` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7960,7 +7960,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_cyan` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7973,7 +7973,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_emerald` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7986,7 +7986,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_gray` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -7999,7 +7999,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_green` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8012,7 +8012,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_khaki` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8025,7 +8025,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_marine` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8038,7 +8038,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_olive` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8051,7 +8051,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_purple` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8064,7 +8064,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_red` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8077,7 +8077,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_tan` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8090,7 +8090,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_white` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8103,7 +8103,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_dry_van_yellow` · Stack 1
 
-> 适合运输怕潮怕晒的货物，以及秘密运输某些……神秘小货物。用扳手把你的公司名称写上去吧！
+> A perfect solution for goods allegric to moisture or sun... or in case you want to secretly haul some... peculiar cargo. Use wrench to put your business name on it!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8116,7 +8116,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_black` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8129,7 +8129,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_blue` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8142,7 +8142,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_brown` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8155,7 +8155,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_cherry_red` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8168,7 +8168,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_copper` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8181,7 +8181,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_cyan` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8194,7 +8194,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_emerald` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8207,7 +8207,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_gray` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8220,7 +8220,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_green` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8233,7 +8233,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_khaki` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8246,7 +8246,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_marine` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8259,7 +8259,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_olive` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8272,7 +8272,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_purple` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8285,7 +8285,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_red` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8298,7 +8298,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_tan` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8311,7 +8311,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_white` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8324,7 +8324,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_tanker_yellow` · Stack 1
 
-> 标准的罐式半挂车。工业润滑油怎么会嫌多呢 ;P
+> Standard tanker trailer. There no such thing as enough industrial lubricant ;P
 > ⚒ Scrappable
 
 - **How to get**
@@ -8337,7 +8337,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.trailer_trucks` · Stack 1
 
-> 一辆卡车……拉着其他卡车……让它们再去……拉卡车，何等的效率！
+> A truck... pulling trucks... so they can... pull trucks... Now that's efficiency!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×12, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×20, [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×6, ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×12, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×12, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×32, [Recoil Spring](11%20Materials%20and%20misc.md#k-createbigcannons-recoil-spring) ×12, [Redstone Lamp](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone-lamp) ×2
@@ -8348,7 +8348,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.trimotor_black` · Stack 1
 
-> 福特三发虽然古老，却非常可靠。巨大的翼展能为短距起飞提供充足升力，即使其中一台发动机失效，也仍足以维持飞行。它可容纳12名乘客或若干货箱，非常适合那些更看重可靠性（而非时间）的长途飞行。
+> The Ford Trimotor is an old, yet trustworthy aircraft.  Its large wingspan provides ample lift for short takeoffs, as well as enough to maintain flight with one engine out.  With room for 12 passengers or crates, it's a great choice for long-haul flights where reliability (but not time) is of the essence.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8361,7 +8361,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.trimotor_blue` · Stack 1
 
-> 福特三发虽然古老，却非常可靠。巨大的翼展能为短距起飞提供充足升力，即使其中一台发动机失效，也仍足以维持飞行。它可容纳12名乘客或若干货箱，非常适合那些更看重可靠性（而非时间）的长途飞行。
+> The Ford Trimotor is an old, yet trustworthy aircraft.  Its large wingspan provides ample lift for short takeoffs, as well as enough to maintain flight with one engine out.  With room for 12 passengers or crates, it's a great choice for long-haul flights where reliability (but not time) is of the essence.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8374,7 +8374,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.trimotor_red` · Stack 1
 
-> 福特三发虽然古老，却非常可靠。巨大的翼展能为短距起飞提供充足升力，即使其中一台发动机失效，也仍足以维持飞行。它可容纳12名乘客或若干货箱，非常适合那些更看重可靠性（而非时间）的长途飞行。
+> The Ford Trimotor is an old, yet trustworthy aircraft.  Its large wingspan provides ample lift for short takeoffs, as well as enough to maintain flight with one engine out.  With room for 12 passengers or crates, it's a great choice for long-haul flights where reliability (but not time) is of the essence.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8387,7 +8387,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.trimotor_white` · Stack 1
 
-> 福特三发虽然古老，却非常可靠。巨大的翼展能为短距起飞提供充足升力，即使其中一台发动机失效，也仍足以维持飞行。它可容纳12名乘客或若干货箱，非常适合那些更看重可靠性（而非时间）的长途飞行。
+> The Ford Trimotor is an old, yet trustworthy aircraft.  Its large wingspan provides ample lift for short takeoffs, as well as enough to maintain flight with one engine out.  With room for 12 passengers or crates, it's a great choice for long-haul flights where reliability (but not time) is of the essence.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8400,7 +8400,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_black` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8413,7 +8413,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_blue` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8426,7 +8426,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_brown` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8439,7 +8439,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_cherry_red` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8452,7 +8452,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_copper` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8465,7 +8465,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_cyan` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8478,7 +8478,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_emerald` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8491,7 +8491,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_gray` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8504,7 +8504,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_green` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8517,7 +8517,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_khaki` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8530,7 +8530,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_marine` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8543,7 +8543,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_olive` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8556,7 +8556,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_purple` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8569,7 +8569,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_red` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8582,7 +8582,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_tan` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8595,7 +8595,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_white` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8608,7 +8608,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.voyager_yellow` · Stack 1
 
-> 多数人换了小车，也有人例外。对喜欢越野旅行的人来说，旅行者就是豪华之选。
+> Most of us doesn't mean all. The voyager was a piece of luxury for those who fancy a good off-road trip.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8621,7 +8621,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_blackred` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8634,7 +8634,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_blackyellow` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8647,7 +8647,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_blue` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8660,7 +8660,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_bluestripe` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8673,7 +8673,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_cow` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8686,7 +8686,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_gray` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8699,7 +8699,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_green` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8712,7 +8712,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_orange` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8725,7 +8725,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_police` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8738,7 +8738,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_red` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8751,7 +8751,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_redsnail` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8764,7 +8764,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_redyellow` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8777,7 +8777,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_seagreen` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8790,7 +8790,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_white` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8803,7 +8803,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_winged` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8816,7 +8816,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.vulcanair_yellow` · Stack 1
 
-> 火神是一款用途广泛的六座、双发动机、高翼单翼飞机。宽敞的机舱能够装载大量货物或乘客，还可加装副油箱，甚至配备机载摄像机执行空中监视任务！
+> The Vulcanair is a versitile six-seat, twin-engined, high-wing monoplane aircraft. Its spacious hull can be fitted with plenty of cargo or passagners. It can equip additional fuel tanks or even an onboard camera for aerial surveillence!
 > ⚒ Scrappable
 
 - **How to get**
@@ -8855,7 +8855,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_yellow` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8868,7 +8868,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.highwayman_yellowstripe` · Stack 1
 
-> 公路劫匪是一款标志性的美国跑车，采用轻量化玻璃纤维车身，双座布局，搭载强劲的V8发动机。后备箱空间不大，刚好能放一个备胎。
+> The Highwayman is an iconic American sports car with a lightweight fiberglass body, two seats and a powerful V8 motor. There's not much space in the trunk, just enough for a spare tire.
 > ⚒ Scrappable
 
 - **How to get**
@@ -8951,14 +8951,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.basicbomb` · Stack 1
 
-> 一枚以TNT为装药的基础250kg炸弹。它会随重力落向地面，因此建议在敌人上方投放。对固定防御工事尤其有效。
-> 爆炸弹
-> 燃烧弹
-> 穿甲弹
-> 口径（mm）：250.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：500.0
-> 数量：1
+> A basic 250kg bomb using TNT as filler. Falls to the ground due to gravity, deployment above the enemy is advised. Especially effective against stationary fortifications.
+> Explosive
+> Incendiary
+> Armor-piercing
+> Caliber (mm): 250.0
+> Case length (mm): 0.0
+> Penetration (mm): 500.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Fuzeimpact](10%20Vehicles.md#k-mts-mtsofficialpack-fuzeimpact) ×1, [TNT](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-tnt) ×1, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×6
@@ -8969,14 +8969,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bomblet` · Stack 32
 
-> 小型炸弹是标准航空炸弹的廉价小型替代品。它只有区区25kg，单枚威力不算大；但挂满一整架之后，你就能把敌人地毯式轰炸到灰飞烟灭！
-> 爆炸弹
-> 燃烧弹
-> 穿甲弹
-> 口径（mm）：114.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：25.0
-> 数量：1
+> The Bomblet is a small and cheap alternative to the standard bomb. Weighing mere 25kg, its not capable to do much on its own, but with a full load of these bad boys, you can carpet bomb the enemy into oblivion!
+> Explosive
+> Incendiary
+> Armor-piercing
+> Caliber (mm): 114.0
+> Case length (mm): 0.0
+> Penetration (mm): 25.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Fuzeimpact](10%20Vehicles.md#k-mts-mtsofficialpack-fuzeimpact) ×1, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×1
@@ -8987,12 +8987,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bullet3700he` · Stack 4
 
-> 一发装有高爆弹丸的37mm炮弹。其爆炸威力非常适合“人群控制”或摧毁防御工事。
-> 爆炸弹
-> 口径（mm）：37.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：1
+> A 37mm round with a high explosive projectile. It explosive potential makes it perfect for crowd control or the demolition of fortifications.
+> Explosive
+> Caliber (mm): 37.0
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 1
 
 - **Crafting**: Create Sequenced Assembly: ![](../../../Images/deceasedcraft/icons/shell_casing_37mm.webp) [Shell Casing 37mm](11%20Materials%20and%20misc.md#k-deceasedcraft-shell-casing-37mm); steps Create Deploying (Deployer): add ![](../../../Images/createbigcannons/icons/powder_charge.webp) [Powder Charge](09%20Defenses.md#k-createbigcannons-powder-charge) → Create Deploying (Deployer): add ![](../../../Images/minecraft/icons/gunpowder.webp) [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) → Create Deploying (Deployer): add ![](../../../Images/forge/tags/ingots/lead.webp) [Lead Ingot](11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead) `#forge:ingots/lead` → Create Deploying (Deployer): add ![](../../../Images/mts/icons/mtsofficialpack.explosives.webp) [Explosives](10%20Vehicles.md#k-mts-mtsofficialpack-explosives) (transitional item ![](../../../Images/deceasedcraft/icons/incomplete_bullet3700he.webp) [Incomplete Bullet3700he](../Black%20Room.md#k-deceasedcraft-incomplete-bullet3700he), loops 1) 🆕
 - **How to get**
@@ -9006,12 +9006,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bullet3700he_mag` · Stack 1
 
-> 给防空炮一发一发装填太麻烦？那就往一个弹匣里塞六发！
-> 爆炸弹
-> 口径（mm）：37.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：6
+> Dont like loading individual shells into your AA? Have six of them in one magazine!
+> Explosive
+> Caliber (mm): 37.0
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 6
 > ⚒ Scrappable
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/mts/icons/mtsofficialpack.bullet3700he.webp) [Bullet3700he](10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700he) ×6 + ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` 🆕
@@ -9026,12 +9026,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bullet3700proxy` · Stack 4
 
-> 一种复杂的37mm炮弹，利用射频传感来判断与目标之间的距离。非常适合用于对抗那些体积小、难命中、速度又快的飞机！
-> 爆炸弹
-> 口径（mm）：37.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：1
+> A complex 37mm round, utilising radio frequency sensoring to determine its distance to the target. Excellent for defending against small, hard-to-hit, high velocity aircraft!
+> Explosive
+> Caliber (mm): 37.0
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 1
 
 - **Crafting**: Create Sequenced Assembly: ![](../../../Images/deceasedcraft/icons/shell_casing_37mm.webp) [Shell Casing 37mm](11%20Materials%20and%20misc.md#k-deceasedcraft-shell-casing-37mm); steps Create Deploying (Deployer): add ![](../../../Images/forge/tags/ingots/copper.webp) [Copper Ingot](11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) `#forge:ingots/copper` → Create Deploying (Deployer): add ![](../../../Images/minecraft/icons/gunpowder.webp) [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) → Create Deploying (Deployer): add ![](../../../Images/forge/tags/ingots/lead.webp) [Lead Ingot](11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead) `#forge:ingots/lead` (transitional item ![](../../../Images/deceasedcraft/icons/incomplete_bullet3700proxy.webp) [Incomplete Bullet3700proxy](../Black%20Room.md#k-deceasedcraft-incomplete-bullet3700proxy), loops 1) 🆕
 - **How to get**
@@ -9045,12 +9045,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bullet3700proxy_mag` · Stack 1
 
-> 给防空炮一发一发装填太麻烦？那就往一个弹匣里塞六发！
-> 爆炸弹
-> 口径（mm）：37.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：6
+> Dont like loading individual shells into your AA? Have six of them in one magazine!
+> Explosive
+> Caliber (mm): 37.0
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 6
 > ⚒ Scrappable
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/mts/icons/mtsofficialpack.bullet3700proxy.webp) [Bullet3700proxy](10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700proxy) ×6 + ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` 🆕
@@ -9065,12 +9065,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bullet3700solid` · Stack 4
 
-> 这发37mm炮弹采用带钢芯的普通实心铅弹体。它不会破坏地形，却能凭借纯粹的动能撕穿目标，对单一目标造成大量伤害。
-> 穿甲弹
-> 口径（mm）：37.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：80.0
-> 数量：1
+> This 37mm round has a basic solid lead projectile with a steel core. It doesnt damage the terrain but with its raw kinetic energy, it shreds through anything it hits, dealing massive single target damage.
+> Armor-piercing
+> Caliber (mm): 37.0
+> Case length (mm): 0.0
+> Penetration (mm): 80.0
+> Quantity: 1
 
 - **Crafting**: Create Sequenced Assembly: ![](../../../Images/deceasedcraft/icons/shell_casing_37mm.webp) [Shell Casing 37mm](11%20Materials%20and%20misc.md#k-deceasedcraft-shell-casing-37mm); steps Create Deploying (Deployer): add ![](../../../Images/forge/tags/ingots/lead.webp) [Lead Ingot](11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead) `#forge:ingots/lead` → Create Deploying (Deployer): add ![](../../../Images/minecraft/icons/gunpowder.webp) [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) → Create Deploying (Deployer): add ![](../../../Images/forge/tags/ingots/lead.webp) [Lead Ingot](11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-lead) `#forge:ingots/lead` (transitional item ![](../../../Images/deceasedcraft/icons/incomplete_bullet3700solid.webp) [Incomplete Bullet3700solid](../Black%20Room.md#k-deceasedcraft-incomplete-bullet3700solid), loops 1) 🆕
 - **How to get**
@@ -9085,11 +9085,11 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:mtsofficialpack.bullet3700solid_mag` · Stack 1
 
 > Im waiting for my GMC with a tanker bed full of baby oil.
-> 穿甲弹
-> 口径（mm）：37.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：80.0
-> 数量：6
+> Armor-piercing
+> Caliber (mm): 37.0
+> Case length (mm): 0.0
+> Penetration (mm): 80.0
+> Quantity: 6
 > ⚒ Scrappable
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/mts/icons/mtsofficialpack.bullet3700solid.webp) [Bullet3700solid](10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700solid) ×6 + ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` 🆕
@@ -9104,12 +9104,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bullet762` · Stack 1
 
-> 7.62mm是世界上最流行的弹药口径之一，以出色的停止作用闻名。这里直接给你 250 发！
-> 穿甲弹
-> 口径（mm）：7.62
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：50.0
-> 数量：250
+> The 7.62mm is one of the most popular rounds in the world, known for its superb stopping power. Here's 250 of them!
+> Armor-piercing
+> Caliber (mm): 7.62
+> Case length (mm): 0.0
+> Penetration (mm): 50.0
+> Quantity: 250
 
 - **Crafting**: Create Sequenced Assembly: ![](../../../Images/deceasedcraft/icons/bullet_casing_762x54.webp) [Bullet Casing 762x54](11%20Materials%20and%20misc.md#k-deceasedcraft-bullet-casing-762x54); steps Create Deploying (Deployer): add ![](../../../Images/forge/tags/storage_blocks/brass.webp) [Block of Brass](12%20Blocks%20and%20decoration/create.md#k-create-brass-block) `#forge:storage_blocks/brass` → Create Deploying (Deployer): add ![](../../../Images/quark/icons/gunpowder_sack.webp) [Gunpowder Sack](12%20Blocks%20and%20decoration/quark.md#k-quark-gunpowder-sack) → Create Deploying (Deployer): add ![](../../../Images/forge/tags/storage_blocks/lead.webp) [Block of Lead](12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-storage-lead) `#forge:storage_blocks/lead` (transitional item ![](../../../Images/deceasedcraft/icons/incomplete_bullet762.webp) [Incomplete Bullet762](../Black%20Room.md#k-deceasedcraft-incomplete-bullet762), loops 3) 🆕
 - **How to get**
@@ -9123,12 +9123,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bulletflare_blue`
 
-> 这种信号弹并不常见，装填了明亮燃烧的蓝色发光剂。
-> 燃烧弹
-> 口径（mm）：18.5
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：1
+> Such flares are not common and are filled with brightly lit blue luminescence.
+> Incendiary
+> Caliber (mm): 18.5
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Soul Sand](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-soul-sand) ×1, [Glowstone Dust](11%20Materials%20and%20misc.md#k-minecraft-glowstone-dust) ×1, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1
@@ -9139,12 +9139,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bulletflare_green`
 
-> 一发燃烧铜化合物、产生欢快绿色火焰的信号弹！很适合用来发“OK”信号。
-> 燃烧弹
-> 口径（mm）：18.5
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：1
+> A green flare that burns copper compounds. Great for signaling that everything is OK!
+> Incendiary
+> Caliber (mm): 18.5
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×1, [Glowstone Dust](11%20Materials%20and%20misc.md#k-minecraft-glowstone-dust) ×1, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1
@@ -9155,12 +9155,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bulletflare_rainbow`
 
-> 这发特殊信号弹加入了特殊化合物，使发射出去的焰火能够依次燃遍整个色谱！
-> 燃烧弹
-> 口径（mm）：18.5
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：1
+> Special compounds make this flare cycle through the entire color spectrum.
+> Incendiary
+> Caliber (mm): 18.5
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Magma Cream](11%20Materials%20and%20misc.md#k-minecraft-magma-cream) ×1, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, [Smallarmscartridge](10%20Vehicles.md#k-mts-mtsofficialpack-smallarmscartridge) ×1
@@ -9171,12 +9171,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bulletflare_red`
 
-> 标准的红色信号弹。从照亮夜空、标记特定区域到发出遇险信号，这种常见信号弹见证了各种场面。
-> 燃烧弹
-> 口径（mm）：18.5
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：1
+> A standard red flare for lighting the night sky, marking locations or signaling distress.
+> Incendiary
+> Caliber (mm): 18.5
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/dusts/redstone.webp) [Redstone Dust](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone) `#forge:dusts/redstone` ×1, [Glowstone Dust](11%20Materials%20and%20misc.md#k-minecraft-glowstone-dust) ×1, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1
@@ -9187,12 +9187,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bulletflare_white`
 
-> 一个铝制弹壳，装填以镁为基础的烟火药剂，可发出极其明亮的白光，持续时间最长可达1.5分钟。
-> 燃烧弹
-> 口径（mm）：18.5
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：1
+> An aluminum casing with a magnesium-based charge that produces a brilliant white light for up to 1.5 minutes.
+> Incendiary
+> Caliber (mm): 18.5
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, [Glowstone Dust](11%20Materials%20and%20misc.md#k-minecraft-glowstone-dust) ×2, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1
@@ -9203,12 +9203,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bulletflare_yellow`
 
-> 一发从锈迹斑斑的战斗机里偷来的黄色信号弹！它以前大概是什么对抗措施……偏偏又正好能塞进你的信号枪里！
-> 燃烧弹
-> 口径（mm）：18.5
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：1
+> A yellow flare swiped from a rusty fighter. Probably an old countermeasure. Somehow it fits your flare gun!
+> Incendiary
+> Caliber (mm): 18.5
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Glowstone Dust](11%20Materials%20and%20misc.md#k-minecraft-glowstone-dust) ×1, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1
@@ -9219,13 +9219,13 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bulletrocket` · Stack 2
 
-> 70mm折叠尾翼、无制导、固体燃油火箭弹，携带高爆战斗部。建议用于轻型防御工事和低速移动目标。小心操作。
-> 爆炸弹
-> 穿甲弹
-> 口径（mm）：70.0
-> 弹壳长度（mm）：2.0
-> 穿透力（mm）：300.0
-> 数量：1
+> 70mm folding-fin unguided solid fuel rockets, carrying a high-explosive warhead. Reccomended use against light fortifications and slow moving targets. Handle with care.
+> Explosive
+> Armor-piercing
+> Caliber (mm): 70.0
+> Case length (mm): 2.0
+> Penetration (mm): 300.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **Crafting**: Create Sequenced Assembly: ![](../../../Images/deceasedcraft/icons/shell_casing_70mm.webp) [Shell Casing 70mm](../Black%20Room.md#k-deceasedcraft-shell-casing-70mm); steps Create Deploying (Deployer): add ![](../../../Images/createbigcannons/icons/powder_charge.webp) [Powder Charge](09%20Defenses.md#k-createbigcannons-powder-charge) → Create Deploying (Deployer): add ![](../../../Images/mts/icons/mtsofficialpack.explosives.webp) [Explosives](10%20Vehicles.md#k-mts-mtsofficialpack-explosives) → Create Deploying (Deployer): add ![](../../../Images/forge/tags/storage_blocks/lead.webp) [Block of Lead](12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-storage-lead) `#forge:storage_blocks/lead` → Create Deploying (Deployer): add ![](../../../Images/create_radar/icons/guided_fuze.webp) [Guided Fuze](11%20Materials%20and%20misc.md#k-create-radar-guided-fuze) (transitional item ![](../../../Images/deceasedcraft/icons/incomplete_bulletrocket.webp) [Incomplete Bulletrocket](../Black%20Room.md#k-deceasedcraft-incomplete-bulletrocket), loops 1) 🆕
@@ -9239,14 +9239,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.heavy_bomb` · Stack 1
 
-> 嫌基础炸弹太“基础”？想用同样的成本听更大一声响？那就别犹豫，装上蜗牛动力 1000kg重型炸弹TM！整个轰炸机机组都能玩得很开心……除了站在地上的人。
-> 爆炸弹
-> 燃烧弹
-> 穿甲弹
-> 口径（mm）：500.0
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：500.0
-> 数量：1
+> Is the basic bomb to basic for you? Do you want a bigger bang for your buck? Then look no further and install SnailDynamics 1000kg Heavy BombTM! Fun for the whole bomber crew... just not for those below you.
+> Explosive
+> Incendiary
+> Armor-piercing
+> Caliber (mm): 500.0
+> Case length (mm): 0.0
+> Penetration (mm): 500.0
+> Quantity: 1
 > ⚒ Scrappable
 
 - **How to get**
@@ -9259,13 +9259,13 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.watercannon_proj` · Stack 1
 
-> 水炮使用的大型重型水箱。
-> 水弹
-> 弹丸：15
-> 口径（mm）：101.01
-> 弹壳长度（mm）：0.0
-> 穿透力（mm）：0.0
-> 数量：4000
+> Heavy, big tank full of water, used by the watercannon.
+> Water round
+> Projectile: 15
+> Caliber (mm): 101.01
+> Case length (mm): 0.0
+> Penetration (mm): 0.0
+> Quantity: 4000
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Water Bucket](11%20Materials%20and%20misc.md#k-minecraft-water-bucket) ×4
@@ -9278,7 +9278,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.beacon_top` · Stack 1
 
-> 这个白色圆顶会时刻提示飞机当前位置。它之所以能知道自己在哪里，是因为它知道自己不在哪里。把自己所在的位置减去自己不在的位置，或把自己不在的位置减去自己所在的位置，总之取绝对值，它就能得到一个差值，也就是偏差
+> This white cupola tells your plane where it is at all times. It knows this becaue it knows where it isnt. By subtracting where it is, from where it isn't, or where it isn't, from where it is, whichever is greater, it obtains a difference, or deviation
 > ⚒ Scrappable
 
 - **How to get**
@@ -9291,7 +9291,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.beacon_tower_inverted` · Stack 1
 
-> 这个白色圆顶（带塔架）会时刻提示飞机当前位置。它之所以能知道自己在哪里，是因为它知道自己不在哪里。把自己所在的位置减去自己不在的位置，或把自己不在的位置减去自己所在的位置，总之取绝对值，它就能得到一个差值，也就是偏差。它还藏着一个黑暗的秘密。
+> This white cupola (with tower) tells your plane where it is at all times. It knows this becaue it knows where it isnt. By subtracting where it is, from where it isn't, or where it isn't, from where it is, whichever is greater, it obtains a difference, or deviation. It also holds a dark secret.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Beacon Top](10%20Vehicles.md#k-mts-mtsofficialpack-beacon-top) ×1, [Iron Bars](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-bars) ×32, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×5, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×5
@@ -9302,7 +9302,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.beacon_tower_standard` · Stack 1
 
-> 这个白色圆顶（带塔架）会时刻提示飞机当前位置。它之所以能知道自己在哪里，是因为它知道自己不在哪里。把自己所在的位置减去自己不在的位置，或把自己不在的位置减去自己所在的位置，总之取绝对值，它就能得到一个差值，也就是偏差。它还藏着一个黑暗的秘密。
+> This white cupola (with tower) tells your plane where it is at all times. It knows this becaue it knows where it isnt. By subtracting where it is, from where it isn't, or where it isn't, from where it is, whichever is greater, it obtains a difference, or deviation. It also holds a dark secret.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Beacon Top](10%20Vehicles.md#k-mts-mtsofficialpack-beacon-top) ×1, [Iron Bars](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-bars) ×32, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×5, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×5
@@ -9355,7 +9355,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fluidloader` · Stack 1
 
-> 向载具上的储罐/桶中注入流体。将管道连接到底部。
+> Adds fluids to tanks/barrels on vehicles.  Connect pipes to the bottom.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9368,7 +9368,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fluidunloader` · Stack 1
 
-> 从载具上的储罐/桶中移出流体。将管道连接到底部。
+> Removes fluids from tanks/barrels on vehicles.  Connect pipes to the bottom.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9381,7 +9381,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.fuelpump` · Stack 1
 
-> 它的形状有些...奇怪
+> Something about its shape is... off.
 
 - **Crafting**: Crafting Table (shaped): `O` ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×5 + `K` ![](../../../Images/mts/icons/mts.fuelhose.webp) [Fuelhose](10%20Vehicles.md#k-mts-mts-fuelhose) + `F` ![](../../../Images/forge/tags/glass_panes.webp) any `#forge:glass_panes` (149 kinds, e.g. Acacia Glass Pane, Acacia Glass Pane) + `V` ![](../../../Images/immersiveengineering/icons/metal_barrel.webp) [Metal Barrel](12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-metal-barrel) + `L` ![](../../../Images/immersiveengineering/icons/component_electronic.webp) [Electronic Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic), pattern `OFO/OVK/OLO` 🆕
 - **How to get**: Base materials unverified. Check in game.
@@ -9425,7 +9425,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.itemloader` · Stack 1
 
-> 向载具上的货箱中加入物品。
+> Adds items to crates on vehicles.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9438,7 +9438,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.itemunloader` · Stack 1
 
-> 从载具上的货箱中移出物品。
+> Removes items from crates on vehicles.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9451,7 +9451,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.prop1` · Stack 8
 
-> 一箱装饰用7.62mm弹药
+> A decorative Box of 7.62 ammunition
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Bullet762](10%20Vehicles.md#k-mts-mtsofficialpack-bullet762) ×1
@@ -9462,7 +9462,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.prop2` · Stack 8
 
-> 几发装饰用37mm炮弹。除了尖尖的以外没什么用。
+> A couple of decorative 37mm shells. They dont do much other than being pointy.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Bullet3700solid](10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700solid) ×1
@@ -9473,7 +9473,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.prop3` · Stack 8
 
-> 几发装饰用37mm炮弹，黑化版本。
+> A couple of decorative 37mm shells. Darkmode version
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Bullet3700proxy](10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700proxy) ×1
@@ -9484,7 +9484,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.prop4` · Stack 8
 
-> 一堆装饰用37mm弹匣。闻起来像沾满油的金属。
+> A pile of decorative 37mm magazines. They smell like oily metal.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×1
@@ -9495,7 +9495,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.prop5` · Stack 8
 
-> 几发装饰用37mm炮弹。以前它们是辣味的。
+> A couple of decorative 37mm shells. These used to be the spicy ones.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Bullet3700he](10%20Vehicles.md#k-mts-mtsofficialpack-bullet3700he) ×1
@@ -9542,7 +9542,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.trafficcone`
 
-> 就他娘是一个交通锥，你还想让我在这里写什么。它负责给交通“锥”一下！
+> It’s a traffic cone. What else is there to say? It keeps traffic in line!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/orange.webp) [Orange Chalk](08%20Tools.md#k-chalk-orange-chalk) / [Orange Dye](11%20Materials%20and%20misc.md#k-minecraft-orange-dye) `#forge:dyes/orange` ×1, ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×1
@@ -9571,7 +9571,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_adf`
 
-> 指示信标方向。
+> Points toward a beacon.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9584,7 +9584,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_airspeed`
 
-> 指示速度。
+> Shows speed.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9597,7 +9597,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_altimeter`
 
-> 指示高度。
+> Shows altitude.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9610,7 +9610,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_attitude`
 
-> 指示飞机姿态。
+> Shows aircraft attitude.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9623,7 +9623,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_beacon_distance`
 
-> 测距设备。以方块为单位显示与已连接信标之间的距离。
+> Distance measuring devices. The distance between a grid is shown in squares.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9636,7 +9636,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_clock`
 
-> 指示当前时刻。
+> Shows the time.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9649,7 +9649,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_coordinate`
 
-> 指示世界坐标。
+> Shows world coordinates.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9662,7 +9662,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_electric`
 
-> 指示电力供应与用电情况。
+> Instructing electricity supply and use.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9675,7 +9675,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_enginetemp`
 
-> 指示发动机温度。
+> Indicate engine temperature.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9688,7 +9688,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_flaps`
 
-> 指示襟翼设定挡位与当前实际位置。
+> Indicates the position of the wings at the stop and current actual location.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9701,7 +9701,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_fuelflow`
 
-> 指示燃油消耗速率。
+> Shows the fuel consumption rate.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9714,7 +9714,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_fuelqty`
 
-> 指示燃油量。
+> Shows fuel level.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9727,7 +9727,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_heading`
 
-> 指示航向。
+> Shows heading.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9740,7 +9740,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_ils`
 
-> 显示信标的仪表着陆系统（ILS）信息。
+> The instrument landing system to display beacons (ILS)Information.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9753,7 +9753,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_liftreserve`
 
-> 指示可用升力余量。
+> Indicates how much of the lift is available.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9766,7 +9766,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_oilpressure`
 
-> 指示机油压力。
+> Shows oil pressure.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9779,7 +9779,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_tachometer`
 
-> 指示发动机转速。
+> Indicate engine speed.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9792,7 +9792,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_trim`
 
-> 指示各项配平位置。
+> Indicate the position of each alignment.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9805,7 +9805,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_turncoord`
 
-> 指示滚转率与侧滑。
+> Indicates the roller rate with the side slide.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9818,7 +9818,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_turnslip`
 
-> 指示转弯率与侧滑。
+> Indicate turn rate and side slide.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9831,7 +9831,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_aircraft_verticalspeed`
 
-> 指示爬升率。
+> Shows climb rate.
 > ⚒ Scrappable
 
 - **How to get**
@@ -9844,7 +9844,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_clock`
 
-> 让你在路上也能知道当前时刻
+> I'll let you know on the road
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/black.webp) [Black Chalk](08%20Tools.md#k-chalk-black-chalk) / [Black Dye](11%20Materials%20and%20misc.md#k-minecraft-black-dye) `#forge:dyes/black` ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9855,7 +9855,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_electric`
 
-> 指示电力供应。
+> Shows available power.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9866,7 +9866,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_enginetemp_c`
 
-> 以摄氏度指示发动机温度。
+> Shows engine temperature in °C.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9877,7 +9877,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_enginetemp_f`
 
-> 以华氏度指示发动机温度。
+> Shows engine temperature in °F.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9888,7 +9888,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_fuelqty`
 
-> 指示燃油量。
+> Shows fuel level.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9899,7 +9899,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_gear`
 
-> 指示当前挡位。
+> Shows the current gear.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, ![](../../../Images/forge/tags/dyes/blue.webp) [Blue Chalk](08%20Tools.md#k-chalk-blue-chalk) / [Blue Dye](11%20Materials%20and%20misc.md#k-minecraft-blue-dye) `#forge:dyes/blue` ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9910,7 +9910,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_oilpressure_b`
 
-> 指示机油压力。
+> Shows oil pressure.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/yellow.webp) [Yellow Chalk](08%20Tools.md#k-chalk-yellow-chalk) / [Yellow Dye](11%20Materials%20and%20misc.md#k-minecraft-yellow-dye) `#forge:dyes/yellow` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9921,7 +9921,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_oilpressure_p`
 
-> 指示机油压力。
+> Shows oil pressure.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/yellow.webp) [Yellow Chalk](08%20Tools.md#k-chalk-yellow-chalk) / [Yellow Dye](11%20Materials%20and%20misc.md#k-minecraft-yellow-dye) `#forge:dyes/yellow` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9932,7 +9932,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_spedometer_blk`
 
-> 以格/秒为单位指示速度。
+> Shows speed in blocks per second.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/black.webp) [Black Chalk](08%20Tools.md#k-chalk-black-chalk) / [Black Dye](11%20Materials%20and%20misc.md#k-minecraft-black-dye) `#forge:dyes/black` ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9943,7 +9943,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_spedometer_kph`
 
-> 以千米/小时为单位指示速度。
+> Shows speed in km/h.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/black.webp) [Black Chalk](08%20Tools.md#k-chalk-black-chalk) / [Black Dye](11%20Materials%20and%20misc.md#k-minecraft-black-dye) `#forge:dyes/black` ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9954,7 +9954,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_spedometer_mph`
 
-> 以英里/小时为单位指示速度。
+> Shows speed in mph.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9965,7 +9965,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.instrument_car_tachometer`
 
-> 指示发动机转速。
+> Indicate engine speed.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, [Circuit Backplane](11%20Materials%20and%20misc.md#k-immersiveengineering-circuit-board) ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×1
@@ -9978,7 +9978,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.basecartridge`
 
-> 空的大口径弹壳。
+> Empty, large-calibre cartridges.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/forge/tags/ingots/copper.webp) [Copper Ingot](11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) `#forge:ingots/copper` + `b` ![](../../../Images/forge/tags/ingots/gold.webp) [Gold Ingot](11%20Materials%20and%20misc.md#k-minecraft-gold-ingot) `#forge:ingots/gold` + `c` ![](../../../Images/forge/tags/nuggets/iron.webp) [Iron Nugget](11%20Materials%20and%20misc.md#k-minecraft-iron-nugget) `#forge:nuggets/iron`, pattern `·a·/·b·/·c·` → ![](../../../Images/mts/icons/mtsofficialpack.basecartridge.webp) [Basecartridge](10%20Vehicles.md#k-mts-mtsofficialpack-basecartridge) ×8
 - **How to get**: Base materials unverified. Check in game.
@@ -9988,8 +9988,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.blowtorch` · Stack 1
 
-> 维修工具。
-> 对载具使用以进行维修。该维修包可恢复载具耐久：150 HP
+> Repair tool.
+> Use of the vehicle for maintenance.The maintenance kit restores the long-lasting load: 150 HP
 
 - **Crafting**: Crafting Table (shaped): `V` ![](../../../Images/mts/icons/mtsofficialpack.solidfuel.webp) [Solidfuel](10%20Vehicles.md#k-mts-mtsofficialpack-solidfuel) + `Z` ![](../../../Images/minecraft/icons/blaze_powder.webp) [Blaze Powder](11%20Materials%20and%20misc.md#k-minecraft-blaze-powder) + `F` ![](../../../Images/minecraft/tags/buttons.webp) any `#minecraft:buttons` (72 kinds, e.g. Dead Button, Empyreal Button) + `O` ![](../../../Images/forge/tags/ingots/copper.webp) [Copper Ingot](11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) `#forge:ingots/copper` + `K` ![](../../../Images/forge/tags/ingots/steel.webp) [Steel Ingot](11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-steel) `#forge:ingots/steel`, pattern `OF·/ZK·/··V` 🆕
 - **How to get**
@@ -10003,7 +10003,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.explosives`
 
-> 环三亚甲基三硝胺。
+> Ring of methyl triazine.
 
 - **Crafting**: Create Sequenced Assembly: ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` → ![](../../../Images/mts/icons/mtsofficialpack.explosives.webp) [Explosives](10%20Vehicles.md#k-mts-mtsofficialpack-explosives) ×2; steps Create Filling (Spout): add Bucket of Acetaldehyde 200 mB → Create Filling (Spout): add Bucket of Redstone Acid 200 mB → Create Deploying (Deployer): add ![](../../../Images/createbigcannons/icons/packed_gunpowder.webp) [Packed Gunpowder](11%20Materials%20and%20misc.md#k-createbigcannons-packed-gunpowder) → Create Deploying (Deployer): add ![](../../../Images/minecraft/icons/blaze_powder.webp) [Blaze Powder](11%20Materials%20and%20misc.md#k-minecraft-blaze-powder) → Create Pressing (Mechanical Press) (transitional item ![](../../../Images/createbigcannons/icons/packed_gunpowder.webp) [Packed Gunpowder](11%20Materials%20and%20misc.md#k-createbigcannons-packed-gunpowder), loops 1) 🆕
 - **How to get**
@@ -10016,10 +10016,10 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.fuelhose` · Stack 1
 
-> 使用软管选择载具油箱。
-> 将软管连接到另一个载具或容器。
-> 软管将液体从油箱 1 输送到目标。
-> 如果油箱 1 为空、目标油箱已满或两个油箱相距太远，软管将中断流动。
+> Use hoses to select the tank of the vehicle.
+> Connects the hose to another vehicle or container.
+> The hose takes the liquid from the tank 1 Send to target.
+> The hose stops flowing if tank 1 is empty, the receiving tank is full or the tanks are too far apart.
 
 - **Crafting**: Crafting Table (shaped): `O` ![](../../../Images/deceasedcraft/icons/rubber.webp) [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×3 + `F` ![](../../../Images/pipez/icons/fluid_pipe.webp) [Fluid Pipe](12%20Blocks%20and%20decoration/pipez.md#k-pipez-fluid-pipe) ×2 + `L` ![](../../../Images/forge/tags/leather.webp) [Ersatz Leather](11%20Materials%20and%20misc.md#k-immersiveengineering-ersatz-leather) / [Leather](11%20Materials%20and%20misc.md#k-minecraft-leather) `#forge:leather` ×2, pattern `·LF/OOO/FL·` 🆕
 - **How to get**
@@ -10032,7 +10032,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fuzeimpact`
 
-> 这种引信会在接触到倒霉的目标时触发。
+> The fuse triggers when exposed to an unlucky target.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/minecraft/icons/flint.webp) [Flint](11%20Materials%20and%20misc.md#k-minecraft-flint) + `b` ![](../../../Images/minecraft/icons/gunpowder.webp) [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) + `c` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron`, pattern `·a·/·b·/·c·` → ![](../../../Images/mts/icons/mtsofficialpack.fuzeimpact.webp) [Fuzeimpact](10%20Vehicles.md#k-mts-mtsofficialpack-fuzeimpact) ×8
 - **How to get**
@@ -10044,7 +10044,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.fuzeproxy`
 
-> 一种复杂的引信，利用射频传感来判断与目标之间的距离。
+> A complex fuse, using a radio frequency sensor to determine the distance from the target.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/minecraft/icons/observer.webp) [Observer](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-observer) + `b` ![](../../../Images/minecraft/icons/gunpowder.webp) [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) + `c` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron`, pattern `·a·/·b·/·c·` → ![](../../../Images/mts/icons/mtsofficialpack.fuzeproxy.webp) [Fuzeproxy](10%20Vehicles.md#k-mts-mtsofficialpack-fuzeproxy) ×8
 - **How to get**: Base materials unverified. Check in game.
@@ -10070,7 +10070,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.headlight`
 
-> 产生光子，亮闪闪。你甚至能在反光罩里看到自己！
+> Generate photons, sparkle. You can even see yourself in the mirror!
 
 - **Crafting**: Crafting Table (shaped): `V` ![](../../../Images/immersiveengineering/icons/toolupgrade_shield_flash.webp) [Flashbulb](11%20Materials%20and%20misc.md#k-immersiveengineering-toolupgrade-shield-flash) + `K` ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` + `I` ![](../../../Images/forge/tags/plates/aluminum.webp) [Aluminium Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) `#forge:plates/aluminum` ×2, pattern `IV/KI` 🆕
 - **How to get**
@@ -10083,7 +10083,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.hydraulics`
 
-> 流体有着不可压缩的性质，这使其能够用于机械系统与重型机械。
+> Fluids are non-compressable in nature, which enables them to be used in mechanical systems and heavy machinery.
 
 - **Crafting**: Crafting Table (shaped): `E` ![](../../../Images/createdieselgenerators/icons/engine_piston.webp) [Engine Piston](11%20Materials%20and%20misc.md#k-createdieselgenerators-engine-piston) + `A` ![](../../../Images/mts/icons/mtsofficialpack.screws.webp) [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) + `S` ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` + `Z` ![](../../../Images/immersiveengineering/icons/component_electronic.webp) [Electronic Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic) + `X` ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic`, pattern `··E/AS·/ZX·` 🆕
 - **How to get**
@@ -10096,7 +10096,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.irsensor`
 
-> 一个小巧、精密的光电元件。它能感知你的体温。
+> A small, sophisticated element of light. It senses your temperature.
 
 - **Crafting**: Crafting Table (shaped): `V` ![](../../../Images/immersiveengineering/icons/component_electronic_adv.webp) [Advanced Electronic Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic-adv) + `I` ![](../../../Images/forge/tags/wires/electrum.webp) [Electrum Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum) `#forge:wires/electrum` ×2 + `K` ![](../../../Images/refinedstorage/icons/advanced_processor.webp) [Advanced Processor](11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor) + `Z` ![](../../../Images/forge/tags/dusts/redstone.webp) [Redstone Dust](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone) `#forge:dusts/redstone` ×2 + `O` ![](../../../Images/forge/tags/glass.webp) any `#forge:glass` (136 kinds, e.g. Acacia Glass, Acacia Glass) + `Y` ![](../../../Images/forge/tags/plates/aluminum.webp) [Aluminium Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) `#forge:plates/aluminum` ×2, pattern `OZY/ZVI/YKI` 🆕
 - **How to get**
@@ -10110,10 +10110,10 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.jumpercable` · Stack 1
 
-> 使用电缆选择一个发动机。
-> 将电缆连接到第二个发动机。
-> 连接的发动机将交换电池电量。
-> 当电池电量平衡时，电缆将断开。
+> Use cable to select an engine.
+> Connect the cable to the second engine.
+> Connected engines will exchange battery power.
+> When battery power is balanced, the cable will be disconnected.
 
 - **Crafting**: Crafting Table (shaped): `O` ![](../../../Images/immersiveengineering/icons/wirecoil_electrum_ins.webp) [Insulated MV Wire Coil](11%20Materials%20and%20misc.md#k-immersiveengineering-wirecoil-electrum-ins) ×3, pattern `OOO` 🆕
 - **How to get**
@@ -10126,7 +10126,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.jumperpack` · Stack 1
 
-> 在载具上使用它以完全充电。
+> Use it on the vehicle to charge completely.
 
 - **Crafting**: Crafting Table (shaped): `K` ![](../../../Images/mts/icons/mts.jumpercable.webp) [Jumpercable](10%20Vehicles.md#k-mts-mts-jumpercable) + `F` ![](../../../Images/immersiveengineering/icons/charging_station.webp) [Charging Station](12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-charging-station) + `L` ![](../../../Images/immersiveengineering/icons/capacitor_mv.webp) [MV Accumulator](12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-capacitor-mv), pattern `F·/LK` 🆕
 - **How to get**
@@ -10139,8 +10139,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.key` · Stack 1
 
-> 因为在 Minecraft 中不锁车就像在 GTA 中做同样的事情...
-> Shift+右键点击载具以成为所有者，右键点击以锁定/解锁。
+> Because leaving a car unlocked in Minecraft is like leaving it unlocked in GTA...
+> Shift+Right click on the load to be owner, Right click to lock/Unlock.
 
 - **Crafting**: Crafting Table (shaped): `I` ![](../../../Images/deceasedcraft/icons/rubber.webp) [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) + `F` ![](../../../Images/forge/tags/nuggets/iron.webp) [Iron Nugget](11%20Materials%20and%20misc.md#k-minecraft-iron-nugget) `#forge:nuggets/iron` ×2, pattern `F/F/I` 🆕
 - **How to get**: Base materials unverified. Check in game.
@@ -10151,7 +10151,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mre` · Stack 16
 
-> 袋装的紧凑型优质高蛋白脱水食品。
+> Compact quality high-protein, dehydrated food in a bag.
 > ⚒ Scrappable
 > Not yet eaten! What does it taste like?
 
@@ -10163,7 +10163,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.nuts`
 
-> 这些可是Deez发明的！
+> These areDeezIt's an invention!
 > ⚒ Scrappable
 > Not yet eaten! What does it taste like?
 
@@ -10177,7 +10177,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ocpbutter`
 
-> 从Mulle先生家里找到的一块严重变质的黄油。已经过期三个月了……
+> A rancid stick of butter from Mr. Mulle’s house. Three months past its use-by date…
 > ⚒ Scrappable
 > Not yet eaten! What does it taste like?
 
@@ -10191,8 +10191,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.paintgun` · Stack 1
 
-> 右键点击载具、部件、装饰或标志以更改其颜色。
-> 注意：并非所有可点击的物品都有多种颜色。
+> Right-click the vehicle, part, decoration or symbol to change its colour.
+> Note: Not all clickable items have multiple colours.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/minecraft/icons/bucket.webp) [Bucket](11%20Materials%20and%20misc.md#k-minecraft-bucket) + `b` ![](../../../Images/minecraft/icons/dispenser.webp) [Dispenser](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-dispenser) + `c` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` + `d` ![](../../../Images/minecraft/icons/stick.webp) [Stick](11%20Materials%20and%20misc.md#k-minecraft-stick), pattern `·a·/bc·/··d`
 - **How to get**: Base materials unverified. Check in game.
@@ -10202,8 +10202,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.partscanner` · Stack 1
 
-> 查看部件槽以查看可以在该槽中放置的内容。
-> 按住潜行以减慢循环速度。
+> Views the widget slot to see what you can place in it.
+> Pressing the dive to slow down the cycle.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×2 + `b` ![](../../../Images/minecraft/icons/glass_pane.webp) [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) + `c` ![](../../../Images/minecraft/icons/gold_nugget.webp) [Gold Nugget](11%20Materials%20and%20misc.md#k-minecraft-gold-nugget) + `d` ![](../../../Images/minecraft/icons/repeater.webp) [Redstone Repeater](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-repeater) + `e` ![](../../../Images/minecraft/icons/redstone.webp) [Redstone Dust](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone) + `f` ![](../../../Images/minecraft/icons/stone_button.webp) [Stone Button](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-stone-button) + `g` ![](../../../Images/forge/tags/ingots/copper.webp) [Copper Ingot](11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) `#forge:ingots/copper` ×2, pattern `abg/cde/gfa`
 - **How to get**
@@ -10215,7 +10215,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.processor`
 
-> 说不定你能在上面玩《毁灭战士》。
+> Maybe you can play Destroyer up there.
 
 - **Crafting**: Crafting Table (shaped): `V` ![](../../../Images/immersiveengineering/icons/component_electronic_adv.webp) [Advanced Electronic Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-electronic-adv) ×2 + `I` ![](../../../Images/forge/tags/wires/electrum.webp) [Electrum Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum) `#forge:wires/electrum` ×2 + `K` ![](../../../Images/refinedstorage/icons/advanced_processor.webp) [Advanced Processor](11%20Materials%20and%20misc.md#k-refinedstorage-advanced-processor) + `Z` ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×4, pattern `ZVZ/IKI/ZVZ` 🆕
 - **How to get**
@@ -10229,9 +10229,9 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.repairkit` · Stack 1
 
-> 这套维修工具包可用于协助修复一辆已经完全报废的载具！不过由于其装备高度专用，并不适合普通维修工作。
-> 对载具使用以进行维修。该维修包可恢复载具耐久：100 HP
-> 此修理包甚至可以修复完全损坏的载具。
+> This repair kit can aid in restoring a totaled vehicle! However, due to its specialized equipment, it is unsuited for regular repair jobs.
+> Use of the vehicle for maintenance.The maintenance kit restores the long-lasting load: 100 HP
+> The repair package could even repair the completely damaged load.
 
 - **Crafting**: Crafting Table (shaped): `Q` ![](../../../Images/mts/icons/mtsofficialpack.screws.webp) [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) + `W` ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` + `E` ![](../../../Images/immersiveengineering/icons/wirecoil_copper.webp) [LV Wire Coil](11%20Materials%20and%20misc.md#k-immersiveengineering-wirecoil-copper) + `A` ![](../../../Images/mts/icons/mtsofficialpack.blowtorch.webp) [Blowtorch](10%20Vehicles.md#k-mts-mtsofficialpack-blowtorch) + `S` ![](../../../Images/mts/icons/mts.wrench.webp) [Wrench](10%20Vehicles.md#k-mts-mts-wrench) + `D` ![](../../../Images/forge/tags/storage_blocks/iron.webp) [Block of Iron](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-block) `#forge:storage_blocks/iron` + `V` ![](../../../Images/forge/tags/chests.webp) any `#forge:chests` (37 kinds, e.g. Chest, Ender Chest), pattern `QWE/ASD/·V·` 🆕
 - **How to get**
@@ -10243,7 +10243,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.screwdriver` · Stack 1
 
-> 功能类似于扳手，但仅用于移除某些无法用扳手移除的部件。不与方块或其他物品交互。
+> Removes certain parts that a wrench cannot remove. It does not interact with blocks or other items.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` + `b` ![](../../../Images/minecraft/icons/iron_nugget.webp) [Iron Nugget](11%20Materials%20and%20misc.md#k-minecraft-iron-nugget) ×2, pattern `··b/·b·/a··`
 - **How to get**: Base materials unverified. Check in game.
@@ -10253,7 +10253,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.screws`
 
-> 各种螺钉、螺栓和螺母。
+> All kinds of bolts, bolts and nuts.
 
 - **Crafting**: Crafting Table (shaped): `I` ![](../../../Images/forge/tags/nuggets/steel.webp) [Steel Nugget](11%20Materials%20and%20misc.md#k-immersiveengineering-nugget-steel) `#forge:nuggets/steel` ×6, pattern `II/II/II` → ![](../../../Images/mts/icons/mtsofficialpack.screws.webp) [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4 🆕
 - **How to get**
@@ -10268,7 +10268,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.smallarmscartridge`
 
-> 一把空的小口径枪械弹壳。
+> An empty small-calibre gun shell.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/forge/tags/nuggets/gold.webp) [Gold Nugget](11%20Materials%20and%20misc.md#k-minecraft-gold-nugget) `#forge:nuggets/gold` + `b` ![](../../../Images/forge/tags/ingots/copper.webp) [Copper Ingot](11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) `#forge:ingots/copper` + `c` ![](../../../Images/forge/tags/nuggets/iron.webp) [Iron Nugget](11%20Materials%20and%20misc.md#k-minecraft-iron-nugget) `#forge:nuggets/iron`, pattern `·a·/·b·/·c·` → ![](../../../Images/mts/icons/mtsofficialpack.smallarmscartridge.webp) [Smallarmscartridge](10%20Vehicles.md#k-mts-mtsofficialpack-smallarmscartridge) ×4
 - **How to get**
@@ -10280,7 +10280,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.solidfuel`
 
-> 氧化剂与高能燃油组成的复合物，闻起来甜甜的。
+> Oxidizers and complexes of high-energy fuel smell sweet.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/minecraft/icons/sugar.webp) [Sugar](11%20Materials%20and%20misc.md#k-minecraft-sugar) + `b` ![](../../../Images/minecraft/icons/coal.webp) [Coal](11%20Materials%20and%20misc.md#k-minecraft-coal) + `c` ![](../../../Images/minecraft/icons/blaze_powder.webp) [Blaze Powder](11%20Materials%20and%20misc.md#k-minecraft-blaze-powder), pattern `·a·/·b·/·c·` → ![](../../../Images/mts/icons/mtsofficialpack.solidfuel.webp) [Solidfuel](10%20Vehicles.md#k-mts-mtsofficialpack-solidfuel) ×3
 - **How to get**
@@ -10293,7 +10293,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.sparkplug`
 
-> 让可燃液体“砰”一下！
+> Let the flammable liquid go bang!
 
 - **Crafting**: Crafting Table (shaped): `V` ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` + `Z` ![](../../../Images/forge/tags/dusts/aluminum.webp) [Aluminium Grit](11%20Materials%20and%20misc.md#k-immersiveengineering-dust-aluminum) `#forge:dusts/aluminum` ×2 + `O` ![](../../../Images/forge/tags/nuggets/nickel.webp) [Nickel Nugget](11%20Materials%20and%20misc.md#k-immersiveengineering-nugget-nickel) `#forge:nuggets/nickel` + `K` ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper`, pattern `OZ·/ZK·/··V` 🆕
 - **How to get**
@@ -10306,12 +10306,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.wrench` · Stack 1
 
-> 敲击载具部件以移除它。
-> 潜行+敲击使整个载具消失。
-> 右键点击载具以切换仪器。
-> 潜行+右键点击以更改文本。
-> 右键点击以移除杆组件。
-> 右键点击以更改您放置的燃油泵的价格。
+> Knock on the load widget to remove it.
+> Scramble+knock to make the whole vehicle disappear.
+> Right-click the load to switch the instrument.
+> Subline + Right Click to change the text.
+> Right click to remove the rod component.
+> Right click to change the price of the fuel pump you have placed.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×4, pattern `·a·/·aa/a··`
 - **How to get**
@@ -10327,7 +10327,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.adventure_sidestep` · Stack 1
 
-> 让你十分炫酷地赶到出勤现场。
+> Allows you to pull up to a call in style.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×2, [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×6, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×2
@@ -10338,8 +10338,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ammocrate_bomb_250` · Stack 1
 
-> 一个勉强能塞下两枚250kg炸弹的木箱。但愿那些麻绳提手真能承受半吨重量。
-> 容量：2.25
+> A wooden crate fitted to somewhat fit two 250kg bombs. Just pray that those twine handles can withstand half a ton of weight.
+> Capacity: 2.25
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Chest](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-chest) ×1, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×12, ![](../../../Images/forge/tags/dyes/gray.webp) [Gray Chalk](08%20Tools.md#k-chalk-gray-chalk) / [Gray Dye](11%20Materials%20and%20misc.md#k-minecraft-gray-dye) `#forge:dyes/gray` ×1
@@ -10350,8 +10350,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ammocrate_rocket` · Stack 1
 
-> 一个加宽木箱，可安全存放十二枚70mm火箭巢火箭弹。抬的时候别用腰发力！
-> 容量：6.03
+> A wide wooden crate fitted to safely store twelve 70mm rocket pod rockets. Dont lift with your back!
+> Capacity: 6.03
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Chest](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-chest) ×2, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×12, ![](../../../Images/forge/tags/dyes/green.webp) [Green Chalk](08%20Tools.md#k-chalk-green-chalk) / [Green Dye](11%20Materials%20and%20misc.md#k-minecraft-green-dye) `#forge:dyes/green` ×1
@@ -10362,8 +10362,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ammocrate_shell37_ap` · Stack 1
 
-> 一个简单的箱子，可批量存放各种37mm机关炮弹。而且绝对、确定、以及肯定地符合安全规范。
-> 容量：6.03
+> A simple box for storing bulk amounts of 37mm autocannon shells of all kinds. Safety regulations have most definetly been respected.
+> Capacity: 6.03
 > ⚒ Scrappable
 
 - **How to get**
@@ -10376,8 +10376,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ammocrate_shell37_he` · Stack 1
 
-> 一个简单的箱子，可批量存放各种37mm机关炮弹。而且绝对、确定、以及肯定地符合安全规范。
-> 容量：6.03
+> A simple box for storing bulk amounts of 37mm autocannon shells of all kinds. Safety regulations have most definetly been respected.
+> Capacity: 6.03
 > ⚒ Scrappable
 
 - **How to get**
@@ -10391,8 +10391,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ammocrate_shell37_prox` · Stack 1
 
-> 一个简单的箱子，可批量存放各种37mm机关炮弹。而且绝对、确定、以及肯定地符合安全规范。
-> 容量：6.03
+> A simple box for storing bulk amounts of 37mm autocannon shells of all kinds. Safety regulations have most definetly been respected.
+> Capacity: 6.03
 > ⚒ Scrappable
 
 - **How to get**
@@ -10405,7 +10405,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.auxiliary_battery` · Stack 1
 
-> 一堆老式铅酸电池绑在一起，包装成比实际更高级的样子。提升载具最大电池容量！
+> A bunch of oldschool lead acid batteries strapped together and rebranded into something fancier than it is. Increases a vehicles maximum battery capacity!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10419,8 +10419,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.auxiliary_tank` · Stack 1
 
-> 由防腐蚀金属板制成的油箱，可额外容纳三桶燃油。能显著提高载具续航！不含燃油导管。
-> 容量：3000.0mb
+> An anticorrosive sheetmetal tank produced to hold three extra buckets worth of fuel. Can greatly extend the range of the vehicle its mounted on! Fuel routing ducts not included.
+> Capacity: 3000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10434,10 +10434,10 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.barracuda_propeller` · Stack 1
 
-> 让你的梭鱼发动机嗡嗡嗡起来！
-> 静态螺距
-> 螺距：10
-> 直径：44
+> Makes your Barracuda go BRRRRRRRR!
+> Fixed pitch
+> Pitch: 10
+> Diameter: 44
 > ⚒ Scrappable
 
 - **How to get**
@@ -10450,8 +10450,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.barrel` · Stack 1
 
-> 简单可靠的通用桶。只要你想，什么都能往里装，比如十桶工业润滑油！
-> 容量：10000.0mb
+> A simple and trustworthy, all-purpose barrel. It can hold everything your heart desires, like ten buckets of industrial lubricant!
+> Capacity: 10000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10466,8 +10466,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.barrel_black` · Stack 1
 
-> 简单可靠的通用桶。只要你想，什么都能往里装，比如十桶工业润滑油！
-> 容量：10000.0mb
+> A simple and trustworthy, all-purpose barrel. It can hold everything your heart desires, like ten buckets of industrial lubricant!
+> Capacity: 10000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10481,8 +10481,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.barrel_blank` · Stack 1
 
-> 简单可靠的通用桶。只要你想，什么都能往里装，比如十桶工业润滑油！
-> 容量：10000.0mb
+> A simple and trustworthy, all-purpose barrel. It can hold everything your heart desires, like ten buckets of industrial lubricant!
+> Capacity: 10000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10497,8 +10497,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.barrel_blue` · Stack 1
 
-> 简单可靠的通用桶。只要你想，什么都能往里装，比如十桶工业润滑油！
-> 容量：10000.0mb
+> A simple and trustworthy, all-purpose barrel. It can hold everything your heart desires, like ten buckets of industrial lubricant!
+> Capacity: 10000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10512,9 +10512,9 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.barrel_yellow` · Stack 1
 
-> 简单可靠的通用桶。只要你想，什么都能往里装，比如十桶工业润滑油！
-> 温暖的触感
-> 容量：10000.0mb
+> A simple and trustworthy, all-purpose barrel. It can hold everything your heart desires, like ten buckets of industrial lubricant!
+> warm touch
+> Capacity: 10000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10528,8 +10528,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.barrelbell47g` · Stack 1
 
-> 一个外置油箱，可额外容纳六桶燃油。非常适合延长飞行时间！警告：具有爆炸风险。请远离明火和弹丸。不附带装甲。
-> 容量：6000.0mb
+> An external tank, capable of holding six buckets of extra fuel. Perfect for extending flight time! Warning: It has explosive potential. Keep away from open flames or projectiles. Armor not included.
+> Capacity: 6000.0mb
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Auxiliary Tank](10%20Vehicles.md#k-mts-mtsofficialpack-auxiliary-tank) ×1, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×6
@@ -10540,14 +10540,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.basicbomb_hardpoint` · Stack 1
 
-> 当蜗牛动力的工程师发现他们根本没法把新研制的基础炸弹挂到任何飞机上时，就捣鼓出了这套装置。由于预算有限，它一次只能挂一枚炸弹。
-> 枪管直径（mm）：250.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：8.0
-> 速度（方块/秒）：0
-> 弹容量：1
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> When SnailDynamics engineers realized that they had no way to attach their new Basic-Bomb to any aircraft, they came up with this contraption. Due to budget limitations, it can only hold one bomb at once.
+> Barrel diameter (mm): 250.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 8.0
+> Speed (blocks/s): 0
+> Magazine capacity: 1
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×6, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×2, [Tripwire Hook](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-tripwire-hook) ×2
@@ -10558,15 +10558,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.bee_i3_engine` · Stack 1
 
-> 这台650cc发动机专为金粒经济型三轮车设计，足以让三个轮子带你踏上旅途！不过别指望它能一直用下去，毕竟它的确很廉价。
-> 最大转速：5500
-> 最大安全转速：4500
-> 燃油消耗（mb/t）：0.3
-> 燃油类型：gasoline
+> Designed for Nugget economy car, this 650cc engine will make sure your three wheels will take you on a trip! Just don't expect it to last forever, it is quite cheap.
+> Maximum RPM: 5500
+> Maximum safe RPM: 4500
+> Fuel consumption (mb/t): 0.3
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  1.72,  1.2,  0.82,
 > 0.74
 > ⚒ Scrappable
@@ -10579,7 +10579,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.boat_trailer_tow_hitch` · Stack 1
 
-> 用于牵引M89船艇拖车，可安装在“探险者”或“卫士”上。
+> Hitch for towing M89 boat trailer. Attaches to the Adventure or the Keeper.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×8, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×8, [Iron Nugget](11%20Materials%20and%20misc.md#k-minecraft-iron-nugget) ×1
@@ -10590,7 +10590,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.dashornament_cat`
 
-> 啊……用喷漆枪给它换个造型！
+> Ah, change it with a paint gun!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10604,7 +10604,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.dashornament_bobbletest`
 
-> 充满奇思妙想和欢乐的小绿方块！
+> Little green squares full of wonderful thoughts and joy!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10617,7 +10617,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.dashornament_hat`
 
-> 属于一位名叫辛特的实在人。用喷漆枪给它换个造型！
+> It belongs to a real man named Cindy. Change it with a paint gun!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10644,14 +10644,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bomblet_bombrack` · Stack 1
 
-> 要是你那落后的工业造不出标准炸弹，不妨考虑一下小型炸弹挂架！它虽然承担不了重型载荷，但能挂的数量可不少！就像一窝飞在天上的马蜂！
-> 枪管直径（mm）：114.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：2.0
-> 速度（方块/秒）：3
-> 弹容量：24
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> When proper bombs are simply too expensive for your lacking industry, look no further than considering a bomblet rack! It may not hold heavy payloads, but oh does it hold many of them! An airborne hornet nest!
+> Barrel diameter (mm): 114.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 2.0
+> Speed (blocks/s): 3
+> Magazine capacity: 24
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×12, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×12, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×24, [Tripwire Hook](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-tripwire-hook) ×3
@@ -10662,8 +10662,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 装满了碎石。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> It's full of rubble.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10674,8 +10674,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_coal` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 装满了德国人最爱的能量来源。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> It's filled with German favorite sources of energy.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10686,8 +10686,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_cobble` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 看起来像装了一车廉价圆石。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Looks like a carload of cheap boulders.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10698,8 +10698,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_copper` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 看起来像装了一车……铜？胡萝卜？鲑鱼？随你怎么想。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Looks like a car loaded with copper, carrots, salmon. Whatever you think.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10710,8 +10710,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_dirt` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 对，看起来装满了各种肮脏的秘密。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Yeah, it looks like all kinds of dirty secrets.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10722,8 +10722,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_gold` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 看起来像装着这个国家仅剩的黄金储备。也可能只是一堆大玉米。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Looks like the country's only remaining reserves of gold. It could be just a bunch of big corn.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10734,8 +10734,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_hay` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 你好啊干草！信仰之跃！死于摔落伤害。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Hello, hay! A leap of faith! Death from falling wounds.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10746,8 +10746,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_iron` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 装满了豆子方块！啊等等，这是粗铁……
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Filled with beans! Wait, this is iron
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10758,8 +10758,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_moss` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 整整两公吨的新鲜草
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Two tons of fresh grass
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10770,8 +10770,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_nether` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 装满了生肉，或者甜菜？或者下界岩？随你怎么想。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Filled with raw meat, or beet? Or lower rock? Whatever you think.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10782,8 +10782,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_podzol` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 这是灰化土。我希望它真是灰化土。幸好史蒂夫没有鼻子……
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> It's ash. I hope it's ash. Fortunately, Steve has no nose
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10794,8 +10794,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbeddump_sand` · Stack 1
 
-> 想卸货时，只要打开[U]面板，轻轻一拨开关就能全部卸掉！也可以让它替你自动放置方块，进行一场又快又糙的铺路！
-> 足够你盖一座宏大的沙堡。
+> Drive around your haul, and if you feel like it, dump it all with the flick of a switch! Or let it place blocks for you for some quick and dirty paving!
+> Enough for you to build a big sandburger.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×28, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Hydraulics](10%20Vehicles.md#k-mts-mtsofficialpack-hydraulics) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6
@@ -10806,8 +10806,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbedtanker_blackred` · Stack 1
 
-> 一个大油罐，如果区区一桶工业润滑油满足不了你，就该用它了。
-> 容量：100000.0mb
+> A big tank for when just one barrel of industrial lubricant wont cut it.
+> Capacity: 100000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10820,8 +10820,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbedtanker_blank` · Stack 1
 
-> 一个大油罐，如果区区一桶工业润滑油满足不了你，就该用它了。
-> 容量：100000.0mb
+> A big tank for when just one barrel of industrial lubricant wont cut it.
+> Capacity: 100000.0mb
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Barrel Blank](10%20Vehicles.md#k-mts-mtsofficialpack-barrel-blank) ×10, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×12, [Iron Bars](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-bars) ×16
@@ -10832,8 +10832,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbedtanker_blueorange` · Stack 1
 
-> 一个大油罐，如果区区一桶工业润滑油满足不了你，就该用它了。
-> 容量：100000.0mb
+> A big tank for when just one barrel of industrial lubricant wont cut it.
+> Capacity: 100000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10846,8 +10846,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbedtanker_greenred` · Stack 1
 
-> 一个大油罐，如果区区一桶工业润滑油满足不了你，就该用它了。
-> 容量：100000.0mb
+> A big tank for when just one barrel of industrial lubricant wont cut it.
+> Capacity: 100000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10860,8 +10860,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.brigbedtanker_grey` · Stack 1
 
-> 一个大油罐，如果区区一桶工业润滑油满足不了你，就该用它了。
-> 容量：100000.0mb
+> A big tank for when just one barrel of industrial lubricant wont cut it.
+> Capacity: 100000.0mb
 > ⚒ Scrappable
 
 - **How to get**
@@ -10874,7 +10874,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.brotchen_extra_pedals` · Stack 1
 
-> 装上后，你能在副驾驶座教别人开车。安装时，先拆下副驾驶座，装好踏板，再把座椅装回去。
+> Enables you to teach driving. NOTE: To install the pedals, remove the passenger seat, install the pedals and then install the seats back.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Tripwire Hook](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-tripwire-hook) ×3
@@ -10885,7 +10885,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.bumpersticker_roostair`
 
-> 半靠谱的航空包机
+> Half-baked air charters
 > ⚒ Scrappable
 
 - **How to get**
@@ -10898,14 +10898,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.camera_vulcanair` · Stack 1
 
-> 安装在火神飞机上的一套机载视频监视系统。配备可收放摄像机，并支持变焦与夜视功能，非常适合监视、巡逻和侦察任务。按[X]使用。
-> 枪管直径（mm）：0.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：0.0
-> 速度（方块/秒）：0
-> 弹容量：0
-> 偏航范围：-180.0-180.0
-> 俯仰范围：-90.0-35.0
+> An Airborne Video Surveillance System installed in the Vulcanair. It features a retractable camera with zooming and night vision functionality. The system is very suitable for surveillance, patrol and reconnaissance tasks.
+> Barrel diameter (mm): 0.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 0.0
+> Speed (blocks/s): 0
+> Magazine capacity: 0
+> Yaw range: -180.0-180.0
+> Pitch range: -90.0-35.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -10918,7 +10918,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.carseat_black` · Stack 1
 
-> 如果你不想看起来像个穷鬼，那就给你的爱车装上几张像样的高质量真皮座椅吧！
+> If you dont want to look like a cheap chap, look no further than installing some proper, high quality leather seats into your fine automobile!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10931,7 +10931,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.carseat_brown` · Stack 1
 
-> 如果你不想看起来像个穷鬼，那就给你的爱车装上几张像样的高质量真皮座椅吧！
+> If you dont want to look like a cheap chap, look no further than installing some proper, high quality leather seats into your fine automobile!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, [Leather](11%20Materials%20and%20misc.md#k-minecraft-leather) ×16
@@ -10942,7 +10942,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.carseat_grey` · Stack 1
 
-> 如果你不想看起来像个穷鬼，那就给你的爱车装上几张像样的高质量真皮座椅吧！
+> If you dont want to look like a cheap chap, look no further than installing some proper, high quality leather seats into your fine automobile!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10955,7 +10955,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.carseat_maroon` · Stack 1
 
-> 如果你不想看起来像个穷鬼，那就给你的爱车装上几张像样的高质量真皮座椅吧！
+> If you dont want to look like a cheap chap, look no further than installing some proper, high quality leather seats into your fine automobile!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10968,7 +10968,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.carseat_red` · Stack 1
 
-> 如果你不想看起来像个穷鬼，那就给你的爱车装上几张像样的高质量真皮座椅吧！
+> If you dont want to look like a cheap chap, look no further than installing some proper, high quality leather seats into your fine automobile!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10981,7 +10981,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.carseat_tan` · Stack 1
 
-> 如果你不想看起来像个穷鬼，那就给你的爱车装上几张像样的高质量真皮座椅吧！
+> If you dont want to look like a cheap chap, look no further than installing some proper, high quality leather seats into your fine automobile!
 > ⚒ Scrappable
 
 - **How to get**
@@ -10994,7 +10994,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.carseat_white` · Stack 1
 
-> 如果你不想看起来像个穷鬼，那就给你的爱车装上几张像样的高质量真皮座椅吧！
+> If you dont want to look like a cheap chap, look no further than installing some proper, high quality leather seats into your fine automobile!
 > ⚒ Scrappable
 
 - **How to get**
@@ -11007,12 +11007,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.concave_truck_wheel` · Stack 1
 
-> 用于楷模客车后轴的外侧车轮。
-> 直径：1.06
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Truck wheel for the rear axle. Intended for use on the Paragon bus.
+> Diameter: 1.06
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.25: ice
 > -0.2: snow, clay
 > -0.175: grass
@@ -11022,8 +11022,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 > -0.05: wood
 > 0.1: metal
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -11034,12 +11034,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.convex_truck_wheel` · Stack 1
 
-> 可装在楷模客车的前轴，也可用作后轴双胎的内侧车轮。
-> 直径：1.06
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Truck wheel for the front axle or the inside of the rear axle. Intended for use on the Paragon bus.
+> Diameter: 1.06
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.25: ice
 > -0.2: snow, clay
 > -0.175: grass
@@ -11049,8 +11049,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 > -0.05: wood
 > 0.1: metal
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -11061,8 +11061,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.crate` · Stack 1
 
-> 一个木箱，可用来从某个村子走私“白糖”，也可以正经装点旅途货物和零食。你甚至还能给它们喷漆，以便更好地分类和辨认！
-> 容量：18.0
+> A wooden crate for smuggling 'sugar' from that one village. Or to store some cargo and snacks for the trip. You can even paint them for better organisation and distinguishment!
+> Capacity: 18.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11075,8 +11075,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.crate_blue` · Stack 1
 
-> 一个木箱，可用来从某个村子走私“白糖”，也可以正经装点旅途货物和零食。你甚至还能给它们喷漆，以便更好地分类和辨认！
-> 容量：18.0
+> A wooden crate for smuggling 'sugar' from that one village. Or to store some cargo and snacks for the trip. You can even paint them for better organisation and distinguishment!
+> Capacity: 18.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11089,8 +11089,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.crate_green` · Stack 1
 
-> 一个木箱，可用来从某个村子走私“白糖”，也可以正经装点旅途货物和零食。你甚至还能给它们喷漆，以便更好地分类和辨认！
-> 容量：18.0
+> A wooden crate for smuggling 'sugar' from that one village. Or to store some cargo and snacks for the trip. You can even paint them for better organisation and distinguishment!
+> Capacity: 18.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11103,8 +11103,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.crate_red` · Stack 1
 
-> 一个木箱，可用来从某个村子走私“白糖”，也可以正经装点旅途货物和零食。你甚至还能给它们喷漆，以便更好地分类和辨认！
-> 容量：18.0
+> A wooden crate for smuggling 'sugar' from that one village. Or to store some cargo and snacks for the trip. You can even paint them for better organisation and distinguishment!
+> Capacity: 18.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11117,8 +11117,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.crate_white` · Stack 1
 
-> 一个木箱，可用来从某个村子走私“白糖”，也可以正经装点旅途货物和零食。你甚至还能给它们喷漆，以便更好地分类和辨认！
-> 容量：18.0
+> A wooden crate for smuggling 'sugar' from that one village. Or to store some cargo and snacks for the trip. You can even paint them for better organisation and distinguishment!
+> Capacity: 18.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11131,8 +11131,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.cratebell47g` · Stack 1
 
-> 这个货箱经过改装，可以挂在贝尔47G直升机侧面，为你提供额外储物空间！
-> 容量：18.0
+> This crate has been modified to be mounted on the side of your Bell47g helicopter for extra storage!
+> Capacity: 18.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Crate](10%20Vehicles.md#k-mts-mtsofficialpack-crate) ×1, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4
@@ -11155,14 +11155,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.enginecroci4` · Stack 1
 
 > A simple, OHV carburetor engine familiar to every slavic guys car. Reliable, easy to repair and fuel-efficient!
-> 最大转速：4500
-> 最大安全转速：5250
-> 燃油消耗（mb/t）：1.0
-> 燃油类型：gasoline
+> Maximum RPM: 4500
+> Maximum safe RPM: 5250
+> Fuel consumption (mb/t): 1.0
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.0,  0.0,  1.6,  0.8,  0.5,
 > 0.35
 > ⚒ Scrappable
@@ -11186,7 +11186,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.don_icon`
 
-> 一幅镀金画像，描绘着我们沉浸载具至高无上的神don_bruce™。
+> A gilded portrait of don_bruce™, supreme deity of Immersive Vehicles.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/forge/tags/ingots/gold.webp) [Gold Ingot](11%20Materials%20and%20misc.md#k-minecraft-gold-ingot) `#forge:ingots/gold` ×4 + `b` ![](../../../Images/minecraft/icons/painting.webp) [Painting](11%20Materials%20and%20misc.md#k-minecraft-painting) + `c` ![](../../../Images/minecraft/icons/brown_dye.webp) [Brown Dye](11%20Materials%20and%20misc.md#k-minecraft-brown-dye) + `d` ![](../../../Images/minecraft/icons/orange_dye.webp) [Orange Dye](11%20Materials%20and%20misc.md#k-minecraft-orange-dye) + `e` ![](../../../Images/minecraft/icons/white_dye.webp) [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) + `f` ![](../../../Images/minecraft/icons/blue_dye.webp) [Blue Dye](11%20Materials%20and%20misc.md#k-minecraft-blue-dye), pattern `aca/dbe/afa`
 - **How to get**: Base materials unverified. Check in game.
@@ -11196,14 +11196,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.double_bombrack` · Stack 1
 
-> 有一天，蜗牛动力的工程师坐下来思考该怎么提高PZL.37的载弹量。仅仅两小时后，他们就搞出了三联装炸弹挂架！（听起来挺高级，其实只是把重型炸弹挂架改了改用途。）
-> 枪管直径（mm）：250.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：5.0
-> 速度（方块/秒）：0
-> 弹容量：3
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> SnailDynamics engineers sat down one day and wondered how to increase the PZL.37s bomb load. Only two hours later they came up with the Triple Bomb Rack! (It sounds fancy, but in reality its just a repurposed heavy bomb rack.)
+> Barrel diameter (mm): 250.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 5.0
+> Speed (blocks/s): 0
+> Magazine capacity: 3
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×12, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×6, [Tripwire Hook](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-tripwire-hook) ×6
@@ -11214,7 +11214,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.drill` · Stack 1
 
-> 笑死，某个拿来测试的土味钻头。记得以后删掉。肯定不会忘的。你还想在生存模式里要这个？别吧哥们，看看你那滑稽样，想象一下，想象一下为了一个半成品、甚至都不存在的、已经提上日程删除的玩意儿去搞69（不错）个下界合金块，什么鬼！除非你是主播，那祝你好运 :skull: 鸡块
+> lmao some yeeyee drill for testing purposes. remember to remove later. totally wont forgor. You wanna this in sUrViVaL? naaah man, look at you goofy face, imagine, imagine getting 69 (nice) netehrite blocks fro a random ass WIP, not even real, deletion sceduled item lamo what! unless youre a streamer then good luck :skull: chicken block
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Block of Netherite](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-netherite-block) ×69
@@ -11225,14 +11225,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_barracuda` · Stack 1
 
-> 专为中型船艇设计。给船身装上两台，看看那些菲斯克小艇还能不能追上你！
-> 最大转速：8500
-> 最大安全转速：7500
-> 燃油消耗（mb/t）：1.0
-> 燃油类型：gasoline
+> Designed for medium-sized boats, strap a pair of these to your hull and watch all the Fiskers struggle to keep up!
+> Maximum RPM: 8500
+> Maximum safe RPM: 7500
+> Fuel consumption (mb/t): 1.0
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 齿轮比：1.0
+> Engine hours: 0.0
+> Gear ratios: 1.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×8, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×8, ![](../../../Images/forge/tags/plates/aluminum.webp) [Aluminium Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) `#forge:plates/aluminum` ×8, [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×4, [Block of Cast Iron](12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-cast-iron-block) ×1, [Sparkplug](10%20Vehicles.md#k-mts-mtsofficialpack-sparkplug) ×8, [Engine Piston](11%20Materials%20and%20misc.md#k-createdieselgenerators-engine-piston) ×8, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×16, [Bucket of Redstone Acid](09%20Defenses.md#k-immersiveengineering-redstone-acid-bucket) ×2, [Barracuda Propeller](10%20Vehicles.md#k-mts-belroftmotors-barracuda-propeller) ×1
@@ -11243,15 +11243,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_comet_i4` · Stack 1
 
-> 燃油危机过后，一切都变了。如今占主流的是这台不起眼却省油的直列四缸发动机，动力强劲的V8已经颓势。
-> 最大转速：6250
-> 最大安全转速：5600
-> 燃油消耗（mb/t）：0.95
-> 燃油类型：gasoline
+> Nothing was the same after the fuel crisis. Now this is the staple. Not the powerful V8, but the humble economic i4.
+> Maximum RPM: 6250
+> Maximum safe RPM: 5600
+> Fuel consumption (mb/t): 0.95
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  2.5,  1.5,  1.0,
 > 0.6
 > ⚒ Scrappable
@@ -11264,15 +11264,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_flatliner_h8` · Stack 1
 
-> 没人说得清这台发动机是怎么设计出来的。有人说是神明显灵，也有人怀疑工程师嗑了太多药水。我们只知道它能工作，这就够了。
-> 最大转速：4300
-> 最大安全转速：3800
-> 燃油消耗（mb/t）：1.8
-> 燃油类型：diesel
+> No one is exactly sure how this engine was designed. Some think it was a divine intervention, others that the engineer took too many potions. We know one thing for sure, it works, and that's all we care about.
+> Maximum RPM: 4300
+> Maximum safe RPM: 3800
+> Fuel consumption (mb/t): 1.8
+> Fuel type: diesel
 > Takes Fluids: Diesel@1.0
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.8,  0.0,  3.2,  2.5,  2.0,
 > 1.4,  1.2,  1.0,  0.9,  0.75
 > ⚒ Scrappable
@@ -11285,15 +11285,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_granite` · Stack 1
 
-> 适用于轻型卡车的紧凑型柴油发动机，别小看它的潜力。
-> 最大转速：4000
-> 最大安全转速：3500
-> 燃油消耗（mb/t）：0.9
-> 燃油类型：diesel
+> Small block diesel for light trucks. Don't underestimate its potential.
+> Maximum RPM: 4000
+> Maximum safe RPM: 3500
+> Fuel consumption (mb/t): 0.9
+> Fuel type: diesel
 > Takes Fluids: Diesel@1.0
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.8,  0.0,  4.6,  2.5,  1.6,
 > 1.1,  0.72
 > ⚒ Scrappable
@@ -11306,15 +11306,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_highlander_v8` · Stack 1
 
-> 坚固耐用，专为应对各种路况而生。主要用于卫士越野车。
-> 最大转速：6000
-> 最大安全转速：4500
-> 燃油消耗（mb/t）：1.15
-> 燃油类型：gasoline
+> A tough nail designed to handle any road condition. Mainly used in the Keeper off-roader.
+> Maximum RPM: 6000
+> Maximum safe RPM: 4500
+> Fuel consumption (mb/t): 1.15
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  2.1,  1.5,  1.0,
 > 0.7
 > ⚒ Scrappable
@@ -11327,15 +11327,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_mahogany` · Stack 1
 
-> 传奇的雪银摩托车的心脏与灵魂。骑上公路，它能让你的头发随风飘扬！
-> 最大转速：6500
-> 最大安全转速：5500
-> 燃油消耗（mb/t）：0.382
-> 燃油类型：gasoline
+> The soul and heart of the legendary Silver motorcycle. This bad boy will surely make your hair fly when you go out to the highway!
+> Maximum RPM: 6500
+> Maximum safe RPM: 5500
+> Fuel consumption (mb/t): 0.382
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -0.6,  0.0,  0.82,  0.66,  0.6,
 > 0.55,  0.48,  0.44
 > ⚒ Scrappable
@@ -11348,15 +11348,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_nebula_i6` · Stack 1
 
-> 科斯莫跑车的灵魂。这台发动机原本是为了给Belroft北美分部添堵才造出来的，后来却成了推动技术进步的主力。
-> 最大转速：8250
-> 最大安全转速：7000
-> 燃油消耗（mb/t）：1.4
-> 燃油类型：gasoline
+> The soul of the Cosmos. This engine was made to spite the Belroft NA division, but instead it became a staple of progress.
+> Maximum RPM: 8250
+> Maximum safe RPM: 7000
+> Fuel consumption (mb/t): 1.4
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  3.0,  1.55,  0.9,
 > 0.61,  0.5
 > ⚒ Scrappable
@@ -11369,15 +11369,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_royal_v8` · Stack 1
 
-> 专为城市轿车打造。虽然速度不算顶尖，但可靠性和扭矩足以弥补。
-> 最大转速：6250
-> 最大安全转速：6300
-> 燃油消耗（mb/t）：1.28
-> 燃油类型：gasoline
+> An engine for town cars. While it is not the fastest, it makes it up in reliability and torque.
+> Maximum RPM: 6250
+> Maximum safe RPM: 6300
+> Fuel consumption (mb/t): 1.28
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  1.9,  1.6,  1.0,
 > 0.6
 > ⚒ Scrappable
@@ -11390,15 +11390,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_s_421_land_v12` · Stack 1
 
-> 在90 年代，有钱人的日子过得十足潇洒。发动机盖下装着这么一头猛兽，谁还在乎什么燃油危机呢？
-> 最大转速：6250
-> 最大安全转速：5800
-> 燃油消耗（mb/t）：1.35
-> 燃油类型：gasoline
+> Those who had money had a blast in the 90's. Who cares about fuel crisis, when you have this behemoth under your hood??
+> Maximum RPM: 6250
+> Maximum safe RPM: 5800
+> Fuel consumption (mb/t): 1.35
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  2.5,  1.5,  1.0,
 > 0.57
 > ⚒ Scrappable
@@ -11411,15 +11411,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_sunbeam_v8` · Stack 1
 
-> 主流的肌肉车发动机。速度快，扭矩足，好司机要的就是这些 ;)
-> 最大转速：8250
-> 最大安全转速：6800
-> 燃油消耗（mb/t）：1.4
-> 燃油类型：gasoline
+> A mainstream muscle engine. Good speed, good torque, just what a good driver needs ;)
+> Maximum RPM: 8250
+> Maximum safe RPM: 6800
+> Fuel consumption (mb/t): 1.4
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  3.0,  1.55,  0.9,
 > 0.61
 > ⚒ Scrappable
@@ -11432,14 +11432,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_tuna` · Stack 1
 
-> 金枪鱼本来该是一台舷外机，可事情出了点岔子，现在它赖在菲斯克小艇的冰箱舱里不肯出来了……
-> 最大转速：8500
-> 最大安全转速：7500
-> 燃油消耗（mb/t）：1.0
-> 燃油类型：gasoline
+> Tuna was supposed to be an outboard. But something went wrong, now it refuses to leave the fridge compartment of a Fisker...
+> Maximum RPM: 8500
+> Maximum safe RPM: 7500
+> Fuel consumption (mb/t): 1.0
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 齿轮比：1.0
+> Engine hours: 0.0
+> Gear ratios: 1.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×6, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×6, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×6, ![](../../../Images/forge/tags/plates/aluminum.webp) [Aluminium Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) `#forge:plates/aluminum` ×10, [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×4, [Block of Cast Iron](12%20Blocks%20and%20decoration/createbigcannons.md#k-createbigcannons-cast-iron-block) ×1, [Sparkplug](10%20Vehicles.md#k-mts-mtsofficialpack-sparkplug) ×3, [Engine Piston](11%20Materials%20and%20misc.md#k-createdieselgenerators-engine-piston) ×3, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×12, [Bucket of Redstone Acid](09%20Defenses.md#k-immersiveengineering-redstone-acid-bucket) ×2, [Tuna Propeller](10%20Vehicles.md#k-mts-belroftmotors-tuna-propeller) ×1, [Engine Tuna Plan](11%20Materials%20and%20misc.md#k-deceasedcraft-engine-tuna-plan) ×1
@@ -11450,15 +11450,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.engine_turbo_hauler_v8` · Stack 1
 
-> 由Belroft汽车公司最优秀的工程师打造，且经过世界顶尖卡车司机的考验。这台发动机将成为你货运旅途中的可靠伙伴。
-> 最大转速：4300
-> 最大安全转速：3800
-> 燃油消耗（mb/t）：1.8
-> 燃油类型：diesel
+> Forged by the best engineers of Belroft Motors. Tested by the best truckers in the world. This engine will serve you well in your trucking adventures.
+> Maximum RPM: 4300
+> Maximum safe RPM: 3800
+> Fuel consumption (mb/t): 1.8
+> Fuel type: diesel
 > Takes Fluids: Diesel@1.0
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.8,  0.0,  3.69,  2.5,  2.0,
 > 1.4,  1.2,  1.0,  0.9,  0.75
 > ⚒ Scrappable
@@ -11471,14 +11471,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.engineallison250` · Stack 1
 
-> 一台轻量化模块化涡轴发动机，可为贝尔206这类中型直升机稳定提供动力。从某些角度看还有点可爱。
-> 最大转速：15000
-> 最大安全转速：15000
-> 燃油消耗（mb/t）：1.35
-> 燃油类型：avgas
+> A lightweight modular turboshaft engine delivering reliable power for medium sized helicopters like the Bell-206. Looks kind of cute from a certain angle.
+> Maximum RPM: 15000
+> Maximum safe RPM: 15000
+> Fuel consumption (mb/t): 1.35
+> Fuel type: avgas
 > Takes Fluids: Gasoline@1.0
-> 发动机运行小时数：0.0
-> 齿轮比：20.39
+> Engine hours: 0.0
+> Gear ratios: 20.39
 > ⚒ Scrappable
 
 - **How to get**
@@ -11491,15 +11491,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.engineamci4` · Stack 1
 
-> 美国制造，省油耐用，常见于侦察兵皮卡。
-> 最大转速：7100
-> 最大安全转速：3800
-> 燃油消耗（mb/t）：0.5
-> 燃油类型：gasoline
+> American made and fuel efficient, commonly found in Scout pickup trucks.
+> Maximum RPM: 7100
+> Maximum safe RPM: 3800
+> Fuel consumption (mb/t): 0.5
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：自动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Auto
+> Gear ratios: 
 > -2.2,  0.0,  2.5,  1.3,  0.7
 > ⚒ Scrappable
 
@@ -11511,14 +11511,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.enginebristolmercury` · Stack 1
 
-> 英国的九缸机械增压星型发动机，动力惊人，对航空汽油的胃口也同样惊人。主要用于军用航空，以及可靠地把重型飞机拽离地面。
-> 最大转速：4000
-> 最大安全转速：3250
-> 燃油消耗（mb/t）：1.0
-> 燃油类型：avgas
+> A british nine-cylindered, supercharged radial engine with astonishing power and hunger for avgas. Mostly used in military aviation and for getting heavy planes off the ground reliably.
+> Maximum RPM: 4000
+> Maximum safe RPM: 3250
+> Fuel consumption (mb/t): 1.0
+> Fuel type: avgas
 > Takes Fluids: Gasoline@1.0
-> 发动机运行小时数：0.0
-> 齿轮比：1.0
+> Engine hours: 0.0
+> Gear ratios: 1.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11532,14 +11532,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.enginecamarov8` · Stack 1
 
 > A rowdy 80s Camaro V8 that burns gasoline like it burns tires with its brutal torque!
-> 最大转速：9500
-> 最大安全转速：5700
-> 燃油消耗（mb/t）：1.4
-> 燃油类型：gasoline
+> Maximum RPM: 9500
+> Maximum safe RPM: 5700
+> Fuel consumption (mb/t): 1.4
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  1.7,  1.2,  0.9,
 > 0.65
 > ⚒ Scrappable
@@ -11552,15 +11552,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.enginedetroitdiesel` · Stack 1
 
-> 这台在底特律长大的发动机什么场面都见过，也早学会了怎么应付各种“重量级”情况。常用于GMC 准将卡车。
-> 最大转速：3500
-> 最大安全转速：3000
-> 燃油消耗（mb/t）：0.9
-> 燃油类型：diesel
+> Having grown up in Detroit, this engine has seen everything and has learned how to deal with heavy situations. Commonly used in the GMC Brigadier Truck.
+> Maximum RPM: 3500
+> Maximum safe RPM: 3000
+> Fuel consumption (mb/t): 0.9
+> Fuel type: diesel
 > Takes Fluids: Diesel@1.0
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.8,  0.0,  4.69,  2.6,  1.5,
 > 1.0,  0.75
 > ⚒ Scrappable
@@ -11573,15 +11573,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.engineescargoti6` · Stack 1
 
-> 一款经典的50年代雪佛兰小缸体发动机。沿着海滨大道巡游时，它会发出可靠的轰鸣声，烧掉不少机油。常见于埃斯卡戈车型中。
-> 最大转速：6000
-> 最大安全转速：5100
-> 燃油消耗（mb/t）：1.0
-> 燃油类型：gasoline
+> A classic 50s Chevy small-block that rumbles reliably and drinks oil while you cruise the promenade. Usually found in the Escargot.
+> Maximum RPM: 6000
+> Maximum safe RPM: 5100
+> Fuel consumption (mb/t): 1.0
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  1.7,  1.0,  0.7
 > ⚒ Scrappable
 
@@ -11596,15 +11596,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.enginefordfe428` · Stack 1
 
-> 一头发动机猛兽！八个气缸带来了出色的扭矩和动力，但它喝起汽油来胃口惊人！用于福特野马。
-> 最大转速：8500
-> 最大安全转速：6400
-> 燃油消耗（mb/t）：1.35
-> 燃油类型：gasoline
+> A beast of an engine! Eight cylinders provide excellent torque and power, but it guzzles gasoline like no other! Used by the Mustang.
+> Maximum RPM: 8500
+> Maximum safe RPM: 6400
+> Fuel consumption (mb/t): 1.35
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  3.0,  1.55,  1.0,
 > 0.6
 > ⚒ Scrappable
@@ -11619,14 +11619,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.enginefranklin0335` · Stack 1
 
-> 一台给贝尔47G这类轻型直升机使用的笨重六缸发动机。给它安上几片桨叶，说不定还能顺便修修你那老掉牙的土味发型。
-> 最大转速：14000
-> 最大安全转速：15000
-> 燃油消耗（mb/t）：1.25
-> 燃油类型：avgas
+> A bulky six-cylinder engine for light helicopters such as the Bell-47g. Give it some blades and it might just fix that old yee yee ass haircut you got.
+> Maximum RPM: 14000
+> Maximum safe RPM: 15000
+> Fuel consumption (mb/t): 1.25
+> Fuel type: avgas
 > Takes Fluids: Gasoline@1.0
-> 发动机运行小时数：0.0
-> 齿轮比：24.39
+> Engine hours: 0.0
+> Gear ratios: 24.39
 > ⚒ Scrappable
 
 - **How to get**
@@ -11640,14 +11640,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.enginehighwaymanv8` · Stack 1
 
 > A stinky and loud american 283 cu smallblock V8 engine, usually found in Highwaymans and similar corvettes of the 1950's. Really pollutant and gas hungry but goddamn does it sound good.
-> 最大转速：9500
-> 最大安全转速：5700
-> 燃油消耗（mb/t）：1.25
-> 燃油类型：gasoline
+> Maximum RPM: 9500
+> Maximum safe RPM: 5700
+> Fuel consumption (mb/t): 1.25
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  1.7,  1.2,  0.9,
 > 0.65
 > ⚒ Scrappable
@@ -11660,14 +11660,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.enginelycomingo360` · Stack 1
 
-> 莱康明 O-360是世界上最受欢迎的航空发动机之一。其设计在动力和效率之间取得了完美平衡，是民用航空器的上佳选择。
-> 最大转速：4000
-> 最大安全转速：4000
-> 燃油消耗（mb/t）：0.4
-> 燃油类型：avgas
+> The Lycoming O-360 is one of the most popular aircraft engines in the world. Its design provides a perfect balance between power and efficiency, making it the best choice for civillian aircrafts.
+> Maximum RPM: 4000
+> Maximum safe RPM: 4000
+> Fuel consumption (mb/t): 0.4
+> Fuel type: avgas
 > Takes Fluids: Gasoline@1.0
-> 发动机运行小时数：0.0
-> 齿轮比：1.0
+> Engine hours: 0.0
+> Gear ratios: 1.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×6, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×12, ![](../../../Images/forge/tags/plates/aluminum.webp) [Aluminium Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) `#forge:plates/aluminum` ×8, [Steel Mechanical Component](11%20Materials%20and%20misc.md#k-immersiveengineering-component-steel) ×8, ![](../../../Images/forge/tags/storage_blocks/aluminum.webp) [Block of Aluminium](12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-storage-aluminum) `#forge:storage_blocks/aluminum` ×1, [Engine Piston](11%20Materials%20and%20misc.md#k-createdieselgenerators-engine-piston) ×4, [Sparkplug](10%20Vehicles.md#k-mts-mtsofficialpack-sparkplug) ×8, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×32, [Bucket of Redstone Acid](09%20Defenses.md#k-immersiveengineering-redstone-acid-bucket) ×2, [Engine Lycomingo360 Plan](11%20Materials%20and%20misc.md#k-deceasedcraft-engine-lycomingo360-plan) ×1
@@ -11678,15 +11678,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.enginemercedesm102` · Stack 1
 
-> 一台坚固耐用的发动机，广泛用于20世纪80年代的梅赛德斯汽车。可靠、易维护，而且出奇耐用，就是耗油量太大了。
-> 最大转速：7100
-> 最大安全转速：5600
-> 燃油消耗（mb/t）：0.9
-> 燃油类型：gasoline
+> A sturdy engine used in many Mercedes cars from the 1980s. Reliable, easy to maintain, and surprisingly durable, although she is a thirsty one.
+> Maximum RPM: 7100
+> Maximum safe RPM: 5600
+> Fuel consumption (mb/t): 0.9
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：自动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Auto
+> Gear ratios: 
 > -2.47,  0.0,  2.0,  1.3,  1.0,
 > 0.7
 > ⚒ Scrappable
@@ -11701,15 +11701,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.enginepounderv8` · Stack 1
 
-> Belroft的顶级发动机，专为典雅款肌肉车打造，8个汽缸，让你的旅途拉风至极！……至于声音，就别太在意了……
-> 最大转速：9800
-> 最大安全转速：6200
-> 燃油消耗（mb/t）：1.5
-> 燃油类型：gasoline
+> Belroft's finest motor. Designed for classy muscle cars these 8 cylinders gonna take you for a flashy ride!.. Just don't mind how it sounds...
+> Maximum RPM: 9800
+> Maximum safe RPM: 6200
+> Fuel consumption (mb/t): 1.5
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  1.72,  1.2,  0.8,
 > 0.59
 > ⚒ Scrappable
@@ -11722,16 +11722,16 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.enginepw610f` · Stack 1
 
-> 一台小巧而先进的涡扇发动机，专为日食500这类超轻型喷气机设计。
-> 最大转速：14000
-> 最大安全转速：14000
-> 燃油消耗（mb/t）：0.35
-> 喷气功率：100%
-> 涵道比：2.5
-> 燃油类型：avgas
+> A small but sophisticated turbofan engine specifically designed for very light jets such as the Eclipse 500.
+> Maximum RPM: 14000
+> Maximum safe RPM: 14000
+> Fuel consumption (mb/t): 0.35
+> Jet power: 100%
+> Bypass ratio: 2.5
+> Fuel type: avgas
 > Takes Fluids: Gasoline@1.0
-> 发动机运行小时数：0.0
-> 齿轮比：1.0
+> Engine hours: 0.0
+> Gear ratios: 1.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11744,15 +11744,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.enginequad` · Stack 1
 
-> 一台小型单缸发动机。虽然带不动比割草机大一点的东西，但装在四轮全地形车上却再合适不过。
-> 最大转速：7100
-> 最大安全转速：3800
-> 燃油消耗（mb/t）：0.175
-> 燃油类型：gasoline
+> A small single cylinder engine. While it isnt suited for anything bigger than a lawnmower, it will work wonders within a Quad.
+> Maximum RPM: 7100
+> Maximum safe RPM: 3800
+> Fuel consumption (mb/t): 0.175
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  2.0,  1.0
 > ⚒ Scrappable
 
@@ -11765,14 +11765,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.enginevwbus` · Stack 1
 
 > A little air-cooled flat-four that putters away in the back of the VW Bus. Its great background noise, just make sure the driver's not the one falling asleep!
-> 最大转速：6000
-> 最大安全转速：5100
-> 燃油消耗（mb/t）：1.0
-> 燃油类型：gasoline
+> Maximum RPM: 6000
+> Maximum safe RPM: 5100
+> Fuel consumption (mb/t): 1.0
+> Fuel type: gasoline
 > Takes Fluids: Gasoline@1.0, Ethanol@0.85
-> 发动机运行小时数：0.0
-> 变速箱：手动
-> 齿轮比：
+> Engine hours: 0.0
+> Transmission: Manual
+> Gear ratios: 
 > -2.2,  0.0,  1.7,  1.0,  0.7
 > ⚒ Scrappable
 
@@ -11784,7 +11784,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.federal_plate` · Stack 1
 
-> 采用号码+州代码的车牌样式。
+> Number + State Code license plate style.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×1
@@ -11795,14 +11795,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.ft17track` · Stack 1
 
-> 直径：0.4
-> 驱动抓地力：1.0
-> 横向抓地力：1.0
-> 湿滑影响：0.0
-> 抓地摩擦系数修正：
+> Diameter: 0.4
+> Drive grip: 1.0
+> Lateral grip: 1.0
+> Wet traction penalty: 0.0
+> Revision of the ground friction coefficient:
 > -0.2: snow, ice
-> 不属于车轮
-> 不能漂浮
+> Does not count as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×15, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×10, ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×2
@@ -11813,7 +11813,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.grilleornament_cowskull`
 
-> 哞……可用喷漆枪改变它的外观！
+> ...can change its appearance with a paint gun!
 > ⚒ Scrappable
 
 - **How to get**
@@ -11827,7 +11827,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.grilleornament_horns`
 
-> 牛大了
+> It's a big cow
 > ⚒ Scrappable
 
 - **How to get**
@@ -11840,7 +11840,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.grilleornament_moustache`
 
-> 很有范，是吧！
+> It's good, isn't it?
 > ⚒ Scrappable
 
 - **How to get**
@@ -11853,7 +11853,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.grilleornament_snail`
 
-> 黏糊糊的自我宣传。
+> Sticky self-advocacy.
 > ⚒ Scrappable
 
 - **How to get**
@@ -11866,14 +11866,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gunconfetti` · Stack 1
 
-> 一把无害的彩纸枪，会把大量小纸片喷得到处都是！派对开始！蜗牛动力科技让它拥有无限弹药。
-> 枪管直径（mm）：18.5
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：20.0
-> 速度（方块/秒）：90
-> 弹容量：0
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> A harmless gun firing many small paper scraps everywhere! Partys on! Snail Dynamic tech makes it have infinite shots.
+> Barrel diameter (mm): 18.5
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 20.0
+> Speed (blocks/s): 90
+> Magazine capacity: 0
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, [Paper](11%20Materials%20and%20misc.md#k-minecraft-paper) ×4, [Shears](08%20Tools.md#k-minecraft-shears) ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1, ![](../../../Images/forge/tags/dyes/green.webp) [Green Chalk](08%20Tools.md#k-chalk-green-chalk) / [Green Dye](11%20Materials%20and%20misc.md#k-minecraft-green-dye) `#forge:dyes/green` ×1, ![](../../../Images/forge/tags/dyes/yellow.webp) [Yellow Chalk](08%20Tools.md#k-chalk-yellow-chalk) / [Yellow Dye](11%20Materials%20and%20misc.md#k-minecraft-yellow-dye) `#forge:dyes/yellow` ×1, ![](../../../Images/forge/tags/dyes/blue.webp) [Blue Chalk](08%20Tools.md#k-chalk-blue-chalk) / [Blue Dye](11%20Materials%20and%20misc.md#k-minecraft-blue-dye) `#forge:dyes/blue` ×1
@@ -11884,14 +11884,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gunfireextinguisher` · Stack 1
 
-> 放在木头旁边正合适……以防发生莫名其妙的自燃。大概也可以拿它敲人。
-> 枪管直径（mm）：10.01
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：1.0
-> 速度（方块/秒）：40
-> 弹容量：500
-> 偏航范围：-30.0-30.0
-> 俯仰范围：-30.0-30.0
+> Handy to keep around your wood... In case of spontaneous combustion. You can also probably bonk people with it.
+> Barrel diameter (mm): 10.01
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 1.0
+> Speed (blocks/s): 40
+> Magazine capacity: 500
+> Yaw range: -30.0-30.0
+> Pitch range: -30.0-30.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11904,14 +11904,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gunflaregun` · Stack 1
 
-> 一把小型红色信号枪，用来把信号弹打到高高的天空中！
-> 枪管直径（mm）：18.5
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：20.0
-> 速度（方块/秒）：90
-> 弹容量：1
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> A small red flare gun designed to fire flare cartridges far up into the sky!
+> Barrel diameter (mm): 18.5
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 20.0
+> Speed (blocks/s): 90
+> Magazine capacity: 1
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×2, ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×1
@@ -11922,15 +11922,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gunft17turret` · Stack 1
 
-> 一座旋转炮塔，内置一门37mm短身后膛装填炮。可手动逐发装填，也可从弹药箱供弹。
-> 枪管直径（mm）：37.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：20.0
-> 速度（方块/秒）：300
-> 弹容量：1
-> 自动装填
-> 偏航范围：-180.0-180.0
-> 俯仰范围：-10.0-20.0
+> A rotary turret with a built in 37mm snub breech-loading barrel. Load singular shells manually or from a crate.
+> Barrel diameter (mm): 37.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 20.0
+> Speed (blocks/s): 300
+> Magazine capacity: 1
+> Autoloading
+> Yaw range: -180.0-180.0
+> Pitch range: -10.0-20.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×1, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×10, [Recoil Spring](11%20Materials%20and%20misc.md#k-createbigcannons-recoil-spring) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×8, [Lever](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-lever) ×1, [Iron Trapdoor](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-trapdoor) ×1
@@ -11941,13 +11941,13 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gunm1919` · Stack 1
 
-> 枪管直径（mm）：7.62
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：2.0
-> 速度（方块/秒）：290
-> 弹容量：250
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> Barrel diameter (mm): 7.62
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 2.0
+> Speed (blocks/s): 290
+> Magazine capacity: 250
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11961,15 +11961,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gunobserver` · Stack 1
 
-> 观察员机枪是一种安装在轰炸机等大型飞机上的机枪，可用于对抗敌机、执行空对空自卫。
-> 枪管直径（mm）：7.62
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：2.0
-> 速度（方块/秒）：270
-> 弹容量：250
-> 自动装填
-> 偏航范围：-80.0-80.0
-> 俯仰范围：-75.0-60.0
+> The Observers Machine-gun is a gun that is designed to be mounted on larger aircraft like bombers. It allows air to air defense against enemy aircraft.
+> Barrel diameter (mm): 7.62
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 2.0
+> Speed (blocks/s): 270
+> Magazine capacity: 250
+> Autoloading
+> Yaw range: -80.0-80.0
+> Pitch range: -75.0-60.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -11982,14 +11982,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gunrocketlauncher` · Stack 1
 
-> 这根廉价管子能向任何站在你对面的倒霉东西发射一根会爆炸的铅笔状子弹！
-> 枪管直径（mm）：70.0
-> 弹壳长度公差（mm）：2.0-2.0
-> 开火延迟（ticks）：20.0
-> 速度（方块/秒）：30
-> 弹容量：1
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> This cheap tube fires an explosive pencil shaped projectile at any unfortunate thing that happens to stand opposite of you!
+> Barrel diameter (mm): 70.0
+> Case length tolerance (mm): 2.0-2.0
+> Firing delay (ticks): 20.0
+> Speed (blocks/s): 30
+> Magazine capacity: 1
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -12002,15 +12002,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.gunrocketpod` · Stack 1
 
-> 由某只知名蜗牛设计、马铃薯载具工业制造，只要飞行员瞄得准，这套固定式12管火箭发射巢就能把任何建筑或敌人炸得稀烂。对村民犯战争罪从未如此简单！
-> 枪管直径（mm）：70.0
-> 弹壳长度公差（mm）：2.0-2.0
-> 开火延迟（ticks）：6.0
-> 速度（方块/秒）：50
-> 弹容量：12
-> 自动装填
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> Designed by a well known snail and manufactured by Potato Vehicle Industries, this 12-tubed fixed rocket pod can bring devestation upon any structure or enemy, as long as the pilot has good aim. Commiting warcrimes against villagers has never been easier!
+> Barrel diameter (mm): 70.0
+> Case length tolerance (mm): 2.0-2.0
+> Firing delay (ticks): 6.0
+> Speed (blocks/s): 50
+> Magazine capacity: 12
+> Autoloading
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -12023,7 +12023,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.hard_top_voyager` · Stack 1
 
-> 装上后，可将旅行者从皮卡外观改成SUV外观。
+> Allows to switch your Voyager from pickup style to SUV style.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×20, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×4
@@ -12034,7 +12034,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_black` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12047,7 +12047,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_blue` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12060,7 +12060,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_brown` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12073,7 +12073,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_cherry_red` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12086,7 +12086,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_copper` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12099,7 +12099,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_cyan` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12112,7 +12112,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_emerald` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12125,7 +12125,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_gray` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12138,7 +12138,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_green` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12151,7 +12151,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_khaki` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12164,7 +12164,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_marine` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12177,7 +12177,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_olive` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12190,7 +12190,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_purple` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12203,7 +12203,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_red` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12216,7 +12216,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_tan` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12229,7 +12229,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_white` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12242,7 +12242,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.harpy_dry_van_yellow` · Stack 1
 
-> Belroft对货运可是认真的。既能让各种货物保持隐秘，也能免受日晒雨淋。
+> Belroft takes cargo transport very seriously. Your various goods will remain inconspicuous and protected from the sun and the rain.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12255,14 +12255,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.heavy_bombrack` · Stack 1
 
-> 基础炸弹挂架承受不了重型炸弹的重量，于是蜗牛动力的工程师拿拆掉的烧烤架部件“改进”了旧设计！和前辈一样，它一次仍然只能挂一枚炸弹。
-> 枪管直径（mm）：500.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：15.0
-> 速度（方块/秒）：0
-> 弹容量：1
-> 偏航范围：0.0-0.0
-> 俯仰范围：0.0-0.0
+> The basic bombrack couldn't hold the weight of a heavy bomb, so SnailDynamics engineers innovated the old design with parts from a dissasembled barbecue grill! Like its predecessor, it can only hold one bomb.
+> Barrel diameter (mm): 500.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 15.0
+> Speed (blocks/s): 0
+> Magazine capacity: 1
+> Yaw range: 0.0-0.0
+> Pitch range: 0.0-0.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -12276,19 +12276,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelbussy` · Stack 1
 
 > A big bus wheel.
-> 直径：1.3125
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.3125
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: glass
 > -0.15: metal, stone
 > 0.0: sand, wood
 > 0.125: snow, gravel, clay, grass
 > 0.18: dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -12299,7 +12299,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.hoist_bell206` · Stack 1
 
-> 装在飞机外部的人员吊运系统，专为直升机机降与撤收设计，也常被称作“长绳吊运”。无需着陆即可垂直运输玩家、生物或轻型货物。
+> An external personnel carrying device system, designed for helicopter insertion and extraction, also commonly known as a 'longline'. Players, mobs or light cargo may be transported vertically without requiring landing.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12312,9 +12312,9 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mts.jerrycan` · Stack 1
 
-> 右键点击燃油泵以填充。
-> 右键点击载具以清空内容。
-> 此罐为空。
+> Right-click on the fuel pump to fill.
+> Right-click the load to empty the contents.
+> This tank is empty.
 
 - **Crafting**: Crafting Table (shaped): `O` ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×6 + `K` ![](../../../Images/minecraft/icons/bucket.webp) [Bucket](11%20Materials%20and%20misc.md#k-minecraft-bucket) ×2, pattern `·OO/OKO/OKO` 🆕
 - **How to get**
@@ -12326,7 +12326,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_bullbar` · Stack 1
 
-> 以防你的服务器里有太多乱穿马路的人。
+> In case your server has too many jaywalkers.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×6, [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×4, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×6
@@ -12337,7 +12337,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeper_sidestep` · Stack 1
 
-> 让你十分炫酷地赶到出勤现场。
+> Allows you to pull up to a call in style.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×2, [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×6, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×2
@@ -12348,7 +12348,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.keeperroofrack` · Stack 1
 
-> 空间不够？小问题！液体桶、货箱、弹药箱……它都能装！
+> Need more room? No problem! This bad boy can transport everything. Barrels, crates, ammo crates, you name it!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×12, [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×2, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×9
@@ -12359,7 +12359,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.learner_sign_l` · Stack 1
 
-> 可以挂在教练车上，用来教别人开车……但愿你的驾驶技术合格。
+> Allows you to teach people how to drive... Hopefully you drive well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12372,7 +12372,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.learner_sign_l_blue` · Stack 1
 
-> 可以挂在教练车上，用来教别人开车……但愿你的驾驶技术合格。
+> Allows you to teach people how to drive... Hopefully you drive well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12385,7 +12385,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.learner_sign_m` · Stack 1
 
-> 可以挂在教练车上，用来教别人开车……但愿你的驾驶技术合格。
+> Allows you to teach people how to drive... Hopefully you drive well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12398,7 +12398,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.learner_sign_y` · Stack 1
 
-> 可以挂在教练车上，用来教别人开车……但愿你的驾驶技术合格。
+> Allows you to teach people how to drive... Hopefully you drive well.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12411,7 +12411,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_1911gray`
 
-> 经典、可靠、没装弹……但愿吧。
+> Classic, reliable, unloaded... Wish.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12424,7 +12424,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_blockacacia`
 
-> 你上次去热带草原时带回来的木制纪念品！
+> The wood souvenir you brought back the last time you went to the savannah!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12437,7 +12437,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_anvil`
 
-> 凭空增加50磅的格调。搭配点重金属音乐效果更佳！
+> I'm adding it in a vacuum50pound of style.It's better to combine heavy metal music!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12450,7 +12450,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_aviators`
 
-> 飞行员会戴，显然后视镜也会戴。Thanks Ray！
+> pilot will wear it, Apparently, the mirrors will also be worn.Thanks Ray!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12463,7 +12463,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_1911black`
 
-> 经典、可靠、没装弹……但愿吧。
+> Classic, reliable, unloaded... Wish.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12476,7 +12476,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_cactus`
 
-> 扎手！
+> Let's go!!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12489,7 +12489,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_car`
 
-> 波兰人的梦想成真。
+> Polish dreams come true.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12502,7 +12502,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_clock`
 
-> 没错，它真能用来看时间，但它修正不了你那糟糕的车技。
+> Yeah, it really takes time to look at it, but it doesn't fix your bad driving skills.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12515,7 +12515,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_creeper`
 
-> 一个可爱的苦力怕剪影。闻起来像火药和苔藓。
+> A lovely bitterness afraid of the shadows. Smells like gunpowder and moss.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12528,7 +12528,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_diamond`
 
-> 理性理财决策的巅峰之作。
+> The culmination of rational financial decision-making.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12541,7 +12541,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament`
 
-> 经典款骰子毛绒挂饰。无论花哨私家车还是严肃赛车都同样合适！ 可用喷漆枪改变它的外观！
+> Classic fuzzy dice for flashy cars and serious racers alike. Customize them with a spray gun!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12555,7 +12555,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_emerald`
 
-> 用来迷倒隔壁那个可爱的村民再合适不过！
+> It's a perfect way to crush the lovely villagers next door!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12568,7 +12568,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_gmc`
 
-> 我很确定那货斗里的东西不会掉出来……大概吧……
+> I'm pretty sure that what was in that fight won't fall out
 > ⚒ Scrappable
 
 - **How to get**
@@ -12581,7 +12581,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_blockgold`
 
-> 但愿别给我中央后视镜勒断了……
+> I hope you don't give me the central rear-view mirrors
 > ⚒ Scrappable
 
 - **How to get**
@@ -12594,7 +12594,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_1911gold`
 
-> 经典、可靠、没装弹……但愿吧。
+> Classic, reliable, unloaded... Wish.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12607,7 +12607,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_gapple`
 
-> 经历了刚才那次停车之后，你大概确实需要这点生命恢复……
+> After that stop, you probably need this life to recover
 > ⚒ Scrappable
 
 - **How to get**
@@ -12620,7 +12620,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_blockgrass`
 
-> 天哪，你是真的喜欢把土带进车里。
+> God, you really like to bring dirt into the car.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12633,7 +12633,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_heart`
 
-> 一颗纸剪的小爱心。真甜蜜！
+> A little heart of paper cut. That's sweet!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12646,7 +12646,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_joystick`
 
-> 从街机厅出来，然后撞进树里……
+> Get out of the hall and crash into the tree
 > ⚒ Scrappable
 
 - **How to get**
@@ -12659,7 +12659,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_nstar`
 
-> 有一只凋灵为它献出了生命……
+> There was a ghost who gave his life for it
 > ⚒ Scrappable
 
 - **How to get**
@@ -12672,7 +12672,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_nuts`
 
-> 螺母？Nuts！
+> Nuts?Nuts!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12685,7 +12685,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_butter`
 
-> 腐臭黄油那美妙的芬芳……
+> The fragrance of rotting butter
 > ⚒ Scrappable
 
 - **How to get**
@@ -12698,7 +12698,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_wheel`
 
-> 严格来说，它确实算备胎……
+> Technically, it does count as a spare
 > ⚒ Scrappable
 
 - **How to get**
@@ -12711,7 +12711,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_pine`
 
-> 让你的车闻起来像针叶林生物群系！
+> Make your car smell like a tavern.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12724,7 +12724,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_piston`
 
-> 一套相当怪的装置。上面还粘着几片羊毛……
+> It's a pretty weird device. It's got a couple of wool on it
 > ⚒ Scrappable
 
 - **How to get**
@@ -12737,7 +12737,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_potato`
 
-> 看着它，心里都暖起来了……
+> Look at it. It's warm in the heart
 > ⚒ Scrappable
 
 - **How to get**
@@ -12750,7 +12750,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_rubix`
 
-> 你要么能在12秒内解开它，要么永远都解不开。没有中间状态。
+> You can either12Untie it in seconds, Or it's never gonna work out.No intermediate state.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12763,7 +12763,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_saturn`
 
-> 连天体都逃不过小挂件文化！谢谢你Viktor。
+> Even celestial bodies can't escape the small-mounted culture!Thank youViktor.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12776,7 +12776,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_skull`
 
-> 上一位乘客，别问。
+> The last passenger, no questions.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12789,7 +12789,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_snail`
 
-> 蜗牛真可爱！
+> Snails are so cute!
 > ⚒ Scrappable
 
 - **How to get**
@@ -12803,7 +12803,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_steak`
 
-> 有时你会突然很想让一大块油腻肉片在眼前晃来晃去。
+> Sometimes you suddenly want to make a big greasy piece of meat shake around.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12816,7 +12816,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_mogus`
 
-> 这个饰品的形状……怎么越看越可疑……
+> The shape of this ornament... is becoming more suspicious
 > ⚒ Scrappable
 
 - **How to get**
@@ -12829,7 +12829,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_blocktnt`
 
-> 绝对安全，我保证……
+> It's absolutely safe, I promise
 > ⚒ Scrappable
 
 - **How to get**
@@ -12842,7 +12842,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.mirrorornament_totem`
 
-> 考虑到你的驾驶记录，这玩意儿说不定不只是装饰。
+> Considering your driver's record, this may be more than just decoration.
 > ⚒ Scrappable
 
 - **How to get**
@@ -12855,19 +12855,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_skyblue` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -12878,19 +12878,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_cream` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -12901,19 +12901,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_gray` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -12924,19 +12924,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_jadegreen` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -12947,19 +12947,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_orange` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -12970,19 +12970,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_peach` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -12993,19 +12993,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_red` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13016,19 +13016,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_salmon` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13039,19 +13039,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_white` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13062,19 +13062,19 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_yellow` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13085,12 +13085,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.pontoon` · Stack 1
 
-> 它能浮起来！
-> 直径：0.5
-> 驱动抓地力：0.7
-> 横向抓地力：0.8
-> 湿滑影响：-0.1
-> 抓地摩擦系数修正：
+> It floats!
+> Diameter: 0.5
+> Drive grip: 0.7
+> Lateral grip: 0.8
+> Wet traction penalty: -0.1
+> Revision of the ground friction coefficient:
 > -0.4: water
 > -0.13: ice
 > 0.1: glass
@@ -13098,8 +13098,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 > 0.25: dirt
 > 0.3: clay, stone
 > 0.37: sand
-> 不属于车轮
-> 可以漂浮
+> Does not count as a wheel
+> Floats
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×2, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×6, [Bucket](11%20Materials%20and%20misc.md#k-minecraft-bucket) ×1
@@ -13110,9 +13110,9 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.propellerlarge2blade` · Stack 1
 
-> 静态螺距
-> 螺距：85
-> 直径：110
+> Fixed pitch
+> Pitch: 85
+> Diameter: 110
 > ⚒ Scrappable
 
 - **How to get**
@@ -13125,10 +13125,10 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.propellerrotor` · Stack 1
 
-> 适用于较轻型直升机的小型旋翼，也可以用来当吊扇……
-> 动态螺距
-> 螺距：60
-> 直径：446
+> A small rotor for lighter helicopters. Could double as a ceiling fan...
+> Variable pitch
+> Pitch: 60
+> Diameter: 446
 > ⚒ Scrappable
 
 - **How to get**
@@ -13141,10 +13141,10 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.propellerrotor206` · Stack 1
 
-> 给真正直升机用的大号旋翼。两片巨大的桨叶足以提供升力，把你那肥硕的臀部托在空中。
-> 动态螺距
-> 螺距：120
-> 直径：570
+> A bigger rotor for real helicopters. Two large blades provide enough lift to keep your obese gluteal region in the air.
+> Variable pitch
+> Pitch: 120
+> Diameter: 570
 > ⚒ Scrappable
 
 - **How to get**
@@ -13157,10 +13157,10 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.propellersmall2blade` · Stack 1
 
-> 这副螺旋桨爬升性能不错，但由于桨距固定，巡航性能较差。
-> 静态螺距
-> 螺距：65
-> 直径：83
+> This propeller provides good climb performance, but lacks on cruising performance due to its fixed blade pitch.
+> Fixed pitch
+> Pitch: 65
+> Diameter: 83
 > ⚒ Scrappable
 
 - **How to get**
@@ -13173,10 +13173,10 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.propellersmall3blade` · Stack 1
 
-> 这副先进的螺旋桨可能爬升性能不算惊艳，但凭借优秀的巡航性能足以扳回一城。
-> 动态螺距
-> 螺距：80
-> 直径：75
+> While this sophisticated propeller might not deliver superb climbing performance, it redeems itself in excellent cruising performance.
+> Variable pitch
+> Pitch: 80
+> Diameter: 75
 > ⚒ Scrappable
 
 - **How to get**
@@ -13191,17 +13191,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
 > Use the paint gun to change its color!
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -13223,7 +13223,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.salesign`
 
-> 经典出售告示牌。价格由你决定！（用扳手编辑）
+> Classic sales sign. You decide the price!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13236,7 +13236,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.salesign_black`
 
-> 黑色出售告示牌。价格由你决定！（用扳手编辑）
+> Black for sale. You decide the price!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13249,7 +13249,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scoutbedpickup` · Stack 1
 
-> 这个车斗可提供额外载货空间，无论是装满啤酒和交通锥的箱子，还是你为了某个神秘活塞机器顺手拐来的倒霉绵羊都能塞进去。把它拆掉，还能腾出空间装一整座炮塔！
+> This bed allows for extra cargo, be it crates filled with beer and traffic cones or just some unlucky sheep you chose to pick up for your questionable piston contraption. Uninstall it to make room for an entire gun turret!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×3, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×12, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×4, [Iron Bars](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-bars) ×8
@@ -13260,7 +13260,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scouthardtop` · Stack 1
 
-> 给你的车装个正经车顶！看起来很体面，也能让你的脑袋不被雨淋湿。
+> A proper roof for your car! Looks classy and keeps your head from getting wet.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×10, [Iron Bars](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-bars) ×2, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×6
@@ -13271,7 +13271,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scouthardtop_vinyl` · Stack 1
 
-> 给你的车装个正经车顶！看起来很体面，也能让你的脑袋不被雨淋湿。
+> A proper roof for your car! Looks classy and keeps your head from getting wet.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13284,7 +13284,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.scoutpickuproof` · Stack 1
 
-> 想要那种荒野风格皮卡，就选皮卡车顶。让你的车更“美国”一点。
+> For that outback look, choose the pickup roof. Makes your car extra american.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×6, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×2
@@ -13295,7 +13295,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.searchlight_boat` · Stack 1
 
-> 能在海上搜寻目标！
+> Allows you to search for stuff out at sea!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Flashlight](11%20Materials%20and%20misc.md#k-engtoolup-flashlight) ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×4, [Headlight](10%20Vehicles.md#k-mts-mtsofficialpack-headlight) ×4
@@ -13306,7 +13306,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatblack` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13319,7 +13319,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatblue` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13332,7 +13332,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatbrown` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13345,7 +13345,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatcyan` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13358,7 +13358,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatgrey` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13371,7 +13371,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatolive` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13384,7 +13384,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatpink` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13397,7 +13397,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatred` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13410,7 +13410,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatwhite` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13423,7 +13423,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.seatyellow` · Stack 1
 
-> 一张还算舒服、价格便宜的座椅，主要为飞机设计。要是你实在穷，或者不嫌难看，也可以装到汽车上。
+> An inexpensive, reasonably comfortable seat designed for aircraft. Put it in a car if money is tight or you can live with the look.
 > ⚒ Scrappable
 
 - **How to get**
@@ -13436,12 +13436,12 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.skidhelicopter` · Stack 1
 
-> 一根弯成直升机滑橇形状的金属杆。
-> 直径：0.1
-> 驱动抓地力：0.7
-> 横向抓地力：1.0
-> 湿滑影响：-0.1
-> 抓地摩擦系数修正：
+> A metal rod bent to the shape of a helicopter skid.
+> Diameter: 0.1
+> Drive grip: 0.7
+> Lateral grip: 1.0
+> Wet traction penalty: -0.1
+> Revision of the ground friction coefficient:
 > -0.4: water
 > -0.13: ice
 > 0.1: glass
@@ -13449,8 +13449,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 > 0.25: dirt
 > 0.3: clay, stone
 > 0.37: sand
-> 不属于车轮
-> 不能漂浮
+> Does not count as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×2, [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×2
@@ -13461,7 +13461,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.smokecan_blue` · Stack 1
 
-> 装有化学剂的罐体，飞行时会产生彩色烟迹！
+> A canister containing chemicals that produce a colorful smoke trail when flying!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/dyes/blue.webp) [Blue Chalk](08%20Tools.md#k-chalk-blue-chalk) / [Blue Dye](11%20Materials%20and%20misc.md#k-minecraft-blue-dye) `#forge:dyes/blue` ×2, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×1
@@ -13472,7 +13472,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.smokecan_green` · Stack 1
 
-> 装有化学剂的罐体，飞行时会产生彩色烟迹！
+> A canister containing chemicals that produce a colorful smoke trail when flying!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/dyes/green.webp) [Green Chalk](08%20Tools.md#k-chalk-green-chalk) / [Green Dye](11%20Materials%20and%20misc.md#k-minecraft-green-dye) `#forge:dyes/green` ×2, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×1
@@ -13483,7 +13483,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.smokecan_polychrome` · Stack 1
 
-> 这个特殊烟雾罐可以让你重现某个2011年的互联网迷因！
+> This special canister lets you recreate a certain internet meme from 2011!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Magma Cream](11%20Materials%20and%20misc.md#k-minecraft-magma-cream) ×1, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×1
@@ -13494,7 +13494,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.smokecan_red` · Stack 1
 
-> 装有化学剂的罐体，飞行时会产生彩色烟迹！
+> A canister containing chemicals that produce a colorful smoke trail when flying!
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×2, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×1
@@ -13505,7 +13505,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.smokecan_white` · Stack 1
 
-> 飞行时会拉出无聊白色化学尾迹的烟罐。
+> A canister that produces a boring white chemtrail when flying.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×2, [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×1
@@ -13518,17 +13518,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
 > Use the paint gun to change its color!
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13540,17 +13540,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_4spoke` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13562,17 +13562,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_6spoke` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13584,17 +13584,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_dbline` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13606,17 +13606,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_4spoke_golden` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13628,17 +13628,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_6spoke_golden` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13650,17 +13650,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_dbline_golden` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13672,17 +13672,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_twist_golden` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13694,17 +13694,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_golden` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13716,17 +13716,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelsport_twist` · Stack 1
 
 > An excellent choice for roads and races, with high grip on stone and hard surfaces. However, it does horribly in offroad scenarios.
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.8: ice
 > -0.5: snow, clay, grass, dirt
 > -0.35: sand, gravel, glass
 > 0.5: metal, stone, wood
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -13737,8 +13737,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.sportseat_beige` · Stack 1
 
-> 一款更现代、更舒适、更流线型的座椅，采用真皮或合成皮革制成。常见于灵活的赛车和跑车，但装在你那生锈的侦察车上表现同样出色！
-> 使用喷漆枪来改变它的颜色！
+> A more modern, comfy and sleek seat made of real or synthetic leather. Commonly found within nimbler race and sport cars, but fares just aswell in the rusty scout of yours!
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13751,7 +13751,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.sportseat_blackbrown` · Stack 1
 
-> 一款更现代、更舒适、更流线型的座椅，采用真皮或合成皮革制成。常见于灵活的赛车和跑车，但装在你那生锈的侦察车上表现同样出色！
+> A more modern, comfy and sleek seat made of real or synthetic leather. Commonly found within nimbler race and sport cars, but fares just aswell in the rusty scout of yours!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13764,7 +13764,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.sportseat_brown` · Stack 1
 
-> 一款更现代、更舒适、更流线型的座椅，采用真皮或合成皮革制成。常见于灵活的赛车和跑车，但装在你那生锈的侦察车上表现同样出色！
+> A more modern, comfy and sleek seat made of real or synthetic leather. Commonly found within nimbler race and sport cars, but fares just aswell in the rusty scout of yours!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13777,7 +13777,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.sportseat_coffee` · Stack 1
 
-> 一款更现代、更舒适、更流线型的座椅，采用真皮或合成皮革制成。常见于灵活的赛车和跑车，但装在你那生锈的侦察车上表现同样出色！
+> A more modern, comfy and sleek seat made of real or synthetic leather. Commonly found within nimbler race and sport cars, but fares just aswell in the rusty scout of yours!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13790,7 +13790,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.sportseat_cream` · Stack 1
 
-> 一款更现代、更舒适、更流线型的座椅，采用真皮或合成皮革制成。常见于灵活的赛车和跑车，但装在你那生锈的侦察车上表现同样出色！
+> A more modern, comfy and sleek seat made of real or synthetic leather. Commonly found within nimbler race and sport cars, but fares just aswell in the rusty scout of yours!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13803,7 +13803,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.sportseat_gray` · Stack 1
 
-> 一款更现代、更舒适、更流线型的座椅，采用真皮或合成皮革制成。常见于灵活的赛车和跑车，但装在你那生锈的侦察车上表现同样出色！
+> A more modern, comfy and sleek seat made of real or synthetic leather. Commonly found within nimbler race and sport cars, but fares just aswell in the rusty scout of yours!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13816,7 +13816,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.sportseat_red` · Stack 1
 
-> 一款更现代、更舒适、更流线型的座椅，采用真皮或合成皮革制成。常见于灵活的赛车和跑车，但装在你那生锈的侦察车上表现同样出色！
+> A more modern, comfy and sleek seat made of real or synthetic leather. Commonly found within nimbler race and sport cars, but fares just aswell in the rusty scout of yours!
 > ⚒ Scrappable
 
 - **How to get**
@@ -13829,15 +13829,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.spotlight` · Stack 1
 
-> 有了这支超大号手电筒，蜗牛动力即使在最黑的夜晚也能保证高性能的锥形光子分布。这束强光可以标记并照亮空中目标，方便你的防空炮手收拾它们。
-> 枪管直径（mm）：7.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：10.0
-> 速度（方块/秒）：2
-> 弹容量：0
-> 自动装填
-> 偏航范围：-180.0-180.0
-> 俯仰范围：-15.0-75.0
+> With this oversized flashlight, SnailDynamics ensures high performance conical photon distribution even on the darkest of nights. This powerful beam marks and lights up any airborne target for your AA gunners to take care of.
+> Barrel diameter (mm): 7.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 10.0
+> Speed (blocks/s): 2
+> Magazine capacity: 0
+> Autoloading
+> Yaw range: -180.0-180.0
+> Pitch range: -15.0-75.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -13850,14 +13850,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.spotlight_bell206` · Stack 1
 
-> 蜗牛动力探照灯的小型版本，专为较轻的机体设计。用最酷炫的方式把坏家伙照出来！
-> 枪管直径（mm）：7.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：10.0
-> 速度（方块/秒）：2
-> 弹容量：0
-> 偏航范围：-180.0-180.0
-> 俯仰范围：-90.0-15.0
+> A smaller version of the Snail Dynamics Spotlight, designed to be mounted to lighter airframes. Point out baddies in style!
+> Barrel diameter (mm): 7.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 10.0
+> Speed (blocks/s): 2
+> Magazine capacity: 0
+> Yaw range: -180.0-180.0
+> Pitch range: -90.0-15.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Screws](10%20Vehicles.md#k-mts-mtsofficialpack-screws) ×4, ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×8, [Headlight](10%20Vehicles.md#k-mts-mtsofficialpack-headlight) ×1, [Glass](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass) ×1
@@ -13868,14 +13868,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.spraycan_black` · Stack 1
 
-> OCP品牌喷漆罐，专供完全合法的艺术表达！
-> 枪管直径（mm）：3.01
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：1.0
-> 速度（方块/秒）：30
-> 弹容量：1500
-> 偏航范围：-30.0-30.0
-> 俯仰范围：-30.0-30.0
+> OCP-Branded spray can for perfectly legal artistic expression!
+> Barrel diameter (mm): 3.01
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 1.0
+> Speed (blocks/s): 30
+> Magazine capacity: 1500
+> Yaw range: -30.0-30.0
+> Pitch range: -30.0-30.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/dyes/black.webp) [Black Chalk](08%20Tools.md#k-chalk-black-chalk) / [Black Dye](11%20Materials%20and%20misc.md#k-minecraft-black-dye) `#forge:dyes/black` ×4
@@ -13886,14 +13886,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.spraycan_blue` · Stack 1
 
-> OCP品牌喷漆罐，专供完全合法的艺术表达！
-> 枪管直径（mm）：3.01
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：1.0
-> 速度（方块/秒）：30
-> 弹容量：1500
-> 偏航范围：-30.0-30.0
-> 俯仰范围：-30.0-30.0
+> OCP-Branded spray can for perfectly legal artistic expression!
+> Barrel diameter (mm): 3.01
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 1.0
+> Speed (blocks/s): 30
+> Magazine capacity: 1500
+> Yaw range: -30.0-30.0
+> Pitch range: -30.0-30.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/dyes/blue.webp) [Blue Chalk](08%20Tools.md#k-chalk-blue-chalk) / [Blue Dye](11%20Materials%20and%20misc.md#k-minecraft-blue-dye) `#forge:dyes/blue` ×4
@@ -13904,14 +13904,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.spraycan_glow` · Stack 1
 
-> OCP品牌喷漆罐，专供完全合法的艺术表达！这个还会发光！
-> 枪管直径（mm）：3.01
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：1.0
-> 速度（方块/秒）：30
-> 弹容量：1500
-> 偏航范围：-30.0-30.0
-> 俯仰范围：-30.0-30.0
+> OCP-Branded spray can for perfectly legal artistic expression! This one even glows!
+> Barrel diameter (mm): 3.01
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 1.0
+> Speed (blocks/s): 30
+> Magazine capacity: 1500
+> Yaw range: -30.0-30.0
+> Pitch range: -30.0-30.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/dyes/cyan.webp) [Cyan Chalk](08%20Tools.md#k-chalk-cyan-chalk) / [Cyan Dye](11%20Materials%20and%20misc.md#k-minecraft-cyan-dye) `#forge:dyes/cyan` ×4, [Glowstone Dust](11%20Materials%20and%20misc.md#k-minecraft-glowstone-dust) ×8
@@ -13922,14 +13922,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.spraycan_red` · Stack 1
 
-> OCP品牌喷漆罐，专供完全合法的艺术表达！
-> 枪管直径（mm）：3.01
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：1.0
-> 速度（方块/秒）：30
-> 弹容量：1500
-> 偏航范围：-30.0-30.0
-> 俯仰范围：-30.0-30.0
+> OCP-Branded spray can for perfectly legal artistic expression!
+> Barrel diameter (mm): 3.01
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 1.0
+> Speed (blocks/s): 30
+> Magazine capacity: 1500
+> Yaw range: -30.0-30.0
+> Pitch range: -30.0-30.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/dyes/red.webp) [Red Chalk](08%20Tools.md#k-chalk-red-chalk) / [Red Dye](11%20Materials%20and%20misc.md#k-minecraft-red-dye) `#forge:dyes/red` ×4
@@ -13940,14 +13940,14 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.spraycan_yellow` · Stack 1
 
-> OCP品牌喷漆罐，专供完全合法的艺术表达！
-> 枪管直径（mm）：3.01
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：1.0
-> 速度（方块/秒）：30
-> 弹容量：1500
-> 偏航范围：-30.0-30.0
-> 俯仰范围：-30.0-30.0
+> OCP-Branded spray can for perfectly legal artistic expression!
+> Barrel diameter (mm): 3.01
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 1.0
+> Speed (blocks/s): 30
+> Magazine capacity: 1500
+> Yaw range: -30.0-30.0
+> Pitch range: -30.0-30.0
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/plastic.webp) [Duroplast Sheet](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-duroplast) `#forge:plates/plastic` ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×1, ![](../../../Images/forge/tags/dyes/yellow.webp) [Yellow Chalk](08%20Tools.md#k-chalk-yellow-chalk) / [Yellow Dye](11%20Materials%20and%20misc.md#k-minecraft-yellow-dye) `#forge:dyes/yellow` ×4
@@ -13971,7 +13971,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.steeringornament_chain`
 
-> 真正的匪徒！
+> real gangster!
 > ⚒ Scrappable
 
 - **How to get**
@@ -14022,7 +14022,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.steeringornament_goldchain`
 
-> 皇家匪徒！
+> royal bandit!
 > ⚒ Scrappable
 
 - **How to get**
@@ -14035,7 +14035,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.steeringornament_shipswheel`
 
-> 在……街道上航行？用喷漆枪给它换个造型！
+> On the street? Change it with a paint gun!
 > ⚒ Scrappable
 
 - **How to get**
@@ -14074,7 +14074,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.steeringornament_pizza`
 
-> 自我镇定测试。
+> Self-settling tests.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14087,7 +14087,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.steeringornament_saw`
 
-> 一种完全不花钱的防盗方法。
+> It's a completely free-of-pocket method of preventing theft.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14112,7 +14112,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.steeringornament_trapdoor`
 
-> 嗯，这也是一种办法……
+> Well, it's also a way to
 > ⚒ Scrappable
 
 - **How to get**
@@ -14125,7 +14125,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.steeringornament_wrench`
 
-> 嗯……你的方向盘在哪儿？
+> Well, where's your wheel?
 > ⚒ Scrappable
 
 - **How to get**
@@ -14150,7 +14150,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.sunset_mirrors` · Stack 1
 
-> 顾名思义。
+> The name is self explanatory.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/aluminum.webp) [Aluminium Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-aluminum) `#forge:plates/aluminum` ×2, [Glass Pane](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-glass-pane) ×2
@@ -14161,7 +14161,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.taxi_roof_sign` · Stack 1
 
-> 能对帝皇轿车使用，开车去赚点外快吧。
+> Allows you to drive people around for a fee. Attaches to the Emperor sedan.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) ×4, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×1, ![](../../../Images/forge/tags/dyes/white.webp) [White Chalk](08%20Tools.md#k-chalk-white-chalk) / [White Dye](11%20Materials%20and%20misc.md#k-minecraft-white-dye) `#forge:dyes/white` ×2
@@ -14172,7 +14172,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.tofu_plate` · Stack 1
 
-> 日本动画风格的车牌。
+> Anime license plate style.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×1
@@ -14183,10 +14183,10 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.tuna_propeller` · Stack 1
 
-> 只是一个螺旋桨……用在渔船的马达上……不然呢。
-> 静态螺距
-> 螺距：20
-> 直径：20
+> Just a propeller... for a fishing boat motor... duh.
+> Fixed pitch
+> Pitch: 20
+> Diameter: 20
 > ⚒ Scrappable
 
 - **How to get**
@@ -14199,7 +14199,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:belroftmotors.union_plate` · Stack 1
 
-> 采用号码+国家的车牌样式。
+> Number + Country license plate style.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×1
@@ -14212,17 +14212,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
 > Use the paint gun to change its color!
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14234,17 +14234,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_blue` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14256,17 +14256,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkblue` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14278,17 +14278,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_brown` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14300,17 +14300,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkbrown` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14322,17 +14322,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_gray` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14344,17 +14344,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkgray` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14366,17 +14366,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_jadegreen` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14388,17 +14388,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkjadegreen` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14410,17 +14410,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darklime` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14432,17 +14432,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_mint` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14454,17 +14454,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkmint` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14476,17 +14476,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_peach` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14498,17 +14498,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkpeach` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14520,17 +14520,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_pink` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14542,17 +14542,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkpink` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14564,17 +14564,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_police` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**
@@ -14588,17 +14588,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_purple` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14610,17 +14610,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkpurple` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14632,17 +14632,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkred` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14654,17 +14654,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_salmon` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14676,17 +14676,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darksalmon` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14698,17 +14698,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_seagreen` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14720,17 +14720,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkseagreen` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14742,17 +14742,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_skyblue` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14764,17 +14764,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 `mts:oamp.wheelvintage_darkskyblue` · Stack 1
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14787,17 +14787,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 > A classic tire, comes in many colors and shapes. It performs decently on all surfaces.
 > Use the paint gun to change its color!
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×8
@@ -14808,8 +14808,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_beige` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
-> 使用喷漆枪来改变它的颜色！
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
+> Use a spray gun to change its color!
 > ⚒ Scrappable
 
 - **How to get**
@@ -14822,7 +14822,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_blue` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14835,7 +14835,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_brown` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14848,7 +14848,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_gray` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14861,7 +14861,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_green` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14874,7 +14874,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_joepeach` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14887,7 +14887,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_light` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14900,7 +14900,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_maroon` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14913,7 +14913,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_purple` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14926,7 +14926,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.vintageseat_red` · Stack 1
 
-> 一张非常老旧、吱嘎作响但精致复古的皮质座椅，常见于50年代的街头巡航车。
+> A very old, creaky but fancy vintage leather seat, usually found in the street cruisers of the 50s.
 > ⚒ Scrappable
 
 - **How to get**
@@ -14939,15 +14939,15 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.watercannon` · Stack 1
 
-> 从基本原理上说，就是一台大泵接一根管子，喷出高压水流。可随时用来扑灭大型火灾，或者驱散抗议者。
-> 枪管直径（mm）：101.01
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：1.0
-> 速度（方块/秒）：50
-> 弹容量：4000
-> 自动装填
-> 偏航范围：-180.0-180.0
-> 俯仰范围：-15.0-75.0
+> In its base principle, a big pump with a tube, shooting a high pressure stream of water. Ready to be used against large fires. Or protesters.
+> Barrel diameter (mm): 101.01
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 1.0
+> Speed (blocks/s): 50
+> Magazine capacity: 4000
+> Autoloading
+> Yaw range: -180.0-180.0
+> Pitch range: -15.0-75.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -14960,11 +14960,11 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheelhuge` · Stack 1
 
-> 直径：1.625
-> 驱动抓地力：0.65
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.625
+> Drive grip: 0.65
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.23: ice
 > -0.2: snow, clay
 > -0.17: sand
@@ -14973,8 +14973,8 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 > -0.07: gravel, grass
 > -0.05: wood
 > 0.1: metal, stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×8, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×16, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×24
@@ -14985,17 +14985,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**
@@ -15011,17 +15011,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_chain` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**
@@ -15034,17 +15034,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_gold` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**
@@ -15057,17 +15057,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_goth` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15078,17 +15078,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_holering` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15099,17 +15099,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_holes` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15120,17 +15120,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_legacy` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15141,17 +15141,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_police` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**
@@ -15164,17 +15164,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_rusty` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15185,17 +15185,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_spokes` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15206,17 +15206,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_spokes2` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15227,17 +15227,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_spokescopper` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**
@@ -15250,17 +15250,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_whiterim` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15271,17 +15271,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheellarge_whitewall` · Stack 1
 
-> 直径：1.0
-> 驱动抓地力：0.7
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.7
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15292,17 +15292,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheelmedium` · Stack 1
 
-> 直径：0.75
-> 驱动抓地力：0.65
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 0.75
+> Drive grip: 0.65
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**
@@ -15318,17 +15318,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheelmedium_legacy` · Stack 1
 
-> 直径：0.75
-> 驱动抓地力：0.65
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 0.75
+> Drive grip: 0.65
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×2, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×4, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×6
@@ -15339,20 +15339,20 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:oamp.wheeloffroad_default` · Stack 1
 
-> 一种厚胎壁橡胶轮胎，适合泥地和草地，但在硬质路面上表现不佳。
+> A wheel with high profile rubber, great for dirt and grass but does poorly on harder surfaces.
 > Use the paint gun to change its color!
-> 直径：1.0
-> 驱动抓地力：0.85
-> 横向抓地力：0.95
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 1.0
+> Drive grip: 0.85
+> Lateral grip: 0.95
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.25: metal, stone, glass
 > 0.0: wood
 > 0.13: snow, sand, gravel, clay
 > 0.18: grass, dirt
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×4, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×8, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×12
@@ -15363,17 +15363,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheelsmall` · Stack 1
 
-> 直径：0.5
-> 驱动抓地力：0.65
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 0.5
+> Drive grip: 0.65
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**
@@ -15387,17 +15387,17 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.wheelsmall_legacy` · Stack 1
 
-> 直径：0.5
-> 驱动抓地力：0.65
-> 横向抓地力：0.85
-> 湿滑影响：-0.05
-> 抓地摩擦系数修正：
+> Diameter: 0.5
+> Drive grip: 0.65
+> Lateral grip: 0.85
+> Wet traction penalty: -0.05
+> Revision of the ground friction coefficient:
 > -0.3: ice
 > -0.18: snow, sand, gravel, clay, grass, dirt
 > 0.0: metal, glass, wood
 > 0.15: stone
-> 属于车轮
-> 不能漂浮
+> Counts as a wheel
+> Cannot float
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×1, ![](../../../Images/forge/tags/rods/steel.webp) [Steel Rod](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-steel) `#forge:rods/steel` ×2, [Rubber](11%20Materials%20and%20misc.md#k-deceasedcraft-rubber) ×4
@@ -15440,7 +15440,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.sign_crosswalk`
 
-> 为什么会有鸡在过马路……
+> Why would a chicken cross the street?
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×1
@@ -15451,7 +15451,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.sign_deadend`
 
-> 因尴尬而死。
+> He died of embarrassment.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×1
@@ -15472,7 +15472,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.sign_entryforbidden`
 
-> 留空时也可用作[禁止驶入]标志。
+> It can also be used when you're free[No entry]Signs.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×1
@@ -15573,7 +15573,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.sign_restrictionsend`
 
-> 表示限速的结束。
+> indicates the end of the limit.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×1
@@ -15614,7 +15614,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.sign_stop`
 
-> 停一下，去接受救助吧。
+> Stop and get help.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×1
@@ -15655,7 +15655,7 @@ MTS materials come from installed packs and assembly configs. Survival availabil
 
 `mts:mtsofficialpack.sign_yield`
 
-> 我偏不让。
+> I don't want to.
 > ⚒ Scrappable
 
 - **How to get**: Base materials: ![](../../../Images/forge/tags/plates/steel.webp) [Steel Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-steel) `#forge:plates/steel` ×1

@@ -58,3 +58,5 @@ button:disabled{opacity:.48;pointer-events:none}#edit{color:#192618;background:#
 @media(max-width:420px){#status{font-size:10px;padding:4px 5px;max-width:calc(100% - 158px);line-height:1.55}#windBtn{left:8px}}
 @media(max-height:440px){#status{max-height:23px;overflow:hidden}}
 
+
+html:lang(en) .archived #tag:before{content:"Legacy  /  "}

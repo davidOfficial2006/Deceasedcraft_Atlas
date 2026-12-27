@@ -3388,7 +3388,7 @@
 
 `railways:black_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/black/base.webp) any `#railways:palettes/cycle_groups/black/base` (8 kinds, e.g. Flat Black Riveted Locometal, Flat Black Slashed Locometal)
@@ -3400,7 +3400,7 @@
 
 `railways:blue_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3412,7 +3412,7 @@
 
 `railways:brown_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/brown/base.webp) any `#railways:palettes/cycle_groups/brown/base` (8 kinds, e.g. Flat Brown Riveted Locometal, Flat Brown Slashed Locometal)
@@ -3424,7 +3424,7 @@
 
 `railways:chartreuse_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/chartreuse/base.webp) any `#railways:palettes/cycle_groups/chartreuse/base` (8 kinds, e.g. Flat Chartreuse Riveted Locometal, Flat Chartreuse Slashed Locometal)
@@ -3436,7 +3436,7 @@
 
 `railways:cyan_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/cyan/base.webp) any `#railways:palettes/cycle_groups/cyan/base` (8 kinds, e.g. Flat Cyan Riveted Locometal, Flat Cyan Slashed Locometal)
@@ -3448,7 +3448,7 @@
 
 `railways:diorite_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3460,7 +3460,7 @@
 
 `railways:dripstone_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3472,7 +3472,7 @@
 
 `railways:granite_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/granite/base.webp) any `#railways:palettes/cycle_groups/granite/base` (8 kinds, e.g. Flat Granite Riveted Locometal, Flat Granite Slashed Locometal)
@@ -3484,7 +3484,7 @@
 
 `railways:gray_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/gray/base.webp) any `#railways:palettes/cycle_groups/gray/base` (8 kinds, e.g. Flat Gray Riveted Locometal, Flat Gray Slashed Locometal)
@@ -3496,7 +3496,7 @@
 
 `railways:green_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/green/base.webp) any `#railways:palettes/cycle_groups/green/base` (8 kinds, e.g. Flat Green Riveted Locometal, Flat Green Slashed Locometal)
@@ -3508,7 +3508,7 @@
 
 `railways:light_blue_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/light_blue/base.webp) any `#railways:palettes/cycle_groups/light_blue/base` (8 kinds, e.g. Flat Light Blue Riveted Locometal, Flat Light Blue Slashed Locometal)
@@ -3520,7 +3520,7 @@
 
 `railways:light_gray_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3532,7 +3532,7 @@
 
 `railways:lime_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3544,7 +3544,7 @@
 
 `railways:limestone_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/limestone/base.webp) any `#railways:palettes/cycle_groups/limestone/base` (8 kinds, e.g. Flat Limestone Riveted Locometal, Flat Limestone Slashed Locometal)
@@ -3556,7 +3556,7 @@
 
 `railways:locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/netherite/base.webp) any `#railways:palettes/cycle_groups/netherite/base` (8 kinds, e.g. Flat Riveted Locometal, Flat Slashed Locometal)
 - **How to get**: Generates in the world
@@ -3567,7 +3567,7 @@
 
 `railways:magenta_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/magenta/base.webp) any `#railways:palettes/cycle_groups/magenta/base` (8 kinds, e.g. Flat Magenta Riveted Locometal, Flat Magenta Slashed Locometal)
@@ -3579,7 +3579,7 @@
 
 `railways:maroon_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3591,7 +3591,7 @@
 
 `railways:ochrum_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/ochrum/base.webp) any `#railways:palettes/cycle_groups/ochrum/base` (8 kinds, e.g. Flat Ochrum Riveted Locometal, Flat Ochrum Slashed Locometal)
@@ -3603,7 +3603,7 @@
 
 `railways:olive_green_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3615,7 +3615,7 @@
 
 `railways:orange_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/orange/base.webp) any `#railways:palettes/cycle_groups/orange/base` (8 kinds, e.g. Flat Orange Riveted Locometal, Flat Orange Slashed Locometal)
@@ -3627,7 +3627,7 @@
 
 `railways:pine_green_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/pine_green/base.webp) any `#railways:palettes/cycle_groups/pine_green/base` (8 kinds, e.g. Flat Pine Green Riveted Locometal, Flat Pine Green Slashed Locometal)
@@ -3639,7 +3639,7 @@
 
 `railways:pink_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/pink/base.webp) any `#railways:palettes/cycle_groups/pink/base` (8 kinds, e.g. Flat Pink Riveted Locometal, Flat Pink Slashed Locometal)
@@ -3651,7 +3651,7 @@
 
 `railways:purple_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3663,7 +3663,7 @@
 
 `railways:red_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3675,7 +3675,7 @@
 
 `railways:royal_blue_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/royal_blue/base.webp) any `#railways:palettes/cycle_groups/royal_blue/base` (8 kinds, e.g. Flat Royal Blue Riveted Locometal, Flat Royal Blue Slashed Locometal)
@@ -3687,7 +3687,7 @@
 
 `railways:scorchia_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/scorchia/base.webp) any `#railways:palettes/cycle_groups/scorchia/base` (8 kinds, e.g. Flat Scorchia Riveted Locometal, Flat Scorchia Slashed Locometal)
@@ -3699,7 +3699,7 @@
 
 `railways:sea_green_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/sea_green/base.webp) any `#railways:palettes/cycle_groups/sea_green/base` (8 kinds, e.g. Flat Sea Green Riveted Locometal, Flat Sea Green Slashed Locometal)
@@ -3711,7 +3711,7 @@
 
 `railways:tuff_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/tuff/base.webp) any `#railways:palettes/cycle_groups/tuff/base` (8 kinds, e.g. Flat Tuff Riveted Locometal, Flat Tuff Slashed Locometal)
@@ -3723,7 +3723,7 @@
 
 `railways:turquoise_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3735,7 +3735,7 @@
 
 `railways:vermilion_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Mixing (Mixer + Basin): ![](../../../Images/railways/tags/palettes/dye_groups/pillar.webp) any `#railways:palettes/dye_groups/pillar` (32 kinds, e.g. Black Locometal Pillar, Blue Locometal Pillar) + Paint 125 mB
@@ -3747,7 +3747,7 @@
 
 `railways:white_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/white/base.webp) any `#railways:palettes/cycle_groups/white/base` (8 kinds, e.g. Flat White Riveted Locometal, Flat White Slashed Locometal)
@@ -3759,7 +3759,7 @@
 
 `railways:yellow_locometal_pillar`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Stonecutter: ![](../../../Images/railways/tags/palettes/cycle_groups/yellow/base.webp) any `#railways:palettes/cycle_groups/yellow/base` (8 kinds, e.g. Flat Yellow Riveted Locometal, Flat Yellow Slashed Locometal)

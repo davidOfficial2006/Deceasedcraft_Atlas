@@ -519,6 +519,27 @@ def vehicle_data(root,db,items,docs,ids,original,audit):
     return source[:start]+dump(data)+source[end:]
 
 
+def english_stories(public, stories):
+    # Titles repeat between groups. Use the verified book ID and English chapter,
+    # never the page order, which differs between the website and the handbook.
+    links=json.loads(read(HERE/'story-links.json'))
+    sections={}
+    for block in re.split(r'(?m)^## ',public['English/06 Story books.md'])[1:]:
+        chapter=block.splitlines()[0]
+        for row in re.split(r'(?m)^### ',block)[1:]:
+            lines=row.splitlines()
+            body='\n'.join(line[1:].lstrip() for line in lines if line.startswith('>')).strip()
+            sections[chapter,lines[0]]=body
+    result={}
+    for entry in stories:
+        key=entry['id']
+        chapter,title=links[key]
+        text=sections.get((chapter,title))
+        if not text:raise ValueError(f'Missing English story {key}: {chapter}/{title}')
+        result[key]={'title':title,'text':text}
+    return result
+
+
 def compile_site(root):
     md=root/'Markdown'
     audit=Audit()
@@ -717,7 +738,13 @@ def compile_site(root):
             for cn,en in zip(fields,eng[key]):pair(cn,en)
     for group in ['monsters','npcs','armor','trinkets','melee','guns','vehicles']:
         for o in db['guides'][group]:pair(o.get('name'),o.get('en'))
-    put('JS/english.js','window.AtlasEnglish='+dump(dict(sorted(translations.items())))+';')
+    extra=json.loads(read(HERE/'english-text.json'))
+    stories=english_stories(public,db['guides']['story'])
+    for path,body in public.items():
+        if path.startswith('English/') and re.search('[一-龥]',body):
+            raise ValueError('Untranslated English chapter: '+path)
+    put('JS/english.js','window.AtlasEnglish='+dump(dict(sorted((extra|translations).items())))+
+        ';\nwindow.AtlasStories='+dump(stories)+';')
     digest.update((root/'JS/locale.js').read_bytes())
     from urllib.parse import unquote
     import posixpath

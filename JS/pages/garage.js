@@ -709,7 +709,7 @@ let seed=4091
 function rand(){return (seed=seed*16807%2147483647)/2147483647}
 function paint(w,h,draw){
  const c=document.createElement('canvas');c.width=w;c.height=h
- let a=c.getContext('2d'),rect=(x,y,u,v,col)=>{a.fillStyle=col;a.fillRect(x,y,u,v)},label=(s,x,y,h,col)=>{a.fillStyle=col;a.font='900 '+h+'px Arial';a.fillText(s,x,y)}
+ let a=c.getContext('2d'),rect=(x,y,u,v,col)=>{a.fillStyle=col;a.fillRect(x,y,u,v)},label=(s,x,y,h,col)=>{a.fillStyle=col;a.font='900 '+h+'px Arial';a.fillText(window.AtlasLocale?.translate(String(s))??s,x,y)}
  draw(a,rect,label)
  let t=new T.CanvasTexture(c);t.magFilter=T.NearestFilter;t.encoding=T.sRGBEncoding;t.anisotropy=Math.min(8,R.capabilities.getMaxAnisotropy());return new T.MeshBasicMaterial({map:t})
 }

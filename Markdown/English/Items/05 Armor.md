@@ -1579,7 +1579,7 @@
 
 `create:copper_backtank` · Stack 1 · Durability 112
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > When on Body:
 > +4 Armor
 > ⚒ Scrappable
@@ -2015,7 +2015,7 @@
 
 `create:netherite_backtank` · Stack 1 · Durability 592
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > When on Body:
 > +8 Armor
 > +3 Armor Toughness

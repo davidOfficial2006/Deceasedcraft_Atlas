@@ -1624,7 +1624,7 @@
 
 `create:attribute_filter`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > ⚒ Scrappable
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/forge/tags/nuggets/brass.webp) [Brass Nugget](11%20Materials%20and%20misc.md#k-create-brass-nugget) `#forge:nuggets/brass` ×2 + `S` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool), pattern `ASA`
@@ -1635,7 +1635,7 @@
 
 `create:blaze_cake`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Create Filling (Spout): ![](../../../Images/create/icons/blaze_cake_base.webp) [Blaze Cake Base](11%20Materials%20and%20misc.md#k-create-blaze-cake-base) + Lava Fluid 250 mB
 - **How to get**: Containers: Terrace Plaza Mall · basement 2 · Market Shelves 55.56% (×2–4), Terrace Plaza Mall · basement 2 · Loot Chest 55.56% (×2–4)
@@ -1726,7 +1726,7 @@
 
 `create:cardboard_sword` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > 2.5 Attack Range
 
 - **Crafting**: Crafting Table (shaped): `P` ![](../../../Images/create/icons/cardboard.webp) [Cardboard](11%20Materials%20and%20misc.md#k-create-cardboard) ×2 + `S` ![](../../../Images/forge/tags/rods/wooden.webp) [Treated Stick](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-treated) / [Stick](11%20Materials%20and%20misc.md#k-minecraft-stick) `#forge:rods/wooden`, pattern `P/P/S`
@@ -1767,7 +1767,7 @@
 
 `create:crafting_blueprint`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > ⚒ Scrappable
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/minecraft/icons/painting.webp) [Painting](11%20Materials%20and%20misc.md#k-minecraft-painting) + ![](../../../Images/minecraft/icons/crafting_table.webp) [Crafting Table](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-crafting-table)
@@ -1910,7 +1910,7 @@
 
 `create:empty_schematic` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > ⚒ Scrappable
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/minecraft/icons/paper.webp) [Paper](11%20Materials%20and%20misc.md#k-minecraft-paper) + ![](../../../Images/forge/tags/dyes/light_blue.webp) [Light Blue Chalk](08%20Tools.md#k-chalk-light-blue-chalk) / [Light Blue Dye](11%20Materials%20and%20misc.md#k-minecraft-light-blue-dye) `#forge:dyes/light_blue`
@@ -1922,7 +1922,7 @@
 `create:goggles` · Stack 1
 
 > Slot: Head
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > ⚒ Scrappable
 
 - **Crafting**: Crafting Table (shaped): `G` ![](../../../Images/forge/tags/glass.webp) any `#forge:glass` (136 kinds, e.g. Acacia Glass, Acacia Glass) ×2 + `P` ![](../../../Images/forge/tags/plates/gold.webp) [Gold Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-gold) `#forge:plates/gold` + `S` ![](../../../Images/forge/tags/string.webp) [String](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string) / [Twistytwig](11%20Materials%20and%20misc.md#k-undergarden-twistytwig) `#forge:string`, pattern `·S·/GPG`
@@ -1932,7 +1932,7 @@
 
 `create:linked_controller` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > ⚒ Scrappable
 
 - **Crafting**: Crafting Table (shaped): `P` ![](../../../Images/create/icons/redstone_link.webp) [Redstone Link](12%20Blocks%20and%20decoration/create.md#k-create-redstone-link) + `S` ![](../../../Images/minecraft/tags/wooden_buttons.webp) any `#minecraft:wooden_buttons` (41 kinds, e.g. Dead Button, Empyreal Button) ×6, pattern `SSS/·P·/SSS`
@@ -1944,7 +1944,7 @@
 
 `create:filter`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [Ctrl] to show nested filters.
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/forge/tags/nuggets/iron.webp) [Iron Nugget](11%20Materials%20and%20misc.md#k-minecraft-iron-nugget) `#forge:nuggets/iron` ×2 + `S` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool), pattern `ASA`
@@ -1955,7 +1955,7 @@
 
 `create:minecart_coupling`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Crafting Table (shaped): `E` ![](../../../Images/create/icons/andesite_alloy.webp) [Andesite Alloy](11%20Materials%20and%20misc.md#k-create-andesite-alloy) ×2 + `O` ![](../../../Images/forge/tags/plates/iron.webp) [Iron Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) / [Iron Plate](../Black%20Room.md#k-mapperbase-iron-plate) `#forge:plates/iron`, pattern `··E/·O·/E··`
@@ -1967,7 +1967,7 @@
 
 `create:experience_nugget`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Create Crushing (Crushing Wheels): ![](../../../Images/immersiveengineering/icons/deepslate_ore_lead.webp) [Deepslate Lead Ore](12%20Blocks%20and%20decoration/immersiveengineering.md#k-immersiveengineering-deepslate-ore-lead) → ![](../../../Images/create/icons/crushed_raw_lead.webp) [Crushed Raw Lead](11%20Materials%20and%20misc.md#k-create-crushed-raw-lead) + ![](../../../Images/create/icons/crushed_raw_lead.webp) [Crushed Raw Lead](11%20Materials%20and%20misc.md#k-create-crushed-raw-lead) (50%) + ![](../../../Images/create/icons/experience_nugget.webp) [Nugget of Experience](11%20Materials%20and%20misc.md#k-create-experience-nugget) (75%) + ![](../../../Images/minecraft/icons/cobbled_deepslate.webp) [Cobbled Deepslate](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-cobbled-deepslate) (25%) (processing time (ticks) 450) 🆕
@@ -2019,7 +2019,7 @@
 
 `create:package_filter`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/forge/tags/nuggets/zinc.webp) [Zinc Nugget](11%20Materials%20and%20misc.md#k-create-zinc-nugget) `#forge:nuggets/zinc` ×2 + `S` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool), pattern `ASA`
 - **Repair**: Crafting Table (shapeless) with this item + 
@@ -2100,7 +2100,7 @@
 
 `create:schematic_and_quill` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/create/icons/empty_schematic.webp) [Empty Schematic](11%20Materials%20and%20misc.md#k-create-empty-schematic) + ![](../../../Images/forge/tags/feathers.webp) [Feather](11%20Materials%20and%20misc.md#k-minecraft-feather) `#forge:feathers`
 
@@ -2136,7 +2136,7 @@
 
 `create:wand_of_symmetry` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Create Mechanical Crafter: `B` ![](../../../Images/forge/tags/ingots/brass.webp) [Brass Ingot](11%20Materials%20and%20misc.md#k-create-brass-ingot) `#forge:ingots/brass` + `E` ![](../../../Images/forge/tags/ender_pearls.webp) [Ender Pearl](11%20Materials%20and%20misc.md#k-minecraft-ender-pearl) `#forge:ender_pearls` + `G` ![](../../../Images/forge/tags/glass.webp) any `#forge:glass` (136 kinds, e.g. Acacia Glass, Acacia Glass) ×3 + `O` ![](../../../Images/forge/tags/obsidian.webp) [Obsidian](09%20Defenses.md#k-minecraft-obsidian) `#forge:obsidian` + `P` ![](../../../Images/create/icons/precision_mechanism.webp) [Precision Mechanism](11%20Materials%20and%20misc.md#k-create-precision-mechanism), pattern `·G·/GEG/·P·/·B·/·O·`
 
@@ -2265,7 +2265,7 @@
 
 `create_radar:binoculars` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > No Controller Linked
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/minecraft/icons/amethyst_shard.webp) [Amethyst Shard](11%20Materials%20and%20misc.md#k-minecraft-amethyst-shard) ×2 + `T` ![](../../../Images/create/icons/transmitter.webp) [Transmitter](11%20Materials%20and%20misc.md#k-create-transmitter) + `B` ![](../../../Images/create/icons/brass_ingot.webp) [Brass Ingot](11%20Materials%20and%20misc.md#k-create-brass-ingot) ×4, pattern `A·A/BTB/B·B`
@@ -2276,7 +2276,7 @@
 
 `create_radar:radar_filter_item`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `S` ![](../../../Images/minecraft/icons/quartz.webp) [Nether Quartz](11%20Materials%20and%20misc.md#k-minecraft-quartz) + `W` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool) + `B` ![](../../../Images/create/icons/brass_nugget.webp) [Brass Nugget](11%20Materials%20and%20misc.md#k-create-brass-nugget) ×2, pattern `·S·/BWB`
 
@@ -2295,7 +2295,7 @@
 
 `create_radar:ident_filter_item`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `P` ![](../../../Images/minecraft/icons/paper.webp) [Paper](11%20Materials%20and%20misc.md#k-minecraft-paper) + `W` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool) + `B` ![](../../../Images/create/icons/brass_nugget.webp) [Brass Nugget](11%20Materials%20and%20misc.md#k-create-brass-nugget) ×2, pattern `·P·/BWB`
 - **How to get**: Containers: C-X Military Complex · basement 11 · Cyan Kitchen Drawer 35.05%, Military Radio Camp · ground floor · Wooden Storage Crate 35.05%, 2 containers, Military Base · basement 1 · Cyan Kitchen Drawer 35.05%
@@ -2314,7 +2314,7 @@
 
 `create_radar:target_filter_item`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `S` ![](../../../Images/minecraft/tags/swords.webp) any `#minecraft:swords` (38 kinds, e.g. Steel Sword, Diamond Sword) + `W` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool) + `B` ![](../../../Images/create/icons/brass_nugget.webp) [Brass Nugget](11%20Materials%20and%20misc.md#k-create-brass-nugget) ×2, pattern `·S·/BWB`
 - **How to get**: Containers: C-X Military Complex · basement 11 · Cyan Kitchen Drawer 35.05%, Military Radio Camp · ground floor · Wooden Storage Crate 35.05%, 2 containers, Military Base · basement 1 · Cyan Kitchen Drawer 35.05%
@@ -2530,7 +2530,7 @@
 
 `createaddition:copper_spool`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `W` ![](../../../Images/forge/tags/wires/copper.webp) [Copper Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-copper) `#forge:wires/copper` ×4 + `S` ![](../../../Images/createaddition/icons/spool.webp) [Empty Spool](11%20Materials%20and%20misc.md#k-createaddition-spool), pattern `·W·/WSW/·W·`
 - **How to get**: From scrapping: [Tesla Coil](09%20Defenses.md#k-createaddition-tesla-coil), [Electric Motor](12%20Blocks%20and%20decoration/createaddition.md#k-createaddition-electric-motor)
@@ -2561,7 +2561,7 @@
 
 `createaddition:electrum_spool`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `W` ![](../../../Images/forge/tags/wires/electrum.webp) [Electrum Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum) `#forge:wires/electrum` ×4 + `S` ![](../../../Images/createaddition/icons/spool.webp) [Empty Spool](11%20Materials%20and%20misc.md#k-createaddition-spool), pattern `·W·/WSW/·W·`
 
@@ -2570,7 +2570,7 @@
 
 `createaddition:spool`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `P` ![](../../../Images/forge/tags/plates/iron.webp) [Iron Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) / [Iron Plate](../Black%20Room.md#k-mapperbase-iron-plate) `#forge:plates/iron` ×2 + `N` ![](../../../Images/forge/tags/nuggets/iron.webp) [Iron Nugget](11%20Materials%20and%20misc.md#k-minecraft-iron-nugget) `#forge:nuggets/iron`, pattern `P/N/P` → ![](../../../Images/createaddition/icons/spool.webp) [Empty Spool](11%20Materials%20and%20misc.md#k-createaddition-spool) ×16
 - **Used in**: [Electrum Spool](11%20Materials%20and%20misc.md#k-createaddition-electrum-spool), [Gold Spool](11%20Materials%20and%20misc.md#k-createaddition-gold-spool), [Copper Spool](11%20Materials%20and%20misc.md#k-createaddition-copper-spool)
@@ -2589,7 +2589,7 @@
 
 `createaddition:gold_spool`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `W` ![](../../../Images/forge/tags/wires/gold.webp) [Gold Wire](11%20Materials%20and%20misc.md#k-createaddition-gold-wire) `#forge:wires/gold` ×4 + `S` ![](../../../Images/createaddition/icons/spool.webp) [Empty Spool](11%20Materials%20and%20misc.md#k-createaddition-spool), pattern `·W·/WSW/·W·`
 
@@ -2620,7 +2620,7 @@
 
 `createaddition:electrum_amulet` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `W` ![](../../../Images/forge/tags/wires/electrum.webp) [Electrum Wire](11%20Materials%20and%20misc.md#k-immersiveengineering-wire-electrum) `#forge:wires/electrum` ×3 + `E` ![](../../../Images/forge/tags/ingots/electrum.webp) [Electrum Ingot](11%20Materials%20and%20misc.md#k-immersiveengineering-ingot-electrum) `#forge:ingots/electrum` ×3 + `G` ![](../../../Images/forge/tags/gems/emerald.webp) [Emerald](11%20Materials%20and%20misc.md#k-minecraft-emerald) `#forge:gems/emerald`, pattern `·WW/EEW/GE·`
 
@@ -2652,7 +2652,7 @@
 
 `createbigcannons:ap_autocannon_round`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `C` ![](../../../Images/createbigcannons/tags/ingot_cast_iron.webp) [Cast Iron Ingot](11%20Materials%20and%20misc.md#k-createbigcannons-cast-iron-ingot) `#createbigcannons:ingot_cast_iron` + `I` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron`, pattern `C/I` → ![](../../../Images/createbigcannons/icons/ap_autocannon_round.webp) [Armor Piercing (AP) Autocannon Round](11%20Materials%20and%20misc.md#k-createbigcannons-ap-autocannon-round) ×4
 - **How to get**: Quest reward: Cannons · Lead Rain
@@ -2692,8 +2692,8 @@
 
 `createbigcannons:block_armor_inspection_tool` · Stack 1
 
-> 按住 [Shift] 可查看概要
-> 按住 [Ctrl] 可查看控制方法
+> Hold [Shift] for a summary
+> Hold [Ctrl] to see the controls
 
 - **Crafting**: Crafting Table (shaped): `M` ![](../../../Images/create/icons/precision_mechanism.webp) [Precision Mechanism](11%20Materials%20and%20misc.md#k-create-precision-mechanism) + `P` ![](../../../Images/minecraft/icons/iron_bars.webp) [Iron Bars](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-iron-bars) + `S` ![](../../../Images/createbigcannons/icons/recoil_spring.webp) [Recoil Spring](11%20Materials%20and%20misc.md#k-createbigcannons-recoil-spring), pattern `M/S/P`
 
@@ -2791,7 +2791,7 @@
 
 `createbigcannons:delayed_impact_fuze`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 > Time to Detonate: 0s 0 ticks
 
@@ -2802,7 +2802,7 @@
 
 `createbigcannons:delayed_inertia_fuze`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Time to Detonate: 0s 0 ticks
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/createbigcannons/icons/timed_fuze.webp) [Timed Fuze](11%20Materials%20and%20misc.md#k-createbigcannons-timed-fuze) + ![](../../../Images/createbigcannons/icons/inertia_fuze.webp) [Inertia Fuze](11%20Materials%20and%20misc.md#k-createbigcannons-inertia-fuze)
@@ -2845,7 +2845,7 @@
 
 `createbigcannons:flak_autocannon_round`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 
 - **Crafting**: Crafting Table (shaped): `C` ![](../../../Images/forge/tags/plates/iron.webp) [Iron Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) / [Iron Plate](../Black%20Room.md#k-mapperbase-iron-plate) `#forge:plates/iron` + `G` ![](../../../Images/createbigcannons/tags/gunpowder.webp) [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) `#createbigcannons:gunpowder` + `S` ![](../../../Images/createbigcannons/icons/shot_balls.webp) [Shot Balls](11%20Materials%20and%20misc.md#k-createbigcannons-shot-balls), pattern `S/G/C` → ![](../../../Images/createbigcannons/icons/flak_autocannon_round.webp) [Flak Autocannon Round](11%20Materials%20and%20misc.md#k-createbigcannons-flak-autocannon-round) ×2
@@ -2857,7 +2857,7 @@
 `createbigcannons:gas_mask` · Stack 1
 
 > Slot: Head
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `G` ![](../../../Images/createbigcannons/tags/glass.webp) any `#createbigcannons:glass` (136 kinds, e.g. Acacia Glass, Acacia Glass) + `L` ![](../../../Images/minecraft/icons/leather.webp) [Leather](11%20Materials%20and%20misc.md#k-minecraft-leather) ×3 + `W` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool), pattern `·L·/LGL/·W·`
 
@@ -2882,7 +2882,7 @@
 
 `createbigcannons:inertia_fuze`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `R` ![](../../../Images/createbigcannons/tags/dusts_redstone.webp) [Redstone Dust](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone) `#createbigcannons:dusts_redstone` + `S` ![](../../../Images/createbigcannons/icons/recoil_spring.webp) [Recoil Spring](11%20Materials%20and%20misc.md#k-createbigcannons-recoil-spring) + `T` ![](../../../Images/createbigcannons/tags/impact_fuze_head.webp) [Polished Blackstone Button](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-polished-blackstone-button) / [Stone Button](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-stone-button) `#createbigcannons:impact_fuze_head`, pattern `T/S/R` → ![](../../../Images/createbigcannons/icons/inertia_fuze.webp) [Inertia Fuze](11%20Materials%20and%20misc.md#k-createbigcannons-inertia-fuze) ×2
 - **Used in**: [Delayed Inertia Fuze](11%20Materials%20and%20misc.md#k-createbigcannons-delayed-inertia-fuze)
@@ -2892,7 +2892,7 @@
 
 `createbigcannons:machine_gun_round`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**
   - Crafting Table (shaped): `B` ![](../../../Images/forge/tags/nuggets/copper.webp) [Copper Nugget](11%20Materials%20and%20misc.md#k-create-copper-nugget) / [Copper Nugget](11%20Materials%20and%20misc.md#k-immersiveengineering-nugget-copper) `#forge:nuggets/copper` + `C` ![](../../../Images/createbigcannons/icons/empty_machine_gun_round.webp) [Empty Machine Gun Round](11%20Materials%20and%20misc.md#k-createbigcannons-empty-machine-gun-round) + `P` ![](../../../Images/createbigcannons/tags/gunpowder.webp) [Gunpowder](11%20Materials%20and%20misc.md#k-minecraft-gunpowder) `#createbigcannons:gunpowder`, pattern `B/P/C`
@@ -3039,7 +3039,7 @@
 
 `createbigcannons:timed_fuze`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 > Time to Detonate: 0s 0 ticks
 
@@ -3051,7 +3051,7 @@
 
 `createbigcannons:tracer_tip`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/createbigcannons/tags/dust_glowstone.webp) [Glowstone Dust](11%20Materials%20and%20misc.md#k-minecraft-glowstone-dust) `#createbigcannons:dust_glowstone` + ![](../../../Images/minecraft/icons/blaze_powder.webp) [Blaze Powder](11%20Materials%20and%20misc.md#k-minecraft-blaze-powder) → ![](../../../Images/createbigcannons/icons/tracer_tip.webp) [Tracer Tip](11%20Materials%20and%20misc.md#k-createbigcannons-tracer-tip) ×4
@@ -3062,7 +3062,7 @@
 
 `createbigcannons:wired_fuze`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 
 - **Crafting**: Crafting Table (shaped): `I` ![](../../../Images/forge/tags/ingots/copper.webp) [Copper Ingot](11%20Materials%20and%20misc.md#k-minecraft-copper-ingot) `#forge:ingots/copper` + `W` ![](../../../Images/createbigcannons/tags/dusts_redstone.webp) [Redstone Dust](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone) `#createbigcannons:dusts_redstone` ×2, pattern `WIW` → ![](../../../Images/createbigcannons/icons/wired_fuze.webp) [Wired Fuze](11%20Materials%20and%20misc.md#k-createbigcannons-wired-fuze) ×4
@@ -3072,8 +3072,8 @@
 
 `createbigcannons:worm` · Stack 1
 
-> 按住 [Shift] 可查看概要
-> 按住 [Ctrl] 可查看控制方法
+> Hold [Shift] for a summary
+> Hold [Ctrl] to see the controls
 > Hold [W] to Ponder
 > When in Main Hand:
 > 3 Entity Reach
@@ -3258,7 +3258,7 @@
 
 `createdieselgenerators:chemical_sprayer` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Empty
 
 - **Crafting**: Create Mechanical Crafter: `M` ![](../../../Images/create/icons/precision_mechanism.webp) [Precision Mechanism](11%20Materials%20and%20misc.md#k-create-precision-mechanism) + `P` ![](../../../Images/create/icons/fluid_pipe.webp) [Fluid Pipe](12%20Blocks%20and%20decoration/create.md#k-create-fluid-pipe) + `C` ![](../../../Images/forge/tags/storage_blocks/copper.webp) [Block of Copper](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-copper-block) `#forge:storage_blocks/copper` + `H` ![](../../../Images/createdieselgenerators/icons/kelp_handle.webp) [Kelp Handle](11%20Materials%20and%20misc.md#k-createdieselgenerators-kelp-handle) ×2 + `K` ![](../../../Images/minecraft/icons/dried_kelp.webp) [Dried Kelp](07%20Food%20and%20medical.md#k-minecraft-dried-kelp), pattern `HH··/MCKP`
@@ -3269,7 +3269,7 @@
 
 `createdieselgenerators:chemical_sprayer_lighter` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Empty
 
 - **Crafting**: Create Deploying (Deployer): ![](../../../Images/createdieselgenerators/icons/chemical_sprayer.webp) [Chemical Sprayer](11%20Materials%20and%20misc.md#k-createdieselgenerators-chemical-sprayer) + ![](../../../Images/createdieselgenerators/icons/lighter.webp) [Lighter](11%20Materials%20and%20misc.md#k-createdieselgenerators-lighter)
@@ -3311,7 +3311,7 @@
 
 `createdieselgenerators:engine_silencer`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/create/icons/andesite_alloy.webp) [Andesite Alloy](11%20Materials%20and%20misc.md#k-create-andesite-alloy) + `S` ![](../../../Images/forge/tags/plates/iron.webp) [Iron Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) / [Iron Plate](../Black%20Room.md#k-mapperbase-iron-plate) `#forge:plates/iron` ×2 + `W` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool) ×4 + `P` ![](../../../Images/create/icons/fluid_pipe.webp) [Fluid Pipe](12%20Blocks%20and%20decoration/create.md#k-create-fluid-pipe), pattern `SWA/WPW/·WS`
 - **How to get**: Containers: Pumpjack Site · ground floor · Pallet Storage 45.57% (×1–2)
@@ -3321,7 +3321,7 @@
 
 `createdieselgenerators:engine_turbocharger`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/create/icons/andesite_alloy.webp) [Andesite Alloy](11%20Materials%20and%20misc.md#k-create-andesite-alloy) ×3 + `S` ![](../../../Images/forge/tags/plates/iron.webp) [Iron Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) / [Iron Plate](../Black%20Room.md#k-mapperbase-iron-plate) `#forge:plates/iron` ×2 + `Z` ![](../../../Images/forge/tags/ingots/zinc.webp) [Zinc Ingot](11%20Materials%20and%20misc.md#k-create-zinc-ingot) `#forge:ingots/zinc` ×2 + `P` ![](../../../Images/create/icons/propeller.webp) [Propeller](11%20Materials%20and%20misc.md#k-create-propeller) + `F` ![](../../../Images/create/icons/fluid_pipe.webp) [Fluid Pipe](12%20Blocks%20and%20decoration/create.md#k-create-fluid-pipe), pattern `AZF/SPS/AZA`
 - **How to get**: Containers: Pumpjack Site · ground floor · Pallet Storage 45.57% (×1–2)
@@ -3331,7 +3331,7 @@
 
 `createdieselgenerators:entity_filter`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/forge/tags/nuggets/copper.webp) [Copper Nugget](11%20Materials%20and%20misc.md#k-create-copper-nugget) / [Copper Nugget](11%20Materials%20and%20misc.md#k-immersiveengineering-nugget-copper) `#forge:nuggets/copper` ×2 + `S` ![](../../../Images/minecraft/tags/wool.webp) any `#minecraft:wool` (16 kinds, e.g. Black Wool, Blue Wool), pattern `ASA`
 
@@ -3360,7 +3360,7 @@
 
 `createdieselgenerators:lighter` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Empty
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/create/icons/andesite_alloy.webp) [Andesite Alloy](11%20Materials%20and%20misc.md#k-create-andesite-alloy) + `F` ![](../../../Images/minecraft/icons/flint_and_steel.webp) [Flint and Steel](08%20Tools.md#k-minecraft-flint-and-steel) + `S` ![](../../../Images/forge/tags/plates/brass.webp) [Brass Sheet](11%20Materials%20and%20misc.md#k-create-brass-sheet) `#forge:plates/brass` ×5 + `W` ![](../../../Images/minecraft/icons/string.webp) [String](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string), pattern `·SF/SWS/SAS`
@@ -3382,7 +3382,7 @@
 
 `createdieselgenerators:oil_scanner` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 
 - **Crafting**: Crafting Table (shaped): `A` ![](../../../Images/create/icons/andesite_alloy.webp) [Andesite Alloy](11%20Materials%20and%20misc.md#k-create-andesite-alloy) ×2 + `S` ![](../../../Images/forge/tags/plates/iron.webp) [Iron Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) / [Iron Plate](../Black%20Room.md#k-mapperbase-iron-plate) `#forge:plates/iron` ×2 + `I` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×2 + `C` ![](../../../Images/minecraft/icons/clock.webp) [Clock](11%20Materials%20and%20misc.md#k-minecraft-clock), pattern `ACA/SIS/·I·`
@@ -3392,7 +3392,7 @@
 
 `createdieselgenerators:track_layers_bag` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > 0/1024
 
 - **Crafting**: Crafting Table (shaped): `L` ![](../../../Images/minecraft/icons/leather.webp) [Leather](11%20Materials%20and%20misc.md#k-minecraft-leather) ×3 + `S` ![](../../../Images/minecraft/icons/string.webp) [String](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-string) + `A` ![](../../../Images/create/icons/andesite_alloy.webp) [Andesite Alloy](11%20Materials%20and%20misc.md#k-create-andesite-alloy), pattern `·S·/LLL/·A·`

@@ -323,7 +323,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     return String(v);
   }
   function initial(name) {
-    const s = String(name || "?").trim();
+    const s = window.AtlasLocale.translate(String(name || "?").trim());
     if (!s) return "?";
     return s[0].toUpperCase();
   }
@@ -3581,8 +3581,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       ctx.fillStyle = "rgba(224,169,74,.72)"; ctx.font = "9px monospace"; ctx.textAlign = "center";
       const nPt = project(info.cols / 2, 0, 0), sPt = project(info.cols / 2, info.rows, 0);
       const wPt = project(0, info.rows / 2, 0), ePt = project(info.cols, info.rows / 2, 0);
-      ctx.fillText("北 Z-", nPt.x, nPt.y + 15); ctx.fillText("南 Z+", sPt.x, sPt.y + 15);
-      ctx.fillText("西 X-", wPt.x - 28, wPt.y); ctx.fillText("东 X+", ePt.x + 28, ePt.y);
+      ctx.fillText((ui.lang==="en"?"N":"北")+" Z-", nPt.x, nPt.y + 15); ctx.fillText((ui.lang==="en"?"S":"南")+" Z+", sPt.x, sPt.y + 15);
+      ctx.fillText((ui.lang==="en"?"W":"西")+" X-", wPt.x - 28, wPt.y); ctx.fillText((ui.lang==="en"?"E":"东")+" X+", ePt.x + 28, ePt.y);
       const infoEl = q("b3d-info");
       if (infoEl && !selected) infoEl.textContent = "拖拽旋转 · 滚轮缩放 · 点击区块查看详情";
     }

@@ -3,6 +3,7 @@
   let host = params.get('atlaslang'), saved;
   try { host ||= JSON.parse(window.name || '{}').atlasLanguage; } catch {}
   try { saved = localStorage.getItem('wz_lang'); } catch {}
+  const standalone = document.currentScript?.hasAttribute('data-page');
   const locked = ['en','zh'].includes(host);
   const lang = (locked ? host : params.get('lang') || saved) === 'en' ? 'en' : 'zh';
   document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
@@ -752,30 +753,30 @@
   "移除收藏": "Remove from favorites"
 };
   const chinese = /[一-龥]/;
-  const keys = new Map();
+  const phrases = new Map();
   let dict;
   function translate(raw) {
-    if (!dict || !chinese.test(raw)) return raw;
+    if (!dict || typeof raw !== 'string' || !chinese.test(raw)) return raw;
     const text = raw.trim();
     if (Object.hasOwn(dict,text)) return raw.replace(text, () => dict[text]);
-    let out = '', end = 0;
     const source = raw.replace(/正(\d+)层/g,'Floor $1').replace(/负(\d+)层/g,'B$1');
-    for (let i = 0; i < source.length; i++) {
-      const key = keys.get(source[i])?.find(k => source.startsWith(k,i));
-      if (!key) continue;
-      out += source.slice(end,i);
+    let out = '';
+    for (let i=0; i<source.length;) {
+      if (!chinese.test(source[i])) { out += source[i++]; continue; }
+      const key = phrases.get(source[i])?.find(k => source.startsWith(k,i));
+      if (!key) { out += source[i++]; continue; }
       if (/[a-z0-9]$/i.test(out)) out += ' ';
       out += dict[key];
-      end = i + key.length;
-      if (/[a-z0-9]/i.test(source[end] || '')) out += ' ';
-      i = end - 1;
+      i += key.length;
+      if (/[a-z0-9]/i.test(source[i] || '')) out += ' ';
     }
-    if (chinese.test(out + source.slice(end))) return raw;
-    return (out + source.slice(end)).replace(/、/g,', ').replace(/；/g,'; ').replace(/，/g,', ').replace(/：/g,': ').replace(/。/g,'. ').replace(/（/g,' (').replace(/）/g,')');
+    return out.replace(/、/g,', ').replace(/；/g,'; ').replace(/，/g,', ').replace(/：/g,': ')
+      .replace(/。/g,'. ').replace(/（/g,' (').replace(/）/g,')').replace(/！/g,'! ').replace(/？/g,'? ')
+      .replace(/“|”/g,'"').replace(/【/g,'[').replace(/】/g,']');
   }
 
   const attrs = ['title','placeholder','aria-label','alt'];
-  const skip = 'script,style,textarea,[contenteditable=true],.lang-btn,[translate=no]';
+  const skip = 'script,style,textarea,[contenteditable=true],.lang-btn,[translate=no],#page-comments .comment-text,code:not(.item-id)';
   function apply(node) {
     if (node.nodeType === 3) {
       if (!node.parentElement || !chinese.test(node.data) || node.parentElement.closest(skip)) return;
@@ -786,6 +787,7 @@
         node.data = next;
       }
     } else if (node.nodeType === 1) {
+      if (node.shadowRoot) observe(node.shadowRoot);
       for (const attr of attrs) {
         const value = node.getAttribute(attr);
         if (!value || !chinese.test(value)) continue;
@@ -795,6 +797,7 @@
     }
   }
   function scan(node) {
+    if (!node.isConnected && node.nodeType !== 11) return;
     apply(node);
     const walk = document.createTreeWalker(node, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
     while (walk.nextNode()) apply(walk.currentNode);
@@ -802,18 +805,37 @@
   function start(existing) {
     if (lang !== 'en' || dict) return;
     dict = {...window.AtlasEnglish,...existing,...labels};
-    for (const k of Object.keys(dict).sort((a,b) => b.length-a.length)) {
+    for (const k of Object.keys(dict)) {
       if (!chinese.test(k) || !dict[k] || chinese.test(dict[k])) continue;
-      if (!keys.has(k[0])) keys.set(k[0],[]);
-      keys.get(k[0]).push(k);
+      if (!phrases.has(k[0])) phrases.set(k[0], []);
+      phrases.get(k[0]).push(k);
     }
-    scan(document.documentElement);
+    for (const group of phrases.values()) group.sort((a,b)=>b.length-a.length);
+    observe(document.documentElement);
+  }
+  const observed = new WeakSet();
+  function observe(root) {
+    if (!dict || observed.has(root)) return;
+    observed.add(root);
+    if (root.isConnected) scan(root); else queueMicrotask(()=>scan(root));
     new MutationObserver(records => {
       for (const m of records) {
         if (m.type === 'childList') m.addedNodes.forEach(scan);
         else apply(m.target);
       }
-    }).observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributeFilter:attrs});
+    }).observe(root,{subtree:true,childList:true,characterData:true,attributeFilter:attrs});
   }
-  window.AtlasLocale = {lang,locked,start,switchLanguage,translate};
+  if (lang === 'en') {
+    for (const book of window.WZ_GUIDES?.story || []) {
+      const copy = window.AtlasStories?.[book.id];
+      if (copy) Object.assign(book,copy,{name:copy.title});
+    }
+  }
+  window.AtlasLocale = {lang,locked,start,switchLanguage,translate,observe};
+  if (standalone) {
+    const article = document.querySelector('wz-bulletin[data-book] + details article');
+    const copy = window.AtlasStories?.[article?.parentElement.previousElementSibling.dataset.book];
+    if (lang === 'en' && copy) article.textContent = copy.text;
+    start({});
+  }
 })();

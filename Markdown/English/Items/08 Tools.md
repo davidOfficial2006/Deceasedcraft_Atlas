@@ -280,7 +280,7 @@
 
 `create:wrench` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `G` ![](../../../Images/forge/tags/plates/gold.webp) [Gold Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-gold) `#forge:plates/gold` ×3 + `P` ![](../../../Images/create/icons/cogwheel.webp) [Cogwheel](12%20Blocks%20and%20decoration/create.md#k-create-cogwheel) + `S` ![](../../../Images/forge/tags/rods/wooden.webp) [Treated Stick](11%20Materials%20and%20misc.md#k-immersiveengineering-stick-treated) / [Stick](11%20Materials%20and%20misc.md#k-minecraft-stick) `#forge:rods/wooden`, pattern `GG/GP/·S`
 - **How to get**: Containers: Car Workshop · basement 2 · Apocalypsenow Iron Locker 39.63%, Car Workshop · floor 1 · Light Gray Kitchen Drawer 39.63%, Terrace Plaza Mall · basement 2 · Market Shelves 35.05%, Terrace Plaza Mall · basement 2 · Loot Chest 35.05%, Terrace Plaza Mall · basement 2 · Cardboard Box 35.05%, Terrace Plaza Mall · basement 2 · Iron Locker 35.05%, Terrace Plaza Mall · basement 2 · Wall Cabinet 20.64%, Terrace Plaza Mall · basement 2 · Oak Crate 20.64%

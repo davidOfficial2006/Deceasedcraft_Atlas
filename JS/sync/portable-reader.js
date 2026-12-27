@@ -100,6 +100,13 @@
     safe.querySelectorAll('table').forEach(t=>{
       const wrap=document.createElement('div');wrap.className='wzm-table';t.replaceWith(wrap);wrap.append(t);
     });
+    if (window.AtlasLocale?.locked) {
+      const other = english() ? '中文版/' : 'English/';
+      for (const link of safe.querySelectorAll('a[href]')) {
+        const url = new URL(link.getAttribute('href'),'https://manual.invalid/'+path(current));
+        if (decodeURI(url.pathname).startsWith('/'+other)) link.remove();
+      }
+    }
     article.replaceChildren(safe);
     el('nav span').textContent=name(current)+'   ·   '+(pos+1)+' / '+pages.length;
     el('[data-act=prev]').disabled=pos===0;
@@ -143,7 +150,8 @@
   async function open(trigger){
     if(!dialog.open)dialog.showModal();
     search.value='';
-    version.value=trigger.dataset.language==='en'?'English':'中文版';
+    version.value=(window.AtlasLocale?.lang || trigger.dataset.language)==='en'?'English':'中文版';
+    version.hidden=!!window.AtlasLocale?.locked;
     await load('catalog.js');
     let target=byVersion()[0],at='';
     if(trigger.hasAttribute('data-archive')){
@@ -153,7 +161,7 @@
       await load('search-'+short[version.value]+'.js');
       const row=indexes[version.value].find(x=>x[2]===key);
       if(row){target=row[0];at=key}
-      else search.value=trigger.dataset.query||'';
+      else search.value=window.AtlasLocale?.translate(trigger.dataset.query||'')||trigger.dataset.query||'';
     }
     await visit(target,at);
   }

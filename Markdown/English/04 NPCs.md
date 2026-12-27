@@ -75,7 +75,7 @@ You'll need their key to get into the portal room, but once you're in, right-cli
 <a id="k-npc-bandit"></a>
 ## Bandit
 
-- **About**: 伤害取角色模板的基础攻击，枪械脚本可另行修正。
+- **About**: Damage uses the NPC template’s base attack. Gun scripts can modify it.
 - **Stats**: health 40 · weapon [Glock 17](Items/01%20Guns.md#k-gun-tacz-glock-17)
 
 <a id="k-npc-blake"></a>
@@ -887,14 +887,14 @@ But that was when I ruled the land. Things are different now.
 <a id="k-npc-plunderer"></a>
 ## Plunderer
 
-- **About**: 伤害取角色模板的基础攻击，枪械脚本可另行修正。
+- **About**: Damage uses the NPC template’s base attack. Gun scripts can modify it.
 - **Stats**: health 100 · weapon [AK-74M](Items/01%20Guns.md#k-gun-tacz-ak74m)
 
 <a id="k-npc-professor"></a>
 ## The Professor
 
-- **Location**: 待核对
-- **About**: 新增角色模板，生成地点与任务条件待核对。 伤害取角色模板的基础攻击，枪械脚本可另行修正。
+- **Location**: Unconfirmed
+- **About**: New NPC template. Spawn and quest conditions are unconfirmed. Gun scripts may modify base damage.
 - **Stats**: health 40
 **Dialogue**
 
@@ -1008,7 +1008,7 @@ But that was when I ruled the land. Things are different now.
 <a id="k-npc-raider"></a>
 ## Raider
 
-- **About**: 伤害取角色模板的基础攻击，枪械脚本可另行修正。
+- **About**: Damage uses the NPC template’s base attack. Gun scripts can modify it.
 - **Stats**: health 80 · weapon [DB-4 Ursus](Items/01%20Guns.md#k-gun-tacz-db-long)
 
 <a id="k-npc-rogue"></a>
@@ -1024,7 +1024,7 @@ But that was when I ruled the land. Things are different now.
 <a id="k-npc-soldier"></a>
 ## Soldier
 
-- **About**: 伤害取角色模板的基础攻击，枪械脚本可另行修正。
+- **About**: Damage uses the NPC template’s base attack. Gun scripts can modify it.
 - **Stats**: health 80 · weapon [M4A1 Carbine](Items/01%20Guns.md#k-gun-tacz-m4a1)
 
 <a id="k-npc-tyberghein"></a>

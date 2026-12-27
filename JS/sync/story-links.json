@@ -1,0 +1,426 @@
+{
+  "新闻_0": [
+    "generalnews",
+    "STRANGE STRUCTURES DISCOVERED IN NEWLY EXPLORED CAVE"
+  ],
+  "新闻_1": [
+    "generalnews",
+    "REDSTONE RESEARCH COMPANY ANNOUNCES: REFINED STORAGE"
+  ],
+  "新闻_2": [
+    "generalnews",
+    "CONTINUUMCORP SUCCEEDS IN PORTAL ACTIVATION"
+  ],
+  "新闻_3": [
+    "generalnews",
+    "FIERCE BATTLE FOR ABYSS MINING CLAIMS"
+  ],
+  "新闻_4": [
+    "generalnews",
+    "CONTINUUMCORP RECORDS TRILLION DOLLAR REVENUE"
+  ],
+  "新闻_5": [
+    "generalnews",
+    "CONTINUUMCORP ANNOUNCES NEW PORTAL PROJECT"
+  ],
+  "新闻_6": [
+    "generalnews",
+    "UNKNOWN LIFEFORMS SPOTTED IN ABYSS"
+  ],
+  "新闻_7": [
+    "generalnews",
+    "HOSTILE CREATURES BREAK CONTAINMENT, THOUSANDS FEARED DEAD"
+  ],
+  "新闻_8": [
+    "generalnews",
+    "ABYSS SICKNESS CONTINUES TO SPREAD"
+  ],
+  "新闻_9": [
+    "generalnews",
+    "OPERATION NIGHTFALL INEFFECTIVE, CONTINUUMCORP SECURITY IN QUESTION"
+  ],
+  "新闻_10": [
+    "generalnews",
+    "ABYSS DISAPPEARANCES CONTINUE"
+  ],
+  "新闻_11": [
+    "generalnews",
+    "EVACUATION ORDER ISSUED FOR ABYSS SITES"
+  ],
+  "新闻_12": [
+    "generalnews",
+    "ABYSS DECLARED LOST, PORTAL SHUTDOWN IMMINENT"
+  ],
+  "郊区_0": [
+    "residential_a",
+    "Apocalypse Survival Guide [1]"
+  ],
+  "郊区_1": [
+    "residential_b",
+    "Diary Entry — Holiday Vacation"
+  ],
+  "郊区_2": [
+    "residential_b",
+    "Text Message"
+  ],
+  "郊区_3": [
+    "residential_c",
+    "Voice Recording [1]"
+  ],
+  "郊区_4": [
+    "residential_c",
+    "Voice Recording [2]"
+  ],
+  "郊区_5": [
+    "residential_d",
+    "Voice Recording [3]"
+  ],
+  "郊区_6": [
+    "residential_d",
+    "Voice Recording [4]"
+  ],
+  "郊区_7": [
+    "residential_e",
+    "Brochure — Now Hiring!"
+  ],
+  "郊区_8": [
+    "residential_e",
+    "Brochure — The Ring"
+  ],
+  "郊区_9": [
+    "residential_f",
+    "Shoplots Available - TPM"
+  ],
+  "郊区_10": [
+    "residential_f",
+    "Abyss Tours - Book NOW"
+  ],
+  "郊区_11": [
+    "police_substation",
+    "Police Substation Transcript [1]"
+  ],
+  "郊区_12": [
+    "police_substation",
+    "Police Substation Transcript [2]"
+  ],
+  "郊区_13": [
+    "police_substation",
+    "Police Substation Transcript [3]"
+  ],
+  "郊区_14": [
+    "police_substation",
+    "Police Substation Broadcast [1]"
+  ],
+  "郊区_15": [
+    "police_substation",
+    "Police Substation Broadcast [2]"
+  ],
+  "郊区_16": [
+    "polyclinic",
+    "Polyclinic Transcript [1]"
+  ],
+  "郊区_17": [
+    "polyclinic",
+    "Polyclinic Transcript [2]"
+  ],
+  "郊区_18": [
+    "polyclinic",
+    "Polyclinic Transcript [3]"
+  ],
+  "郊区_19": [
+    "polyclinic",
+    "Polyclinic Transcript [4]"
+  ],
+  "郊区_20": [
+    "polyclinic",
+    "Polyclinic Transcript [5]"
+  ],
+  "郊区_21": [
+    "polyclinic",
+    "Polyclinic Delivery Notice"
+  ],
+  "摩天办公区_0": [
+    "police_officetower",
+    "Police Radio Transcript [1]"
+  ],
+  "摩天办公区_1": [
+    "police_officetower",
+    "Police Radio Transcript [2]"
+  ],
+  "摩天办公区_2": [
+    "police_officetower",
+    "Police Radio Transcript [3]"
+  ],
+  "摩天办公区_3": [
+    "police_officetower",
+    "Police Radio Transcript [4]"
+  ],
+  "摩天办公区_4": [
+    "police_officetower",
+    "Police Radio Transcript [5]"
+  ],
+  "摩天办公区_5": [
+    "police_officetower",
+    "Loudspeaker Announcement"
+  ],
+  "摩天办公区_6": [
+    "the_first",
+    "The First — Voice Recording"
+  ],
+  "摩天办公区_7": [
+    "the_first",
+    "The First — Personal Log"
+  ],
+  "摩天办公区_8": [
+    "the_first",
+    "The First — Text Message"
+  ],
+  "摩天酒店区_0": [
+    "the_ring",
+    "The Ring — SEND HELP"
+  ],
+  "摩天酒店区_1": [
+    "the_ring",
+    "The Ring — Bloodstained Note"
+  ],
+  "摩天住宅区_0": [
+    "ruined_hospital",
+    "Ruined Hospital Transcript [1]"
+  ],
+  "摩天住宅区_1": [
+    "ruined_hospital",
+    "Ruined Hospital Transcript [2]"
+  ],
+  "摩天住宅区_2": [
+    "ruined_hospital",
+    "Ruined Hospital Transcript [3]"
+  ],
+  "摩天住宅区_3": [
+    "ruined_hospital",
+    "Ruined Hospital Transcript [4]"
+  ],
+  "摩天住宅区_4": [
+    "ruined_hospital",
+    "Hospital PA Announcement"
+  ],
+  "零售商业区_0": [
+    "hospital",
+    "Hospital Message Log [1]"
+  ],
+  "零售商业区_1": [
+    "hospital",
+    "Hospital Message Log [2]"
+  ],
+  "零售商业区_2": [
+    "hospital",
+    "Hospital Meeting Transcript [1]"
+  ],
+  "零售商业区_3": [
+    "hospital",
+    "Hospital Meeting Transcript [2]"
+  ],
+  "零售商业区_4": [
+    "hospital",
+    "Project HORIZON | Nether Plant Experiments"
+  ],
+  "零售商业区_5": [
+    "hospital",
+    "Project HORIZON | Nether Material Experiments"
+  ],
+  "荒地| 废弃机库_0": [
+    "redstone_division",
+    "Redstone Division Messaging System [1]"
+  ],
+  "荒地| 废弃机库_1": [
+    "redstone_division",
+    "Redstone Division Messaging System [2]"
+  ],
+  "荒地| 废弃机库_2": [
+    "redstone_division",
+    "Redstone Division Messaging System [3]"
+  ],
+  "荒地| 废弃机库_3": [
+    "redstone_division",
+    "Redstone Division Messaging System [4]"
+  ],
+  "荒地| 废弃机库_4": [
+    "redstone_division",
+    "Redstone Division Messaging System [5]"
+  ],
+  "荒地| 废弃机库_5": [
+    "redstone_division",
+    "Redstone Division Messaging System [6]"
+  ],
+  "荒地| 废弃机库_6": [
+    "redstone_division",
+    "Redstone Division Messaging System [7]"
+  ],
+  "荒地| 废弃机库_7": [
+    "redstone_division",
+    "Redstone Division Messaging System [8]"
+  ],
+  "荒地| 废弃机库_8": [
+    "redstone_division",
+    "Redstone Division Messaging System [9]"
+  ],
+  "荒地| 废弃机库_9": [
+    "redstone_division",
+    "Redstone Division Messaging System [10]"
+  ],
+  "荒地|c-07实验室 _0": [
+    "continuumtech",
+    "Message to the Board of Directors"
+  ],
+  "荒地|c-07实验室 _1": [
+    "earthcomplex",
+    "Project HORIZON | Report D-00"
+  ],
+  "荒地|c-07实验室 _2": [
+    "earthcomplex",
+    "Project HORIZON | Report D-02"
+  ],
+  "荒地|c-07实验室 _3": [
+    "earthcomplex",
+    "Project HORIZON | Report D-03"
+  ],
+  "荒地|c-07实验室 _4": [
+    "earthcomplex",
+    "Project HORIZON | Report D-04"
+  ],
+  "荒地|c-07实验室 _5": [
+    "continuumtech",
+    "General Announcement [1]"
+  ],
+  "荒地|c-07实验室 _6": [
+    "continuumtech",
+    "General Announcement [2]"
+  ],
+  "荒地|c-07实验室 _7": [
+    "continuumtech",
+    "General Announcement [3]"
+  ],
+  "荒地|c-07实验室 _8": [
+    "continuumtech",
+    "General Announcement [4]"
+  ],
+  "荒地|c-07实验室 _9": [
+    "continuumtech",
+    "General Announcement [5]"
+  ],
+  "荒地|c-07实验室 _10": [
+    "continuumtech",
+    "General Announcement [6]"
+  ],
+  "荒地|c-07实验室 _11": [
+    "continuumtech",
+    "General Announcement [7]"
+  ],
+  "荒地|c-07实验室 _12": [
+    "continuumtech",
+    "Personal Log [1]"
+  ],
+  "荒地|c-07实验室 _13": [
+    "continuumtech",
+    "Personal Log [2]"
+  ],
+  "荒地|c-07实验室 _14": [
+    "continuumtech",
+    "Personal Log [3]"
+  ],
+  "荒地|c-07实验室 _15": [
+    "continuumtech",
+    "Personal Log [4]"
+  ],
+  "荒地|c-07实验室 _16": [
+    "continuumtech",
+    "Personal Log [5]"
+  ],
+  "荒地|c-07实验室 _17": [
+    "continuumtech",
+    "Personal Log [6]"
+  ],
+  "荒地|c-07实验室 _18": [
+    "continuumtech",
+    "Emergency Address - High Priority"
+  ],
+  "荒地| 军事基地_0": [
+    "militarycomplex",
+    "Transmission - Standard Message [1]"
+  ],
+  "荒地| 军事基地_1": [
+    "militarycomplex",
+    "Transmission - Standard Message [2]"
+  ],
+  "荒地| 军事基地_2": [
+    "militarycomplex",
+    "Transmission - Standard Message [3]"
+  ],
+  "荒地| 军事基地_3": [
+    "militarycomplex",
+    "Transmission - Standard Message [4]"
+  ],
+  "荒地| 军事基地_4": [
+    "militarycomplex",
+    "Transmission - Standard Message [5]"
+  ],
+  "荒地| 军事基地_5": [
+    "militarycomplex",
+    "Transmission - Standard Message [6]"
+  ],
+  "荒地| 军事基地_6": [
+    "militarycomplex",
+    "Transmission - Standard Message [7]"
+  ],
+  "荒地| 军事基地_7": [
+    "militarycomplex",
+    "Transmission - Standard Message [8]"
+  ],
+  "荒地| 军事基地_8": [
+    "militarycomplex",
+    "Transmission - Priority Message [1]"
+  ],
+  "荒地| 军事基地_9": [
+    "militarycomplex",
+    "Transmission - Priority Message [2]"
+  ],
+  "荒地| 军事基地_10": [
+    "militarycomplex",
+    "Transmission - Priority Message [3]"
+  ],
+  "荒地| 军事基地_11": [
+    "militarycomplex",
+    "Transmission - Priority Message [4]"
+  ],
+  "荒地| 军事基地_12": [
+    "militarycomplex",
+    "Transmission - Automated Priority Message [2]"
+  ],
+  "荒地| 军事基地_13": [
+    "militarycomplex",
+    "Transmission - Automated Priority Message [3]"
+  ],
+  "荒地| 核电站_0": [
+    "nuclear_reactor",
+    "Voice Transcript [1] — Reactor Control"
+  ],
+  "荒地| 核电站_1": [
+    "nuclear_reactor",
+    "Voice Transcript [2] — Underground Construction Site"
+  ],
+  "荒地| 核电站_2": [
+    "nuclear_reactor",
+    "Voice Transcript [3] — Reactor Control"
+  ],
+  "荒地| 核电站_3": [
+    "nuclear_reactor",
+    "Emergency Broadcast — Reactor Control"
+  ],
+  "荒地| 核电站_4": [
+    "nuclear_reactor",
+    "Reactor Maintenance Frequency [1]"
+  ],
+  "荒地| 核电站_5": [
+    "nuclear_reactor",
+    "Reactor Maintenance Frequency [2]"
+  ]
+}

@@ -21,7 +21,7 @@
 
 `createaddition:barbed_wire`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 
 - **Crafting**: Crafting Table (shaped): `W` ![](../../../Images/forge/tags/wires/iron.webp) [Iron Wire](11%20Materials%20and%20misc.md#k-createaddition-iron-wire) `#forge:wires/iron` ×4, pattern `·W·/W·W/·W·` → ![](../../../Images/createaddition/icons/barbed_wire.webp) [Barbed Wire](09%20Defenses.md#k-createaddition-barbed-wire) ×2
 - **How to get**
@@ -47,7 +47,7 @@
 
 `createbigcannons:ap_shell`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 
 - **Crafting**: Create Mechanical Crafter: `C` ![](../../../Images/createbigcannons/tags/ingot_cast_iron.webp) [Cast Iron Ingot](11%20Materials%20and%20misc.md#k-createbigcannons-cast-iron-ingot) `#createbigcannons:ingot_cast_iron` ×2 + `I` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×4 + `S` ![](../../../Images/minecraft/tags/wooden_slabs.webp) any `#minecraft:wooden_slabs` (131 kinds, e.g. Dead Slab, Empyreal Slab) + `T` ![](../../../Images/createbigcannons/tags/high_explosive_materials.webp) [Packed Guncotton](11%20Materials%20and%20misc.md#k-createbigcannons-packed-guncotton) `#createbigcannons:high_explosive_materials`, pattern `·C·/ICI/ITI/·S·`
@@ -68,7 +68,7 @@
 
 `createbigcannons:he_shell`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 
 - **Crafting**: Create Mechanical Crafter: `I` ![](../../../Images/forge/tags/ingots/iron.webp) [Iron Ingot](11%20Materials%20and%20misc.md#k-minecraft-iron-ingot) `#forge:ingots/iron` ×5 + `S` ![](../../../Images/minecraft/tags/wooden_slabs.webp) any `#minecraft:wooden_slabs` (131 kinds, e.g. Dead Slab, Empyreal Slab) + `T` ![](../../../Images/createbigcannons/tags/high_explosive_materials.webp) [Packed Guncotton](11%20Materials%20and%20misc.md#k-createbigcannons-packed-guncotton) `#createbigcannons:high_explosive_materials` ×2, pattern `·I·/ITI/ITI/·S·`
@@ -79,7 +79,7 @@
 
 `createbigcannons:impact_fuze`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/minecraft/tags/buttons.webp) any `#minecraft:buttons` (72 kinds, e.g. Dead Button, Empyreal Button) + ![](../../../Images/forge/tags/dusts/redstone.webp) [Redstone Dust](12%20Blocks%20and%20decoration/minecraft.md#k-minecraft-redstone) `#forge:dusts/redstone` + ![](../../../Images/forge/tags/plates/iron.webp) [Iron Plate](11%20Materials%20and%20misc.md#k-immersiveengineering-plate-iron) / [Iron Plate](../Black%20Room.md#k-mapperbase-iron-plate) `#forge:plates/iron` → ![](../../../Images/createbigcannons/icons/impact_fuze.webp) [Impact Fuze](09%20Defenses.md#k-createbigcannons-impact-fuze) ×4 🆕
@@ -99,7 +99,7 @@
 
 `createbigcannons:powder_charge`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 
 - **Crafting**: Crafting Table (shapeless): ![](../../../Images/createbigcannons/icons/packed_gunpowder.webp) [Packed Gunpowder](11%20Materials%20and%20misc.md#k-createbigcannons-packed-gunpowder) + ![](../../../Images/createbigcannons/icons/empty_powder_charge.webp) [Empty Powder Charge](11%20Materials%20and%20misc.md#k-createbigcannons-empty-powder-charge)
@@ -113,7 +113,7 @@
 
 `createbigcannons:proximity_fuze`
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Hold [W] to Ponder
 > Detonation Distance: 0 blocks
 
@@ -124,8 +124,8 @@
 
 `createbigcannons:ram_rod` · Stack 1
 
-> 按住 [Shift] 可查看概要
-> 按住 [Ctrl] 可查看控制方法
+> Hold [Shift] for a summary
+> Hold [Ctrl] to see the controls
 > Hold [W] to Ponder
 > When in Main Hand:
 > 3 Entity Reach
@@ -217,7 +217,7 @@
 
 `mts:mtsofficialpack.aa_base` · Stack 1
 
-> 作战系统的基础。蜗牛动力的防空系统需要这块坚固的底板才能正常工作。加装一个弹药运输箱即可自动装填弹药。
+> The base of operation. SnailDynamics Anti Air systems require this sturdy baseplate to function properly. Add a crate to load ammo automatically.
 > ⚒ Scrappable
 
 - **How to get**
@@ -230,15 +230,15 @@
 
 `mts:mtsofficialpack.aa_turret_37` · Stack 1
 
-> 蜗牛动力的尖端防御系统。采用37mm口径，精度可靠，能在短时间内造成巨量伤害。由于弹容量较小，想发挥效果就需要高超的瞄准技术。
-> 枪管直径（mm）：37.0
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：10.0
-> 速度（方块/秒）：420
-> 弹容量：6
-> 自动装填
-> 偏航范围：-180.0-180.0
-> 俯仰范围：-15.0-75.0
+> SnailDynamics state of the art defense system. Chambered in 37mm with reliable accuracy, it is the perfect system for dealing massive damage in a short timespan. Due to its small ammunition capacity, it requires well-trained aim to be effective.
+> Barrel diameter (mm): 37.0
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 10.0
+> Speed (blocks/s): 420
+> Magazine capacity: 6
+> Autoloading
+> Yaw range: -180.0-180.0
+> Pitch range: -15.0-75.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -251,15 +251,15 @@
 
 `mts:mtsofficialpack.aa_turret_762` · Stack 1
 
-> 蜗牛动力的尖端防御系统。双联装设计配合极高射速，能击碎小型飞机，高火力密度保证了命中率。由于弹丸速度较低，瞄准时需要打出更大的提前量。
-> 枪管直径（mm）：7.62
-> 弹壳长度公差（mm）：0.0-0.0
-> 开火延迟（ticks）：2.0
-> 速度（方块/秒）：290
-> 弹容量：250
-> 自动装填
-> 偏航范围：-180.0-180.0
-> 俯仰范围：-15.0-75.0
+> SnailDynamics state of the art defense system. Double-barreled and with its high firerate, it can shred small aircraft and garuantee accuracy with its volume of fire. Aiming requires greater lead due to lower bullet velocity.
+> Barrel diameter (mm): 7.62
+> Case length tolerance (mm): 0.0-0.0
+> Firing delay (ticks): 2.0
+> Speed (blocks/s): 290
+> Magazine capacity: 250
+> Autoloading
+> Yaw range: -180.0-180.0
+> Pitch range: -15.0-75.0
 > ⚒ Scrappable
 
 - **How to get**
@@ -272,10 +272,10 @@
 
 `mts:mts.ticket` · Stack 1
 
-> 右键点击载具以加载附近的生物。
-> 右键点击座位仅占用该座位。
-> Shift+点击载具卸载所有坐下的生物。
-> 注意：无法卸载玩家。
+> Right click on the vehicle to load near organisms.
+> Right-click on the seat only.
+> Shift+Click on the vehicle to unload all sitting creatures.
+> Note: Could not unmount player.
 
 - **Crafting**: Crafting Table (shaped): `a` ![](../../../Images/minecraft/icons/paper.webp) [Paper](11%20Materials%20and%20misc.md#k-minecraft-paper) ×2 + `b` ![](../../../Images/minecraft/icons/black_dye.webp) [Black Dye](11%20Materials%20and%20misc.md#k-minecraft-black-dye) + `c` ![](../../../Images/minecraft/icons/yellow_dye.webp) [Yellow Dye](11%20Materials%20and%20misc.md#k-minecraft-yellow-dye), pattern `ca/ab`
 - **How to get**: Base materials unverified. Check in game.
@@ -357,7 +357,7 @@ Check its uses in JEI to see which blocks can be reinforced.
 
 `sentrymechanicalarm:fire_control_clipboard` · Stack 1
 
-> 按住 [Shift] 可查看概要
+> Hold [Shift] for a summary
 > Mode: Blacklist (Attack List)
 > -Entities in the list will be attacked
 > -All other entities are safe

@@ -1,6 +1,6 @@
 # DeceasedCraft Atlas
 
-[中文版](../%E4%B8%AD%E6%96%87%E7%89%88/00%20%E7%9B%AE%E5%BD%95.md)
+[Chinese edition](../%E4%B8%AD%E6%96%87%E7%89%88/00%20%E7%9B%AE%E5%BD%95.md)
 
 ## Export checks
 

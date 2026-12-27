@@ -453,7 +453,7 @@ body #topbar #garage-book{font-size:14px!important;color:#ffcc83!important;white
 @layer blockUI {
  @media(max-width:550px){
   html[data-scene] body.has-back:not(.garage-active):has(#topbar .route-tools) #topbar .route-brand{position:relative}
-  html[data-scene] body.has-back:not(.garage-active):has(#topbar .route-tools) #topbar .route-brand::after{content:"亡者图鉴";position:absolute;left:calc(100% + 9px);white-space:nowrap;color:white;font-size:15px}
+  html[data-scene] body.has-back:not(.garage-active):has(#topbar .route-tools) #topbar .route-brand::after{content:var(--atlas-brand-text,"亡者图鉴");position:absolute;left:calc(100% + 9px);white-space:nowrap;color:white;font-size:15px}
  }
  html[data-scene] body wz-lab .lab-head{gap:10px;min-height:38px;padding:0 1px 4px}
  html[data-scene] body wz-lab .lab-screen{padding-inline:9px!important;min-width:84px}
@@ -995,7 +995,7 @@ html[data-scene] body #view .gs-dock{
   &[data-dressing] :is(.aw-bar,.aw-parts,.aw-stage>*:not(canvas),.aw-view,.aw-rule){display:none!important}
   &[data-dressing] .aw-hd strong{font-size:0!important;display:flex}
   &[data-dressing] .aw-hd strong svg{display:block}
-  &[data-dressing] .aw-hd strong:after{content:'人偶换装';font-size:16px}
+  &[data-dressing] .aw-hd strong:after{content:var(--atlas-dress-text,'人偶换装');font-size:16px}
   &[data-dressing] .aw-stage{height:clamp(258px,36svh,440px)}
   &[data-dressing] .aw-modes{margin-top:2px}
   &[data-equipping][data-target=dummy] [data-tool=action]{pointer-events:none;opacity:.5}
@@ -1021,3 +1021,5 @@ html[data-scene] body #view .gs-dock{
  html[data-scene] #view .story-brief{grid-column:1/-1;padding:11px 14px;margin:15px 0 4px;border-left:4px solid #ef9a52;background:#b7803c17;font-size:14px;line-height:1.7}
  html[data-scene] #view .story-brief b{font-size:18px}
 }
+
+html:lang(en){--atlas-brand-text:"DeceasedCraft Atlas";--atlas-dress-text:"Fitting room"}

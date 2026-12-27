@@ -2809,6 +2809,7 @@ function strideRig(id,obj,joints){
   ctx.font='bold '+(width>540?14:12)+'px '+getComputedStyle(host).fontFamily;
   ctx.textAlign='center';ctx.textBaseline='middle';
   function label(x,y,v,col,bg){
+   v=window.AtlasLocale?.translate(String(v))??v;
    const w=ctx.measureText(v).width+10;
    if(bg)rect(x-w/2,y-10,w,20,bg);
    else{ctx.strokeStyle='#101b24';ctx.lineWidth=3;ctx.strokeText(v,x,y)}
@@ -5348,7 +5349,7 @@ function draw(canvas,s,m,keys){
   if(stroke){ctx.lineWidth=width;ctx.strokeStyle=stroke;ctx.lineJoin='round';ctx.stroke()}
  }
  function label(t,x,y,color,font=11){
-  ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=color;ctx.font='bold '+font+'px system-ui, sans-serif';ctx.fillText(t,x,y)
+  ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=color;ctx.font='bold '+font+'px system-ui, sans-serif';ctx.fillText(window.AtlasLocale?.translate(String(t))??t,x,y)
  }
  let tone='';
  function face(c,index,pts,shade){
@@ -5854,6 +5855,7 @@ const button=(cmd,body,cls='',title='',disabled=false)=>'<button type="button" d
 const pad=n=>String(n).padStart(2,'0');
 function mount(host,id,opts={}){
  const embedded=!!id,root=host.shadowRoot||host.attachShadow({mode:'open'});
+ window.AtlasLocale?.observe(root);
  let s={},entry,model,keys,findHit,query='',filter='全部',checks={},touch;
  const $=q=>root.querySelector(q);
  const player=makePlayer(root,()=>s,paint,update);
@@ -6048,6 +6050,7 @@ function mount(host,id,opts={}){
 function device(host,id){
  const e=byId[id];if(!e||!singles.some(t=>t[0]===id))return;
  const root=host.shadowRoot||host.attachShadow({mode:'open'});
+ window.AtlasLocale?.observe(root);
  root.innerHTML='<style>'+styles+(window.WZ_BLOCK_TECH||'')+'</style><section class="shell embedded singleLane">'+guidePress.tag(issueKey(e))+'<div class="cinema" data-device="'+id+'"></div><span class="reference" hidden></span></section>';
  workshopTour.open(root,false,0,0,{key:e.id,device:true,title:e.name,steps:e.steps},()=>{})
 }
