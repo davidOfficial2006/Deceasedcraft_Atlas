@@ -1,1 +1,1 @@
-importScripts('../JS/sw.js?v=08f0bda16a8b1ace');
+importScripts('../JS/sw.js?v=1ec8d5c47043089b');

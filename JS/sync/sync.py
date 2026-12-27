@@ -683,7 +683,11 @@ def compile_site(root):
     if not app.startswith('const wzExcluded=new Set('):
         raise ValueError('JS/app.js 缺少移除名单标记')
     put('JS/app.js','const wzExcluded=new Set('+dump(sorted(excluded))+');\n'+app.split('\n',1)[1])
+    names={}
     def cache(file,body):
+        if file in ('manual/search-cn.js','manual/search-en.js'):
+            rows=json.loads(body.split(',',1)[1].strip()[:-2])
+            names[file[-5:-3]]={key:label.split(' · ')[0] for _,label,key in rows if key.startswith('k-')}
         if file.endswith('.js') and not file.endswith('search-old.js'):put('JS/'+file,body)
     # Keep editorial review queues out of both language indexes and portable pages.
     public=docs.copy()
@@ -698,6 +702,23 @@ def compile_site(root):
             public[path]=re.sub('这里收录数据缺失.*|小黑屋收录数据异常.*','小黑屋收录已下架载具、仅限创造或指令的物品及内置配件。',public[path])
             public[path]=re.sub('Entries with incomplete data.*|The Black Room lists incomplete.*','The Black Room lists retired vehicles, creative-only items and built-in parts.',public[path])
     export_docs(public,cache)
+    # Join by stable entry anchors and loot table paths, never document order.
+    translations={}
+    def pair(cn,en):
+        if cn and en and re.search('[一-龥]',cn) and not re.search('[一-龥]',en):
+            translations.setdefault(cn,en)
+    for key,label in names['cn'].items():
+        pair(label,names['en'].get(key))
+    def boxes(text):
+        return {k:h.split(' · ') for h,k in re.findall(r'^#### (.+)\n+\x60(deceasedcraft:chests/[^\x60]+)\x60',text,re.M)}
+    eng=boxes(public['English/02 Map and buildings.md'])
+    for key,fields in boxes(public['中文版/02 地图与建筑.md']).items():
+        if key in eng and len(fields)==len(eng[key]):
+            for cn,en in zip(fields,eng[key]):pair(cn,en)
+    for group in ['monsters','npcs','armor','trinkets','melee','guns','vehicles']:
+        for o in db['guides'][group]:pair(o.get('name'),o.get('en'))
+    put('JS/english.js','window.AtlasEnglish='+dump(dict(sorted(translations.items())))+';')
+    digest.update((root/'JS/locale.js').read_bytes())
     from urllib.parse import unquote
     import posixpath
     pics={}

@@ -520,7 +520,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     itemBack: "#/loot",
     showAllSources: false,
     installPrompt: null,
-    lang: (()=>{try{return localStorage.getItem("wz_lang")||"zh"}catch{return "zh"}})()
+    lang: window.AtlasLocale.lang
   };
 
   /* ---------------- 数据索引 ---------------- */
@@ -1203,7 +1203,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     document.title=model.title+' · 载具车库';
     const frame=document.createElement('iframe');
     frame.title='载具查看与组装';
-    frame.name=JSON.stringify({id:model.id,skin:model.skins[skin]?skin:0});
+    frame.name=JSON.stringify({atlasLanguage:ui.lang,id:model.id,skin:model.skins[skin]?skin:0});
     if(window.wzResolve&&!q('wz-pack-end')&&document.readyState==='loading'){
       const area=q('garage-frame');
       document.addEventListener('DOMContentLoaded',()=>{if(area.isConnected)renderGarage(id,params)},{once:true});
@@ -2031,7 +2031,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     input.addEventListener("focus", function () { input.blur(); openGlobalSearch(); });
     bar.addEventListener("click", function (e) { if (e.target !== input) openGlobalSearch(); });
   }
-  new MutationObserver(function () { setTimeout(applyLang, 0); }).observe(document.getElementById("view"), { childList: true });
+
 
 
   function armorAnalyze(set) {
@@ -2474,78 +2474,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     "近战最佳": "Best melee", "远程最佳": "Best ranged", "防御最佳": "Best defense", "库存": "Stock", "无限": "Unlimited"
   };
 
-  let TR_CACHE = {};
-  try { TR_CACHE = JSON.parse(localStorage.getItem("wz_tr_en") || "{}"); } catch (e) { TR_CACHE = {}; }
-  let trBusy = false;
-  async function autoTranslate() {
-    if (ui.lang !== "en" || trBusy || !window.WZ_ONLINE) return;
-    trBusy = true;
-    try {
-      function collect() {
-        const nodes = [];
-        const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
-        while (walker.nextNode()) {
-          const n = walker.currentNode;
-          if (n.parentElement && /^(SCRIPT|STYLE|NOSCRIPT)$/.test(n.parentElement.tagName)) continue;
-          if (/[\u4e00-\u9fff]/.test(n.nodeValue || "")) nodes.push(n);
-        }
-        return nodes;
-      }
-      let nodes = collect();
-      const uniq = [];
-      nodes.forEach(function (n) { const k = (n.nodeValue || "").trim(); if (k && !TR_CACHE[k] && uniq.indexOf(k) < 0) uniq.push(k); });
-      for (let i = 0; i < uniq.length; i += 25) {
-        const batch = uniq.slice(i, i + 25);
-        try {
-          const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=zh-CN&tl=en&dt=t&q=" + encodeURIComponent(batch.join("\n"));
-          const res = await fetch(url);
-          const data = await res.json();
-          let out = (data[0] || []).map(function (x) { return x[0]; }).join("");
-          let lines = out.split("\n");
-          if (lines.length === batch.length) {
-            batch.forEach(function (k, j) { TR_CACHE[k] = lines[j].trim(); });
-          } else {
-            for (let j = 0; j < batch.length; j++) {
-              try {
-                const r2 = await fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=zh-CN&tl=en&dt=t&q=" + encodeURIComponent(batch[j]));
-                const d2 = await r2.json(); TR_CACHE[batch[j]] = (d2[0] || []).map(function (x) { return x[0]; }).join("").trim();
-              } catch (e) {}
-            }
-          }
-        } catch (e) {}
-      }
-      try { localStorage.setItem("wz_tr_en", JSON.stringify(TR_CACHE)); } catch (e) {}
-      nodes = collect();
-      nodes.forEach(function (n) {
-        const raw = n.nodeValue || ""; const key = raw.trim();
-        if (TR_CACHE[key]) n.nodeValue = raw.replace(key, TR_CACHE[key]);
-      });
-    } catch (e) {} finally { trBusy = false; }
-  }
-
-  function applyLang() {
-    if (ui.lang !== "en") { document.documentElement.lang = "zh-CN"; return; }
-    document.documentElement.lang = "en";
-    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
-    const nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
-    nodes.forEach(function (node) {
-      const raw = node.nodeValue || ""; const key = raw.trim();
-      if (LANG_DICT[key]) node.nodeValue = raw.replace(key, LANG_DICT[key]);
-      else {
-        for (const k in LANG_DICT) {
-          if (key.indexOf(k) === 0 && key.length > k.length) { node.nodeValue = raw.replace(k, LANG_DICT[k]); break; }
-        }
-      }
-    });
-    document.querySelectorAll("[placeholder],[title],[aria-label]").forEach(function (el) {
-      ["placeholder", "title", "aria-label"].forEach(function (attr) {
-        const v = el.getAttribute(attr); if (!v) return;
-        for (const k in LANG_DICT) if (v.indexOf(k) >= 0) { el.setAttribute(attr, v.split(k).join(LANG_DICT[k])); break; }
-      });
-    });
-    autoTranslate();
-  }
+  window.AtlasLocale.start(LANG_DICT);
 
   const roomIcon='../Images/web/brand/black-room.png';
   const roomCats={monsters:'怪物',guns:'枪械与配件',vehicles:'载具',trinkets:'饰品',armor:'护甲',ammo:'弹药',melee:'近战武器',other:'其他物品'};
@@ -2763,7 +2692,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       (theme === "light" ? "深色" : "浅色") + '背景">' + icon(theme === "light" ? "moon" : "sun") + "</button>";
     const viewBtn = '<button class="icon-btn" data-action="toggle-view" aria-label="切换电脑/手机版">' + icon(viewMode() === "pc" ? "mobile" : "monitor") + "</button>";
     const searchBtn = '<button class="icon-btn" data-action="global-search" aria-label="全站搜索" aria-keyshortcuts="Control+k Meta+k /" title="全站搜索 (Ctrl+K)">' + icon("search", 19) + '</button>';
-    const langBtn = '<button class="icon-btn lang-btn" data-action="toggle-lang" aria-label="Switch language">' + (ui.lang === 'en' ? '中' : 'EN') + '</button>';
+    const langBtn = window.AtlasLocale.locked ? '' : '<button class="icon-btn lang-btn" data-action="toggle-lang" aria-label="Switch language">' + (ui.lang === 'en' ? '中' : 'EN') + '</button>';
     const helpBtn='<button class="icon-btn faq-icon" data-go="#/me/faq" aria-label="整合包常见问题" title="整合包常见问题">'+icon("help",21)+'</button>';
     const music=q("musicFab");
     const localActions=(opts.actions||[]).join("");
@@ -3130,6 +3059,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   }
   function searchScore(query, text) {
     const q = searchNorm(query); const t = searchNorm(text);
+    if (ui.lang==="en" && q && !/[一-龥]/.test(q) && /[一-龥]/.test(t)) { const label=searchNorm(window.AtlasLocale.translate(String(text))); if(label===q)return 100;if(label.includes(q))return 86; }
     if (!q || !t) return 0;
     const qc = q.replace(/\s/g, ""); const tc = t.replace(/\s/g, "");
     if (t === q) return 100;
@@ -5392,7 +5322,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       case "admin-login": openCommunityAuth("admin"); break;
       case "admin-panel": renderAdminPanel(); break;
       case "global-search": openGlobalSearch(); break;
-      case "toggle-lang": ui.lang = ui.lang === "en" ? "zh" : "en"; try { localStorage.setItem("wz_lang", ui.lang); } catch (e) {} route(); break;
+      case "toggle-lang": window.AtlasLocale.switchLanguage(); break;
       case "armor-analysis": openArmorAnalysis(); break;
       case "npc-trade-list": openNpcTradeList(); break;
       case "cms-text": cmsStart("text"); break;
