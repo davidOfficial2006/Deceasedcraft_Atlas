@@ -147,6 +147,14 @@ window.WZConnect=function createAtlas(A) {
     '<span><b>'+direction+' · '+count+' '+show('项交易','offers')+'</b><small>'+
     traders.length+' '+show('家商店','shops')+' · '+show('查看全部','View all')+'</small></span>'+icon('chevron',18),'link-entry partner-all');
  }
+ // Separate rewards and purchases from items handed over as payment.
+ function supplySources(id){
+   return {
+     sell:(vendors.get(id)||[]).map(({n,row})=>({n,row,url:tradeUrl(n,row)})),
+     spend:(stock.get(id)||[]).map(({n,row})=>({n,row,url:tradeUrl(n,row)})),
+     rewards:(quests.get(id)||[]).filter(t=>t.reward).map(({n,q,t,index})=>({n,q,t,url:stageUrl(n,index)}))
+   };
+ }
  function trades(id,allowPay=true){
    const cards=tradeBadges(vendors.get(id),true,id)+(allowPay?tradeBadges(stock.get(id),false,id):'');
    return group(show('可交易的幸存者','Trade partners'),cards,'shop-links')
@@ -1162,7 +1170,7 @@ window.WZConnect=function createAtlas(A) {
     return '<li>'+btn(url,show(z,e)+icon('chevron',12),'patch-jump')+'<div>'+show(v,log.english[i])+'</div></li>';
    }).join('')+'</ul>';
  }
- return {npc,npcMatches,npcRow,market,tradeSearch,questSearch,sideName,sideIcon,related,story,dispatch,cinema,player,film,filmKeywords,neighborhood,trades,tasks,archive,buildingUrl,displayName,toObject,quick,ordnance,hasRecipe,show,listing,patchNotes,tilePreview,formulaName,formulaText,formulaSearch,searchNames,materialKey,materialReference,ingredient,sequence,materialPanels,tagQuery,tagsFor};
+ return {npc,npcMatches,npcRow,market,tradeSearch,questSearch,sideName,sideIcon,related,story,dispatch,cinema,player,film,filmKeywords,neighborhood,trades,tasks,supplySources,archive,buildingUrl,displayName,toObject,quick,ordnance,hasRecipe,show,listing,patchNotes,tilePreview,formulaName,formulaText,formulaSearch,searchNames,materialKey,materialReference,ingredient,sequence,materialPanels,tagQuery,tagsFor};
 };
 })();
 

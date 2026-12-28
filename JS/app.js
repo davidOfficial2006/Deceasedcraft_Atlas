@@ -906,6 +906,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       chapter("出行与生存","explore",
         hubCard({ href: "#/world/vehicles", image: "../Images/web/garage-cover.webp", icon: "car", title: "载具", sub: "装配 / 上车点火 / 换挡与驾驶", count: fleet.items.length, unit: "个配置", accent: "#7ea8c9" }) +
         hubCard({ href: "#/world/parkour", image: "../Images/web/parkour-cover.webp", icon: "map", title: "跑酷教程", sub: "点画面暂停 / 双视角 / 按键慢放", count: 12, unit: "个动作", accent: "#f7bf65" }) +
+        hubCard({ href: "#/world/effects", image: "../Images/web/district/multi_hospital.webp", icon: "shield", title: "状态效果", sub: "增益 / 减益 / 触发与解除", count: AtlasStatus.count, unit: "种效果", accent: "#7fc79a" }) +
+        hubCard({ href: "#/world/supplies", image: "../Images/web/district/building_fastfood.webp", icon: "box", title: "药品与食品", sub: "药品 / 食品 / 饮品", count: AtlasStatus.goodsCount, unit: "件", accent: "#e2ac63" }) +
         hubCard({ href: "#/world/difficulty", image: (GUIDE.meta.banners||{}).world, icon: "skull", title: "世界难度", sub: "和平 / 简单 / 普通 / 困难 / 末日", count: 5, unit: "级", accent: "#e07a5f" })) +
       chapter("工业与安防","works",
         hubCard({ href: "#/world/machines", image: "../Images/web/workshop/industrial.webp", icon: "gear", title: "实用机器", sub: workshopStats.multiblock+" 台多方块逐层搭建 / 操作演示", count: allMachines().length, unit: "条", accent: "#83b58d" }) +
@@ -1853,7 +1855,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       const vehicle=VehicleBuild.links[id];
       const machine=Object.keys(lessons).find(k=>lessons[k].part===id);
       view.innerHTML='<div class="craft-heading">'+craftIcon(id,title,52)+'<div><h1>'+esc(title)+'</h1><small class="mono">'+esc(id)+'</small></div></div>'+
-       '<div class="craft-tabs"><button data-go="#/me/recipes">配方库</button>'+(vehicle&&models.has(vehicle[0])?'<button data-go="'+garageLink(vehicle[0],vehicle[1])+'">3D 车库与制作方法</button>':'')+(machine?'<button data-go="#/machine/'+machine+'">机器教程</button>':'')+(catalogRecipes().has(id)?'<button data-go="#/me/materials/'+encodeURIComponent(id)+'">查看用途</button>':'')+(itemIndex.has(id)?'<button data-go="#/item/'+encodeURIComponent(id)+'">掉落来源</button>':'')+'</div>'+craftSection(id)+links.related(id,'','craft');
+       '<div class="craft-tabs"><button data-go="#/me/recipes">配方库</button>'+(vehicle&&models.has(vehicle[0])?'<button data-go="'+garageLink(vehicle[0],vehicle[1])+'">3D 车库与制作方法</button>':'')+(machine?'<button data-go="#/machine/'+machine+'">机器教程</button>':'')+(catalogRecipes().has(id)?'<button data-go="#/me/materials/'+encodeURIComponent(id)+'">查看用途</button>':'')+(itemIndex.has(id)?'<button data-go="#/item/'+encodeURIComponent(id)+'">掉落来源</button>':'')+'</div>'+craftSection(id)+links.related(id,'','craft')+AtlasStatus.related('item',id);
       return;
     }
     const state=ui.crafts??={query:"",station:"",page:0};
@@ -2349,6 +2351,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
           if(searchHit(query,title+" "+group))out.push(row(title,group+" · 动画 "+steps+" 步","#/world/security/"+key))
         }
         if (searchHit(query, "无线电 社区 聊天 照片墙 Radio Community")) out.push(row("无线电", "基地 · 社区", "#/me/radio"));
+        AtlasStatus.search(query,searchHit,row,out);
         allMonsters().forEach(function (m) { if (searchHit(query, monsterKeywords(m))) out.push(row(m.name, "怪物 · " + (m.category || ""), "#/monster/" + encodeURIComponent(m.id),()=>mobThumb(m,44,"find-mob"))); });
         (DATA.regions || []).forEach(function (r) { (r.buildings || []).forEach(function (b) { if (searchHit(query, b.name + " " + b.id)) out.push(row(b.name, "建筑 · " + r.name, "#/loot/building/" + encodeURIComponent(r.id) + "/" + encodeURIComponent(b.id),()=>buildingThumb(b,48))); }); });
         DATA.regions.forEach(r=>{if(searchHit(query,r.name+" "+r.id))out.push(row(r.name,"区域","#/loot/region/"+encodeURIComponent(r.id)))});
@@ -2785,6 +2788,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         q("view").replaceChildren(player);
         q("view").savePosition=()=>({parkour:player.lessonState?.()});
       }
+      else if (p[1] === "effects") AtlasStatus.render(p[2],{view:q("view"),renderTopbar,findMonster,itemIcon,mobThumb,itemIndex,links});
+      else if (p[1] === "supplies") AtlasStatus.suppliesPage(p[2],{view:q("view"),renderTopbar,buildingThumb,itemIcon,itemIndex,links});
       else if (p[1] === "difficulty") renderWorldDifficulty();
       else if (p[1] === "buildings") renderBuildingsList();
       else if (p[1] === "vehicles" || p[1] === "vehicle") {
@@ -4157,7 +4162,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         const img=stockZoom(rec.id,ref?nbtLabel(ref):rec.name,ref,100,order);
         const sub=active&&label!==rec.name?esc(rec.name)+' · ':'';
         q('item-heading').innerHTML=img+'<div style="flex:1;min-width:0"><h1>'+esc(label)+'</h1><div class="id mono">'+sub+esc(rec.id)+'</div>'+names+'</div>';
-        q('item-related').innerHTML=links.related(rec.id,active);
+        q('item-related').innerHTML=links.related(rec.id,active)+AtlasStatus.related('item',rec.id);
         displayed=active;
         document.title=label+' · 亡者世界图鉴';
       }
@@ -4667,6 +4672,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       "</div>" +
       (m.labKey?(retainedLab?'<div id="keep-lab"></div>':labPane(m.labKey,"inline")):"") +
       (m.faunaKey&&m.labKey?"":monsterHeroHTML(m)) +
+      AtlasStatus.related("mob",m.id) +
       '<div class="section threat-section ' + ti.key + '"><div class="section-head"><div class="section-title">威胁评级</div><div class="section-note">'+(window.WZMonsterAtlas?.rule(m)?"按基础血量":"原表记录")+'</div></div>' +
         '<div class="threat-block">' + monsterThreatBadge(m) + '<div class="threat-desc">' + (m.rating ? "" + esc(m.rating) : window.WZMonsterAtlas?.rule(m)||"暂无评级") + "</div></div></div>" +
       (window.WZMonsterAtlas?.about(m)||"")+
