@@ -647,3 +647,4 @@
  .film-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding-top:8px}
  .film-tools small{margin-right:auto;line-height:1.5;overflow-wrap:anywhere}
  .film-tools button{font:inherit;cursor:pointer}
+ .film-tools button[hidden]{display:none!important}

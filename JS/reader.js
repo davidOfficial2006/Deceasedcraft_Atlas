@@ -124,6 +124,40 @@
     slot.className='wire-slots film-slot';slot.append(cover);
     this.replaceWith(slot);cover.click()
    });
+   // Some Atlas hosts return HTTP 200 for byte ranges. Leave streaming
+   // alone by default and offer an explicitly requested, seekable copy.
+   if(location.protocol!=='file:'&&window.fetch&&window.AbortController){
+    const bufferLabel=text('完整载入后可拖动','Load fully to seek');
+    const buffer=button(bufferLabel,async()=>{
+     if(this.transfer){this.transfer.abort();return}
+     const job=this.transfer=new AbortController();
+     buffer.textContent=text('取消载入','Cancel loading');
+     message(text('正在载入完整影片，可继续播放','Loading full video. Playback can continue.'));
+     try{
+      const response=await fetch(cover.dataset.video,{signal:job.signal,credentials:'omit'});
+      if(!response.ok)throw Error('HTTP '+response.status);
+      const blob=await response.blob();
+      if(!this.isConnected||job.signal.aborted||this.transfer!==job)return;
+      if(!blob.size||blob.size>25*1024*1024||!blob.type.startsWith('video/'))throw Error('Invalid video');
+      const position=v.ended?0:v.currentTime,playing=!v.paused,rate=v.playbackRate;
+      this.objectUrl=URL.createObjectURL(blob);
+      v.src=this.objectUrl;
+      v.currentTime=position;v.playbackRate=rate;
+      buffer.hidden=true;
+      message(text('已完整载入，可拖动进度条','Ready to seek'));
+      if(playing)start()
+     }catch(err){
+      if(this.isConnected&&this.transfer===job){
+       buffer.textContent=bufferLabel;
+       message(job.signal.aborted?'':text('完整载入未成功，可继续顺序播放','Could not load the full video. Streaming is still available.'))
+      }
+     }finally{if(this.transfer===job)this.transfer=null}
+    });
+    buffer.classList.add('film-buffer');buffer.hidden=true;
+    v.addEventListener('loadedmetadata',()=>{
+     buffer.hidden=!!this.objectUrl||v.seekable.length>0&&v.seekable.end(0)>0
+    })
+   }
    const hint=document.createElement('small');
    hint.setAttribute('role','status');hint.hidden=true;
    const message=msg=>{hint.textContent=msg;hint.hidden=!msg};
@@ -134,7 +168,7 @@
      message(text('请点视频内的播放键','Press play in the video controls'))
     })
    };
-   v.onplaying=()=>message('');
+   v.onplaying=()=>{if(!this.transfer)message('')};
    v.onerror=()=>{
     if(!this.isConnected)return;
     retry.hidden=false;message(text('影片未能加载','Video unavailable'))
@@ -154,7 +188,9 @@
    this.observer?.disconnect();
    document.removeEventListener('visibilitychange',this.pauseHidden);
    this.video.pause();this.video.removeAttribute('src');this.video.load();
-   this.video=null;this.replaceChildren()
+   this.transfer?.abort();this.transfer=null;
+   if(this.objectUrl)URL.revokeObjectURL(this.objectUrl);
+   this.objectUrl=null;this.video=null;this.replaceChildren()
   }
  }
  customElements.define('wz-news-cut',NewsCut);
