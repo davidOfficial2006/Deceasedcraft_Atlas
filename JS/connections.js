@@ -676,18 +676,26 @@ window.WZConnect=function createAtlas(A) {
  });
  // Each release is tied to its source book. No 3D bundle loads for a thumbnail.
  const films=new Map([
-  ['新闻_0',{tag:'wz-bulletin',name:['地下勘探','Underground survey'],still:'lantern',thumb:'portal',length:'01:44'}],
-  ['新闻_1',{tag:'wz-orbit',name:['精致存储','Refined Storage'],still:'launch',thumb:'drive',length:'00:51',alias:'精致储存 RS 控制器'}],
-  ['新闻_2',{tag:'wz-relay',name:['重启','Reactivation'],still:'restart',thumb:'coil',length:'00:37',alias:'启动'}],
-  ['新闻_3',{tag:'wz-claims',name:['采矿权','Mining claims'],still:'mining',thumb:'bogey',length:'01:22'}],
-  ['新闻_4',{tag:'wz-ledger',name:['万亿营收','Record revenue'],still:'revenue',thumb:'analyst',length:'01:12',alias:'分析师'}],
-  ['新闻_5',{tag:'wz-prototype',name:['新型传送门','New portal'],still:'prototype',thumb:'array',length:'01:16',alias:'传送门原型机'}],
-  ['新闻_6',{tag:'wz-sighting',name:['未知生命体','Unknown lifeforms'],still:'sighting',thumb:'leak',length:'01:12',alias:'泄露照片'}],
-  ['新闻_7',{tag:'wz-breach',name:['收容失效','Containment breach'],still:'breach',thumb:'cordon',length:'01:36',alias:'突破收容'}],
-  ['新闻_8',{tag:'wz-sickness',name:['深渊病','Abyss sickness'],still:'sickness',thumb:'quarantine',length:'01:18',alias:'深渊病疫情'}],
-  ['新闻_9',{tag:'wz-nightfall',name:['夜暮行动','Operation Nightfall'],still:'nightfall',thumb:'retreat',length:'01:44',alias:'夜幕行动'}],
-  ['新闻_10',{tag:'wz-missing',name:['深渊矿场失踪人数持续攀升','Abyss disappearances'],still:'missing',thumb:'shift72',length:'01:04',alias:'72号站点 矿区失踪'}]
+  ['新闻_0',{tag:'wz-bulletin',name:['地下勘探','Underground survey'],length:'01:36'}],
+  ['新闻_1',{tag:'wz-orbit',name:['精致存储','Refined Storage'],length:'00:51',alias:'精致储存 RS 控制器'}],
+  ['新闻_2',{tag:'wz-relay',name:['重启','Reactivation'],length:'00:37',alias:'启动'}],
+  ['新闻_3',{tag:'wz-claims',name:['采矿权','Mining claims'],length:'01:22'}],
+  ['新闻_4',{tag:'wz-ledger',name:['万亿营收','Record revenue'],length:'01:12',alias:'分析师'}],
+  ['新闻_5',{tag:'wz-prototype',name:['新型传送门','New portal'],length:'01:16',alias:'传送门原型机'}],
+  ['新闻_6',{tag:'wz-sighting',name:['未知生命体','Unknown lifeforms'],length:'01:12',alias:'泄露照片'}],
+  ['新闻_7',{tag:'wz-breach',name:['收容失效','Containment breach'],length:'01:36',alias:'突破收容'}],
+  ['新闻_8',{tag:'wz-sickness',name:['深渊病','Abyss sickness'],length:'01:18',alias:'深渊病疫情'}],
+  ['新闻_9',{tag:'wz-nightfall',name:['夜暮行动','Operation Nightfall'],length:'01:36',alias:'夜幕行动'}],
+  ['新闻_10',{tag:'wz-missing',name:['深渊矿场失踪人数持续攀升','Abyss disappearances'],length:'01:04',alias:'72号站点 矿区失踪'}],
+  ['新闻_11',{name:['撤离令','Evacuation order'],length:'01:16',alias:'深渊站点 撤离 平民'}],
+  ['新闻_12',{name:['守门人行动','Operation Gatekeeper'],length:'01:17',alias:'传送门 封闭'}],
+  ['新闻_13',{name:['国王赌场的竞选承诺','A campaign promise at King Casino'],length:'00:46',alias:'独立特刊 约翰·马龙 竞选总统'}]
  ]);
+ for(const [id,f] of films){
+   const number=String(Number(id.split('_')[1])+1).padStart(2,'0');
+   f.thumb=f.still='news-'+number;
+   f.src='./media/films/'+f.still+'.mp4'
+ }
  const film=id=>films.get(id);
  const filmKeywords=id=>{
    const m=film(id);return m?[...m.name,m.alias||''].join(' '):''
@@ -700,7 +708,7 @@ window.WZConnect=function createAtlas(A) {
  }
  function player(item){
    const f=films.get(item.id);if(!f)return '';
-   let s=`<div class="wire-slots film-slot"><button type="button" class="wire-card film-cover" data-film="${f.tag}" data-story="${esc(item.id)}">
+   let s=`<div class="wire-slots film-slot"><button type="button" class="wire-card film-cover" data-video="${f.src}" data-film="${f.tag||''}" data-story="${esc(item.id)}">
     ${frame(f)}<span class="wire-rule"><span>${show(...f.name)}</span><span>${f.length}</span></span>
     <span class="wire-play"><i aria-hidden="true">▶</i><strong>${show('播放剧情动画','Play animation')}</strong></span>
    </button></div>`;
@@ -718,7 +726,7 @@ window.WZConnect=function createAtlas(A) {
      linkTo(detail('story','b23_earthcomplex_kane_log_1'),'D-01 报告','D-01 report')+
      linkTo(buildingUrl('multi_airforcebase'),'C-X 军事中心','C-X complex'):'';
    s+='<div class="wire-lessons wire-neighbours inline-links">'+
-     adjacent(current-1,'上一篇','Previous')+extra+adjacent(current+1,'下一篇','Next')+'</div>';
+     adjacent(current-1,'上一篇','Previous')+extra+adjacent(current+1,current===12?'独立特刊':'下一篇',current===12?'Special':'Next')+'</div>';
    return s
  }
  function issue(v){

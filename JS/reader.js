@@ -97,12 +97,80 @@
 
 
  const media={'wz-bulletin':'news','wz-orbit':'orbit','wz-relay':'relay','wz-claims':'claims','wz-ledger':'ledger','wz-prototype':'prototype','wz-sighting':'sighting','wz-breach':'breach','wz-sickness':'sickness','wz-nightfall':'nightfall','wz-missing':'missing','wz-parkour':'parkour','wz-lab':'fauna','wz-entity':'fauna','wz-arms':'armory','wz-building':'district'};
+ // The website embeds the guide in a sandbox. Start native playback inside the
+ // original click, without waiting for a data fetch or a WebGL module.
+ class NewsCut extends HTMLElement {
+  connectedCallback(){
+   if(this.video)return;
+   const {cover}=this,v=this.video=document.createElement('video');
+   const en=window.WZPrefs?.state.lang==='en';
+   const text=(zh,english)=>en?english:zh;
+   v.controls=true;v.playsInline=true;v.preload='none';
+   v.setAttribute('aria-label',cover.querySelector('.wire-rule span').textContent);
+   const tools=document.createElement('div'),credit=document.createElement('small');
+   tools.className='film-tools';
+   credit.textContent=text('二创动画 · gfor14415　｜　Allegiance 版共同开发 · gfor14415 & davidOfficial2006',
+     'Fan animation · gfor14415 ｜ Allegiance edition · gfor14415 & davidOfficial2006');
+   tools.append(credit);
+   const button=(title,action)=>{
+    const btn=document.createElement('button');
+    btn.type='button';btn.className='link-chip';btn.textContent=title;
+    btn.onclick=action;tools.append(btn);return btn
+   };
+   const retry=button(text('重试播放','Retry video'),()=>{v.load();start()});
+   retry.hidden=true;
+   if(cover.dataset.film)button(text('实时渲染版','Real-time version'),()=>{
+    const slot=document.createElement('div');
+    slot.className='wire-slots film-slot';slot.append(cover);
+    this.replaceWith(slot);cover.click()
+   });
+   const hint=document.createElement('small');
+   hint.setAttribute('role','status');hint.hidden=true;
+   const message=msg=>{hint.textContent=msg;hint.hidden=!msg};
+   const start=()=>{
+    retry.hidden=true;message('');
+    v.play().catch(err=>{
+     if(!this.isConnected||err.name==='AbortError'||v.error)return;
+     message(text('请点视频内的播放键','Press play in the video controls'))
+    })
+   };
+   v.onplaying=()=>message('');
+   v.onerror=()=>{
+    if(!this.isConnected)return;
+    retry.hidden=false;message(text('影片未能加载','Video unavailable'))
+   };
+   this.append(v,tools,hint);
+   this.pauseHidden=()=>{if(document.hidden)v.pause()};
+   document.addEventListener('visibilitychange',this.pauseHidden);
+   if('IntersectionObserver' in window){
+    this.observer=new IntersectionObserver(entries=>{
+     if(!entries[entries.length-1].isIntersecting&&!document.fullscreenElement&&!document.pictureInPictureElement)v.pause()
+    });
+    this.observer.observe(v)
+   }
+   v.src=cover.dataset.video;start()
+  }
+  disconnectedCallback(){
+   this.observer?.disconnect();
+   document.removeEventListener('visibilitychange',this.pauseHidden);
+   this.video.pause();this.video.removeAttribute('src');this.video.load();
+   this.video=null;this.replaceChildren()
+  }
+ }
+ customElements.define('wz-news-cut',NewsCut);
  // Leave text-only visits lightweight even after a previous visit registered the player.
  document.addEventListener('click',async event=>{
   const cover=event.target.closest?.('button.film-cover');
   if(!cover||cover.disabled)return;
   const {film,story}=cover.dataset;
-  if(!Object.hasOwn(media,film)||!/^新闻_[0-9]+$/.test(story))return;
+  if(!/^新闻_[0-9]+$/.test(story))return;
+  if(cover.dataset.video&&!cover.dataset.realtime){
+   const player=document.createElement('wz-news-cut');
+   player.cover=cover;cover.dataset.realtime='1';
+   cover.parentElement.replaceWith(player);
+   return
+  }
+  if(!Object.hasOwn(media,film))return;
   const label=cover.querySelector('strong'),english=window.WZPrefs?.state.lang==='en';
   cover.disabled=true;
   label.textContent=english?'Loading scene…':'正在加载场景…';
@@ -240,6 +308,7 @@
   }
   function busy(){
    if(active?.isConnected||document.querySelector('#garage-frame,button.film-cover:disabled'))return true;
+   if(document.querySelector('wz-news-cut video'))return true;
    const film=document.querySelector(selectors);
    return film&&(film.dataset.ready!=='true'||film.shadowRoot?.querySelector('.playing'))
   }
