@@ -150,3 +150,134 @@
 .fx-pay { font-size:.86em; gap:2px; color:var(--text) }
 .fx-card footer .fx-faces { flex:0 0 auto; gap:1px }
 .fx-faces .fx-face { object-fit:contain; width:25px; height:25px; image-rendering:pixelated }
+
+.fx-panel.fp { padding:12px }
+.fp button,.fp select,.fp input,.fp-chip,.fp-links a,.fp-links button { padding:7px; color:var(--text); border:1px solid var(--line-strong); background:var(--bg-2); font:inherit; min-width:0; max-width:100% }
+.fp-tabs { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-bottom:12px }
+.fp-tabs button[aria-pressed=true] { border-color:var(--amber); color:var(--amber-2); background:var(--amber-soft) }
+.fp-tabs button { font-weight:600; font-size:1em }
+.fp-head,.fp-flex,.fp-links,.fp-chip,.fp-links a,.fp-links button { display:flex; align-items:center; flex-wrap:wrap; gap:6px }
+.fp-head { justify-content:space-between; margin:10px 0 }
+.fp-chip { font-size:.88em; flex-wrap:nowrap; --fx-art:32px; padding:5px 7px }
+.fp-chip b,.fp-links a,.fp-links button,.fp button:hover { color:var(--amber-2) }
+.fp .fp-links { margin:5px 0; --fx-art:20px }
+.fp .fp-links a,.fp .fp-links button { font-size:.83em; padding:4px 8px }
+.fp small,.fp-data { display:block; margin:6px 0; font-size:.86em; color:var(--muted) }
+.fp-data summary { cursor:pointer }
+.fp select { display:block; width:100%; margin:8px 0 }
+.fp-kind { font-size:.82em; color:var(--green) }
+.fp-kind.k1 { color:var(--amber-2) }
+.fp-kind.k2 { color:var(--blue) }
+.fp-branch { border-left:3px solid var(--line-strong); padding:2px 0 2px 9px; margin:8px 0; min-width:0 }
+.fp-branch .fp-head { margin:6px 0 }
+.fp-branch .fp-branch { border-left-color:var(--blue) }
+.fp-branch .fp-branch .fp-branch { border-left-color:var(--green) }
+.fp-grow { background:var(--green-soft); padding:10px; margin:8px 0 }
+.fp-grow p { margin-bottom:6px }
+.fp .fp-target input { width:5em; margin:0; padding:5px }
+.fp-target,.fp-yield { font-size:.9em; color:var(--amber-2) }
+.fp .fp-open { padding:4px 10px; color:var(--amber-2) }
+.fp-shape { margin:10px auto; width:max-content; background:var(--panel-3); padding:3px; --fx-art:32px }
+.fp-shape>div { display:flex }
+.fp-shape>div>span { width:44px; height:44px; border:1px solid var(--line-strong); display:grid; place-items:center }
+.fp .fx-panel { padding:0; border:none; background:transparent }
+.fp .fx-pills:empty { display:none }
+.fp .fx-get button { color:var(--amber-2); border-color:var(--amber) }
+.fp .fx-places a { font-size:.8em }
+@media(max-width:650px){
+ .fx .fp .fx-places a { padding:4px; font-size:.78em; max-width:100% }
+ .fx .fp .fx-places a img { width:38px; height:38px }
+ .fp .fp-branch { padding-left:6px }
+ .fp .fp-offer { padding:5px }
+}
+.fp-bill { background:var(--panel-2); border:1px solid var(--line-strong); padding:9px; margin:10px 0 }
+.fp-bill>.fp-flex { margin:7px 0 }
+.fp-bill .fp-chip { font-size:.8em; --fx-art:25px; padding:3px 6px }
+.fp .fp-branch .fp-grow { font-size:.9em }
+.fp .fp-links a img { object-fit:contain }
+
+.fp-route { position:relative; margin:14px 0 }
+.fp-tier { position:relative; padding:0 0 20px 26px }
+.fp-tier:not(:last-child)::before { content:""; position:absolute; top:20px; bottom:0; left:10px; width:3px; background:var(--amber) }
+.fp-tier:not(:last-child)::after { content:""; position:absolute; bottom:4px; left:5px; border:7px solid transparent; border-top-color:var(--amber); border-bottom:none }
+.fp-level { display:flex; align-items:center; gap:10px; font-size:.96em; color:var(--amber-2); margin-bottom:9px }
+.fp-level b { width:23px; height:23px; display:grid; place-items:center; background:var(--amber); color:var(--bg); margin-left:-26px; font-size:.85em }
+.fp-last .fp-level b { background:var(--green) }
+.fp-last .fp-level { color:var(--green) }
+.fp-last .fp-work { border-color:var(--green) }
+.fp-inventory,.fp-lanes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,286px),1fr)); gap:8px }
+.fp-work,.fp-start { background:var(--bg-2); border:1px solid var(--line-strong); padding:10px; min-width:0 }
+.fp-start { display:flex; gap:5px; flex-wrap:wrap; justify-content:space-between; align-items:center; padding:4px 7px }
+.fp-start details[open] { flex-basis:100% }
+.fp-start summary,.fp-adjust>summary { color:var(--amber-2); font-size:.87em; cursor:pointer }
+.fp-adjust { scroll-margin-top:156px; border:1px solid var(--line-strong); padding:10px }
+.fp-work .fp-head { margin:0 0 6px }
+.fp-work .fp-head small { margin:0 }
+.fp-route .fp-chip { --fx-art:26px; font-size:.8em; padding:4px; gap:5px; background:var(--panel); line-height:1.2 }
+.fp-start>.fp-chip { border-color:transparent; background:transparent }
+.fp-route .fp-chip b { white-space:nowrap }
+.fp-devices,.fp-op,.fp-run,.fp-ingredients { display:flex; align-items:center; flex-wrap:wrap; gap:5px }
+.fp-devices { border-bottom:1px solid var(--line); padding:0 0 8px; margin:0 0 8px }
+.fp-devices .fp-chip,.fp-op .fp-chip:first-of-type { background:var(--amber-soft) }
+.fp-run>.fp-chip:last-child,.fp-chain .fp-op:last-child .fp-chip { background:var(--green-soft); border-color:var(--green) }
+.fp-ingredients { flex:1; min-width:110px }
+.fp-learn { padding:4px; color:var(--amber-2); font-size:.8em }
+.fp-route i,.fp-run>b,.fp-op>span:first-child { color:var(--amber-2); font-style:normal }
+.fp-op { margin-top:8px }
+.fp-op>span:first-child { font-size:1.2em }
+@media(max-width:650px){
+ .fp-route .fp-work { padding:8px }
+ .fp-run { justify-content:center }
+ .fp-run .fp-ingredients { flex:1 0 100%; justify-content:center }
+ .fp-run>b { flex:0 0 100%; display:grid; place-items:center; height:18px; line-height:1; font-size:0 }
+ .fp-run>b::after { content:"↓"; font-size:16px }
+ .fp-route .fp-start { padding:4px }
+ .fp-route .fp-op { font-size:.94em }
+}
+
+wz-supply-demo { display:block; border:1px solid var(--line-strong); background:var(--bg-2); padding:9px; --cycle:4.6s }
+.fp-controls,.fp-caption { display:flex; align-items:center; gap:6px; justify-content:center; font-size:.86em; color:var(--text) }
+.fp-controls { justify-content:flex-start; font-variant-numeric:tabular-nums }
+.fp-controls small { margin-left:auto }
+.fp-controls span { margin-left:6px }
+.fp .fp-controls button { padding:4px 7px; min-width:34px; color:var(--amber-2); font-size:1.05em; height:34px }
+.fp-caption { margin:8px 0 5px; text-align:center }
+.fp-ends { justify-content:space-between; margin:6px 0 0; font-size:.79em }
+.fp-ends span:first-child { text-align:left; flex:1 }
+.fp-ends span:last-child { text-align:right; color:var(--green); max-width:43% }
+.fp-scene { position:relative; height:152px; overflow:hidden; color:#e6ce8d; background:linear-gradient(#71848815 1px,transparent 1px),linear-gradient(90deg,#71848815 1px,transparent 1px),#17242f; background-size:16px 16px; contain:layout paint }
+.fp-scene>* { position:absolute; pointer-events:none }
+.fp-beam { height:12px; background:repeating-linear-gradient(110deg,#deaa51 0 9px,#3b3932 9px 18px); top:0; left:33%; right:33%; border-block:3px solid #637380 }
+.fp-belt { bottom:13px; height:19px; left:0; right:-36px; background:repeating-linear-gradient(90deg,#2f3e48 0 3px,#67757a 3px 15px,#4c565e 15px 18px);
+ border-top:4px solid #92a2a6; border-bottom:4px solid #3e4f5a; box-shadow:0 6px #101820; animation:fp-belt var(--cycle) linear both }
+.fp-ram { --fx-art:46px; top:13px; left:50%; margin-left:-23px; z-index:2; animation:fp-press var(--cycle) ease-in-out both }
+.fp-ram:before { content:""; position:absolute; top:-50px; height:54px; width:12px; background:#96a6a8; border-inline:4px solid #475867; left:13px; z-index:-1 }
+.fp-ram .item-ico,.fp-drop .item-ico,.fp-scene .item-ico { width:var(--fx-art)!important; height:var(--fx-art)!important }
+.pour .fp-ram,.grow .fp-ram,.cook .fp-ram { animation:none }
+.fp-load,.fp-exit { bottom:33px; left:50%; display:flex; justify-content:center; align-items:flex-end; width:80px; margin-left:-40px; --fx-art:36px }
+.fp-load { animation:fp-arrive var(--cycle) ease-in-out both }
+.fp-load .item-ico+.item-ico { margin-left:-11px }
+.fp-exit { --fx-art:42px; animation:fp-deliver var(--cycle) ease-in-out both }
+.fp-drop { --fx-art:25px; left:50%; top:20px; margin-left:19px; animation:fp-insert var(--cycle) ease-in both }
+.fp-drip { width:6px; top:54px; height:50px; background:#6fc9ed; left:50%; margin-left:-3px; transform-origin:50% 0; animation:fp-pour var(--cycle) linear both }
+.fp-piece { width:34px; height:22px; background:linear-gradient(#d3b684 0 25%,#805b3c 25% 56%,#b78c59 56% 75%,#755437 75%); border:3px solid #473e37; box-shadow:inset 6px 0 #77838b,inset -6px 0 #77838b }
+.fp-pixels { left:50%; bottom:63px; animation:fp-spark var(--cycle) ease-out both }
+.fp-pixels i { position:absolute; width:7px; height:7px; background:#f0c36a; left:-36px }
+.fp-pixels i:nth-child(2) { left:23px; bottom:12px; background:#fff0b5 }
+.fp-pixels i:nth-child(3) { left:-18px; bottom:24px; background:#aed78a }
+.fp-pixels i:nth-child(4) { left:38px; top:12px }
+wz-supply-demo:not([data-running]) .fp-scene>* { animation-play-state:paused }
+wz-supply-demo[data-static] .fp-scene>* { animation:none }
+wz-supply-demo[data-static] .fp-load { left:22% }
+wz-supply-demo[data-static] .fp-exit { left:78% }
+wz-supply-demo[data-static] .fp-pixels { display:none }
+@keyframes fp-belt { 0%{transform:translateX(-36px)} 32%,62%{transform:translateX(-18px)} 100%{transform:translateX(0)} }
+@keyframes fp-arrive { 0%,9%{transform:translateX(-115%)} 33%,53%{transform:none;opacity:1} 55%,100%{transform:none;opacity:0} }
+@keyframes fp-press { 0%,39%,65%,100%{transform:none} 51%,56%{transform:translateY(31px)} }
+@keyframes fp-insert { 0%,27%{opacity:0;transform:translateY(-10px)} 31%,46%{opacity:1} 49%,100%{opacity:0;transform:translateY(61px)} }
+@keyframes fp-pour { 0%,34%,56%,100%{transform:scaleY(0)} 40%,52%{transform:scaleY(1)} }
+@keyframes fp-spark { 0%,50%,73%,100%{opacity:0;transform:scale(.3)} 54%{opacity:1;transform:scale(.7)} 69%{opacity:0;transform:translateY(-20px) scale(1.35)} }
+@keyframes fp-deliver { 0%,53%{opacity:0;transform:none} 56%,64%{opacity:1;transform:none} 87%,100%{opacity:1;transform:translateX(115%)} }
+.fp-scene.grow .fp-ram { background:#9dc2bb; box-shadow:0 0 0 3px #5d827e }
+.fp-scene.grow .fp-ram:before,.fp-scene.cook .fp-ram:before { display:none }
+.fp-scene.cook .fp-ram { background:#664638; box-shadow:0 3px #deaa51 }

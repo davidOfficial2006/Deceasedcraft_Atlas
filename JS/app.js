@@ -2789,7 +2789,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         q("view").savePosition=()=>({parkour:player.lessonState?.()});
       }
       else if (p[1] === "effects") AtlasStatus.render(p[2],{view:q("view"),renderTopbar,findMonster,itemIcon,mobThumb,itemIndex,links});
-      else if (p[1] === "supplies") AtlasStatus.suppliesPage(p[2],{view:q("view"),renderTopbar,buildingThumb,itemIcon,itemIndex,links});
+      else if (p[1] === "supplies") AtlasStatus.suppliesPage(p[2],{view:q("view"),renderTopbar,buildingThumb,itemIcon,itemIndex,links,
+        lesson:key=>Object.keys(lessons).find(k=>lessons[k].part===key)||handbook?.rows.find(m=>m.id===key.replace('immersiveengineering:','ie_'))?.id});
       else if (p[1] === "difficulty") renderWorldDifficulty();
       else if (p[1] === "buildings") renderBuildingsList();
       else if (p[1] === "vehicles" || p[1] === "vehicle") {

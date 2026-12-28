@@ -57,6 +57,7 @@
    const p=hash.split('?')[0].replace(/^#\/?/,'').replace(/\/$/,'');
    if(instant.has(p)||/^(?:loot\/tier|blackroom|world\/vehicles?\/group|world\/(?:story|garage|parkour|machines|tech|build|security|defense))(?:\/|$)/.test(p))return null;
    if(/^(?:monster\/|creatures\/lab(?:\/|$))/.test(p))return requireData(['strikes','voices']);
+   if(/^world\/supplies\//.test(p))return requireData(['craft']);
    if(/^world\/(?:effects|supplies)(?:\/|$)/.test(p))return requireData(['manual']);
    if(p==='me/textures')return requireData(['art']);
    if(/^loot\/(?:region|building|search)(?:\/|$)/.test(p)||

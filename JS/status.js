@@ -307,17 +307,14 @@
       if(b?.name&&!where.some(x=>x.id===b.id))where.push(b);
       if(where.length>=4)break;
     }
-    const src=(loot?'<button data-item-id="'+esc(s.id)+'">'+pair('掉落来源','Loot')+' ›</button>':'')+
-        (s.craft?'<a href="#/me/recipes/'+encodeURIComponent(s.id)+'">'+pair('制作配方','Recipe')+' ›</a>':'');
     return '<article class="fx"><header class="fx-hero">'+api.itemIcon(s.id,s.zh,null,72)+'<div><h1>'+name(s)+'</h1><code>'+esc(s.id)+'</code>'+pair(folders[s.group])+'</div></header>'+
       (stats||note?'<section class="fx-panel fx-values">'+stats+note+'</section>':'')+
-      (src?'<div class="fx-pills fx-get">'+src+'</div>':'')+
+      '<section class="fx-panel fp"><div class="fx-pills fx-get">'+(loot?'<button data-item-id="'+esc(s.id)+'">'+pair('掉落来源','Loot')+' ›</button>':'')+'</div>'+
       (where.length?'<div class="fx-pills fx-places">'+where.map(b=>'<a href="'+esc(api.links.buildingUrl(b.id))+'">'+api.buildingThumb(b,56)+'<span>'+esc(b.name)+'</span></a>').join('')+'</div>':'')+
-      exchange(s,api,sources)+
+      exchange(s,api,sources)+(!loot&&!sources.sell.length&&!sources.rewards.length?para('暂未收录直接掉落或购买记录。','No direct loot or purchase indexed.'):'')+'</section>'+
       sectionLinks(care.filter(k=>!Object.hasOwn(s.effects||{},k)),s.group==='med'?'相关症状':'可解除',s.group==='med'?'Related symptoms':'Clears')+
       sectionLinks(Object.keys(s.effects||{}),'使用后获得','On use')+
       sectionLinks(counterexamples[s.id]||[],'食用风险','Risks')+
-      (!src&&!sources.sell.length&&!sources.rewards.length?para('图鉴暂未收录获取途径。','No source indexed yet.'):'')+
       '<footer class="fx-note">5.11.23 · '+pair('物品提示与整合包配置','Item tooltips and pack settings')+'</footer></article>';
   }
   function foodCard(s,api){
@@ -372,7 +369,11 @@
     const s=stock.get(id),title=s?label(s.zh,s.en):label('药品与食品','Medicine & food');
     api.renderTopbar({back:s?depot:'#/world',title,sub:'5.11.23'});
     document.title=title+' · '+label('亡者世界','DeceasedCraft');
-    if(s)api.view.innerHTML=product(s,api);
+    if(s){
+      api.view.innerHTML=product(s,api);
+      const panel=api.view.querySelector('.fp');
+      SupplyPlan.mount(panel,s,api,panel.innerHTML);
+    }
     else pantry(api.view,api);
   }
   window.AtlasStatus={render,related,search,count:rows.length,suppliesPage,goodsCount:goods.length};
