@@ -30,7 +30,7 @@
  }
  // Delay raw recipes, drive parts and attack keyframes until they can be used.
  const documents={
-   craft:['data/craft','WZ_CRAFT'],manual:['manual/art','WZItemArt'],cars:['data/vehicle-build','VehicleBuild'],
+   supply:['data/supply-models','WZSupplyArt'],craft:['data/craft','WZ_CRAFT'],manual:['manual/art','WZItemArt'],cars:['data/vehicle-build','VehicleBuild'],
    strikes:['data/lab-strikes','WZ_STRIKES'],voices:['data/lab-audio','WZ_VOICE_EVENTS'],
    art:['data/beta-art','WZ_ART']
  };

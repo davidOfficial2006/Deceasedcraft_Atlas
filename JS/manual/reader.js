@@ -111,6 +111,12 @@
         if (decodeURI(url.pathname).startsWith('/'+other)) link.remove();
       }
     }
+    if(/(?:小黑屋|Black Room)\.md$/.test(path(current))){
+      const link=document.createElement('a');
+      link.href='#/blackroom/effects';
+      link.textContent=english()?'Status effects · Disabled or unavailable in survival ›':'状态效果 · 已关闭或常规生存不触发 ›';
+      safe.querySelector('h1')?.after(link);
+    }
     article.replaceChildren(safe);
     el('nav span').textContent=name(current)+'   ·   '+(pos+1)+' / '+pages.length;
     el('[data-act=prev]').disabled=pos===0;
@@ -183,6 +189,7 @@
     if(a){
       e.preventDefault();
       const href=a.getAttribute('href');
+      if(href==='#/blackroom/effects'){dialog.close();location.hash=href;return}
       if(href.startsWith('../../HTML/index.html#/world/garage/')){
         const route=href.slice(href.indexOf('#'));
         if(/^#\/world\/garage\/[\w.-]+%3A[\w.-]+\?skin=\d+$/i.test(route)){

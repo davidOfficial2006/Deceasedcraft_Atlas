@@ -2646,13 +2646,13 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   }
 
   const roomIcon='../Images/web/brand/black-room.png';
-  const roomCats={monsters:'怪物',guns:'枪械与配件',vehicles:'载具',trinkets:'饰品',armor:'护甲',ammo:'弹药',melee:'近战武器',other:'其他物品'};
-  const roomGroups={creatures:['monsters'],gear:['guns','trinkets','armor','ammo','melee'],world:['vehicles'],loot:['other']};
+  const roomCats={effects:'状态效果',monsters:'怪物',guns:'枪械与配件',vehicles:'载具',trinkets:'饰品',armor:'护甲',ammo:'弹药',melee:'近战武器',other:'其他物品'};
+  const roomGroups={creatures:['monsters'],gear:['guns','trinkets','armor','ammo','melee'],world:['vehicles','effects'],loot:['other']};
   function roomCard(section){
     const cats=roomGroups[section];
     return hubCard({href:'#/blackroom/'+cats[0],image:roomIcon,icon:'lock',title:'小黑屋',
-      sub:{creatures:'限制生成的生物 / 适用维度',gear:'禁用配方 / 内置配件',world:'已下架载具 / 历史模型',loot:'限制获取的物品'}[section],
-      count:GUIDE.blackRoom.filter(row=>cats.includes(row[0])).length,unit:'条记录',accent:'#ba9ddc'});
+      sub:{creatures:'限制生成的生物 / 适用维度',gear:'禁用配方 / 内置配件',world:'已下架载具 / 受限效果',loot:'限制获取的物品'}[section],
+      count:GUIDE.blackRoom.filter(row=>cats.includes(row[0])).length+(cats.includes('effects')?AtlasStatus.archiveCount:0),unit:'条记录',accent:'#ba9ddc'});
   }
   function roomLink(id,link){
     if(link)return '　<a href="'+esc(link)+'">查看 3D</a>';
@@ -2661,6 +2661,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     return '';
   }
   function renderBlackRoom(cat){
+    if(cat==='effects')return AtlasStatus.archive({view:q("view"),renderTopbar,findMonster,itemIcon,mobThumb,itemIndex,links});
     if(!Object.hasOwn(roomCats,cat))cat='vehicles';
     const section=Object.keys(roomGroups).find(k=>roomGroups[k].includes(cat));
     const back='#/'+section;
@@ -2732,12 +2733,12 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     let tab = "loot";
     if (root === "creatures" || root === "monsters" || root === "monster" || root === "npc") tab = "creatures";
     else if (root === "gear" || root === "armor" || root === "gun" || root === "melee" || root === "trinket") tab = "gear";
-    else if (root === "world" || root === "machines" || root === "machine") tab = "world";
+    else if (root === "world" || root === "machines" || root === "machine" || (root === "blackroom" && p[1] === "effects")) tab = "world";
     else if (root === "me" || root === "community" || root === "settings") tab = "me";
     document.body.className = document.body.className.replace(/\bpage-[a-z-]+\b/g, "").replace(/\s+/g, " ").trim();
     if (root) document.body.classList.add("page-" + (root === "community" ? "me" : root));
     document.body.classList.toggle("page-monsters", root === "creatures" && p[1] === "monsters");
-    setScene(sceneFor(p));
+    setScene(sceneFor(root === "blackroom" && p[1] === "effects" ? ["world","effects"] : p));
     renderTabbar(tab);
 
     if(root==="me" && !p[1])ui.savedQuery="";

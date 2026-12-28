@@ -1,26 +1,39 @@
 /* World > Status effects. All associations are keyed by registry ID, never translated name. */
 (() => {
   'use strict';
-  const [rows,mods,refs,goods]=window.AtlasStatusData;
+  const [registry,mods,refs,goods]=window.AtlasStatusData;
   const {pair,label,add}=window.WZText;
   add({'药品与食品':'Medicine & food','药品 / 食品 / 饮品':'Medicine / Food / Drinks','物品、效果或 ID':'Item, effect or ID','全部营养':'All nutrients','营养筛选':'Nutrient filter','补水':'Hydration','谷物':'Grains','蛋白质':'Protein','水果':'Fruit','蔬菜':'Vegetables','糖类':'Sugars','状态效果':'Status effects','增益 / 减益 / 触发与解除':'Buffs / Debuffs / Sources and cures',
     '效果、物品、怪物或 ID':'Effect, item, mob or ID','所有模组':'All mods','种效果':'effects'});
   const base='#/world/effects', lso='legendarysurvivaloverhaul:';
-  const byId=new Map(rows.map(r=>[r.id,r]));
+  // Keep the registry intact for old links. Classify by pack configuration,
+  // never by missing source data or a translated effect name.
+  const room='#/blackroom/effects',hero='minecraft:hero_of_the_village';
+  const records=registry.map(r=>{
+    if(r.id===hero)return {...r,kind:'restricted',info:['原版需要赢得村庄袭击。5.11.23 的常规生存流程不触发。','Requires a raid victory. Unavailable in normal 5.11.23 survival.']};
+    if(r.id.startsWith('apocalypsenow:'))return {...r,kind:'x'};
+    if(r.id==='minecraft:bad_omen')return {...r,
+      info:['饮用下方酒品可以获得此效果。整合包限制了原版村庄和袭击相关生物的生成。','The wine below grants this effect. Vanilla villages and raid mobs are restricted in this pack.'],
+      gain:['饮用下方酒品。','Drink the wine below.'],clear:null};
+    return r;
+  });
+  const archived=r=>r.kind==='x'||r.kind==='restricted';
+  const rows=records.filter(r=>!archived(r)),hidden=records.filter(archived).sort((a,b)=>Number(b.id===hero)-Number(a.id===hero));
+  const byId=new Map(records.map(r=>[r.id,r]));
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-  const types={'+':['增益','Buff'],'-':['减益','Debuff'],'~':['特殊','Special'],m:['地图限制','Map rule'],x:['配置关闭','Disabled'],'?':['待核实','Unverified']};
+  const types={'+':['增益','Buff'],'-':['减益','Debuff'],'~':['特殊','Special'],m:['地图限制','Map rule'],restricted:['常规生存不触发','Unavailable in survival'],x:['配置关闭','Disabled'],'?':['待核实','Unverified']};
   const mobTags={infection:['感染基础概率','Base infection chance'],attack:['攻击','Attack'],pot:['攻击药水','Offensive potion'],
     buff:['自身或同伴','Self or allies'],potbuff:['增益药水','Buff potion'],burst:['爆发','Burst']};
   const limb=[lso+'hard_falling',lso+'vulnerability',lso+'headache','minecraft:slowness','minecraft:mining_fatigue','minecraft:weakness'];
   const disease=['hordes:infected','hordes:immunity','spore:mycelium_ef','zombie_extreme:infection','apocalypsenow:infection'];
   const matched=(r,k)=>[...(r.food||[]),...(r.items||[])].includes(k);
-  const state={text:'',tab:'all',mod:''};
+  const normalFilters={text:'',tab:'all',mod:''},roomFilters={text:'',tab:'all',mod:''};
   const href=r=>base+'/'+encodeURIComponent(r.id);
   const kind=r=>r.kind||'?';
   const ns=r=>r.id.split(':')[0];
-  const tone=r=>({'+':'good','-':'bad','~':'special',x:'off',m:'off'}[kind(r)]||'unknown');
+  const tone=r=>({'+':'good','-':'bad','~':'special',x:'off',restricted:'off',m:'off'}[kind(r)]||'unknown');
   const name=r=>pair(r.zh,r.en);
-  const caption=r=>pair(types[kind(r)]);
+  const caption=r=>kind(r)==='restricted'?pair('不触发','Inactive'):pair(types[kind(r)]);
   const badge=r=>'<span class="fx-badge">'+caption(r)+'</span>';
   const summary=r=>r.info?pair(r.info):r.kind==='x'?pair('整合包已关闭此项。','Disabled by the pack.'):
     r.kind==='m'?pair('地图功能限制。','Restricts map features.'):pair('仅收录登记信息。','Registry entry only.');
@@ -57,6 +70,8 @@
     for(const s of goods)if(hit(query,s.zh+' '+s.en+' '+s.id))out.push(row(s.zh,'药品与食品 · '+folders[s.group][0],supplyHref(s)));
     if(hit(query,'状态效果 效果 增益 减益 buff debuff status effects 骨折 治疗 辐射'))
       out.push(row('状态效果','世界 · 5.11.23',base));
+    if(hit(query,'小黑屋 关闭效果 不触发 Black Room disabled effects'))
+      out.push(row('小黑屋 · 状态效果','5.11.23',room));
     for(const r of rows)if(hit(query,[r.zh,r.en,r.id,special[r.id]].join(' ')))
       out.push(row(r.zh,'状态效果 · '+mods[ns(r)],href(r),()=>icon(r)));
   }
@@ -69,7 +84,10 @@
     }
     return terms.join(' ').toLowerCase();
   }
-  function catalog(el,api){
+  function catalog(el,api,inRoom=false){
+    const state=inRoom?roomFilters:normalFilters;
+    const entries=inRoom?hidden:rows;
+    const namespaces=new Set(entries.map(ns));
     function preview(r){
       const extra={
         [limb[0]]:label('摔伤 +20% / 级','Fall +20% / Lv'),[limb[1]]:label('非摔伤 +20% / 级','Non-fall +20% / Lv'),[limb[2]]:label('头部 ≤ 50%','Head ≤ 50%'),
@@ -87,18 +105,21 @@
       return (extra?'<div class="fx-number">'+extra+'</div>':'')+
         (examples.length?'<div class="fx-preview">'+examples.join('')+(mobs.length?'<small>'+pair('怪物','Mobs')+' '+mobs.length+'</small>':'')+'</div>':'');
     }
-    const groups=[
+    const groups=inRoom?[
+      ['all',['全部','All'],()=>true],['restricted',types.restricted,r=>r.kind==='restricted'],['x',types.x,r=>r.kind==='x']
+    ]:[
       ['all',['全部','All'],()=>true],['-',['减益','Debuffs'],r=>r.kind==='-'],['+',['增益','Buffs'],r=>r.kind==='+'],
       ['mob',['怪物关联','Mobs'],r=>r.mobs],['food',['饮食','Food & drink'],r=>r.food],
-      ['other',['其他与未核实','Other & unverified'],r=>!['+','-','x'].includes(r.kind)],
-      ['x',['已关闭','Disabled'],r=>r.kind==='x']
+      ['other',['其他与未核实','Other & unverified'],r=>!['+','-'].includes(r.kind)]
     ];
-    const index=rows.map(r=>[r,keywords(r,api)]);
+    const index=entries.map(r=>[r,keywords(r,api)]);
     el.innerHTML='<section class="fx"><div class="fx-tools"><div class="fx-line">'+
       '<input type="search" autocomplete="off" placeholder="效果、物品、怪物或 ID" aria-label="效果、物品、怪物或 ID">'+
       '<select aria-label="所有模组"><option value="">所有模组</option>'+
-      Object.entries(mods).sort((a,b)=>a[1].localeCompare(b[1])).map(([id,title])=>'<option value="'+esc(id)+'">'+esc(title)+'</option>').join('')+'</select></div>'+
-      '<div class="fx-filters">'+groups.map(([k,t])=>'<button data-fx="'+k+'">'+pair(t)+'</button>').join('')+'</div></div>'+
+      Object.entries(mods).filter(([id])=>namespaces.has(id)).sort((a,b)=>a[1].localeCompare(b[1])).map(([id,title])=>'<option value="'+esc(id)+'">'+esc(title)+'</option>').join('')+'</select></div>'+
+      '<div class="fx-filters">'+groups.map(([k,t])=>'<button data-fx="'+k+'">'+pair(t)+'</button>').join('')+
+      '<a class="fx-room" href="'+(inRoom?base:room)+'">'+(inRoom?pair('返回状态效果','Back to effects'):pair('小黑屋','Black Room')+' · '+hidden.length)+' ›</a></div></div>'+
+      (inRoom?'<p class="fx-note">'+pair('5.11.23 · 收录已关闭和常规生存不触发的效果。点开查看原因。','5.11.23 · Disabled effects and those unavailable in normal survival. Open an entry for details.')+'</p>':'')+
       '<div class="fx-line fx-count"><span role="status"></span><button type="button">'+pair('重置筛选','Reset filters')+'</button></div>'+
       '<div class="fx-grid"></div></section>';
     const root=el.querySelector('.fx'),input=root.querySelector('input'),select=root.querySelector('select'),grid=root.querySelector('.fx-grid');
@@ -108,7 +129,7 @@
       const match=groups.find(g=>g[0]===state.tab)[2],words=state.text.toLowerCase().trim().split(/\s+/);
       const found=index.filter(([r,text])=>(!state.mod||state.mod===ns(r))&&match(r)&&words.every(w=>text.includes(w)));
       for(const b of root.querySelectorAll('[data-fx]'))b.setAttribute('aria-pressed',String(b.dataset.fx===state.tab));
-      root.querySelector('[role=status]').innerHTML=found.length+' / '+rows.length;
+      root.querySelector('[role=status]').innerHTML=found.length+' / '+entries.length;
       grid.innerHTML=found.map(([r])=>'<a class="fx-card '+tone(r)+'" href="'+href(r)+'"><div class="fx-line">'+icon(r)+
         '<strong>'+name(r)+'</strong></div>'+preview(r)+'<footer>'+badge(r)+'<span>'+esc(ns(r)==='legendarysurvivaloverhaul'?'LSO':mods[ns(r)])+'</span>'+'<i>›</i></footer></a>').join('')||
         '<p>'+pair('没有匹配项。试试重置筛选或搜索物品 ID。','No matches. Reset filters or try an item ID.')+'</p>';
@@ -132,6 +153,9 @@
     return html+section('其他伤情','Related injuries','<div class="fx-pills">'+[...limb,lso+'painkiller'].filter(k=>k!==r.id).map(k=>pill(byId.get(k))).join('')+'</div>');
   }
   function advice(r){
+    if(r.id===hero)return section('收录原因','Why it is here',
+      para('五种原版村庄结构和掠夺者前哨站均已禁用。主世界与深渊也限制村民、掠夺者等生物生成。饮用酒品获得不祥之兆，仍无法按原版流程赢得袭击。','All five village structures and pillager outposts are disabled. Villagers and pillagers have spawn restrictions in both dimensions. Bad Omen from wine does not restore the normal raid progression.')+
+      '<div class="fx-pills">'+pill(byId.get('minecraft:bad_omen'))+'</div>');
     const off=ns(r)==='apocalypsenow';
     if(off)return section('整合包配置','Pack settings',
       para('Apocalypse Now 的效果总开关已关闭。断腿与当前肢体系统的骨折是两个不同条目。','Apocalypse Now effects are switched off. Broken Leg and the active injury system’s fracture are separate entries.')+
@@ -192,18 +216,19 @@
     const sources=[mods[ns(r)],'5.11.23'];
     if(ns(r)==='legendarysurvivaloverhaul'||limb.includes(r.id))sources.push('legendarysurvivaloverhaul-common.toml','body_damage');
     if(ns(r)==='hordes')sources.push('hordes-common.toml','infection_entities.json','immunity_items.json');
+    if(r.id===hero||r.id==='minecraft:bad_omen')sources.push('structurify.json','incontrol/spawn.json');
     if(ns(r)==='apocalypsenow')sources.push('Apocalypse Now Config.toml');
     if(r.mobs&&ns(r)!=='hordes')sources.push('Spore');
     if(r.id==='minecraft:nausea')sources.push('Hazardous');
     return '<article class="fx '+tone(r)+'"><header class="fx-hero">'+icon(r)+'<div><div class="fx-line"><h1>'+name(r)+'</h1>'+badge(r)+
       '</div><code>'+esc(r.id)+'</code><p>'+summary(r)+'</p></div></header>'+advice(r)+
-      (others.length?section('容易混淆的效果','Related effects','<div class="fx-pills">'+others.filter(k=>k!==r.id).map(k=>pill(byId.get(k))).join('')+'</div>'):'')+
+      (others.length?section('容易混淆的效果','Related effects','<div class="fx-pills">'+others.filter(k=>k!==r.id&&!archived(byId.get(k))).map(k=>pill(byId.get(k))).join('')+'</div>'):'')+
       supplies(r,api)+creatures(r,api)+'<footer class="fx-note">'+pair('依据','Sources')+' · '+esc([...new Set(sources)].join(' · '))+'</footer></article>';
   }
   function render(id,api){
     const r=byId.get(id);
     const title=r?label(r.zh,r.en):label('状态效果','Status effects');
-    api.renderTopbar({back:r?base:'#/world',title,sub:r?mods[ns(r)]:'5.11.23'});
+    api.renderTopbar({back:r?(archived(r)?room:base):'#/world',title,sub:r?mods[ns(r)]:'5.11.23'});
     document.title=title+' · '+label('亡者世界','DeceasedCraft');
     if(r)api.view.innerHTML=detail(r,api);
     else catalog(api.view,api);
@@ -246,14 +271,22 @@
   function waterDrop(){
     return '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path fill="#479edb" d="M9 1h2v4h2v3h2v3h2v5h-2v2H5v-2H3v-5h2V8h2V5h2z"/><path fill="#c3eeff" d="M6 11h2v3h2v2H6z"/></svg>';
   }
+  // 1.20.1 HUD sprites. The smallest dose in the pack is a quarter heart.
+  function healthPanel([hp,seconds,charges]){
+    const all=charges===8;
+    const reach=all?pair('全身','Full body'):pair('选 '+charges+' 处','Choose '+charges);
+    const hearts=Array.from({length:Math.ceil(hp/2)},(_,i)=>{
+      const quarters=Math.min(4,Math.round((hp-2*i)*2));
+      return '<i class="fx-life q'+quarters+'"></i>';
+    }).join('');
+    const body='<span class="fx-steve" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>';
+    return '<div class="fx-heal'+(all?' fx-whole':'')+'">'+body+
+      '<div class="fx-dose"><div><span class="fx-hearts" aria-hidden="true">'+hearts+'</span><b>+'+hp+' HP</b></div>'+
+      '<div><span class="fx-reach">'+reach+'</span><span class="fx-seconds">◷ '+seconds+' s</span></div></div></div>';
+  }
   function stat(s,api,full=false){
     const care=treatment(s);
-    if(care){
-      const parts=care[2];
-      const reach=parts===8?pair('全身','All limbs'):pair(parts+' 处',parts+' limb'+(parts>1?'s':''));
-      return meter('♥',care[0],4,'#df695a',' HP',label('肢体治疗','Limb health'))+
-        '<div class="fx-care"><svg viewBox="0 0 21 22" width="19" height="20" aria-hidden="true"><path fill="currentColor" d="M7 0h7v6H7zM6 7h9v7H6zM6 15h4v7H6zM11 15h4v7h-4zM1 7h4v8H1zM16 7h4v8h-4z"/></svg>'+reach+'<b>◷ '+care[1]+' s</b></div>';
-    }
+    if(care)return healthPanel(care);
     if(s.id===lso+'morphine')return '<div class="fx-care">'+icon(byId.get(lso+'painkiller'))+'90 s '+icon(byId.get(lso+'painkiller_addiction'))+'180 s</div>';
     if(s.id==='hazardous:pills')return '<div class="fx-care">☢ '+pair('剂量','Dose')+' <b>−250 mSv</b></div>';
     if(s.id==='hazardous:resistance_pills')return meter('☢',5,20,'#86b04e','%',label('辐射抗性','Radiation resistance'))+'<div class="fx-care">× 4 <b>◷ 10 min</b></div>';
@@ -267,7 +300,7 @@
   }
   function detailNote(s){
     if(s.id===lso+'morphine')return para('止痛 90 秒，180 秒内无法再次使用。不恢复肢体生命。','Suppresses injury penalties for 90s. Cannot be reused for 180s. No limb healing.');
-    if(treatment(s))return para('按 H 确认伤处。数值为每个受治部位恢复的肢体生命。','Press H to check injuries. Healing is per treated body part.');
+    if(treatment(s))return para('按 H 查看伤势。每个受治部位各恢复上方数值。','Press H to inspect injuries. Healing is per treated body part.');
     if(s.id==='hazardous:pills')return para('减少已累积的辐射剂量。','Lowers accumulated radiation dose.');
     if(s.id==='hazardous:resistance_pills')return para('减少后续辐射摄入，最多叠至 20%。','Reduces future exposure by up to 20%.');
     if(s.id.endsWith('golden_apple'))return para('解除病毒感染。免疫时间为 '+(s.id.includes('enchanted')?180:120)+' 秒。','Cures the Hordes virus. Immunity lasts '+(s.id.includes('enchanted')?180:120)+'s.');
@@ -340,11 +373,13 @@
       s.id.startsWith('hazardous:')?'辐射 防辐射 radiation':'',s.water?'补水 饮水 hydration':''].join(' ').toLowerCase()]);
     el.innerHTML='<section class="fx"><div class="fx-tools"><div class="fx-line"><input type="search" aria-label="物品、效果或 ID" placeholder="物品、效果或 ID">'+
       '<select aria-label="营养筛选"><option value="">全部营养</option>'+Object.entries(nutrients).map(([n])=>'<option value="'+n+'">'+n+'</option>').join('')+'<option value="water">补水</option></select></div>'+
-      '<div class="fx-filters">'+Object.entries(tabs).map(([key,t])=>'<button data-fx="'+key+'">'+pair(t)+'</button>').join('')+'</div></div>'+
+      '<div class="fx-filters">'+Object.entries(tabs).map(([key,t])=>'<button data-fx="'+key+'">'+pair(t)+'</button>').join('')+
+      '<a class="fx-room" href="'+(inRoom?base:room)+'">'+(inRoom?pair('返回状态效果','Back to effects'):pair('小黑屋','Black Room')+' · '+hidden.length)+' ›</a></div></div>'+
+      (inRoom?'<p class="fx-note">'+pair('5.11.23 · 收录已关闭和常规生存不触发的效果。点开查看原因。','5.11.23 · Disabled effects and those unavailable in normal survival. Open an entry for details.')+'</p>':'')+
       '<div class="fx-line fx-count"><span role="status"></span><button>'+pair('重置筛选','Reset filters')+'</button></div>'+
       '<details class="fx-more"><summary>'+pair('读图说明','Reading the bars')+'</summary>'+
-      para('红心是单处治疗量，水滴是补水量。营养条分别表示每种营养的增加值。','Hearts show healing per limb. Drops show hydration. Diet bars show gains by nutrient.')+
-      para('各条按本页最高值对比，满条分别为 4 HP、20 点补水、15% 营养或 20% 辐射抗性。','Full bars compare against 4 HP, 20 hydration, 15% per nutrient or 20% radiation resistance.')+
+      para('每颗红心代表每处恢复 2 HP。金色标签表示自选部位，绿色史蒂夫表示全身治疗。','One heart equals 2 HP per treated part. Gold means you select the parts. Green Steve means full-body healing.')+
+      para('水滴表示补水量。满条分别为 20 点补水、15% 营养或 20% 辐射抗性。','Drops indicate hydration. Full bars represent 20 hydration, 15% per nutrient or 20% radiation resistance.')+
       '</details><div class="fx-grid"></div></section>';
     const root=el.querySelector('.fx'),input=root.querySelector('input'),select=root.querySelector('select');
     input.value=st.text;
@@ -376,5 +411,11 @@
     }
     else pantry(api.view,api);
   }
-  window.AtlasStatus={render,related,search,count:rows.length,suppliesPage,goodsCount:goods.length};
+  function archive(api){
+    const title=label('小黑屋 · 状态效果','Black Room · Status effects');
+    api.renderTopbar({back:base,title,sub:'5.11.23'});
+    document.title=title;
+    catalog(api.view,api,true);
+  }
+  window.AtlasStatus={render,archive,archiveCount:hidden.length,related,search,count:rows.length,suppliesPage,goodsCount:goods.length};
 })();
