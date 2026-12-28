@@ -1128,9 +1128,9 @@ window.WZConnect=function createAtlas(A) {
 
  function npc(n,view,params){
    const data=people[n.id];
-   if(!data){actorProfile(n,view,visit(view,n.id));return}
+   if(!data){actorProfile(n,view,visit(view,n.id));view.insertAdjacentHTML('beforeend',WorldFiles.bio(n));return}
    const place=buildingMap.get(n.buildingId);
-   const tabs=[['talk','交谈','Talk','radio'],['brief','委托','Tasks','book'],['trade','商店','Shop','box'],['file','资料','Bio','users']];
+   const tabs=[['talk','交谈','Talk','radio'],['brief','委托','Tasks','book'],['trade','商店','Shop','box'],['file','背景','Bio','users']];
    const selected=params.has('trade')?'trade':params.get('tab'),tab=tabs.find(t=>t[0]===selected)?.[0]||'talk';
    const state=visit(view,n.id+':'+tab);
    const switcher=`<nav class="contact-tabs" aria-label="${esc(text('人物栏目','Character sections'))}">${tabs.map(([key,z,e,i])=>
@@ -1142,7 +1142,7 @@ window.WZConnect=function createAtlas(A) {
    const host=view.querySelector('.contact-body');
    if(tab==='trade')runMarket(host,n,params,state);
    else if(tab==='brief')runBrief(n,host,params,state);
-   else if(tab==='file')host.innerHTML=inspection(n)+(n.faunaKey?mobModel(n.faunaKey):'')+neighborhood(place,n.id);
+   else if(tab==='file')host.innerHTML=WorldFiles.bio(n)+inspection(n)+(n.faunaKey?mobModel(n.faunaKey):'')+neighborhood(place,n.id);
    else runDialogue(n,host,params,state)
  }
  function questSearch(q){
@@ -1150,6 +1150,7 @@ window.WZConnect=function createAtlas(A) {
    return [...q.title,q.id,...items].join(' ')
  }
  function npcMatches(n,term){
+   if(term&&WorldFiles.lookup(n.id,term))return true;
    if(!term)return true;
    const actor=actors[n.id],data=people[n.id];
    const regions=(actor?.regionIds||[]).map(k=>[k,regionMap.get(k)?.name,districtNames[k]].join(' '));

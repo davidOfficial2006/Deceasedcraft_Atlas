@@ -1,0 +1,30 @@
+.wf{--file-tone:color-mix(in srgb,currentColor 10%,transparent);--file-line:color-mix(in srgb,currentColor 26%,transparent);margin:18px auto;padding:0 16px;max-width:1200px;line-height:1.6;font-size:clamp(16px,1.1vw,19px);overflow-wrap:anywhere}
+.wf *{box-sizing:border-box;min-width:0}
+.wf h3,.wf h4{margin:18px 0 10px;font-size:1.19em;line-height:1.4}
+.wf h3{padding-left:11px;border-left:5px solid #cf924c}
+.wf header,.wf article,.wf-bio{padding:15px;border:2px solid var(--file-line);box-shadow:inset 0 2px #fff1,0 3px #0002;background:color-mix(in srgb,currentColor 4%,transparent)}
+.wf p{margin:.55em 0 .8em}
+.wf small{display:block;opacity:.82;font-size:.91em}
+.wf strong,.wf .wf-foot{font-size:.92em}
+.wf .wf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:15px}
+.wf .wf-link,.wf input{background:var(--file-tone);border:1px solid var(--file-line);color:inherit;font:inherit;text-align:start;padding:8px 11px;max-width:100%;min-height:44px;border-radius:1px}
+.wf button,.wf-manual{margin-top:20px;border-block:1px solid var(--file-line)}
+.wf-manual summary{font-weight:bold;font-size:1.13em}
+.wf summary{cursor:pointer}
+.wf button:hover,.wf button:focus-visible,.wf input:focus{outline:2px solid #cf924c;outline-offset:1px}
+.wf .wf-card{display:flex;flex-direction:column;gap:9px;border-width:2px;padding:12px;box-shadow:0 4px #0003}
+.wf .wf-cover{width:100%;height:106px;object-fit:cover;filter:saturate(.82)}
+.wf .wf-card b{font-size:1.18em}
+.wf .wf-card span{flex:1}
+.wf-links,.wf-line,.wf-person,.wf-foot,.wf-head{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.wf .wf-person{display:flex;flex-wrap:nowrap;flex:1 1 236px}
+.wf .wf-face{width:44px;height:48px;object-fit:contain;image-rendering:pixelated;flex:none}
+.wf .wf-foot .wf-face{width:32px;height:36px}
+.wf-links,.wf-head{margin:12px 0}
+.wf-head{justify-content:space-between}
+.wf input{flex:0 1 415px}
+.wf .wf-ref{font-size:.94em}
+.wf .wf-quote{margin-top:8px;width:100%}
+.wf summary{padding:9px 0}
+.wf-bio h3{margin-top:0}
+@media(max-width:560px){.wf{padding:0 9px}.wf-bio{padding:12px}.wf .wf-cover{height:90px}.wf .wf-link{padding:9px}.wf article{padding:12px}.wf .wf-line{align-items:flex-start;flex-direction:column}.wf .wf-links{gap:7px}}

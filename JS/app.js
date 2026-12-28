@@ -916,6 +916,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         hubCard({ href: "#/world/build/signal/1?world=1", image: "../Images/web/workshop/signal.webp", icon: "bolt", title: "红石与机械动力", sub: "库存检测 / 水车传动 / 无线停带", count: signals.length, unit: "阶", accent: "#ff8462" }) +
         hubCard({ href: "#/world/security", image: "../Images/web/workshop/perimeter.webp", icon: "shield", title: "安防与防御工事", sub: "自由塔防 / 尸潮联防 / 门禁", count: workshopStats.security, unit: "段动画", accent: "#ffac73" })) +
       chapter("剧情与档案","archives",
+        hubCard({ href: "#/world/factions", image: GUIDE.meta.banners.npcs, icon: "users", title: "世界势力", sub: "人物背景 / 产品与项目 / 组织关系", count: 21, unit: "份人物档案", accent: "#d7a459" }) +
         hubCard({ href: "#/world/story", image: (GUIDE.meta.banners||{}).story, icon: "book", title: "剧情故事", sub: "新闻 / 各区域笔记与录音", count: GUIDE_TYPES.story.data.length, unit: "篇", accent: "#e0a94a" }) +
         hubCard({ href: "#/world/changelog", image: (GUIDE.meta.banners||{}).home, icon: "book", title: "更新日志", sub: "5.11.0 → 5.11.23 版本改动", count: (window.WZ_CHANGELOG || []).length, unit: "版", accent: "#b09acb" })) +
       '<div class="section"><div class="guide-note">' + icon("info", 18) + "<div>跑酷可轻点画面暂停或继续。打开联动教程，能从逐层搭建学到窗口操作，再做试机排查。</div></div></div>";
@@ -1574,6 +1575,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     q("view").innerHTML =
       '<div class="detail-hero' + heroClass(type) + '"' + heroStyle(type) + '><h1>' + esc(cfg.title) + "</h1><div class=\"meta\"><span class=\"badge\">" + cfg.data.length + " 条</span><span class=\"badge custom\">离线可用</span></div>" +
         '<div class="hero-desc" style="margin-top:10px">' + esc(cfg.subtitle) + "</div></div>" +
+      (type==="npcs"||type==="story"?'<div class="section"><button class="btn ghost block" data-go="#/world/factions">'+icon("users",18)+'世界势力 · 人物与产品</button></div>':"")+
       (type === "story" ? '<div class="section">'+links.cinema()+'</div>' : "") +
       (type === "npcs" ? '<div class="section"><button class="btn ghost block" data-action="npc-trade-list">' + icon("users",18) + '查看 NPC 交易清单</button></div>' : "") +
       '<div class="section"><div class="searchbar">' + icon("search") + '<input id="guide-search-' + type + '" type="search" placeholder="搜索' + esc(cfg.title) + '名称或关键词" value="' + esc(ui.guideQuery[type] || "") + '" autocomplete="off"></div></div>' +
@@ -2374,6 +2376,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         catalogRecipes().forEach(m=>{if(!itemIndex.has(m.id)&&searchHit(query,m.name+" "+links.formulaSearch(m.id)))out.push(row(m.name,"合成材料","#/me/materials/"+encodeURIComponent(m.id),()=>craftIcon(m.id,m.name,44)))});
         itemIndex.forEach(function (rec) { if (searchHit(query, rec.name + " " + rec.id + " " + Array.from(rec.nbts || []).join(" "))) out.push(row(rec.name, "物品 · " + rec.id, "#/item/" + encodeURIComponent(rec.id),()=>itemIcon(rec.id,rec.name,null,44))); });
         for(const [k,name]of Object.entries(window.WZ_LINKS.legacy))if(searchHit(query,name+' '+k))out.push(row(name,'旧版物资 · 本版未列出','#/item/'+encodeURIComponent(k)));
+        WorldFiles.search(query,(name,url)=>out.push(row(name,ui.lang==='en'?'World factions':'世界势力',url,()=>icon('users',29))));
         for(const t of GUIDE.story)if(searchHit(query,[t.en,t.alias,t.author,t.authorEn,t.code].join(' ')))out.push(row(t.name,'剧情 · '+t.region,guideDetailHref('story',t.id),()=>guideThumb(t,44,'story')));
         for(const [key,data]of Object.entries(window.WZ_PEOPLE))for(const [index,quest]of data.quests.entries())if(searchHit(query,links.questSearch(quest)))out.push(row(quest.title[0],'人物委托 · '+GUIDE.npcs.find(n=>n.id===key).name,guideDetailHref('npcs',key)+'?tab=brief&stage='+index));
         if(searchHit(query,"交易 交易清单 购物 商店 幸存者交易 market trade offers shop"))out.push(row("NPC 交易清单","人物","#/creatures/npcs?market=1"));
@@ -2436,6 +2439,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     if(type==="npcs"){links.npc(item,q("view"),parseHash().query);return}
     q("view").innerHTML =
       guideCover(type, item) +
+      (type==="story"?WorldFiles.related(item.id):"") +
       (['guns','armor','melee'].includes(type)?'<wz-arms data-type="'+type+'" data-key="'+esc(item.id)+'"></wz-arms>':'') +
       (item.faunaKey?mobModel(item.faunaKey):"") +
       (type==="vehicles"?garageEntry(item):"") +
@@ -2798,6 +2802,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         if (p[2] === "group" && p[3]) renderVehicleGroup(decodeURIComponent(p[3]));
         else if (p[2]) renderGuideDetail("vehicles", p[2]);
         else renderVehiclesHub();
+      } else if (p[1] === "factions") {
+        WorldFiles.page(p[2],q("view"),renderTopbar);
       } else if (p[1] === "story") {
         if (p[2]) renderGuideDetail("story", p[2]);
         else renderGuideList("story");
@@ -4838,7 +4844,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     }).join("") + "</div>" : '<div class="tiny dim">暂无建筑生成点记录。可在编辑里填写方块 ID（例如 refinedstorage:controller）来自动关联。</div>';
 
     q("view").classList.add("record","machine-guide");
-    q("view").innerHTML = machineIntro(m) +
+    q("view").innerHTML = machineIntro(m) + WorldFiles.publisherLink(m.id) +
       ((lessons[m.id]||handbook?.has(m.id))&&!m._override ? "" :
       '<div class="section"><div class="section-head"><div class="section-title">用途</div></div><div class="text-block">' + esc(m.purpose || "待补充") + "</div></div>" +
       '<div class="section"><div class="section-head"><div class="section-title">获取方式</div></div><div class="callout green"><div class="callout-title">去哪找 / 怎么做</div><div class="text-block">' + esc(m.howToGet || "待补充") + "</div></div></div>" +

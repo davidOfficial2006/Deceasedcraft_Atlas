@@ -313,6 +313,7 @@
  }
  W.WZText={pair,label,item,english,lookup,search,get loaded(){return hasNames},get failed(){return failed},translate,add,root,retire,sync,ensure,get lang(){return language}};
  add({'生存手册':'Survival handbook','物品、配方与获取途径':'Items, recipes and sources','小黑屋':'Black Room','下架载具与受限物品':'Archived vehicles and restricted items','物品与获取途径':'Items and sources'});
+ add({'世界势力':'World factions','背景':'Bio','人物背景 / 产品与项目 / 组织关系':'Profiles / Products / Relationships','世界势力 · 人物与产品':'World factions · People and products','份人物档案':'profiles'});
  function start(){root(D.body);if(language!=='zh')ensure()}
  if(D.body)start();else D.addEventListener('DOMContentLoaded',start,{once:true});
  W.addEventListener('hashchange',()=>requestAnimationFrame(retire));
