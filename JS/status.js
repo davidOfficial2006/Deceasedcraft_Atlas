@@ -374,8 +374,7 @@
     el.innerHTML='<section class="fx"><div class="fx-tools"><div class="fx-line"><input type="search" aria-label="物品、效果或 ID" placeholder="物品、效果或 ID">'+
       '<select aria-label="营养筛选"><option value="">全部营养</option>'+Object.entries(nutrients).map(([n])=>'<option value="'+n+'">'+n+'</option>').join('')+'<option value="water">补水</option></select></div>'+
       '<div class="fx-filters">'+Object.entries(tabs).map(([key,t])=>'<button data-fx="'+key+'">'+pair(t)+'</button>').join('')+
-      '<a class="fx-room" href="'+(inRoom?base:room)+'">'+(inRoom?pair('返回状态效果','Back to effects'):pair('小黑屋','Black Room')+' · '+hidden.length)+' ›</a></div></div>'+
-      (inRoom?'<p class="fx-note">'+pair('5.11.23 · 收录已关闭和常规生存不触发的效果。点开查看原因。','5.11.23 · Disabled effects and those unavailable in normal survival. Open an entry for details.')+'</p>':'')+
+      '</div></div>'+
       '<div class="fx-line fx-count"><span role="status"></span><button>'+pair('重置筛选','Reset filters')+'</button></div>'+
       '<details class="fx-more"><summary>'+pair('读图说明','Reading the bars')+'</summary>'+
       para('每颗红心代表每处恢复 2 HP。金色标签表示自选部位，绿色史蒂夫表示全身治疗。','One heart equals 2 HP per treated part. Gold means you select the parts. Green Steve means full-body healing.')+
