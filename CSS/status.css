@@ -356,3 +356,11 @@ wz-supply-demo[data-static] .f3 { opacity:1 }
 wz-supply-demo[data-static] .fp-port { transform:translate(-50%,-50%) }
 .fx-filters a.fx-room { display:inline-flex; align-items:center; padding:7px 10px; color:var(--amber-2); background:var(--bg-2); border:1px solid var(--line-strong); box-shadow:inset 0 2px #ffffff29,inset 0 -3px #0003; font-size:.9em }
 .fx-filters a.fx-room:is(:focus-visible,:hover) { border-color:var(--amber); text-decoration:underline }
+.fx-grid>.fx-card { content-visibility:auto; contain-intrinsic-block-size:auto 132px }
+.fx-grid>.fx-product { contain-intrinsic-block-size:auto 214px }
+
+@media(max-width:650px){
+  .fx .fx-tools input,.fx .fx-tools select { font-size:16px }
+  html:not([lang^="zh"]) .fx .fx-tools>.fx-line:first-child { flex-wrap:wrap }
+  html:not([lang^="zh"]) .fx .fx-tools>.fx-line:first-child>* { flex:1 1 100%; max-width:100% }
+}

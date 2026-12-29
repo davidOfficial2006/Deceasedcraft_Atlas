@@ -1366,6 +1366,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     if(data.kind==='wz-exit'){q('garage-back').click();return}
     const m=models.get(data.id);
     if(data.kind!=='wz-vehicle'||!m||!Number.isInteger(data.skin)||!m.skins[data.skin])return;
+    q('garage-frame').querySelector('.garage-loading')?.remove();
     setScene(vehicleScene(m.group));
     document.title=m.title+' · 载具车库';
     const links=Object.entries(fleet.match).filter(([,v])=>v[0]===m.id);
@@ -2250,13 +2251,16 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     const facets=q('find-facets'),bar=q('find-pager');
     const batch=36;
     let list=[],hits=[],current=0,filter='all',cursor=-1,last=null,timer;
-    const categories={all:['全部','All'],loot:['物资','Loot'],craft:['配方','Recipes'],places:['建筑','Sites'],people:['生物','Mobs'],jobs:['交易委托','Trades'],gear:['装备','Gear'],garage:['载具','Vehicles'],tech:['教程','Guides'],story:['剧情','Story'],help:['基地','Base']};
+    const categories={all:['全部','All'],loot:['物资','Loot'],craft:['配方','Recipes'],places:['建筑','Sites'],people:['生物','Mobs'],jobs:['交易委托','Trades'],gear:['装备','Gear'],garage:['载具','Vehicles'],effects:['状态效果','Status effects'],factions:['势力','Factions'],tech:['教程','Guides'],story:['剧情','Story'],help:['基地','Base']};
     function classify(href){
       if(/[?&](?:trade|stage|tab=brief)/.test(href))return 'jobs';
       if(/^#\/(?:monster|creatures)/.test(href))return 'people';
       if(/^#\/(?:world\/buildings|loot\/)/.test(href))return 'places';
       if(/^#\/world\/(?:vehicles|garage)/.test(href))return 'garage';
-      if(/^#\/world\/story/.test(href))return 'story';
+      if(href.startsWith('#/world/supplies'))return 'loot';
+      if(href.startsWith('#/world/effects')||href.startsWith('#/blackroom/effects'))return 'effects';
+      if(href.startsWith('#/world/factions'))return 'factions';
+      if(href.startsWith('#/world/story'))return 'story';
       if(/^#\/gear\//.test(href))return 'gear';
       if(/^#\/me\/(?:recipes|materials)/.test(href))return 'craft';
       if(/^#\/item\//.test(href))return 'loot';
@@ -2317,14 +2321,14 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
           if(data){
              info.textContent=window.WZText.lang==='en'?'Loading recipes…':'正在读取配方…';
              data.then(()=>{if(input.isConnected&&input.value.trim()===query)run()},()=>{
-               if(input.isConnected)info.textContent=window.WZText.lang==='en'?'Cannot read recipes. Press Enter to retry.':'配方未能读取，按回车重试'
+               if(input.isConnected&&input.value.trim()===query)info.textContent=window.WZText.lang==='en'?'Cannot read recipes. Press Enter to retry.':'配方未能读取，按回车重试'
              });
              return
           }
         }
         last=query;cursor=-1;filter='all';current=0;
         if(/[a-zA-Z]/.test(query)&&!window.WZText.loaded&&!window.WZText.failed)window.WZText.ensure()?.then(()=>{
-          if(input.isConnected&&last===query){const pos={filter,current,cursor,scroll:box.scrollTop};last=null;run();if(list.some(x=>x.cat===pos.filter)){filter=pos.filter;paint(pos.current,Math.max(0,pos.cursor));box.scrollTop=pos.scroll}}
+          if(input.isConnected&&last===query){const pos={filter,current,cursor,scroll:box.scrollTop};last=null;run();if(pos.filter==="all"||list.some(x=>x.cat===pos.filter)){filter=pos.filter;paint(pos.current,Math.max(0,pos.cursor));box.scrollTop=pos.scroll}}
         });
         input.removeAttribute("aria-activedescendant");
         hot.hidden=!!query;
@@ -2357,7 +2361,9 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         allMonsters().forEach(function (m) { if (searchHit(query, monsterKeywords(m))) out.push(row(m.name, "怪物 · " + (m.category || ""), "#/monster/" + encodeURIComponent(m.id),()=>mobThumb(m,44,"find-mob"))); });
         (DATA.regions || []).forEach(function (r) { (r.buildings || []).forEach(function (b) { if (searchHit(query, b.name + " " + b.id)) out.push(row(b.name, "建筑 · " + r.name, "#/loot/building/" + encodeURIComponent(r.id) + "/" + encodeURIComponent(b.id),()=>buildingThumb(b,48))); }); });
         DATA.regions.forEach(r=>{if(searchHit(query,r.name+" "+r.id))out.push(row(r.name,"区域","#/loot/region/"+encodeURIComponent(r.id)))});
-        FAQ.forEach(x=>{if(searchHit(query,x[1]))out.push(row(x[1],"常见问题","#/me/faq?q="+encodeURIComponent(x[1])))});
+        for(const [category,question] of findFAQ(query,true)){
+          out.push(row(question,"常见问题 · "+category,"#/me/faq?q="+encodeURIComponent(question)));
+        }
         Object.keys(GUIDE_TYPES).forEach(function (type) {
           const cfg = GUIDE_TYPES[type]; if (!cfg) return;
           (cfg.data || []).forEach(function (x) { if (searchHit(query, x.name + " " + x.id+" "+(x.en||"")+" "+(type==="story"?links.filmKeywords(x.id):""))) {
@@ -2643,6 +2649,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   };
 
   window.WZText.add(LANG_DICT);
+  window.WZText.root(document.querySelector('title'));
   window.addEventListener("wz-display",e=>{ui.lang=e.detail.lang});
   function applyLang(){
     window.WZText.translate(q("view"));
@@ -2652,6 +2659,9 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   const roomIcon='../Images/web/brand/black-room.png';
   const roomCats={effects:'状态效果',monsters:'怪物',guns:'枪械与配件',vehicles:'载具',trinkets:'饰品',armor:'护甲',ammo:'弹药',melee:'近战武器',other:'其他物品'};
   const roomGroups={creatures:['monsters'],gear:['guns','trinkets','armor','ammo','melee'],world:['vehicles','effects'],loot:['other']};
+  function roomSection(cat){
+    return Object.keys(roomGroups).find(k=>roomGroups[k].includes(cat))||'world';
+  }
   function roomCard(section){
     const cats=roomGroups[section];
     return hubCard({href:'#/blackroom/'+cats[0],image:roomIcon,icon:'lock',title:'小黑屋',
@@ -2667,7 +2677,9 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   function renderBlackRoom(cat){
     if(cat==='effects')return AtlasStatus.archive({view:q("view"),renderTopbar,findMonster,itemIcon,mobThumb,itemIndex,links});
     if(!Object.hasOwn(roomCats,cat))cat='vehicles';
-    const section=Object.keys(roomGroups).find(k=>roomGroups[k].includes(cat));
+    const section=roomSection(cat);
+    const english={vehicles:'Vehicles',guns:'Guns and attachments',ammo:'Ammo',armor:'Armor',trinkets:'Accessories',melee:'Melee',monsters:'Monsters',other:'Other items'};
+    document.title=window.WZText.label('小黑屋 · '+roomCats[cat],'Black Room · '+english[cat]);
     const back='#/'+section;
     renderTopbar({title:'小黑屋',back});
     const labels={noEntry:'缺少正文',unregistered:'本版未注册',removed:'本版已移除',spawn:'生成受限',recipe:'配方禁用',creative:'仅创造或指令',builtIn:'枪械内置'};
@@ -2675,7 +2687,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     const options=Object.keys(labels).map(k=>[k,list.filter(row=>row[1]===k).length]).filter(x=>x[1]);
     const style='padding:9px 12px;border-radius:8px;border:1px solid #8886;color:inherit;background:transparent';
     q('view').innerHTML='<section style="max-width:980px;margin:auto;padding:14px;overflow-wrap:anywhere">'+
-      '<div style="display:flex;align-items:center;gap:14px"><img width="58" height="58" style="border-radius:12px" src="'+roomIcon+'" alt=""><div><div class="page-title">小黑屋 · '+roomCats[cat]+'</div>5.11.23 · 缺少正文的旧条目已隔离。配方受限或缺少正文不代表物品已删除。</div></div>'+
+      '<div style="display:flex;align-items:center;gap:14px"><img width="58" height="58" style="border-radius:12px" src="'+roomIcon+'" alt=""><div><div class="page-title">小黑屋 · '+roomCats[cat]+'</div>5.11.23 · '+window.WZText.pair('配方受限或缺少正文不代表物品已删除。','A restricted recipe or missing description does not mean the item was removed.')+'</div></div>'+
       '<nav style="display:flex;flex-wrap:wrap;gap:7px;margin:16px 0">'+Object.entries(roomCats).filter(([k])=>roomGroups[section].includes(k)).map(([k,v])=>'<a style="'+style+(k===cat?';font-weight:bold;box-shadow:inset 0 -3px #df9644':'')+'" href="#/blackroom/'+k+'">'+v+'</a>').join('')+'</nav>'+
       '<div style="display:flex;flex-wrap:wrap;gap:8px"><input id="br-query" type="search" style="'+style+';min-width:0;flex:1 1 190px" placeholder="搜索名称或 ID" aria-label="搜索小黑屋"><select id="br-status" style="'+style+';color:#eee;background:#252529" aria-label="限制类型"><option value="">全部状态</option>'+options.map(([k,n])=>'<option value="'+k+'">'+labels[k]+' · '+n+'</option>').join('')+'</select></div>'+
       '<p id="br-total" aria-live="polite"></p><div id="br-items"></div><button style="'+style+'" id="br-more">显示更多</button></section>';
@@ -2685,15 +2697,21 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     list.sort((a,b)=>order.indexOf(a[1])-order.indexOf(b[1]));
     function show(limit=60){
       const term=q('br-query').value.trim().toLowerCase(),kind=q('br-status').value;
-      const matches=list.filter(([,k,id,title])=>(!kind||k===kind)&&(id+' '+title).toLowerCase().includes(term));
-      q('br-total').textContent='共 '+matches.length+' 条 · '+(cat==='vehicles'?'载具卡片与历史模型有重合':cat==='guns'?'未注册 '+list.filter(x=>x[1]==='unregistered').length+' 条 · 已移除 '+list.filter(x=>x[1]==='removed').length+' 条':'已确认移除 '+list.filter(x=>x[1]==='removed').length+' 条');
+      const matches=list.filter(([,k,id,title])=>(!kind||k===kind)&&
+        (id+' '+title+' '+window.WZText.lookup(title)).toLowerCase().includes(term));
+      const count=key=>matches.filter(x=>x[1]===key).length;
+      const summary=cat==='vehicles'?'Vehicle records and historical models may overlap':
+        cat==='guns'?count('unregistered')+' unregistered · '+count('removed')+' removed':count('removed')+' removed';
+      q('br-total').textContent=window.WZText.label('共 '+matches.length+' 条 · '+(cat==='vehicles'?'载具卡片与历史模型有重合':cat==='guns'?'未注册 '+count('unregistered')+' 条 · 已移除 '+count('removed')+' 条':'已确认移除 '+count('removed')+' 条'),matches.length+' results · '+summary);
       q('br-items').innerHTML=matches.slice(0,limit).map(([,k,id,title,reason,link])=>
         '<article style="border-top:1px solid #8885;padding:13px 0;line-height:1.65"><strong>'+esc(title)+'</strong>　<small style="border:1px solid #8887;padding:2px 6px;border-radius:4px">'+labels[k]+'</small>'+
-        roomLink(id,link)+'<div style="opacity:.76;font-size:13px">'+esc(id)+' · '+esc(reason)+'</div></article>').join('');
+        roomLink(id,link)+'<div style="opacity:.76;font-size:13px">'+esc(id)+' · <span>'+esc(reason)+'</span>'+'</div></article>').join('');
+      if(!matches.length)q('br-items').textContent=window.WZText.label('没有匹配项，请更换关键词或限制类型。','No matches. Try a different keyword or restriction.');
       q('br-more').hidden=limit>=matches.length;
       q('br-more').onclick=()=>show(limit+60);
     }
-    q('br-query').oninput=q('br-status').onchange=()=>show();
+    q('br-query').oninput=e=>{if(!e.isComposing)show()};
+    q('br-query').oncompositionend=q('br-status').onchange=()=>show();
     show();
   }
   function route() {
@@ -2737,12 +2755,13 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     let tab = "loot";
     if (root === "creatures" || root === "monsters" || root === "monster" || root === "npc") tab = "creatures";
     else if (root === "gear" || root === "armor" || root === "gun" || root === "melee" || root === "trinket") tab = "gear";
-    else if (root === "world" || root === "machines" || root === "machine" || (root === "blackroom" && p[1] === "effects")) tab = "world";
+    else if (root === "world" || root === "machines" || root === "machine") tab = "world";
+    else if (root === "blackroom") tab=roomSection(p[1]);
     else if (root === "me" || root === "community" || root === "settings") tab = "me";
     document.body.className = document.body.className.replace(/\bpage-[a-z-]+\b/g, "").replace(/\s+/g, " ").trim();
     if (root) document.body.classList.add("page-" + (root === "community" ? "me" : root));
     document.body.classList.toggle("page-monsters", root === "creatures" && p[1] === "monsters");
-    setScene(sceneFor(root === "blackroom" && p[1] === "effects" ? ["world","effects"] : p));
+    setScene(sceneFor(root === "blackroom" ? [tab,p[1]] : p));
     renderTabbar(tab);
 
     if(root==="me" && !p[1])ui.savedQuery="";
@@ -2799,7 +2818,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       else if (p[1] === "difficulty") renderWorldDifficulty();
       else if (p[1] === "buildings") renderBuildingsList();
       else if (p[1] === "vehicles" || p[1] === "vehicle") {
-        if (p[2] === "group" && p[3]) renderVehicleGroup(decodeURIComponent(p[3]));
+        if (p[2] === "group" && p[3]) renderVehicleGroup(p[3]);
         else if (p[2]) renderGuideDetail("vehicles", p[2]);
         else renderVehiclesHub();
       } else if (p[1] === "factions") {
@@ -2811,7 +2830,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         const lesson=Math.min(signals.length,Math.max(1,Math.floor(Number(p[3]))||1)),world=parseHash().query.has('world');
         setScene('orange');
         renderTopbar({back:world?'#/world':'#/world/machines',title:"红石与机械动力",sub:lesson+" / "+signals.length+" · "+signals[lesson-1][0]});
-        document.title=signals[lesson-1][0]+" · 亡者世界";
+        document.title=window.WZText.label(signals[lesson-1][0],signals[lesson-1][1])+" · "+window.WZText.label("亡者世界","DeceasedCraft");
         q("view").innerHTML='<div id="machine-book"></div>';
         handbook.mount(q("machine-book"),null,{...workshopOpts,lesson,signals,view:"signal"});
       } else if (p[1] === "build" && handbook) {
@@ -4931,8 +4950,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     return '<button class="base-link" data-go="'+href+'"><span>'+icon(symbol,21)+'</span><span><b>'+label+'</b><small>'+esc(sub)+'</small></span>'+icon("chevron",17)+'</button>';
   }
   function renderArt(){
-    renderTopbar({back:"#/me",title:"新版贴图"});
-    document.title="新版贴图 · 亡者世界图鉴";
+    renderTopbar({back:"#/me",title:"贴图对比"});
+    document.title="贴图对比 · 亡者世界图鉴";
     q("view").innerHTML='<div id="art-host"></div>';
     window.openTextureLibrary(q("art-host"),true);
   }
@@ -4951,7 +4970,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       baseLink("#/world/machines","gear","实用机器","RS 存储与沉浸工程教程")+
       baseLink("#/me/materials","recipe","合成材料","按材料查看用途和掉落来源")+
       baseLink("#/world/changelog","book","整合包更新","公测版 5.11.23 的 42 项改动")+
-      baseLink("#/me/textures","box","新版贴图","184 张新增 · 95 张更新，可对照原图")+
+      baseLink("#/me/textures","box","贴图对比","5.11.22 · 184 张新增，95 张更新")+
       baseLink("#/settings","settings","图鉴设置","外观、安装与本机数据")+
       '</div></section><details class="base-block base-backup" open><summary>本机档案与备份</summary><p>收藏、自制条目和资料补充保存在当前浏览器。更换设备、站点地址或清理浏览器数据前，请先导出备份。</p>'+
       '<div class="base-backup-actions"><button data-action="export">'+icon("download",17)+'导出备份</button><button data-action="import">'+icon("upload",17)+'导入备份</button><button data-action="about">'+icon("info",17)+'资料来源</button><button data-action="install">'+icon("install",17)+'安装图鉴</button></div></details></div>';
@@ -5009,7 +5028,11 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   }
   function renderAttachment(id){
     const x=window.WZ_GUNSMITH.attachments[id];
-    if(!x){go("#/me/favorites/equipment");return}
+    if(!x){
+      const key='att:'+id;
+      go(GUIDE.blackRoom.some(row=>row[0]==='guns'&&row[2]===key)?'#/blackroom/guns?q='+encodeURIComponent(key):'#/me/favorites/equipment');
+      return;
+    }
     renderTopbar({back:"#/me/favorites/equipment",title:x.name,actions:[favStar("attachments",id,x.name)]});
     document.title=x.name+" · 亡者世界图鉴";
     const fits=Object.values(window.WZ_GUNSMITH.guns).filter(g=>(g.fits||[]).includes(id)&&g.allow.includes(x.type));
@@ -5033,24 +5056,42 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     ["装备与搜刮","为什么有些载具标着旧版？","Beta 的模组清单没有列出 Q.M.P，但包内还保留了部分配方覆盖。旧版车型单独归档。仅有定义或配方也不能保证游戏里能生成对应载具。","modlist.html · MTS 配置","#/world/vehicles","查看载具"],
     ["图鉴与存档","怎样收藏？换设备后怎么恢复？","在列表、详情或配方旁点星标，再到基地收藏按分类查找。再次点亮起的星标可取消。收藏按浏览器和站点地址分别保存，换设备或网址前先在基地导出 JSON 备份，新站导入即可合并。","本地存储","#/me","返回基地"],
     ["图鉴与存档","哪些数据已更新到 5.11.23？","本版重建 1,125 张容器表、119 篇剧情和 11 家商店的交易与对话，更新双持、巨面、套装混搭和部分配方。旧版实测、旧模型和配置对照仍保留各自的来源。","图鉴资料说明","#/world/changelog","查看整合包更新"],
-    ["图鉴与存档","无线电社区在哪里？离线能用吗？","解压后可直接打开 index.html，浏览图鉴、搜索和收藏。安装为离线应用需要 localhost 或 HTTPS，首次打开时请等待缓存完成。在「基地」顶部点「无线电」即可进入社区。完整版可双击「启动图鉴.cmd」开启本机服务。访客可阅读广播、照片和批注，登录仅向管理员开放。","部署说明","#/me/radio","打开无线电"]
+    ["图鉴与存档","无线电社区在哪里？离线能用吗？","点「基地」顶部的「无线电」。离线时可以阅读新闻。社区广播、照片和批注需要连接支持这些功能的服务，具体以页面提示为准。","部署说明","#/me/radio","打开无线电"]
   ];
   FAQ.splice(8,0,FAQ.shift());
+  const faqText=value=>value.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+  const faqIndex=FAQ.map(row=>({row,title:faqText(row[1]),text:row.slice(0,4).map(faqText).join(' ')}));
+  function findFAQ(query,global=false){
+    if(!query.trim())return FAQ;
+    const words=query.trim().split(/\s+/).map(faqText);
+    const titles=[],others=[];
+    for(const {row,title,text} of faqIndex){
+      const enTitle=faqText(window.WZText.lookup(row[1]));
+      if(words.every(w=>title.includes(w)||enTitle.includes(w))||(global&&searchHit(query,row[1])))titles.push(row);
+      else {
+        const english=faqText(window.WZText.lookup(row[0])+' '+window.WZText.lookup(row[2]));
+        if(words.every(w=>text.includes(w)||english.includes(w)))others.push(row);
+      }
+    }
+    return titles.concat(others);
+  }
   function renderFAQ(){
     renderTopbar({back:ui.faqBack||"#/me",title:"整合包常见问题"});
-    document.title="整合包常见问题 · 亡者世界图鉴";
-    q("view").innerHTML='<div class="outpost faq"><section class="base-hero"><div class="base-eyebrow"><i></i> 5.11.23</div><h1>整合包常见问题</h1><div class="base-search">'+icon("search",20)+'<input id="faq-query" type="search" aria-label="搜索常见问题" placeholder="搜索安装、内存、尸潮、感染、改枪…"></div></section><div class="base-tabs" id="faq-tabs"></div><div id="faq-results"></div></div>';
+    document.title=window.WZText.label("整合包常见问题 · 亡者世界图鉴","Modpack FAQ · DeceasedCraft");
+    q("view").innerHTML='<div class="outpost faq"><section class="base-hero"><div class="base-eyebrow"><i></i> 5.11.23</div><h1>整合包常见问题</h1><div class="base-search">'+icon("search",20)+'<input id="faq-query" type="search" aria-label="搜索常见问题" placeholder="搜问题、答案或文件名，如 latest.log"></div></section><div class="base-tabs" id="faq-tabs"></div><div id="faq-results"></div></div>';
     let group="全部";const input=q("faq-query");
     input.value=parseHash().query.get("q")||"";
     const categories=["全部","安装与启动","生存机制","装备与搜刮","图鉴与存档"];
     function show(){
-      const term=input.value.trim().toLowerCase(), rows=FAQ.filter(x=>(x[0]===group||group==="全部")&&x.slice(0,4).join(" ").toLowerCase().includes(term));
+      const rows=findFAQ(input.value).filter(x=>group==="全部"||x[0]===group);
       q("faq-tabs").innerHTML=categories.map(x=>'<button data-faq="'+x+'" aria-pressed="'+(x===group)+'">'+x+'</button>').join("");
       q("faq-results").innerHTML=rows.length?rows.map(([cat,question,answer,src,link,label],i)=>'<details class="faq-row"'+(i===0?' open':'')+'><summary><small>'+cat+'</small><b>'+esc(question)+'</b>'+icon("chevron",18)+'</summary><div><p>'+esc(answer)+'</p><footer><small>'+esc(src)+'</small>'+(link?'<button data-go="'+esc(link)+'">'+esc(label)+icon("chevron",14)+'</button>':'')+'</footer></div></details>').join(""):'<div class="base-empty"><h2>没有找到相关问题</h2><button id="faq-reset">查看全部问题</button></div>';
       if(q("faq-reset"))q("faq-reset").onclick=()=>{group="全部";input.value="";show();input.focus()};
     }
     q("faq-tabs").onclick=e=>{const el=e.target.closest("[data-faq]");if(el){group=el.dataset.faq;show()}};
-    input.oninput=show;show();
+    input.oninput=e=>{if(!e.isComposing)show()};
+    input.oncompositionend=show;show();
+    if(window.WZText.lang!=='zh')window.WZText.ensure()?.then(()=>{if(input.isConnected&&input.value)show()});
   }
 
   // Add sibling controls without nesting a button inside the navigation button.

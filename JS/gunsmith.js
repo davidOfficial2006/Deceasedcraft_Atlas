@@ -544,37 +544,50 @@
     const types = typeOptions();
     const total = guideGuns.length;
     const attCount = Object.keys(GS.attachments || {}).length;
-    const list = guideGuns.filter(function (g) {
-      const gs = gunData(g.id) || {};
-      return state.gunType === "全部" || (gs.type || g.type) === state.gunType;
-    }).filter(function (g) {
-      const q = state.gunQuery.toLowerCase();
-      if (!q) return true;
-      const gs = gunData(g.id) || {};
-      return [g.name, g.id, gs.name, gs.type, (gs.fireModeLabels || []).join(" ")].join(" ").toLowerCase().indexOf(q) >= 0;
-    });
     const view = UIx.q ? UIx.q("view") : document.getElementById("view");
     view.innerHTML =
       '<div class="detail-hero ' + heroClass("guns") + '"' + heroStyle("guns") + '><h1>改枪台</h1>' +
       '<div class="meta"><span class="badge">' + total + ' 把枪</span><span class="badge">' + attCount + ' 个配件</span><span class="badge">前后对比</span></div>' +
       '<div class="hero-desc" style="margin-top:10px">按 TACZ 的 index / data 还原枪械数值与配件槽位。选枪后可以装配瞄具、枪口、枪托、握把、激光和弹匣/弹药，实时查看伤害、射速、弹容、散布、后坐力等变化。</div></div>' +
       '<div class="section"><div class="gs-toolbar">' +
-      '<div class="gs-search"><span>' + icon("search", 18) + '</span><input id="gs-gun-search" type="search" placeholder="搜索枪械名称 / 类型 / 开火模式" value="' + esc(state.gunQuery) + '"></div>' +
+      '<div class="gs-search"><span>' + icon("search", 18) + '</span><input id="gs-gun-search" aria-label="搜索枪械名称 / 类型 / 开火模式" type="search" placeholder="搜索枪械名称 / 类型 / 开火模式" value="' + esc(state.gunQuery) + '"></div>' +
       '<div class="gs-chiprow">' + types.map(function (t) {
         return '<button class="chip ' + (state.gunType === t ? "active" : "") + '" data-gs-action="gun-type" data-type="' + esc(t) + '">' + esc(t) + '</button>';
       }).join("") + '</div></div>' +
       '<div class="gs-gun-grid" id="gs-gun-grid"></div></div>' +
       '<div class="section"><button class="btn ghost block" data-go="#/gear/guntable">枪械数据表（伤害 / RPM / 弹容 / 弹药）</button></div>' +
       '<div class="section"><div class="guide-note">' + icon("info", 18) + '<div>数值来自 TACZ 的枪械/配件文件；不同枪包与整合包版本可能有差异，以游戏内 Z 键面板为准。</div></div></div>';
-    const grid = UIx.q ? UIx.q("gs-gun-grid") : document.getElementById("gs-gun-grid");
-    if (!grid) return;
-    if (!list.length) {
-      grid.innerHTML = '<div class="empty"><div class="em-title">没有找到枪械</div><div class="em-sub">换个关键词或类型试试。</div></div>';
-      return;
+    const grid = document.getElementById("gs-gun-grid");
+    grid.innerHTML=guideGuns.map(gunCard).join("");
+    bindGunFilter(document.getElementById("gs-gun-search"),grid);
+  }
+
+  function bindGunFilter(input,grid){
+    const empty=document.createElement("div");
+    empty.className="empty";
+    empty.setAttribute("role","status");
+    empty.innerHTML=window.WZText.pair("没有匹配的枪械，请更换关键词或类型。","No matching guns. Try another keyword or type.");
+    grid.appendChild(empty);
+    const cards=Array.from(grid.querySelectorAll("[data-gun-id]"),el=>{
+      const id=el.dataset.gunId,g=guideById[id],gs=gunData(id)||{};
+      const fields=[id,g.name,g.en,g.type,gs.name,gs.type,fireText(gs),...(gs.fireModeLabels||[])];
+      const text=fields.flatMap(value=>[value,window.WZText.lookup(value)]).join(" ").toLowerCase();
+      return {el,text,type:gs.type||g.type};
+    });
+    function filter(){
+      state.gunQuery=input.value;
+      const words=input.value.trim().toLowerCase().split(/\s+/);
+      let count=0;
+      for(const {el,text,type} of cards){
+        const visible=(state.gunType==="全部"||state.gunType===type)&&words.every(w=>text.includes(w));
+        el.hidden=!visible;
+        if(visible)count++;
+      }
+      empty.hidden=!!count;
     }
-    const L = window.WZ_LAZY;
-    if (L && L.list) L.list(grid, list, gunCard);
-    else grid.innerHTML = list.map(gunCard).join("");
+    input.oninput=e=>{if(!e.isComposing)filter()};
+    input.oncompositionend=filter;
+    filter();
   }
 
   function slotCard(gun, slot, att) {
@@ -1032,27 +1045,21 @@
   }
 
   function openGunPicker() {
-    const q = state.gunQuery.toLowerCase();
-    const list = guideGuns.filter(function (g) {
-      const gs = gunData(g.id) || {};
-      if (state.gunType !== "全部" && (gs.type || g.type) !== state.gunType) return false;
-      if (!q) return true;
-      return [g.name, g.id, gs.name, gs.type].join(" ").toLowerCase().indexOf(q) >= 0;
-    });
     openModal(
       '<div class="gs-sheet-head"><div><div class="gs-sheet-kicker">改枪台</div><div class="gs-sheet-title">选择枪械</div></div>' +
       '<button class="gs-sheet-close" data-gs-action="close-modal" aria-label="关闭">' + icon("close", 18) + '</button></div>' +
-      '<div class="gs-search small"><span>' + icon("search", 16) + '</span><input id="gs-gun-picker-search" type="search" placeholder="搜索枪械" value="' + esc(state.gunQuery) + '"></div>' +
+      '<div class="gs-search small"><span>' + icon("search", 16) + '</span><input id="gs-gun-picker-search" aria-label="搜索枪械" type="search" placeholder="搜索枪械" value="' + esc(state.gunQuery) + '"></div>' +
       '<div class="gs-chiprow tight">' + typeOptions().map(function (t) {
         return '<button class="chip ' + (state.gunType === t ? "active" : "") + '" data-gs-action="gun-type" data-type="' + esc(t) + '">' + esc(t) + '</button>';
       }).join("") + '</div>' +
-      '<div class="gs-att-list gun-list">' + list.map(function (g) {
+      '<div class="gs-att-list gun-list">' + guideGuns.map(function (g) {
         const gs = gunData(g.id) || {};
         return '<button class="gs-att-row" data-gs-action="switch-gun" data-gun-id="' + esc(g.id) + '">' +
           '<div class="gs-att-thumb">' + gunImg(g, gs, 52) + '</div><div class="gs-att-body"><div class="gs-att-name">' + esc(g.name || gs.name) + '</div>' +
           '<div class="gs-att-mods">' + esc((gs.type || g.type || "枪械") + " · " + (fireText(gs) || "开火模式未知")) + '</div></div><span class="gs-att-add">' + icon("chevron", 16) + '</span></button>';
       }).join("") + '</div>'
     );
+    bindGunFilter(document.getElementById("gs-gun-picker-search"),document.querySelector("#gs-modal .gun-list"));
     state.modal = { type: "guns" };
   }
 
@@ -1203,20 +1210,7 @@
       }
     });
     document.addEventListener("input", function (e) {
-      if (e.target.id === "gs-gun-search") {
-        state.gunQuery = e.target.value;
-        const v = e.target.value;
-        const sel = document.activeElement;
-        renderHub();
-        const inp = document.getElementById("gs-gun-search");
-        if (inp) { inp.focus(); inp.value = v; inp.setSelectionRange(v.length, v.length); }
-      } else if (e.target.id === "gs-gun-picker-search") {
-        state.gunQuery = e.target.value;
-        const v = e.target.value;
-        openGunPicker();
-        const inp = document.getElementById("gs-gun-picker-search");
-        if (inp) { inp.focus(); inp.value = v; inp.setSelectionRange(v.length, v.length); }
-      } else if (e.target.id === "gs-att-search") {
+      if (e.target.id === "gs-att-search") {
         state.attQuery = e.target.value;
         filterAttList(e.target.value);
       }

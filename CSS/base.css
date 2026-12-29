@@ -275,3 +275,8 @@ html{scroll-padding-top:125px}
  .radio-offline{margin:24px auto}
  .radio-offline p{font-size:calc(14px * var(--wz-k,1))}
 }
+
+/* Filtering must also hide the sibling favorite control added after rendering. */
+#gs-gun-grid .save-wrap:has(>.gs-gun-card[hidden]),
+#gs-gun-grid [hidden], #gs-modal .gun-list [hidden] { display:none!important }
+#gs-gun-grid>.save-wrap { content-visibility:auto; contain-intrinsic-block-size:auto 102px }

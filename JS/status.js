@@ -72,8 +72,8 @@
       out.push(row('状态效果','世界 · 5.11.23',base));
     if(hit(query,'小黑屋 关闭效果 不触发 Black Room disabled effects'))
       out.push(row('小黑屋 · 状态效果','5.11.23',room));
-    for(const r of rows)if(hit(query,[r.zh,r.en,r.id,special[r.id]].join(' ')))
-      out.push(row(r.zh,'状态效果 · '+mods[ns(r)],href(r),()=>icon(r)));
+    for(const r of records)if(hit(query,[r.zh,r.en,r.id,special[r.id]].join(' ')))
+      out.push(row(r.zh,(archived(r)?'小黑屋 · ':'状态效果 · ')+mods[ns(r)],href(r),()=>icon(r)));
   }
   function keywords(r,api){
     const terms=[r.zh,r.en,r.id,mods[ns(r)],special[r.id],...types[kind(r)],...(r.info||[]),...(r.gain||[]),...(r.clear||[])];
@@ -83,6 +83,33 @@
       terms.push(key,m?.name,m?.en,...(refs[key]||[]));
     }
     return terms.join(' ').toLowerCase();
+  }
+  // Keep cards only while this page is mounted. Sorting and clearing a filter
+  // can then reuse the same elements, images and translated text.
+  function cardList(grid,render,empty){
+    const cards=new Map();
+    let previous;
+    return found=>{
+      if(previous && previous.length===found.length && found.every(([item],i)=>previous[i][0]===item))return;
+      previous=found;
+      if(!found.length){grid.innerHTML='<p>'+empty+'</p>';return}
+      const missing=found.filter(([item])=>!cards.has(item));
+      if(missing.length){
+        const holder=document.createElement('div');
+        holder.innerHTML=missing.map(([item])=>render(item)).join('');
+        Array.from(holder.children).forEach((card,i)=>cards.set(missing[i][0],card));
+      }
+      grid.replaceChildren(...found.map(([item])=>cards.get(item)));
+    };
+  }
+  function bindQuery(input,state,update){
+    const apply=()=>{
+      if(state.text===input.value)return;
+      state.text=input.value;
+      update();
+    };
+    input.oninput=e=>{if(!e.isComposing)apply()};
+    input.oncompositionend=apply;
   }
   function catalog(el,api,inRoom=false){
     const state=inRoom?roomFilters:normalFilters;
@@ -123,6 +150,9 @@
       '<div class="fx-line fx-count"><span role="status"></span><button type="button">'+pair('重置筛选','Reset filters')+'</button></div>'+
       '<div class="fx-grid"></div></section>';
     const root=el.querySelector('.fx'),input=root.querySelector('input'),select=root.querySelector('select'),grid=root.querySelector('.fx-grid');
+    const update=cardList(grid,r=>'<a class="fx-card '+tone(r)+'" href="'+href(r)+'"><div class="fx-line">'+icon(r)+
+        '<strong>'+name(r)+'</strong></div>'+preview(r)+'<footer>'+badge(r)+'<span>'+esc(ns(r)==='legendarysurvivaloverhaul'?'LSO':mods[ns(r)])+'</span>'+'<i>›</i></footer></a>',
+      pair('没有匹配项。试试重置筛选或搜索物品 ID。','No matches. Reset filters or try an item ID.'));
     input.value=state.text;
     select.value=state.mod;
     function paint(){
@@ -130,11 +160,9 @@
       const found=index.filter(([r,text])=>(!state.mod||state.mod===ns(r))&&match(r)&&words.every(w=>text.includes(w)));
       for(const b of root.querySelectorAll('[data-fx]'))b.setAttribute('aria-pressed',String(b.dataset.fx===state.tab));
       root.querySelector('[role=status]').innerHTML=found.length+' / '+entries.length;
-      grid.innerHTML=found.map(([r])=>'<a class="fx-card '+tone(r)+'" href="'+href(r)+'"><div class="fx-line">'+icon(r)+
-        '<strong>'+name(r)+'</strong></div>'+preview(r)+'<footer>'+badge(r)+'<span>'+esc(ns(r)==='legendarysurvivaloverhaul'?'LSO':mods[ns(r)])+'</span>'+'<i>›</i></footer></a>').join('')||
-        '<p>'+pair('没有匹配项。试试重置筛选或搜索物品 ID。','No matches. Reset filters or try an item ID.')+'</p>';
+      update(found);
     }
-    input.oninput=()=>{state.text=input.value;paint()};
+    bindQuery(input,state,paint);
     select.onchange=()=>{state.mod=select.value;paint()};
     for(const b of root.querySelectorAll('[data-fx]'))b.onclick=()=>{state.tab=b.dataset.fx;paint()};
     root.querySelector('.fx-count button').onclick=()=>{state.text=input.value=state.mod=select.value='';state.tab='all';paint();input.focus()};
@@ -350,8 +378,7 @@
       sectionLinks(counterexamples[s.id]||[],'食用风险','Risks')+
       '<footer class="fx-note">5.11.23 · '+pair('物品提示与整合包配置','Item tooltips and pack settings')+'</footer></article>';
   }
-  function foodCard(s,api){
-    const {sell,rewards}=supplySources(s.id,api);
+  function foodCard(s,api,{sell,rewards}){
     const partners=[...new Set([...sell,...rewards].map(o=>o.n))];
     const stats=stat(s,api);
     const chips=connections(s).slice(0,4).map(r=>{
@@ -369,7 +396,7 @@
     const st=foodsState;
     const tabs={all:['全部','All'],...folders,sell:['NPC 购买','Buy from NPCs'],rewards:['委托奖励','Rewards'],cure:['治疗与解毒','Remedies'],fx:['有效果','Effects']};
     const offers=new Map(goods.map(s=>[s.id,supplySources(s.id,api)]));
-    const list=goods.map(s=>[s,[...Object.values(offers.get(s.id)).flat().flatMap(({n,q})=>[n.name,n.en,n.spot,...(q?.title||[])]),s.id,s.zh,s.en,...Object.keys(s.diet||{}),...connections(s).flatMap(r=>[r.zh,r.en,r.id]),
+    const list=goods.map(s=>[s,[...Object.values(offers.get(s.id)).flat().flatMap(({n,q})=>[n.name,n.en,n.spot,...(q?.title||[])]),s.id,s.zh,s.en,...Object.keys(s.diet||{}).flatMap(k=>[k,nutrients[k]?.[0]]),...connections(s).flatMap(r=>[r.zh,r.en,r.id]),
       s.id.startsWith('hazardous:')?'辐射 防辐射 radiation':'',s.water?'补水 饮水 hydration':''].join(' ').toLowerCase()]);
     el.innerHTML='<section class="fx"><div class="fx-tools"><div class="fx-line"><input type="search" aria-label="物品、效果或 ID" placeholder="物品、效果或 ID">'+
       '<select aria-label="营养筛选"><option value="">全部营养</option>'+Object.entries(nutrients).map(([n])=>'<option value="'+n+'">'+n+'</option>').join('')+'<option value="water">补水</option></select></div>'+
@@ -381,6 +408,7 @@
       para('水滴表示补水量。满条分别为 20 点补水、15% 营养或 20% 辐射抗性。','Drops indicate hydration. Full bars represent 20 hydration, 15% per nutrient or 20% radiation resistance.')+
       '</details><div class="fx-grid"></div></section>';
     const root=el.querySelector('.fx'),input=root.querySelector('input'),select=root.querySelector('select');
+    const update=cardList(root.querySelector('.fx-grid'),s=>foodCard(s,api,offers.get(s.id)),pair('没有匹配项。','No matches.'));
     input.value=st.text;
     select.value=st.diet;
     function draw(){
@@ -391,9 +419,9 @@
       if(st.diet)found.sort(([a],[b])=>value(b)-value(a));
       for(const b of root.querySelectorAll('[data-fx]'))b.setAttribute('aria-pressed',String(b.dataset.fx===st.tab));
       root.querySelector('[role=status]').textContent=found.length+' / '+goods.length;
-      root.querySelector('.fx-grid').innerHTML=found.map(([s])=>foodCard(s,api)).join('')||'<p>'+pair('没有匹配项。','No matches.')+'</p>';
+      update(found);
     }
-    input.oninput=()=>{st.text=input.value;draw()};
+    bindQuery(input,st,draw);
     select.onchange=()=>{st.diet=select.value;draw()};
     for(const b of root.querySelectorAll('[data-fx]'))b.onclick=()=>{st.tab=b.dataset.fx;if(st.tab==='med')st.diet=select.value='';draw()};
     root.querySelector('.fx-count button').onclick=()=>{st.text=input.value=st.diet=select.value='';st.tab='all';draw();input.focus()};

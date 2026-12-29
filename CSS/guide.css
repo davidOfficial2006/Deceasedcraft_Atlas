@@ -771,3 +771,12 @@ body wz-lab .lab-audition button{min-height:40px;min-width:55px;padding:4px 10px
 body wz-lab .lab-audition button[aria-pressed=true]{background:var(--tone,#88eacd);color:#08131c}
 body wz-lab .lab-audition output{display:block;font-size:calc(16px * var(--wz-k,1));overflow-wrap:anywhere;color:#d6e7f0;background:#101a24;padding:6px 10px}
 body wz-lab .lab-audition[hidden]{display:none}
+@media(max-width:600px){
+  html[data-lang]:not([data-lang="zh"]) #view:is(.library-armor,.library-ammo) .kit-card .kit-facts{
+    grid-template-columns:repeat(2,minmax(0,1fr));row-gap:6px;
+  }
+  html[data-lang]:not([data-lang="zh"]) #view:is(.library-armor,.library-ammo) .kit-card .kit-facts>span:last-child{
+    grid-column:1/-1;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;
+  }
+  html[data-lang]:not([data-lang="zh"]) #view:is(.library-armor,.library-ammo) .kit-card .kit-facts>span:last-child::before{display:none}
+}
