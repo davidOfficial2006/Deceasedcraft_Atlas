@@ -52,7 +52,7 @@ function cityCourse(T,world,bank){
  const {textures,layers,models,shapes}=bank;
  const cols=Math.ceil(Math.sqrt(textures.length)),cell=20;
  const atlas=document.createElement("canvas");atlas.width=atlas.height=cols*cell;
- const c=atlas.getContext("2d");c.imageSmoothingEnabled=false;
+ const c=atlas.getContext("2d",{willReadFrequently:true});c.imageSmoothingEnabled=false;
  const texture=new T.CanvasTexture(atlas);texture.colorSpace=T.SRGBColorSpace;
  texture.magFilter=T.NearestFilter;texture.minFilter=T.NearestMipmapLinearFilter;
  const material=new T.MeshBasicMaterial({map:texture,vertexColors:true,alphaTest:.075,side:T.DoubleSide});
@@ -74,13 +74,20 @@ function cityCourse(T,world,bank){
   texture.needsUpdate=true;
  })();
  const decode=(s,Type)=>{
+  if(Uint8Array.fromBase64)return new Type(Uint8Array.fromBase64(s).buffer);
   const bytes=atob(s),u8=new Uint8Array(bytes.length);
   for(let i=0;i<bytes.length;i++)u8[i]=bytes.charCodeAt(i);
   return new Type(u8.buffer)
  };
  const points=decode(shapes[0],Int16Array),refs=decode(shapes[1],Uint16Array),offsets=decode(shapes[2],Uint16Array);
  const fs=[.75,.92,1.13,.52,1,.68],tint=[[1,1,.98],[.73,.98,1.12],[1.45,1.11,.96],[.32,.74,.28],[2.46,1.48,.77]];
- const forms=models.map(([name,w,h,source])=>{
+ // Material and transforms are available immediately. Populate the shared
+ // geometry in short jobs while the atlas decodes; stop when the player leaves.
+ const forms=models.map(()=>new T.BufferGeometry());
+ async function buildDistrict(){
+ let slice=performance.now();
+ for(const [idx,[name,w,h,source]] of models.entries()){
+  if(!alive)return;
   const cells=decode(source,Uint32Array);
   let faces=0;
   for(const c of cells){const j=c>>>16;faces+=offsets[j+1]-offsets[j]}
@@ -108,12 +115,18 @@ function cityCourse(T,world,bank){
     const o=n*6;index[o]=v;index[o+1]=v+1;index[o+2]=v+2;index[o+3]=v;index[o+4]=v+2;index[o+5]=v+3;n++
    }
   }
-  const geo=new T.BufferGeometry();
+  const geo=forms[idx];
   geo.setAttribute('position',new T.BufferAttribute(xyz,3));
   geo.setAttribute('uv',new T.BufferAttribute(uv,2,true));
   geo.setAttribute('color',new T.BufferAttribute(rgb,3,true));geo.setIndex(new T.BufferAttribute(index,1));geo.computeBoundingSphere();
-  return geo
- });
+  if(performance.now()-slice>8){
+   if(window.scheduler?.yield)await window.scheduler.yield();
+   else await new Promise(resolve=>setTimeout(resolve,0));
+   slice=performance.now()
+  }
+ }
+ }
+ const geometryReady=buildDistrict();
  material.color.setScalar(255/104);
  const sector=new T.Group();world.add(sector);
  function place(k,x,z,base,turn,scale=1){
@@ -146,7 +159,7 @@ function cityCourse(T,world,bank){
  const back=new T.MeshBasicMaterial({color:0x34434b});
  const ground=new T.Mesh(new T.BoxGeometry(158,1,158),back);ground.position.y=base-.5;sector.add(ground);
  function arrange(i){sector.rotation.y=([0,1,2,3,0,2,3,1,0,3,2,1][i]*Math.PI/2);sector.position.y=[2,-.7,-1,1,0,.8,.2,1,-.71,.32,1,2][i]}
- return {ready,arrange,dispose(){alive=false;texture.dispose();material.dispose();back.dispose();horizon.material.dispose();atlas.width=atlas.height=1}}
+ return {ready:Promise.all([ready,geometryReady]),arrange,dispose(){alive=false;texture.dispose();material.dispose();back.dispose();horizon.material.dispose();atlas.width=atlas.height=1}}
 }
 
 // Time is normalized for each teaching sequence. Cue changes share a clock with the poses.
@@ -540,7 +553,7 @@ function rooftop(canvas){
   const piece=new T.Mesh(cube,mats[m]);piece.position.set(0,y,0);piece.scale.set(a,b,c);pulley.add(piece)
  }
  scene.add(pulley);
- const dollies=pack.paths.map(raw=>new Int16Array(Uint8Array.from(atob(raw),c=>c.charCodeAt(0)).buffer));
+ const dollies=pack.paths.map(raw=>new Int16Array((Uint8Array.fromBase64?Uint8Array.fromBase64(raw):Uint8Array.from(atob(raw),c=>c.charCodeAt(0))).buffer));
  function steady(i,t,p){
   const knots=dollies[i],s=t*360,j=Math.min(359,Math.floor(s)),u=s-j;
   function at(c){
@@ -581,9 +594,12 @@ function rooftop(canvas){
  }
  function dispose(){
   district.dispose();eyes.dispose();clear();scene.traverse(o=>{if(o.isInstancedMesh)o.dispose();o.geometry?.dispose()});
-  Object.values(mats).forEach(m=>{m.map.dispose();m.dispose()});sky.material.dispose();sun.shadow.dispose();renderer.dispose();renderer.forceContextLoss()
+  Object.values(mats).forEach(m=>{m.map.dispose();m.dispose()});sky.material.dispose();sun.shadow.dispose();renderer.dispose();renderer.forceContextLoss();canvas.width=canvas.height=1
  }
- return {ready:Promise.all(loading),build,draw,resize,dispose,budget}
+ function prepare(){
+  if(renderer.extensions.has('KHR_parallel_shader_compile'))renderer.compile(scene,camera)
+ }
+ return {ready:Promise.all(loading),build,prepare,draw,resize,dispose,budget}
 }
 
 // Fixed-size skin geometry. Support height is computed from transformed box corners.
@@ -1135,10 +1151,14 @@ class Training extends HTMLElement{
    world?.dispose();world=null
   };
   function fail(err){get('status').textContent='3D 场景加载失败，请启用浏览器硬件加速。仍可点选步骤查看键位。';console.warn(err)}
-  try{
-   world=rooftop(q('canvas'));
-   world.ready.then(()=>{if(alive){get('status').hidden=true;resize();ready=true;wake()}},fail)
-  }catch(e){fail(e);ready=true}
+  const startScene=()=>{
+   if(!alive||!this.isConnected)return;
+   try{
+    world=rooftop(q('canvas'));
+    world.build(i);world.prepare();
+    world.ready.then(()=>{if(alive){get('status').hidden=true;resize();ready=true;wake()}},err=>{if(alive)fail(err)})
+   }catch(e){fail(e);ready=true}
+  };
   this.lessonState=()=>({index:i,time:t,playing,rate,view:first,angle,review});
   const old=this.savedLesson;
   if(old&&Number.isInteger(old.index)&&lessons[old.index]&&Number.isFinite(old.time)){
@@ -1151,7 +1171,9 @@ class Training extends HTMLElement{
    choose(wallJump,false);perspective(true);setRate(.25);
    if(start)slowJump();else jump(target)
   }else if(lessons[Number(this.dataset.lesson)])choose(+this.dataset.lesson,playing);
-  else choose(0,playing)
+  else choose(0,playing);
+  if(window.WZModules?.beginScene)window.WZModules.beginScene(this,startScene);
+  else startScene()
  }
  disconnectedCallback(){this.release?.();this.release=this.lessonState=null}
 }

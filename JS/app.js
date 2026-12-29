@@ -1343,7 +1343,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     const skin=+params.get('skin');
     renderTopbar({back:dest,title:fleet.archived?.includes(model)?'小黑屋 · 旧版载具':'载具车库',actions:['<button type="button" class="icon-btn" id="garage-book" data-go="'+modelList+'">选车</button>']});
     const leave=q("topbar").querySelector(".back-btn");leave.id="garage-back";leave.title=back;
-    q("view").innerHTML='<section id="garage-frame"><div class="garage-loading">正在载入模型…</div></section>';
+    q("view").innerHTML='<section id="garage-frame"><div class="garage-loading" role="status">'+
+      modelPicture(model,model.skins[skin]?skin:0,144)+'<div>'+esc(model.title)+'</div>正在载入模型…</div></section>';
     document.title=model.title+' · 载具车库';
     const frame=document.createElement('iframe');
     frame.title='载具查看与组装';
@@ -1353,11 +1354,14 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       document.addEventListener('DOMContentLoaded',()=>{if(area.isConnected)renderGarage(id,params)},{once:true});
       return;
     }
-    if(window.WZPack){WZPack.garage(q('garage-frame'),frame);return}
-    const packed=q('wz-studio');
-    if(packed)frame.srcdoc=JSON.parse(packed.textContent);
-    else frame.src='./载具模型库.html';
-    q('garage-frame').append(frame);
+    const area=q('garage-frame');
+    window.WZModules.beginScene(area,()=>{
+      if(window.WZPack){WZPack.garage(area,frame);return}
+      const packed=q('wz-studio');
+      if(packed)frame.srcdoc=JSON.parse(packed.textContent);
+      else frame.src='./载具模型库.html';
+      area.append(frame);
+    });
   }
   window.addEventListener('message',event=>{
     const iframe=document.querySelector('#garage-frame iframe');

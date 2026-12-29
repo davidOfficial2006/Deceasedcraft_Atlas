@@ -183,6 +183,8 @@ function asset(path){
  return document.getElementById(path.split('/').pop())?.textContent||path
 }
 const pending=new Map(),resident=new Map(),soundWait=new Map();
+const cleanups=[];
+let retired=false;
 let residentSize=0;
 function bytesFrom64(s){
  if(Uint8Array.fromBase64)return Uint8Array.fromBase64(s);
@@ -196,7 +198,7 @@ function insertFile(waiting,k,url){
  const promise=new Promise((yes,no)=>{resolve=yes;reject=no});
  const tag=document.createElement('script');
  tag.src=url;
- waiting.set(k,{promise,resolve,reject});
+ waiting.set(k,{promise,resolve,reject,tag});
  tag.onerror=tag.onload=()=>{
   tag.remove();
   if(waiting.delete(k))reject(new Error('无法加载载具资源 '+k))
@@ -205,6 +207,7 @@ function insertFile(waiting,k,url){
  return promise
 }
 window.wzChunk=(i,values)=>{
+ if(retired)return;
  const size=values.reduce((n,s)=>n+s.length,0);
  residentSize+=size;
  resident.set(i,{size,values});
@@ -303,6 +306,15 @@ function staticLibrary(){
  filter()
 }
 if(gl&&window.WZReadGzip){
+// Fetch the selected body and paint while the renderer prepares the garage.
+// getData shares these pending requests and retries failed speculative loads.
+if(!archive){
+ const skin=cars[startCar].skins[startSkin];
+ for(const ref of [geom[skin[1]],tex[skin[2]]]){
+  if(!ref||storeDoc.getElementById('wz-p'+ref[0]))continue;
+  insertFile(pending,ref[0],'../Models/garage/'+chunks[ref[0]]).catch(()=>{})
+ }
+}
 const $=id=>document.getElementById(id),T=THREE,V=$('viewer'),S=new T.Scene(),C=new T.PerspectiveCamera(36,1,.01,1500),R=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:false,canvas:renderCanvas,context:gl})
 V.prepend(R.domElement);R.setPixelRatio(Math.min(innerWidth<850?1.5:2,Math.max(1,devicePixelRatio)));R.outputEncoding=T.sRGBEncoding
 const O=new T.OrbitControls(C,R.domElement);O.enableDamping=false;O.autoRotateSpeed=2
@@ -945,7 +957,11 @@ function grit(a,w,h,n){
  const im=a.getImageData(0,0,w,h),d=im.data;
  let value=seed;
  for(let i=0;i<d.length;i+=4){
-  value=value*16807%2147483647;
+  // Exact Park–Miller step. Fold the upper bits at 2^31-1 without a
+  // floating-point remainder per texel. Keep the authored grain and seed.
+  const high=Math.imul(value>>>16,16807);
+  value=((high&32767)<<16)+Math.imul(value&65535,16807)+(high>>>15);
+  if(value>=2147483647)value-=2147483647;
   const v=(value/2147483647-.5)*n;
   d[i]+=v;d[i+1]+=v;d[i+2]+=v
  }
@@ -1334,6 +1350,11 @@ const cinema=(()=>{
   }`})
   screen.add(new T.Mesh(new T.PlaneGeometry(2,2),finish))
  }
+ cleanups.push(()=>{
+  buffer?.dispose();
+  for(const mesh of screen.children){mesh.geometry.dispose();mesh.material.dispose()}
+  screen.clear()
+ });
  const size=new T.Vector2()
  return function(){
   if(!available||!inBay||!root||!mode.visible||smallScreen){R.render(S,C);return}
@@ -3023,7 +3044,7 @@ powerDialog.addEventListener('click',e=>{
  // Never discard a fractional display interval to implement a frame cap.
  const fullRatio=R.getPixelRatio(),fullMap=bliss.sun.shadow.mapSize.x;
  let frameAverage=0,carry=0,busyFrames=0,settle=0;
- window.WZPrefs.track(V,()=>{travelQuality(!!road?.driving);dirty=reflectDirty=true});
+ cleanups.push(window.WZPrefs.track(V,()=>{travelQuality(!!road?.driving);dirty=reflectDirty=true}));
  function travelQuality(active){
   const handheld=matchMedia('(max-width:780px), (pointer:coarse)').matches;
   const map=window.WZPrefs.shadow(active?(handheld?768:1024):fullMap);
@@ -3229,7 +3250,7 @@ powerDialog.addEventListener('click',e=>{
   const compact=new ResizeObserver(entries=>{
    V.style.setProperty('--demo-width',entries[0].contentRect.width+'px')
   });
-  compact.observe(V);
+  compact.observe(V);cleanups.push(()=>compact.disconnect());
   const [pauseButton,slowButton]=bar.children;
   // Speed, gear and key timing all come from the live gearbox.
   const strip=document.createElement('div');strip.id='lessonGears';hud.insertBefore(strip,board);
@@ -3923,12 +3944,12 @@ function size(){let w=Math.max(1,V.clientWidth),h=Math.max(1,V.clientHeight);con
   C.position.sub(O.target).multiplyScalar(ratio).add(O.target);O.update();setBay();dirty=true
  }}
 const resizeViewport=new ResizeObserver(()=>{if(!retired&&V.clientWidth&&V.clientHeight)size()});
-let retired=false,frameId=0;
+let frameId=0;
 resizeViewport.observe(V);size()
 O.addEventListener('change',()=>dirty=true)
 function loop(now){
  if(retired)return;frameId=requestAnimationFrame(loop);
- if(document.hidden||document.querySelector('#carBook[open]'))return;
+ if(!root||document.hidden||document.querySelector('#carBook[open]'))return;
  if(mountGuide?.animate(now)!==false)road.step(now);/*synchronized travel*/
  if(auto)O.update();
  if(dirty){draw();dirty=false}
@@ -4125,6 +4146,7 @@ function compose(rows,v){
 }
 
 async function load(i,s=0,preserve=false){
+ if(retired)return -1;
  if(mark)mark.visible=false
  let stay=preserve&&lastCar===i;mountGuide?.replaceVehicle(i,stay);/*macro-objects*/
  if(lastCar!==i){picker='';$('mountList').scrollTop=0;historyStack=[];$('saved').textContent='更改自动保存 · 冲突位自动拆下';$('used').checked=false}
@@ -4139,7 +4161,9 @@ async function load(i,s=0,preserve=false){
 async function mesh(m,t){
   const geometry=cache[m]??=(async()=>{
    const file=await getData(geom[m]);
+   if(no!==seq)throw new DOMException('Superseded model','AbortError');
    const f=new Float32Array(await (await window.WZReadGzip(file)).arrayBuffer());
+   if(no!==seq)throw new DOMException('Superseded model','AbortError');
    const count=f.length/5,p=new Float32Array(count*3),uv=new Float32Array(count*2);
    for(let i=0,k=0,j=0;i<f.length;i+=5){
     p[k++]=f[i];p[k++]=f[i+1];p[k++]=f[i+2];uv[j++]=f[i+3];uv[j++]=f[i+4]
@@ -4151,9 +4175,12 @@ async function mesh(m,t){
    return g
   })();
   const material=mats[t]??=(async()=>{
-   const url=URL.createObjectURL(await getData(tex[t]));
+   const image=await getData(tex[t]);
+   if(no!==seq)throw new DOMException('Superseded texture','AbortError');
+   const url=URL.createObjectURL(image);
    try{
     const map=await new T.TextureLoader().loadAsync(url);
+    if(no!==seq){map.dispose();throw new DOMException('Superseded texture','AbortError')}
     map.encoding=T.sRGBEncoding;map.magFilter=T.NearestFilter;map.wrapS=map.wrapT=T.RepeatWrapping;
     map.minFilter=T.NearestMipmapLinearFilter;map.anisotropy=1;
     return new T.MeshLambertMaterial({map,side:T.DoubleSide,alphaTest:.36})
@@ -4174,7 +4201,14 @@ async function mesh(m,t){
  let main=await mesh(v[1],v[2]);road.align(main,c.id,v[1]);model.add(main);if(no!==seq){clear(model);return}for(let row of rows)anchors[row.key]={parent:model,p:row.s.p}
  let flags=(layers[v[1]]||[]).filter(([n])=>Boolean(attached&&rows.find(a=>a.s.i===Math.abs(n))?.id)===(n>0))
  await Promise.all(flags.map(async ([n,m])=>{let obj=await mesh(m,v[2]);model.add(obj)}))
+ if(no!==seq){clear(model);return}
  await Promise.all([...c.parts,...mounted].map(p=>add(p,extras)));if(no!==seq){clear(model);return}
+ // Build the initial floor separately so navigation can cancel the GPU upload.
+ if(!root){
+  chooseFloor(c.group==='船只'?sea:c.group.endsWith('飞机')?air:bay);
+  await new Promise(done=>setTimeout(done,0));
+  if(no!==seq){clear(model);return -1}
+ }
  clear(root);clear(ring);root=model;focusPoints=anchors;group=extras;extras.visible=attached
  let box;if(c.group==="船只"){box=new T.Box3();model.updateMatrixWorld(true);model.traverse(x=>{if(x.isMesh&&!x.isInstancedMesh)box.union(x.geometry.boundingBox.clone().applyMatrix4(x.matrixWorld))})}else box=parkedBounds(model)
  let center=box.getCenter(new T.Vector3());root.position.copy(center).multiplyScalar(-1);S.add(root)
@@ -4642,7 +4676,8 @@ var mountGuide=(()=>{
  list.addEventListener('pointerover',e=>{if(!active||picker)return;let k=e.target.closest('.pCard')?.querySelector('.pPick')?.dataset.key;if(k)highlight(k)});
  list.addEventListener('pointerleave',()=>highlight(''));
  O.addEventListener('end',()=>{if(active){layout=true;for(const q of items)q.lastA=null;dirty=true}});
- new ResizeObserver(()=>{if(active){if(homeTarget)reframe=true;scale();selected='';dirty=true;changed()}}).observe(V);
+ const sizing=new ResizeObserver(()=>{if(active){if(homeTarget)reframe=true;scale();selected='';dirty=true;changed()}});
+ sizing.observe(V);cleanups.push(()=>sizing.disconnect());
  window.addEventListener('garage-rendered',()=>{if(active){changed();layer.classList.remove('pending')}});
  return {draw,changed,animate,inspect,resized,replaceVehicle}
 })();
@@ -4653,11 +4688,27 @@ window.wzRetire=()=>{
  if(retired)return;
  retired=true;seq++;
  cancelAnimationFrame(frameId);resizeViewport.disconnect();iconQueue?.disconnect();resident.clear();
- road.exit();road.releaseSound?.();O.dispose();
- rt.dispose();R.renderLists.dispose();R.dispose();R.forceContextLoss();
- renderCanvas.width=renderCanvas.height=1
+ try{
+  for(const jobs of [pending,soundWait]){
+   for(const {tag,reject} of jobs.values()){
+    tag.onload=tag.onerror=null;tag.remove();reject(new DOMException('Garage closed','AbortError'))
+   }
+   jobs.clear()
+  }
+  residentSize=0;
+  road.exit();road.releaseSound?.();O.dispose();
+  for(const close of cleanups.splice(0))close?.();
+  for(const floor of floorMaps.values())floor.release();
+  floorMaps.clear();bliss.dispose();rt.dispose();
+  S.clear();root=ring=group=null;points=[];focusPoints={};
+ }finally{
+  R.renderLists.dispose();R.dispose();R.forceContextLoss();
+  renderCanvas.width=renderCanvas.height=1
+ }
 };
 window.addEventListener('pagehide',e=>{if(!e.persisted)window.wzRetire()});
+// Show the selected vehicle immediately while the original geometry decodes.
+$('fallback').src=asset(thumbs[startCar]);$('fallback').hidden=false;
 depot.start();filter(true)
 
 }else staticLibrary()

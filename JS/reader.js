@@ -70,6 +70,26 @@
    }
    return requireData(['craft','cars'])
  }
+ // Only postpone scene setup during a burst of navigation. Ordinary visits
+ // start immediately. A single timer belongs to the current route.
+ let lastChange=-Infinity,settleAt=0,sceneTimer=0;
+ window.addEventListener('hashchange',event=>{
+  const now=performance.now();
+  // A busy 3D frame can delay delivery of the next navigation event.
+  const leavingScene=/#\/world\/(garage|parkour|build|tech)(?:[/?]|$)/.test(event.oldURL);
+  settleAt=now-lastChange<(leavingScene?500:185)?now+125:0;
+  lastChange=now;
+  clearTimeout(sceneTimer)
+ });
+ function beginScene(host,open){
+  const delay=settleAt-performance.now();
+  if(delay<=0){open();return}
+  const hash=location.hash;
+  clearTimeout(sceneTimer);
+  sceneTimer=setTimeout(()=>{
+   if(host.isConnected&&hash===location.hash)open()
+  },delay)
+ }
  let pendingHash='',serial=0;
  function after(hash,render,favorites){
     if(pendingHash===hash)return true;
@@ -269,13 +289,17 @@
  const {rows,links,thumbs}=window.WZBookIndex,index=new Set(rows.map(e=>e.id));
  let active=null,releaseId,opening;
  const shell={rows,get stationPanels(){return window.WZOperators?.station?.index},has:id=>index.has(id),fort:id=>links[id],thumb:id=>thumbs[id],
-  mount:(...args)=>mount('mount',args),device:(...args)=>mount('device',args)};
+  mount:(...args)=>beginScene(args[0],()=>mount('mount',args)),
+  device:(...args)=>beginScene(args[0],()=>mount('device',args))};
  window.WorkshopBook=shell;
  function retire(){
   clearTimeout(releaseId);
   releaseId=setTimeout(()=>{
    if(active?.isConnected)return;
    const book=window.WorkshopBook;
+   if(window.WZCreateWorkshop){
+    delete window.WZCreateWorkshop;loads.delete('machine-book')
+   }
    if(book!==shell){
     book.release();window.WorkshopBook=shell;
     if(!window.WZOpenWorkshop)loads.delete('machine-book')
@@ -306,8 +330,15 @@
     return
    }
    if(window.WorkshopBook===shell){
-    await Promise.all([load('engine'),load('operators')]);if(!host.isConnected||host!==active){if(!active?.isConnected)retire();return}
-    await load('machine-book');
+    // The local book registers a factory. Defer its data and 3D initialization
+    // until the renderer and operators are both available and the host is current.
+    await Promise.all([load('engine'),load('operators'),load('machine-book')]);
+    if(!host.isConnected||host!==active){if(!active?.isConnected)retire();return}
+    if(window.WZCreateWorkshop&&window.WorkshopBook===shell){
+     const create=window.WZCreateWorkshop;
+     delete window.WZCreateWorkshop;
+     create()
+    }
     if(window.WZOpenWorkshop&&window.WorkshopBook===shell&&active?.isConnected){
      opening??=window.WZOpenWorkshop().finally(()=>{opening=null});
      await opening
@@ -320,7 +351,9 @@
   finally{host.removeAttribute('aria-busy')}
  }
  function leave(){
+  clearTimeout(sceneTimer);
   if(active){
+   active.stopBook?.();delete active.stopBook;delete active.bookPosition;
    active=null;
    window.WZSignal?.release?.();
    window.WorkshopBook.release?.();
@@ -345,7 +378,7 @@
    window.addEventListener(type,hold,{passive:true,capture:true,signal:events.signal})
   }
   function busy(){
-   if(active?.isConnected||document.querySelector('#garage-frame,button.film-cover:disabled'))return true;
+   if(active?.isConnected||document.querySelector('#garage-frame,wz-parkour,button.film-cover:disabled'))return true;
    if(document.querySelector('wz-news-cut video'))return true;
    const film=document.querySelector(selectors);
    return film&&(film.dataset.ready!=='true'||film.shadowRoot?.querySelector('.playing'))
@@ -383,5 +416,5 @@
   }finally{events.abort()}
  }
  window.addEventListener('load',warmDetails,{once:true});
- window.WZModules={observe,leave,load,requireData,after};
+ window.WZModules={observe,leave,load,requireData,after,beginScene};
 })();

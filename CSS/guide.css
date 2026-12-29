@@ -734,7 +734,7 @@ body.garage-active :is(#tabbar,#topbar){display:none!important}
 .garage-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:#192320;padding:env(safe-area-inset-top) 12px 0;border-bottom:1px solid #ffffff1c;font-size:calc(16px * var(--wz-k,1))}
 #garage-frame button{display:flex;gap:2px;align-items:center;min-height:42px;font-size:calc(15px * var(--wz-k,1));color:#c6e3d4}
 #garage-frame #garage-book{justify-self:end;color:#bff576}
-.garage-loading{position:absolute;inset:45% 0 auto;text-align:center;color:#cee0d4;font-size:calc(16px * var(--wz-k,1))}
+.garage-loading{position:absolute;inset:50% 0 auto;transform:translateY(-50%);text-align:center;color:#cee0d4;font-size:calc(16px * var(--wz-k,1))}
 @media(max-width:680px){
  .garage-main{gap:12px}.garage-banner{border-radius:13px;min-height:163px}.garage-banner img{width:89%;right:-15%;object-fit:cover}.garage-banner:after{background:linear-gradient(90deg,#102827 14%,#102827f0 27%,#10282775 51%,transparent 74%)}
  .garage-main .garage-open{padding:10px 12px;font-size:calc(14px * var(--wz-k,1))}.garage-main .garage-banner p{margin:6px 0 18px;font-size:calc(13px * var(--wz-k,1));text-shadow:0 1px 4px #000}
@@ -780,3 +780,5 @@ body wz-lab .lab-audition[hidden]{display:none}
   }
   html[data-lang]:not([data-lang="zh"]) #view:is(.library-armor,.library-ammo) .kit-card .kit-facts>span:last-child::before{display:none}
 }
+
+.garage-loading>img,.garage-loading>.car-variant{display:block;margin:0 auto 12px;width:144px;height:144px;object-fit:contain}

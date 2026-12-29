@@ -24,7 +24,7 @@
    ink.setAttribute('aria-hidden','true');ink.dataset.fanCredit='';ink.setAttribute('translate','no');
    ink.style.cssText='all:initial;position:absolute!important;inset:auto!important;overflow:visible!important;pointer-events:none!important;user-select:none!important;white-space:pre!important;z-index:4!important;text-shadow:0 1px 1px #081017,1px 0 1px #09172091,-1px 0 1px #09172066!important;opacity:.52!important;letter-spacing:0!important;font-weight:400!important;border:0!important;background:transparent!important;box-shadow:none!important';
    ink.style.setProperty('font-family','"Fusion Pixel","FusionPixel","Minecraft","Microsoft YaHei",monospace','important');
-   slots.set(p,ink);p.appendChild(ink)
+   slots.set(p,ink);credits.add(ink);p.appendChild(ink)
   }
   const label=caption();
   if(ink.textContent!==label)ink.textContent=label;
@@ -67,6 +67,18 @@
   const [a,b]=spot;
   ink.style.setProperty('left',Math.round(x+a)+'px','important');ink.style.setProperty('top',Math.round(y+b)+'px','important')
  }
+ // An infinite animation in a detached shadow tree remains on the document timeline.
+ // The parent observer sees the host disappear, not the individual canvas.
+ const credits=new Set();
+ function prune(){
+  for(const ink of credits){
+   if(ink.isConnected&&ink.target?.isConnected)continue;
+   ink.anim?.cancel();
+   if(ink.target)sizes.unobserve(ink.target);
+   if(ink.parentElement)slots.delete(ink.parentElement);
+   ink.remove();ink.target=null;credits.delete(ink)
+  }
+ }
  const sizes=new ResizeObserver(entries=>{for(const e of entries)layout(e.target)});
  const upgrades=new Set();
  function upgrade(el){
@@ -97,7 +109,13 @@
   if(!watched.has(doc)){
    watched.add(doc);
    // Keep the observer owned by this root so detached readers are collectable.
-   new MutationObserver(list=>{for(const m of list){if(m.type==='attributes'){visit(m.target);continue}const old=slots.get(m.target);if(old&&!old.target.isConnected){old.anim?.cancel();old.remove();slots.delete(m.target)}for(const n of m.addedNodes)if(n.nodeType===1)visit(n)}}).observe(doc,{subtree:true,childList:true,...(doc===document?{}:{attributes:true,attributeFilter:['data-scene']})});
+   new MutationObserver(list=>{
+    if(credits.size&&list.some(m=>m.removedNodes.length))prune();
+    for(const m of list){
+     if(m.type==='attributes'){visit(m.target);continue}
+     for(const n of m.addedNodes)if(n.nodeType===1&&n.isConnected)visit(n)
+    }
+   }).observe(doc,{subtree:true,childList:true,...(doc===document?{}:{attributes:true,attributeFilter:['data-scene']})});
    visit(doc)
   }
  }
