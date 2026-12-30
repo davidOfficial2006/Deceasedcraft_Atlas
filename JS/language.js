@@ -8,6 +8,8 @@
  const ignored='script,style,svg,code,pre,noscript,textarea,wz-pair,[data-no-translate],[contenteditable=true],.lang-btn,.story-text,.nf-subtitles,.cue.caption';
  const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[ch]);
  const source=(v,t)=>Array.isArray(v)?[String(v[0]??''),v[1]||'']:[String(v??''),t||''];
+ // The host may relabel the last tab before this script runs.
+ const tabNames={'区域':'Areas','生物':'Creatures','装备':'Equipment','世界':'World','基地':'Base','我的':'Me'};
  let language=P.state.lang,raf=0,hasNames=false,loading=false;
  function add(words,items){
    if(words)for(const [a,b] of Object.entries(words))if(a&&typeof b==='string'&&b&&a!==b)terms.set(a.trim(),b.trim());
@@ -112,7 +114,7 @@
  function translated(s,el,isAttr){
     const key=s.trim();
     if(!key||language==='zh'||!zh.test(key))return s;
-    let en=english(key);if(!en||en===key)return s;
+    let en=Object.hasOwn(tabNames,key)&&el.closest('#tabbar')?tabNames[key]:english(key);if(!en||en===key)return s;
     if(!isAttr&&language==='both'&&el.closest('.gs-socket,.gs-macro,#total,#info,#driveBar .keys,#bayBtn,#photoTime,.dr-options,.gs-switcher,.pMark,.field-ui,.pCounter,#garage-book,.gs-annotate,.gs-rail,#slotLayer,.named-hotspot,.ride-key,.dr-hotkeys')){
       if((!el.title||el.hasAttribute('data-wz-tip'))&&el.title!==key+' / '+en){el.title=key+' / '+en;el.setAttribute('data-wz-tip','')}
       return s

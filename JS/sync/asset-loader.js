@@ -19,15 +19,12 @@
       let resolve,reject;
       const job=new Promise((ok,fail)=>{resolve=ok;reject=fail});
       pending.set(n,{job,resolve});
-      const tag=document.createElement('script');
-      tag.src=new URL(n+'.js',base);
-      tag.onerror=tag.onload=()=>{
-        tag.remove();
-        if(pending.has(n)){
+      const missing=()=>{
+        if(pending.get(n)?.job===job){
           pending.delete(n);reject(new Error('Missing atlas media '+n))
         }
       };
-      document.head.append(tag)
+      window.WZModules.requestScript(new URL(n+'.js',base)).then(missing,missing)
     }
     return pending.get(n).job
   }

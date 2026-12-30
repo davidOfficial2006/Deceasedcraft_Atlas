@@ -30,6 +30,29 @@ def pack(root,dest):
     banks=Banks(root,lambda k,v:put(k,v))
     total=0
     pics={}
+    # Preserve importer-managed data tags and scripts whose location is significant.
+    # Keep standalone files available to the host and embedded readers.
+    entry=convert((root/'HTML/index.html').read_text(encoding='utf-8-sig'))
+    bundles={}
+    def group(target,pattern,start=None,end=None):
+        nonlocal entry
+        found=list(re.finditer(pattern,entry))
+        keys=[m[1] for m in found]
+        if start:
+            found=found[keys.index(start):keys.index(end)+1]
+        if len(found)<2 or any(entry[a.end():b.start()].strip() for a,b in zip(found,found[1:])):
+            raise ValueError('启动文件顺序已改变 '+target)
+        bundles[target]=[m[1] for m in found]
+        entry=entry[:found[0].start()]+found[0][0].replace(found[0][1],target)+entry[found[-1].end():]
+    script=r'<script src="\./([^"]+)"></script>'
+    style=r'<link rel="stylesheet" href="\./([^"]+)">'
+    group('CSS/start.css',style,'CSS/blocks.css','CSS/base.css')
+    group('CSS/guide-start.css',style,'CSS/art.css','CSS/jei.css')
+    group('js/gear-start.js',script,'js/seed.js','js/gunsmith.js')
+    group('js/guide-start.js',script,'js/art.js','js/community-media.js')
+    group('js/world-start.js',script,'js/jei.js','js/world-files.js')
+    gun_icons={}
+    parts={key:None for files in bundles.values() for key in files}
     def image(url):
         if url not in pics:
             if not url.startswith('Images/') or not url.lower().endswith('.webp') or '..' in url or '\\' in url:
@@ -51,6 +74,7 @@ def pack(root,dest):
         if isinstance(data,str):data=data.encode('utf-8')
         if name.lower() in names or len(data)>25*1024**2 or re.search(r'[:?#\\\x00-\x1f]',name) or any(x in ('','.','..') for x in name.split('/')):
             raise ValueError('资源超限或重复 '+name)
+        if name in parts:parts[name]=data
         total+=len(data)
         names.add(name.lower())
         stamp.update(name.encode()+b'\0'+hashlib.sha256(data).digest())
@@ -91,8 +115,19 @@ def pack(root,dest):
                         if out.startswith('js/') and './media/sounds/story/' in data:
                             data=re.sub(r"'\./media/sounds/story/([0-9]+\.mp3)'",track,data)
                         if name=='HTML/index.html':
-                            data=data.replace('<script src="./js/app.js">','<script src="./js/asset-loader.js"></script>\n  <script src="./js/app.js">')
+                            data=entry.replace('<script src="./js/app.js">','<script src="./js/asset-loader.js"></script>\n  <script src="./js/app.js">')
                         if './images/' in data:data=banks.inline(data)
+                        if out=='data/guides.js':
+                            gun_icons={g['id']:g.get('image') for g in json.loads(data.split('=',1)[1].strip().rstrip(';'))['guns']}
+                        if out=='data/gunsmith.js':
+                            # The guide loads first. Reuse identical inline images by ID.
+                            header,body=data.split('=',1)
+                            table=json.loads(body.strip().rstrip(';'))
+                            for key,gun in table['guns'].items():
+                                if gun.get('image') and gun['image']==gun_icons.get(key):del gun['image']
+                            data=header+'='+dump(table)+';\n'+(
+                                'for(const g of window.WZ_GUIDES.guns){const row=window.WZ_GUNSMITH.guns[g.id];'
+                                'if(row&&!("image" in row))row.image=g.image;}')
                     else:data=p.read_bytes()
                     put(out,data)
             for i,(doc,_) in enumerate(catalog):
@@ -104,6 +139,9 @@ def pack(root,dest):
             for p in (root/'Markdown/数据源').rglob('*.md'):
                 put(p.relative_to(root).as_posix(),p.read_bytes())
             if embedded!=tracks.keys() or len(embedded)!=11:raise ValueError('剧情音轨没有与章节一一对应')
+            for target,files in bundles.items():
+                sep=b'\n' if target.endswith('.css') else b'\n;\n'
+                put(target,sep.join(parts[key] for key in files))
             banks.finish()
             # Website revisions are immutable. Use the actual package contents as cache key.
             worker=source(root/'JS/sw.js')
@@ -111,6 +149,8 @@ def pack(root,dest):
             version='atlas-'+stamp.hexdigest()[:20]
             worker=re.sub(r'const CACHE = PREFIX \+ "[^"]+";',f'const CACHE = PREFIX + "{version}";',worker,count=1)
             core=json.loads(re.search(r'const CORE=(\[.*?\]);',worker)[1])
+            core=[key for key in core if key not in parts]+list(bundles)
+            worker=re.sub(r'const CORE=\[.*?\];',lambda _: 'const CORE='+dump(core)+';',worker,count=1)
             for name in core:
                 if name not in inventory:raise ValueError('离线入口缺少 '+name)
             put('sw.js',worker)

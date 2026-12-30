@@ -2240,7 +2240,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         (item.handed === "单手" ? '<div class="star-line star-share">双持参考：攻速 ×1.2 · 主手伤害 ×1.0 · 副手伤害 ×1.0 <span class="star-note">Better Combat 配置</span></div>' : '<div class="star-line star-share">双手武器：不参与双持 <span class="star-note">Better Combat 配置</span></div>') + '</div>';
       const note = item.statNote ? "数值来源：" + item.statNote + "；攻击伤害按玩家基础攻击力 1 计算。" : item.bandNote;
       return stat + meleeHeadDetails(item) + (item.stars?starLine:"") + effectSection(item.effect || "暂无可靠的公开效果说明，具体以游戏内为准。", "作用", note) +
-        craftSection(item.iconItem) + lootSourcesSection([item.iconItem], 6);
+        '<div data-melee-recipe></div>' + lootSourcesSection([item.iconItem], 6);
     }
     if (type === "trinkets") {
       return effectSection(item.effect || "暂无可靠的公开效果说明，具体以游戏内为准。", "作用") + craftSection(item.iconItem) + lootSourcesSection([item.iconItem], 6);
@@ -2552,6 +2552,29 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     }
   }
 
+  // Render weapon stats immediately. Only recipes and cross-links require the
+  // cookbook and vehicle icons. A late response must not update the next weapon.
+  async function fillMeleeRecipe(item,slot,related) {
+    const label=window.WZText.label;
+    const pending=window.WZModules.requireData(['craft','cars']);
+    if(pending){
+      slot.textContent=label('正在读取配方…','Loading recipes…');
+      try { await pending; }
+      catch {
+        if(!slot.isConnected)return;
+        const retry=document.createElement('button');
+        retry.className='btn ghost';
+        retry.textContent=label('重新加载配方','Retry recipes');
+        retry.onclick=()=>fillMeleeRecipe(item,slot,related);
+        slot.replaceChildren(retry);
+        return;
+      }
+    }
+    if(!slot.isConnected)return;
+    slot.outerHTML=craftSection(item.iconItem);
+    related.outerHTML=links.related(item.id,'','guide');
+  }
+
   function renderGuideDetail(type, id) {
     if(type==='melee'&&Object.hasOwn(oldSpades,id))id=oldSpades[id];
     const cfg = GUIDE_TYPES[type];
@@ -2571,9 +2594,10 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       (['guns','ammo','attachments','trinkets','melee','vehicles','defense'].includes(type)?mdEntry(itemKey(type,item)):'')+
       (item.imageSource?'<p class="beta-source">'+esc(item.imageSource)+"</p>":"") +
       guideDetailExtra(type, item) +
-      (['guns','melee','armor','ammo','trinkets'].includes(type)?links.related(item.id,'','guide'):'') +
+      (type==='melee'?'<div data-melee-links></div>':['guns','armor','ammo','trinkets'].includes(type)?links.related(item.id,'','guide'):'') +
       (item.source ? '<div class="section"><div class="section-head"><div class="section-title">资料来源</div></div><div class="tiny dim">' + esc(item.source) + "</div></div>" : "") +
       '<div class="section"><button class="btn ghost block" data-go="' + cfg.list + '">' + icon("back", 17) + "返回" + esc(cfg.title) + "</button></div>";
+    if(type==='melee')fillMeleeRecipe(item,q('view').querySelector('[data-melee-recipe]'),q('view').querySelector('[data-melee-links]'));
     if(type==="armor")mountArmor(item);
     if(type==="vehicles"){
       const [model,originalSkin]=VehicleBuild.refs[item.id];
@@ -5975,6 +5999,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   applyTheme(getTheme());
   window.WZ_VARIANT_HELPERS = { label: nbtLabel, open: openVariantLocations, currentRec: function () { return ui.currentItemRec; } };
   route();
+  q('wz-boot-retry')?.remove();
 })();
 
   document.addEventListener('click', function (e) {

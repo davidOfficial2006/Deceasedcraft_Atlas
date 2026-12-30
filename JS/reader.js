@@ -2,27 +2,40 @@
 (()=>{
  'use strict';
  const loads=new Map();
- let failedHint='';
+ // One retry only after a definitive error. Never race two copies of a script.
+ const network=/^https?:$/.test(location.protocol);
+ async function requestScript(src){
+  const url=new URL(src,document.baseURI);
+  const retry=network&&url.origin===location.origin&&/^https?:$/.test(url.protocol);
+  for(let attempt=0;;attempt++){
+   const tag=document.createElement('script');
+   try{
+    await new Promise((ok,no)=>{
+     tag.onload=ok;tag.onerror=()=>no(new Error('无法加载 '+url.pathname));
+     tag.src=url.href;document.head.appendChild(tag);
+    });
+    return
+   }catch(e){
+    if(!retry||attempt||navigator.onLine===false)throw e;
+    await new Promise(resolve=>setTimeout(resolve,350));
+    url.searchParams.set('wzretry','1')
+   }finally{tag.remove();tag.onload=tag.onerror=null}
+  }
+ }
  function scriptPath(key){
   const target=key.startsWith('data/')?'../JS/data/'+key.slice(5)+'.js':
     key==='manual/art'?'../JS/manual/art.js':'../JS/'+key+'.js';
-  const url=target+(window.WZ_STATION?'?wzrev='+window.WZ_STATION.revision:'');
-  // Chromium can reuse a failed preload for the next script with the same URL.
-  return key===failedHint?url+(url.includes('?')?'&':'?')+'wzretry=1':url
+  return target+(window.WZ_STATION?'?wzrev='+window.WZ_STATION.revision:'')
  }
  function load(key){
   if(loads.has(key))return loads.get(key);
   const file=(key.startsWith('data/')?'':'js/')+key+'.js';
   const job=(async()=>{
-   const script=document.createElement('script');
    const url=window.WZPack?await WZPack.script(file):scriptPath(key);
    try{
-    await new Promise((ok,no)=>{
-     script.onload=ok;script.onerror=()=>{window.WZStationCheck?.();no(new Error('无法加载 '+file))};
-     script.src=url;document.head.appendChild(script);
-    })
-   }finally{
-    script.remove();script.onload=script.onerror=null;
+    await requestScript(url)
+   }catch(e){window.WZStationCheck?.();throw e}
+   finally{
     if(url.startsWith('blob:'))URL.revokeObjectURL(url)
    }
   })().catch(e=>{loads.delete(key);throw e});
@@ -62,7 +75,7 @@
    if(/^world\/(?:effects|supplies)(?:\/|$)/.test(p))return requireData(['manual']);
    if(p==='me/textures')return requireData(['art']);
    if(/^loot\/(?:region|building|search)(?:\/|$)/.test(p)||
-      /^gear\/(?:armor|trinkets?|melee|melee\/compare|melee\/cat\/[^/]+)$/.test(p))return requireData(['manual']);
+      /^gear\/(?:armor|trinkets?|melee|melee\/[^/]+|melee\/cat\/[^/]+)$/.test(p))return requireData(['manual']);
    if(p==='me'||/^me\/favorites(?:\/|$)/.test(p)){
      const has=k=>favorites?.[k]?.length;
      if(!['items','materials','trades'].some(has)){
@@ -367,11 +380,9 @@
    try{frame.contentWindow?.wzRetire?.()}catch(_){/* separate file origins */ }
   }
  }
- // Fetch one script at low priority, then wait for another quiet frame to
- // execute it. A click can use the browser's preload and load() immediately.
+ // A network warmup would compete with navigation for over 13 MiB.
  async function warmDetails(){
-  const limited=()=>navigator.connection?.saveData||['slow-2g','2g'].includes(navigator.connection?.effectiveType);
-  if(limited())return;
+  if(network)return;
   const events=new AbortController();
   let quietAt=performance.now()+900;
   const hold=()=>{quietAt=performance.now()+550};
@@ -400,22 +411,14 @@
   try{
    for(const k of ['craft','cars','manual']){
     await idle();
-    if(limited()||!navigator.onLine)return;
     const key=documents[k][0];
     if(mounted(k)||loads.has(key))continue;
-    const link=document.createElement('link');
-    if(!window.WZPack&&/^https?:$/.test(location.protocol)&&link.relList.supports?.('preload')){
-     link.rel='preload';link.as='script';link.fetchPriority='low';link.href=scriptPath(key);
-     await new Promise((ok,no)=>{link.onload=ok;link.onerror=()=>{failedHint=key;no()};document.head.append(link)})
-       .finally(()=>link.remove());
-     await idle();
-    }
-    if(!mounted(k))await readData(k)
+    await readData(k)
    }
   }catch{
-   // Speculative failures are silent. A real navigation will retry normally.
+   // A real navigation can retry a missing local file.
   }finally{events.abort()}
  }
  window.addEventListener('load',warmDetails,{once:true});
- window.WZModules={observe,leave,load,requireData,after,beginScene};
+ window.WZModules={requestScript,observe,leave,load,requireData,after,beginScene};
 })();

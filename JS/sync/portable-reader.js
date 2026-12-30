@@ -21,13 +21,8 @@
     page:(i,s)=>{data.set(i,s)}
   };
   function load(file){
-    if(!loads.has(file))loads.set(file,new Promise((resolve,reject)=>{
-      const tag=document.createElement('script');
-      tag.src=new URL(file,base);
-      tag.onload=()=>{tag.remove();resolve()};
-      tag.onerror=()=>{loads.delete(file);tag.remove();reject(new Error(file))};
-      document.head.appendChild(tag);
-    }));
+    if(!loads.has(file))loads.set(file,window.WZModules.requestScript(new URL(file,base))
+      .catch(error=>{loads.delete(file);throw error}));
     return loads.get(file);
   }
   function problem(err){
