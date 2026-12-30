@@ -117,6 +117,7 @@ def project_stats(docs, stats, base, audit):
 def sync_cards(db, stats, items, texts, excluded, audit):
     guide=db['guides']
     bench=db['gunsmith']
+    bonuses=json.loads(Path(__file__).with_name('melee-headshots.json').read_text('utf8'))
     hits=set()
     mapped=collections.defaultdict(set)
     ids={slug(k).removeprefix('k-'):k for k in stats['怪物']}
@@ -167,6 +168,9 @@ def sync_cards(db, stats, items, texts, excluded, audit):
                     if field in row.get('armorStats',{}):
                         row['armorStats'][field]=sum(p.get(field) or 0 for p in row['pieces'])
             elif group=='melee':
+                # Apocalypse Patches HEADSHOT_DATA defaults to 1. KubeJS uses addition.
+                # Missing script entries are unverified, including tools and shields.
+                row['headshot']=round(1+bonuses[k],4) if k in bonuses else None
                 mapped['装备'].add(k)
                 for src,dst,offset in [('generic.attack_damage','damageValue',1),('generic.attack_speed','speedValue',4)]:
                     if src in stats['装备'].get(k,{}):row[dst]=round(stats['装备'][k][src]+offset,4)

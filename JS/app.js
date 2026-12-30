@@ -1428,6 +1428,87 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     for (let i = 0; i < MELEE_CATS.length; i++) if (MELEE_CATS[i].types.indexOf(wt) >= 0) return MELEE_CATS[i];
     return MELEE_CATS[MELEE_CATS.length - 1];
   }
+  function meleeHead(x) {
+    const factor = Number.isFinite(x.headshot) ? x.headshot : null;
+    const damage = factor == null || !Number.isFinite(x.damageValue) ? null : Math.round(x.damageValue * factor * 10000) / 10000;
+    const pending = window.WZText.label('待确认','Unverified');
+    return {factor, damage, multiplier:factor == null ? pending : factor+'×', hit:damage ?? pending};
+  }
+  function meleeIcon(key) {
+    const label=window.WZText.label;
+    const [name,path]={
+      factor:[label('爆头倍率','Headshot multiplier'),'M7 0h2v4H7zM7 12h2v4H7zM0 7h4v2H0zM12 7h4v2h-4zM3 2h3v2H4v2H2V3h1zM10 2h3v1h1v3h-2V4h-2zM2 10h2v2h2v2H3v-1H2zM12 10h2v3h-1v1h-3v-2h2zM6 6h4v4H6z'],
+      damage:[label('基础爆头伤害','Base headshot damage'),'M2 2h4v1h1v1h2V3h1V2h4v2h2v5h-2v2h-2v2h-2v2H6v-2H4v-2H2V9H0V4h2z M3 4v3h1V5h2V4z'],
+      group:[label('图鉴分组','Guide groups'),'M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z'],
+      info:[label('计算说明','Calculation details'),'M6 1h4v3H6zM4 6h6v7h2v2H4v-2h2V8H4z']
+    }[key];
+    return '<svg class="mh-icon mh-'+key+'" viewBox="0 0 16 16" role="img" aria-label="'+name+'"><title>'+name+'</title><path fill="currentColor" fill-rule="evenodd" d="'+path+'"/></svg>';
+  }
+  function meleeHeadLine(x) {
+    const h=meleeHead(x);
+    return '<span class="melee-hit" data-no-translate><span>'+meleeIcon('factor')+h.multiplier+'</span>'+
+      (h.damage == null ? '' : '<span>'+meleeIcon('damage')+h.hit+'</span>')+'</span>';
+  }
+  function meleeHeadNote(extra='') {
+    const label=window.WZText.label;
+    return '<details class="melee-info" data-no-translate><summary aria-label="'+label('计算说明','Calculation details')+'">'+meleeIcon('info')+'</summary>'+
+      '<div class="guide-note melee-rule">'+meleeIcon('factor')+label('爆头倍率','Headshot multiplier')+'　'+meleeIcon('damage')+
+      label('基础爆头伤害','Base headshot damage')+'<br>'+label('攻击伤害 × 爆头倍率。按满蓄力、无附魔、无暴击、无护甲计算，不计连招和双持修正。',
+      'Attack damage × multiplier. Fully charged hit without enchantments, critical hits, armor, combos or dual-wield modifiers.')+extra+'</div></details>';
+  }
+  function meleeControls(compare=false) {
+    return '<div class="section melee-controls" data-no-translate><div id="melee-sort" role="group" aria-label="'+window.WZText.label('排序','Sort')+'">'+
+      (compare?'':sortButton('group',true))+sortButton('factor',false)+sortButton('damage',compare)+'</div>'+meleeHeadNote()+'</div>';
+  }
+  function sortButton(key,on,asc=false) {
+    const label=window.WZText.label;
+    const name=key==='group'?label('图鉴分组','Guide groups'):(key==='factor'?label('爆头倍率','Headshot multiplier'):label('爆头伤害','Headshot damage'))+
+      (asc?label('升序',' ascending'):label('降序',' descending'));
+    return '<button type="button" data-rank="'+key+'" title="'+name+'" aria-label="'+name+'" aria-pressed="'+on+'">'+meleeIcon(key)+
+      (key==='group'?'':(asc?'↑':'↓'))+'</button>';
+  }
+  function bindMeleeSort(update,order='') {
+    const bar=q('melee-sort');
+    bar.dataset.order=order;
+    bar.onclick=e=>{
+      const btn=e.target.closest('button[data-rank]');
+      if(!btn)return;
+      const key=btn.dataset.rank;
+      order=key==='group'?'':order===key?key+'-asc':key;
+      bar.dataset.order=order;
+      for(const button of [...bar.children]){
+        const k=button.dataset.rank;
+        button.outerHTML=sortButton(k,k===key,k===key&&order.endsWith('-asc'));
+      }
+      bar.querySelector('[data-rank="'+key+'"]').focus({preventScroll:true});
+      update(order);
+    };
+  }
+  function meleeRank(items, order) {
+    const [key,asc]=order.split('-');
+    const ranked=items.map(x=>({x,h:meleeHead(x)}));
+    ranked.sort(({h:a},{h:b})=>{
+      if(a[key]==null || b[key]==null)return Number(a[key]==null)-Number(b[key]==null);
+      return (asc?1:-1)*(a[key]-b[key]) || b.damage-a.damage;
+    });
+    return ranked.map(e=>e.x);
+  }
+  function meleeGrid(items, ranked=false) {
+    return '<div class="melee-grid headshot-grid">'+items.map(x=>
+      '<button class="melee-item" data-go="'+guideDetailHref("melee",x.id)+'">'+guideThumb(x,54,"melee")+
+      '<span class="melee-name">'+(ranked?esc(x.tier)+' · ':'')+esc(x.name)+'</span>'+meleeHeadLine(x)+'</button>'
+    ).join('')+'</div>';
+  }
+  function renderHeadTable() {
+    const label=window.WZText.label;
+    q('melee-ranking').innerHTML='<table class="melee-table"><thead><tr><th>'+label('武器','Weapon')+'</th><th>'+label('攻击伤害','Attack')+
+      '</th><th>'+meleeIcon('factor')+'</th><th>'+meleeIcon('damage')+'</th></tr></thead><tbody>'+
+      meleeRank(GUIDE.melee,q('melee-sort').dataset.order).map(x=>{
+        const h=meleeHead(x);
+        return '<tr><td><a href="'+guideDetailHref('melee',x.id)+'">'+esc(x.name)+'</a><small>'+esc(x.tier)+' · '+(x.handed==='单手（盾牌）'?label('单手（盾牌）','Shield'):esc(x.handed))+'</small></td>'+
+          '<td>'+fmtNum(x.damageValue)+'</td><td>'+h.multiplier+'</td><td>'+h.hit+'</td></tr>';
+      }).join('')+'</tbody></table>';
+  }
   function renderMeleePage() {
     const data = GUIDE.melee || [];
     renderTopbar({ back: "#/gear", title: "近战兵器库", sub: data.length + " 件 · 按类型与等级" });
@@ -1441,7 +1522,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
           const n = (GUIDE.melee || []).filter(function (x) { return meleeCatOf(x).key === cat.key; }).length;
           return '<button class="melee-jump-card" data-go="#/gear/melee/cat/' + cat.key + '"><b>' + esc(cat.label) + '</b><span>' + n + ' 件</span></button>';
         }).join("") + '</div></div>' +
-      '<div id="melee-sections"></div>';
+      meleeControls()+'<div id="melee-sections"></div>';
+    bindMeleeSort(renderMeleeSections);
     const input = q("melee-search");
     if (input) input.addEventListener("input", debounce(function (e) { ui.guideQuery.melee = e.target.value; renderMeleeSections(); }, 100));
     renderMeleeSections();
@@ -1450,11 +1532,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     return ["T1", "T2", "T3", "T4", "T5"].map(function (t) {
       const list = items.filter(function (x) { return x.tier === t; });
       if (!list.length) return "";
-      return '<div class="melee-tier-row"><div class="melee-tier-label ' + t.toLowerCase() + '">' + t + '</div><div class="melee-grid">' +
-        list.map(function (x) {
-          return '<button class="melee-item" data-go="' + guideDetailHref("melee", x.id) + '">' + guideThumb(x, 54, "melee") +
-            '<span class="melee-name">' + esc(x.name) + '</span></button>';
-        }).join("") + '</div></div>';
+      return '<div class="melee-tier-row"><div class="melee-tier-label ' + t.toLowerCase() + '">' + t + '</div>'+meleeGrid(list)+'</div>';
     }).join("");
   }
   function renderMeleeCategory(key) {
@@ -1465,8 +1543,11 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     document.title = cat.label + " · 近战兵器库";
     q("view").innerHTML =
       '<div class="detail-hero' + heroClass("melee") + '"' + heroStyle("melee") + '><h1>' + esc(cat.label) + '</h1><div class="meta"><span class="badge">' + items.length + ' 件</span></div><div class="hero-desc" style="margin-top:10px">按 T1–T5 等级排列，点击武器查看详情。</div></div>' +
-      '<div class="section melee-cat">' + meleeRowsHTML(items) + '</div>' +
+      meleeControls()+'<div class="section melee-cat" id="melee-category">' + meleeRowsHTML(items) + '</div>' +
       '<div class="section"><button class="btn ghost block" data-go="#/gear/melee">返回近战兵器库</button></div>';
+    bindMeleeSort(order=>{
+      q('melee-category').innerHTML=order ? meleeGrid(meleeRank(items,order),true) : meleeRowsHTML(items);
+    });
   }
   function meleeDps(x) { return (Number(x.damageValue) || 0) * (Number(x.speedValue) || 0); }
   const DUAL_WIELD = { attackSpeed: 1.2, mainDamage: 1.0, offDamage: 1.0 };
@@ -1510,7 +1591,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         '<span class="stat-chip" title="攻速"><img class="stat-ico" src="../Images/web/ui/stat-heart-half.webp" alt="">' + Number(x.speedValue).toFixed(2) + '</span>' +
         '<span class="stat-chip" title="DPS"><img class="stat-ico" src="../Images/web/ui/stat-armor-half.webp" alt="">' + meleeDps(x).toFixed(1) + '</span>' +
       '</span>' +
-      '<em>' + (x.stars ? x.stars.recommend : "-") + '★</em></button>';
+      meleeHeadLine(x)+'<em>' + (x.stars ? x.stars.recommend : "-") + '★</em></button>';
   }
   function renderMeleeCompare() {
     const data = meleeCompareData();
@@ -1532,17 +1613,25 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     q("view").innerHTML =
       '<div class="detail-hero' + heroClass("melee") + '"' + heroStyle("melee") + '><h1>单手 / 双手对比</h1><div class="meta"><span class="badge">单手 ' + one.length + '</span><span class="badge custom">双手 ' + two.length + '</span></div><div class="hero-desc" style="margin-top:10px">双手武器不参与双持；双持按 Better Combat 配置计算：攻速 ×1.2，主手与副手伤害 ×1.0。</div></div>' +
       '<div class="section"><div class="stat-grid"><div class="stat-box"><b>' + one.length + '</b><span>单手武器</span></div><div class="stat-box"><b>' + two.length + '</b><span>双手武器</span></div><div class="stat-box"><b>' + avg(one).toFixed(1) + '</b><span>单手平均 DPS</span></div><div class="stat-box"><b>' + avg(two).toFixed(1) + '</b><span>双手平均 DPS</span></div></div></div>' +
-      rows;
+      '<details class="section melee-all"><summary>'+window.WZText.label('全部近战武器 · 爆头对比','All melee weapons · Headshots')+
+        ' ('+all.length+')</summary>'+meleeControls(true)+'<div id="melee-ranking"></div></details>'+rows;
+    bindMeleeSort(renderHeadTable,'damage');
+    q('melee-sort').closest('details').ontoggle=event=>{
+      if(event.target.open&&!q('melee-ranking').firstChild)renderHeadTable();
+    };
   }
   function renderMeleeSections() {
     const box = q("melee-sections");
     if (!box) return;
     const qq = String(ui.guideQuery.melee || "").trim().toLowerCase();
+    const matches=(GUIDE.melee || []).filter(x=>!qq || [x.name,x.en,x.weaponType,x.tier,x.damageBand,x.effect,x.description].join(" ").toLowerCase().includes(qq));
+    const order=q('melee-sort').dataset.order;
+    if(order && matches.length){
+      box.innerHTML='<section class="section melee-cat">'+meleeGrid(meleeRank(matches,order),true)+'</section>';
+      return;
+    }
     const html = MELEE_CATS.map(function (cat) {
-      let items = (GUIDE.melee || []).filter(function (x) { return meleeCatOf(x).key === cat.key; });
-      if (qq) items = items.filter(function (x) {
-        return [x.name, x.weaponType, x.tier, x.damageBand, x.effect, x.description].join(" ").toLowerCase().indexOf(qq) >= 0;
-      });
+      const items = matches.filter(x=>meleeCatOf(x).key===cat.key);
       if (!items.length) return "";
       const rows = meleeRowsHTML(items);
       return '<section class="section melee-cat"><div class="section-head"><div class="section-title">' + esc(cat.label) + '</div><div class="section-note">' + items.length + ' 件</div></div>' + rows + '</section>';
@@ -2120,13 +2209,17 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         '<div class="stat-box"><b>' + esc(item.tier || "—") + '</b><span>阶级</span></div>' +
         '<div class="stat-box"><b>' + esc(dmg) + '</b><span>攻击伤害</span></div>' +
         '<div class="stat-box"><b>' + esc(spd) + '</b><span>攻击速度</span></div>' +
+        '<div class="stat-box melee-factor"><b>'+meleeIcon('factor')+meleeHead(item).multiplier+'</b><span>'+window.WZText.label('爆头倍率','Headshot multiplier')+'</span></div>'+
+        '<div class="stat-box melee-damage"><b>'+meleeIcon('damage')+meleeHead(item).hit+'</b><span>'+window.WZText.label('基础爆头伤害','Base headshot damage')+'</span></div>'+
         '<div class="stat-box"><b>' + esc(item.handed || "—") + '</b><span>持握方式</span></div>' +
         "</div></div>";
       const st = item.stars || {};
       const starLine = '<div class="section"><div class="star-line">同阶伤害 ' + starsHTML(st.damage,"同阶伤害") + ' · 同阶攻速 ' + starsHTML(st.speed,"同阶攻速") + ' · 同阶推荐 ' + starsHTML(st.recommend,"同阶推荐") + ' <span class="star-note">仅同 T 阶级内比较</span></div>' +
         (item.handed === "单手" ? '<div class="star-line star-share">双持参考：攻速 ×1.2 · 主手伤害 ×1.0 · 副手伤害 ×1.0 <span class="star-note">Better Combat 配置</span></div>' : '<div class="star-line star-share">双手武器：不参与双持 <span class="star-note">Better Combat 配置</span></div>') + '</div>';
       const note = item.statNote ? "数值来源：" + item.statNote + "；攻击伤害按玩家基础攻击力 1 计算。" : item.bandNote;
-      return stat + (item.stars?starLine:"") + effectSection(item.effect || "暂无可靠的公开效果说明，具体以游戏内为准。", "作用", note) +
+      return stat + '<div class="section">'+meleeHeadNote('<br>'+
+        (item.headshot==null ? window.WZText.label('未找到该物品的明确爆头配置。','No explicit headshot modifier found for this item.') :
+          window.WZText.label('倍率来源 · Apocalypse Patches 默认值 1 + KubeJS 武器加成 ','Multiplier · Apocalypse Patches base 1 + KubeJS weapon bonus ')+Number((item.headshot-1).toFixed(4))))+'</div>' + (item.stars?starLine:"") + effectSection(item.effect || "暂无可靠的公开效果说明，具体以游戏内为准。", "作用", note) +
         craftSection(item.iconItem) + lootSourcesSection([item.iconItem], 6);
     }
     if (type === "trinkets") {

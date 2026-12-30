@@ -782,3 +782,45 @@ body wz-lab .lab-audition[hidden]{display:none}
 }
 
 .garage-loading>img,.garage-loading>.car-variant{display:block;margin:0 auto 12px;width:144px;height:144px;object-fit:contain}
+.melee-controls,.melee-hit,#melee-sort,.melee-hit>span{display:flex;align-items:center;gap:6px}
+.melee-controls{flex-wrap:wrap}
+.mh-icon{display:inline-block;width:16px;height:16px;flex:none;vertical-align:middle;shape-rendering:crispEdges}
+.mh-factor{color:var(--accent,#d7ad5a)}
+.mh-damage{color:#dd5155}
+#melee-sort button,#view .melee-info summary{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:40px;min-width:42px;padding:6px 10px;background:var(--panel);border:1px solid var(--line);color:var(--text);cursor:pointer;font:inherit}
+#melee-sort button[aria-pressed=true]{outline:2px solid var(--accent,#d7ad5a);outline-offset:-3px}
+#view .melee-info summary{list-style:none;border-radius:50%;min-width:36px;min-height:36px;padding:6px}
+.melee-info[open]{flex-basis:100%}
+.melee-info .guide-note{margin-top:8px}
+.melee-info .mh-icon,.stat-box .mh-icon{margin-right:5px}
+.melee-hit{flex-wrap:wrap;font-weight:600}
+#view .melee-hit>span{gap:5px;color:var(--text);font-size:inherit;justify-content:center}
+#view .headshot-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,116px),1fr))}
+#view .melee-hit{color:var(--accent,#f9c777);font-size:calc(13px * var(--wz-k,1));font-variant-numeric:tabular-nums;line-height:1.35;overflow-wrap:anywhere}
+
+.melee-item .melee-hit{margin-top:auto;flex-direction:column;gap:2px}
+#view .melee-item .melee-hit>span{justify-content:flex-start;width:100%}
+.melee-all>summary{cursor:pointer;padding:12px 0;font-weight:700;color:var(--accent,#f9c777)}
+#melee-ranking{max-height:60vh;overflow:auto}
+.melee-table{width:100%;table-layout:fixed;border-spacing:0;font-variant-numeric:tabular-nums;text-align:right;font-size:calc(14px * var(--wz-k,1))}
+.melee-table :is(th,td){border-bottom:1px solid var(--line);padding:10px 5px;overflow-wrap:anywhere}
+.melee-table th{position:sticky;top:0;background:var(--panel);z-index:1}
+.melee-table :is(th,td):first-child{width:35%;text-align:left}
+.melee-table small{display:block;color:var(--muted)}
+.melee-table a,.melee-table td:last-child{color:var(--accent,#f9c777);font-weight:700}
+@media(max-width:480px){
+ #view .headshot-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,99px),1fr))}
+ .melee-table{font-size:calc(12px * var(--wz-k,1))}
+ .melee-table :is(th,td){padding:9px 3px}
+}
+
+#view .melee-item .melee-name{color:var(--text);font-weight:700}
+#view .melee-tier-label{color:var(--text)}
+#view .stat-grid:has(.melee-factor) .stat-box{min-width:0;overflow-wrap:anywhere}
+@media(max-width:480px){
+ @layer guide {
+  #view .stat-grid:has(.melee-factor){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #view .stat-grid:has(.melee-factor)>:first-child{grid-column:span 2}
+ }
+ .melee-table :is(th,td):first-child{width:31%}
+}
