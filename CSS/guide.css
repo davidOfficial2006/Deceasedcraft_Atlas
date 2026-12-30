@@ -785,8 +785,7 @@ body wz-lab .lab-audition[hidden]{display:none}
 .melee-controls,.melee-hit,#melee-sort,.melee-hit>span{display:flex;align-items:center;gap:6px}
 .melee-controls{flex-wrap:wrap}
 .mh-icon{display:inline-block;width:16px;height:16px;flex:none;vertical-align:middle;shape-rendering:crispEdges}
-.mh-factor{color:var(--accent,#d7ad5a)}
-.mh-damage{color:#dd5155}
+img.mh-icon{width:20px;height:20px;image-rendering:pixelated;object-fit:contain}
 #melee-sort button,#view .melee-info summary{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:40px;min-width:42px;padding:6px 10px;background:var(--panel);border:1px solid var(--line);color:var(--text);cursor:pointer;font:inherit}
 #melee-sort button[aria-pressed=true]{outline:2px solid var(--accent,#d7ad5a);outline-offset:-3px}
 #view .melee-info summary{list-style:none;border-radius:50%;min-width:36px;min-height:36px;padding:6px}

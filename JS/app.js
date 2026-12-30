@@ -1434,11 +1434,17 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     const pending = window.WZText.label('待确认','Unverified');
     return {factor, damage, multiplier:factor == null ? pending : factor+'×', hit:damage ?? pending};
   }
+  const meleeSprites={
+    factor:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAyklEQVR42r2U0Q3CMAxEMwWf/CGWYAnWYoEMwVqZoAsYFeHofPUlpUJYshTH9uvVaVrKAVueV+OY94I97idD52azZbPHdQHkTe5YnDYqVQxyzxRIVTOYK8QZZTML8dqwV1n22qFOqfMia3U3WKtrdRM7FA/OPYA7sFW7Xc7BO1jkhkBu6MAEhrkcOGlSOVe4xhsgN2Kc5SQwnPSnkB/A+0NYdu0crhQ5SMLQ3gD+dOC0h1duBuQZ/gQY1keBOCe1/uqPnH136OWf9gIKPWGbRD5OfAAAAABJRU5ErkJggg==',
+    damage:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAA60lEQVR42p2TwQ3CMAxFuwNSj9wqFuCC1CWYgFW4wgIZAompOkHFPShRfmT/2k3A0pfixH76cdph+CPW1ylyznsqntcxSnFzjOtmj+sUCE2QLDYbPVcMgiwHrqsWDA7ljKyZqTw19Dqzrq3qPHcoikvoBvvulrDJAZUPBylwBS4hztNRqYKds10gN1SgAZNnNrDRhPx2mKoAk3sKyFCZp3WGPO5VnH8us4bmly5gy1luLI+Umi1VIP92gJvA4ob1Hs8aiMhXpE8HQM9ZgnUBeYY/wyygXDO0CQMQc7TWgHbBJHRPCdIN6w0P9gX3T5ruTgAFXwAAAABJRU5ErkJggg==',
+  };
   function meleeIcon(key) {
     const label=window.WZText.label;
+    if(key==='factor'||key==='damage'){
+      const title=key==='factor'?label('爆头倍率','Headshot multiplier'):label('基础爆头伤害','Base headshot damage');
+      return '<img class="mh-icon mh-'+key+'" width="20" height="20" src="'+meleeSprites[key]+'" alt="'+title+'" title="'+title+'">';
+    }
     const [name,path]={
-      factor:[label('爆头倍率','Headshot multiplier'),'M7 0h2v4H7zM7 12h2v4H7zM0 7h4v2H0zM12 7h4v2h-4zM3 2h3v2H4v2H2V3h1zM10 2h3v1h1v3h-2V4h-2zM2 10h2v2h2v2H3v-1H2zM12 10h2v3h-1v1h-3v-2h2zM6 6h4v4H6z'],
-      damage:[label('基础爆头伤害','Base headshot damage'),'M2 2h4v1h1v1h2V3h1V2h4v2h2v5h-2v2h-2v2h-2v2H6v-2H4v-2H2V9H0V4h2z M3 4v3h1V5h2V4z'],
       group:[label('图鉴分组','Guide groups'),'M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z'],
       info:[label('计算说明','Calculation details'),'M6 1h4v3H6zM4 6h6v7h2v2H4v-2h2V8H4z']
     }[key];
