@@ -1455,12 +1455,27 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     return '<span class="melee-hit" data-no-translate><span>'+meleeIcon('factor')+h.multiplier+'</span>'+
       (h.damage == null ? '' : '<span>'+meleeIcon('damage')+h.hit+'</span>')+'</span>';
   }
-  function meleeHeadNote(extra='') {
+  function meleeHeadNote() {
     const label=window.WZText.label;
     return '<details class="melee-info" data-no-translate><summary aria-label="'+label('计算说明','Calculation details')+'">'+meleeIcon('info')+'</summary>'+
       '<div class="guide-note melee-rule">'+meleeIcon('factor')+label('爆头倍率','Headshot multiplier')+'　'+meleeIcon('damage')+
       label('基础爆头伤害','Base headshot damage')+'<br>'+label('攻击伤害 × 爆头倍率。按满蓄力、无附魔、无暴击、无护甲计算，不计连招和双持修正。',
-      'Attack damage × multiplier. Fully charged hit without enchantments, critical hits, armor, combos or dual-wield modifiers.')+extra+'</div></details>';
+      'Attack damage × multiplier. Fully charged hit without enchantments, critical hits, armor, combos or dual-wield modifiers.')+'</div></details>';
+  }
+  function meleeHeadDetails(item) {
+    const label=window.WZText.label, h=meleeHead(item);
+    const open='<div class="section"><div class="guide-note melee-explanation" data-no-translate><div>';
+    if(h.factor==null)return open+label('爆头倍率待确认。未找到该物品的专属爆头配置，暂不估算伤害。',
+      'Headshot multiplier unverified. No explicit modifier was found for this item, so damage is unknown.')+'</div></div></div>';
+    const bonus=Number((h.factor-1).toFixed(4));
+    const formula=h.damage==null ? label('攻击伤害待确认。','Attack damage unverified.') :
+      '<b style="white-space:nowrap">'+item.damageValue+' × '+h.factor+' = '+h.hit+'</b>';
+    return open+label('命中头部时，伤害为普通命中的 '+h.factor+' 倍。','A headshot deals '+h.factor+' times the damage of a normal hit.')+
+      '<br>'+label('基础爆头伤害','Base headshot damage')+'　'+formula+
+      '<br>'+label('按满蓄力、无附魔、无暴击、目标无护甲计算，不计连招和双持修正。',
+        'Assumes a fully charged hit against an unarmored target without enchantments, critical hits, combos or dual-wield modifiers.')+
+      '<br><small>'+label('倍率来源 · Apocalypse Patches 默认值 1 + KubeJS 武器加成 ',
+        'Multiplier · Apocalypse Patches base 1 + KubeJS weapon bonus ')+bonus+'</small></div></div></div>';
   }
   function meleeControls(compare=false) {
     return '<div class="section melee-controls" data-no-translate><div id="melee-sort" role="group" aria-label="'+window.WZText.label('排序','Sort')+'">'+
@@ -2223,9 +2238,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       const starLine = '<div class="section"><div class="star-line">同阶伤害 ' + starsHTML(st.damage,"同阶伤害") + ' · 同阶攻速 ' + starsHTML(st.speed,"同阶攻速") + ' · 同阶推荐 ' + starsHTML(st.recommend,"同阶推荐") + ' <span class="star-note">仅同 T 阶级内比较</span></div>' +
         (item.handed === "单手" ? '<div class="star-line star-share">双持参考：攻速 ×1.2 · 主手伤害 ×1.0 · 副手伤害 ×1.0 <span class="star-note">Better Combat 配置</span></div>' : '<div class="star-line star-share">双手武器：不参与双持 <span class="star-note">Better Combat 配置</span></div>') + '</div>';
       const note = item.statNote ? "数值来源：" + item.statNote + "；攻击伤害按玩家基础攻击力 1 计算。" : item.bandNote;
-      return stat + '<div class="section">'+meleeHeadNote('<br>'+
-        (item.headshot==null ? window.WZText.label('未找到该物品的明确爆头配置。','No explicit headshot modifier found for this item.') :
-          window.WZText.label('倍率来源 · Apocalypse Patches 默认值 1 + KubeJS 武器加成 ','Multiplier · Apocalypse Patches base 1 + KubeJS weapon bonus ')+Number((item.headshot-1).toFixed(4))))+'</div>' + (item.stars?starLine:"") + effectSection(item.effect || "暂无可靠的公开效果说明，具体以游戏内为准。", "作用", note) +
+      return stat + meleeHeadDetails(item) + (item.stars?starLine:"") + effectSection(item.effect || "暂无可靠的公开效果说明，具体以游戏内为准。", "作用", note) +
         craftSection(item.iconItem) + lootSourcesSection([item.iconItem], 6);
     }
     if (type === "trinkets") {
