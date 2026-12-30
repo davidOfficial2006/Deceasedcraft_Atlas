@@ -66,10 +66,10 @@ const roman=['','I','II','III','IV','V'];
 window.WZEnchantments=({view,guide,books,esc,icon,detail,dest,header,query})=>{
  const L=window.WZText.label, book='minecraft:enchanted_book';
  const catalog=new Map();
- for(const [group,,,symbol,rows] of groups){
+ for(const [group,,,,rows] of groups){
   for(const [key,zh,en,max,target,wear,desc,effect] of rows){
    const id=key.includes(':')?key:'minecraft:'+key;
-   catalog.set(id,{id,group,symbol,zh,en,max,target,wear,desc,effect,loot:[],offers:[],quests:[],mobs:[]});
+   catalog.set(id,{id,group,zh,en,max,target,wear,desc,effect,loot:[],offers:[],quests:[],mobs:[]});
   }
  }
  const short=new Map([...catalog.values()].map(x=>[x.id.split(':')[1],x]));
@@ -96,21 +96,25 @@ window.WZEnchantments=({view,guide,books,esc,icon,detail,dest,header,query})=>{
   '<div class="searchbar">'+icon('search')+'<input type="search" id="ench-query" aria-label="'+L('搜索全部附魔','Search all enchantments')+'" placeholder="'+L('搜附魔、物品或效果','Search all categories')+'"></div>'+
   '<div class="ench-count" aria-live="polite"></div><div class="ench-list"></div></section>';
  const input=view.querySelector('#ench-query'), list=view.querySelector('.ench-list');
- function link(url,level,name,sub){
-  return '<a class="ench-source" href="'+esc(url)+'"><b>'+roman[level]+'</b><span>'+esc(name)+'<small>'+esc(sub)+'</small></span>'+icon('chevron',16)+'</a>';
+ function rank(max,level){
+  const tier=['green','blue','purple','gold','red'][4+level-max];
+  return '<b class="ench-rank" data-tier="'+tier+'">'+roman[level]+'</b>';
+ }
+ function link(max,url,level,name,sub){
+  return '<a class="ench-source" href="'+esc(url)+'">'+rank(max,level)+'<span>'+esc(name)+'<small>'+esc(sub)+'</small></span>'+icon('chevron',16)+'</a>';
  }
  function sources(x){
   const loot=x.loot.slice().sort((a,b)=>b.level-a.level);
-  const offers=x.offers.map(({npc,it})=>link(detail('npcs',npc.id)+'?trade='+encodeURIComponent(it.tradeKey),1,L(npc.name,npc.en),L('交易 · '+it.currencyName+' × '+it.price,'Trade · '+it.price+' × High Value Money Block')));
-  const rewards=x.quests.map(({npc,q,index,level})=>link(detail('npcs',npc.id)+'?tab=brief&stage='+index,level,L(...q.title),L(npc.name+' · 委托奖励',npc.en+' · Quest reward')));
-  const mobs=x.mobs.map(({mob,level})=>link('#/monster/'+encodeURIComponent(mob.id),level,L(mob.name,mob.en||'Flayed Man'),L('怪物掉落表','Mob loot table')));
-  const chests=loot.map(({s,level})=>link(dest(s.r,s),level,s.b.name,[s.r.name,s.f.name,s.c.name].join(' · ')));
+  const offers=x.offers.map(({npc,it})=>link(x.max,detail('npcs',npc.id)+'?trade='+encodeURIComponent(it.tradeKey),1,L(npc.name,npc.en),L('交易 · '+it.currencyName+' × '+it.price,'Trade · '+it.price+' × High Value Money Block')));
+  const rewards=x.quests.map(({npc,q,index,level})=>link(x.max,detail('npcs',npc.id)+'?tab=brief&stage='+index,level,L(...q.title),L(npc.name+' · 委托奖励',npc.en+' · Quest reward')));
+  const mobs=x.mobs.map(({mob,level})=>link(x.max,'#/monster/'+encodeURIComponent(mob.id),level,L(mob.name,mob.en||'Flayed Man'),L('怪物掉落表','Mob loot table')));
+  const chests=loot.map(({s,level})=>link(x.max,dest(s.r,s),level,s.b.name,[s.r.name,s.f.name,s.c.name].join(' · ')));
   const restrictions=x.id==='tacz_eo:capacity'?'<details class="ench-exclusions"><summary>'+L('不适用枪械','Excluded guns')+' · '+blocked.length+'</summary>'+blocked.map(id=>esc(guide.guns.find(g=>g.id===id)?.name||id)).join(' · ')+'</details>':'';
   return restrictions+'<div class="ench-sources">'+offers.concat(rewards,mobs,chests).join('')+'</div><small class="ench-id">'+esc(x.id)+'</small>';
  }
  function card(x){
   const badges=[[x.loot.length,'容器','Loot'],[x.mobs.length,'怪物','Mobs'],[x.offers.length,'交易','Trade'],[x.quests.length,'委托','Quest']].filter(b=>b[0]).map(b=>L(b[1],b[2])).join(' · ');
-  return '<details class="ench-card" data-enchant="'+x.id+'"><summary><span class="ench-mark">'+icon(x.symbol,22)+'</span><span class="ench-title"><strong>'+esc(L(x.zh,x.en))+'</strong><small>'+esc(L(x.target,x.wear))+'</small></span><b class="ench-level">'+L('最高 ','Max ')+roman[x.max]+'</b>'+
+  return '<details class="ench-card" data-enchant="'+x.id+'"><summary><span class="ench-mark"><img src="../Images/web/beta22/item/enchanted_book.png" alt="" width="48" height="48"></span><span class="ench-title"><strong>'+esc(L(x.zh,x.en))+'</strong><small>'+esc(L(x.target,x.wear))+'</small></span><span class="ench-level" title="'+L('最高 ','Max ')+roman[x.max]+'">'+Array.from({length:x.max},(_,i)=>rank(x.max,i+1)).join('')+'</span>'+
    '<span class="ench-desc">'+esc(L(x.desc,x.effect))+'</span><span class="ench-open">'+L('获取方式','Sources')+' · '+badges+icon('chevron',15)+'</span></summary><div class="ench-body"></div></details>';
  }
  function show(){

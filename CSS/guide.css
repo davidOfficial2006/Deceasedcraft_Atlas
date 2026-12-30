@@ -831,14 +831,21 @@ img.mh-icon{width:20px;height:20px;image-rendering:pixelated;object-fit:contain}
 .ench-nav button{display:flex;align-items:center;gap:7px;cursor:pointer;min-height:48px;padding:8px 12px;font:inherit;text-align:left}
 .ench-nav small{margin-left:auto;font-variant-numeric:tabular-nums}
 .ench-nav [aria-pressed=true],.ench-nav button:hover,.ench-card[open]{border-color:var(--accent);box-shadow:inset 0 -3px var(--accent)}
-.ench-nav [aria-pressed=true],.ench-level,.ench-open,.ench-source b{color:var(--accent)}
+.ench-nav [aria-pressed=true],.ench-open{color:var(--accent)}
 .ench-count{margin:16px 0 10px;font-weight:700}
 .ench-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));align-items:start}
-.ench-card summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding:14px;overflow-wrap:anywhere}
-.ench-mark{display:grid;place-items:center;width:38px;height:38px;background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent)}
+.ench-card summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px;padding:14px;overflow-wrap:anywhere}
+.ench-mark{grid-row:1/3;display:grid;place-items:center;width:64px;height:68px;background:radial-gradient(#5c4332,#231c23);border:2px solid #453534;box-shadow:inset 0 0 0 2px #ffffff20}
+.ench-mark img{image-rendering:pixelated;filter:drop-shadow(0 3px 0 #0008)}
 .ench-title small,.ench-source small,.ench-id{display:block;color:var(--muted);font-size:.86em;line-height:1.5}
 .ench-title strong{font-size:1.08em}
-.ench-level{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ench-level{display:flex;gap:4px;flex-wrap:wrap}
+.ench-rank[data-tier=green]{--tier:#69ed91}
+.ench-rank[data-tier=blue]{--tier:#60bcff}
+.ench-rank[data-tier=purple]{--tier:#ce97ff}
+.ench-rank[data-tier=gold]{--tier:#ffd052}
+.ench-rank[data-tier=red]{--tier:#ff7472}
+.ench-rank{display:grid;place-items:center;width:29px;height:25px;box-sizing:border-box;font:900 14px/1 Arial,sans-serif;background:#211e26;color:var(--tier);border:1px solid color-mix(in srgb,var(--tier) 70%,#231d25);border-bottom:3px solid var(--tier);box-shadow:inset 0 0 9px color-mix(in srgb,var(--tier) 22%,transparent)}
 .ench-desc,.ench-open{grid-column:1/-1;font-size:.93em;line-height:1.55}
 .ench-open{border-top:1px solid var(--line);padding-top:9px;display:flex;align-items:center;gap:4px}
 .ench-open svg{margin-left:auto}
