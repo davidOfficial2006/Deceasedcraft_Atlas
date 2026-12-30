@@ -7,7 +7,8 @@ window.WZConnect=function createAtlas(A) {
  const inventory=W.WZ_SUPPLY||{},gunsmith=W.WZ_GUNSMITH;
  const show=(s,t)=>W.WZText?.pair?.(s,t)??esc(Array.isArray(s)?s[0]:s);
  const text=(s,t)=>W.WZText?.label?.(s,t)??(Array.isArray(s)?s[0]:s);
- const hasRecipe=id=>Object.prototype.hasOwnProperty.call(W.WZ_CRAFT?.recipes||{},id);
+ const bookData=()=>W.WZ_CRAFT||W.WZQuickCraft;
+ const hasRecipe=id=>bookData()?.has?.(id)??Object.hasOwn(bookData()?.recipes||{},id);
  const buildingMap=new Map(),vendors=new Map(),stock=new Map(),notes=new Map(),locations=new Map(),quests=new Map(),topic=new Map(),catalog=new Map(),monsters=new Map(),quick=new Map();
  const collect=(map,key,value)=>{if(!key)return;let rows=map.get(key);if(!rows)map.set(key,rows=[]);rows.push(value)};
  for (const region of D.regions)for(const b of region.buildings)buildingMap.set(b.id,b);
@@ -89,7 +90,7 @@ window.WZConnect=function createAtlas(A) {
     if(rid&&!topic.get(rid)?.includes(note))collect(topic,rid,note);
  }
 
- const displayName=id=>contacts.names?.[id]?.[0]||itemIndex.get(id)?.name||catalog.get(id)?.record.name||W.WZ_CRAFT?.titles?.[id]||W.WZ_CRAFT?.names?.[id]||extra.legacy?.[id]||id;
+ const displayName=id=>contacts.names?.[id]?.[0]||itemIndex.get(id)?.name||catalog.get(id)?.record.name||bookData()?.titles?.[id]||bookData()?.names?.[id]||extra.legacy?.[id]||id;
  const localized=(id,zh='')=>contacts.names?.[id]||[zh||displayName(id),W.WZText?.item?.(id)||''];
  const labelHtml=(id,fallback)=>show(localized(id,fallback));
  const titled=(zh,en,pair)=>show(zh+' · '+pair[0],en+' · '+pair[1]);
@@ -110,7 +111,7 @@ window.WZConnect=function createAtlas(A) {
    if(itemIndex.has(k))return itemUrl(k);
    if(hasRecipe(k))return craftHref(k);
    if(variant&&id!==book&&id!==potion&&itemIndex.has(id))return itemUrl(id);
-   if(W.WZ_CRAFT&&A.materials?.(k))return '#/me/materials/'+enc(k);
+   if(bookData()&&A.materials?.(k))return '#/me/materials/'+enc(k);
    if(A.resume&&(vendors.has(k)||quests.has(k)))return sourceUrl(k);
     return fallback;
  }
@@ -245,7 +246,7 @@ window.WZConnect=function createAtlas(A) {
  }
  const materialHref=id=>'#/me/materials/'+enc(id);
  function formulaName(id){
-   const c=W.WZ_CRAFT;
+   const c=bookData();
    return c?.titles?.[id]||c?.names?.[id]||displayName(id)
  }
  function formulaText(id){
@@ -260,7 +261,7 @@ window.WZConnect=function createAtlas(A) {
    })
  }
  function formulaSearch(id){
-   const c=W.WZ_CRAFT,s=formulaName(id),old=c?.samples?.[id],key=c?.preferred?.[id]||old;
+   const c=bookData(),s=formulaName(id),old=c?.samples?.[id],key=c?.preferred?.[id]||old;
    return [s,id,c?.names?.[id],W.WZText?.item?.(id),W.WZText?.lookup?.(s),
       key,key&&formulaName(key),old,old&&formulaName(old)].filter(Boolean).join(' ')
  }
@@ -327,12 +328,12 @@ window.WZConnect=function createAtlas(A) {
  }
  // icon-evidence:end
  function materialKey(id){
-   const n=W.WZ_CRAFT?.groups?.[id]?.length;
+   const n=bookData()?.groups?.[id]?.length;
    if(n&&id.includes('|'))return n===1?show('1 种已确认材料','1 confirmed ingredient'):show(n+' 种材料任选其一','Choose one of '+n+' ingredients');
    return esc(id)+iconEvidenceLabel(id)
  }
  function materialReference(id,n=1,rec){
-   const c=W.WZ_CRAFT;
+   const c=bookData();
    const fluid=c?.liquids?.[id];
    const liquid=fluid&&(id!=='#forge:milk'||rec&&/^(注液器|动力搅拌器)/.test(rec.station));
    const pic=liquid?fluid:c?.preferred?.[id]||c?.samples?.[id]||id;
@@ -351,7 +352,7 @@ window.WZConnect=function createAtlas(A) {
     'immersiveengineering:redstone_acid','immersiveengineering:phenolic_resin','fluid:slime_fluid','fluid:quicksand_fluid','fluid:powder_snow',
     'createbigcannons:molten_nethersteel','undergarden:virulent_mix_source','createdieselgenerators:gasoline']);
  function ingredient(raw,rec){
-   if(!raw?.tag||raw.iconImage||!W.WZ_CRAFT?.groups?.['#'+raw.tag])return raw;
+   if(!raw?.tag||raw.iconImage||!bookData()?.groups?.['#'+raw.tag])return raw;
    return {...raw,...materialReference('#'+raw.tag,raw.count||1,rec)}
  }
  // A sequenced recipe records one pass and separate total requirements.
@@ -360,7 +361,7 @@ window.WZConnect=function createAtlas(A) {
  function sequence(rec,materialID,craftPath){
    const simple=()=>'<ol class="process-steps">'+rec.steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'+(rec.note?'<div class="recipe-note">'+esc(rec.note)+'</div>':'');
    const parts=rec.materials,detail=rec.note||'';
-   if(!parts?.length||rec.station!=='序列装配'||!W.WZ_CRAFT)return simple();
+   if(!parts?.length||rec.station!=='序列装配'||!bookData())return simple();
    const loops=+(detail.match(/(?:共循环|弹壳走完) (\d+) 轮/)?.[1]||1);
    const start=detail.match(/^从(.+?)开始，依次加工(?:，共循环 \d+ 轮)?。(?:液体用量以 mB 计。)?\s*/);
    const special=/弹壳走完 3 轮.*每组 250 发/.test(detail);
@@ -372,7 +373,7 @@ window.WZConnect=function createAtlas(A) {
       let key=tidy(raw);
       // The KubeJS overrides replace Create electron tubes with IE electronic components.
       // The 1k RS part uses #forge:chests. The first legacy example was a Nether brick chest.
-      const match=t=>tidy(W.WZ_CRAFT.names[materialID(t)]||t.name)===key;
+      const match=t=>tidy(bookData().names[materialID(t)]||t.name)===key;
       let i=parts.findIndex(match);
       if(i<0&&key==='电子管')i=parts.findIndex(t=>materialID(t)==='immersiveengineering:component_electronic');
       if(i<0&&key==='下界砖箱子')i=parts.findIndex(t=>materialID(t)==='#forge:chests');
@@ -421,7 +422,7 @@ window.WZConnect=function createAtlas(A) {
      '<ol>'+cells.join('')+'</ol>'+(result?'<div class="recipe-note">'+result+'</div>':'')+'</div><div class="assembly-total">'+show('合计所需','Total requirements')+'</div>'
  }
  function tagsFor(id){
-   const c=W.WZ_CRAFT;
+   const c=bookData();
    if(!id||!c?.groups)return [];
    if(!recipeRefs){
       recipeRefs=new Map();
@@ -442,7 +443,7 @@ window.WZConnect=function createAtlas(A) {
  }
  function tagQuery(term){
    // A search for a member can also find the recipe group accepting it.
-   const c=W.WZ_CRAFT,found=new Set();
+   const c=bookData(),found=new Set();
    if(!term||!c?.groups)return found;
    const clean=term.trim().toLowerCase();
    if(clean.length<2&&!/[\u3400-\u9fff]/.test(clean))return found;
@@ -452,7 +453,7 @@ window.WZConnect=function createAtlas(A) {
    return found
  }
  function materialPanels(view,m,guideThumb,groups){
-   const c=W.WZ_CRAFT;
+   const c=bookData();
    const body=view.querySelector('.material-panels');
    if(!body||!c)return;
    const state=visit(view,'materials/'+m.id);

@@ -55,13 +55,30 @@ def place_containers(stock,generated):
     return stock
 
 
-def render_craft(book,tiles):
-    # Encode rows independently. The client expands only the last 80 viewed recipes.
+def render_craft(book,tiles,guide=None):
+    # Both editions have the same station and reverse-material index. Only
+    # equipment, trade and vehicle pages can use the smaller set of rows.
     records=book['recipes']
     meta={k:v for k,v in book.items() if k!='recipes'}
-    index={key:dump(rows) for key,rows in records.items()}
-    station={key:list(dict.fromkeys(r['station'] for r in rows)) for key,rows in records.items()}
-    materials={key:list(dict.fromkeys(pair[0] for r in rows for pair in r.get('m',[]))) for key,rows in records.items()}
+    keys=records.keys()
+    if guide is not None:
+        meta.pop('visible',None)
+        keys=set()
+        for group in ('guns','ammo','armor','melee','trinkets','defense','vehicles'):
+            for entry in guide[group]:
+                keys.add(entry['id'])
+                if entry.get('iconItem'):keys.add(entry['iconItem'])
+                if group=='armor':
+                    keys.update(piece['id'] for piece in entry['recipes'])
+        keys.update(book['aliases'].get(key,key) for key in list(keys))
+    index={key:dump(rows) for key,rows in records.items() if key in keys}
+    pool={}
+    def ref(s):return pool.setdefault(s,len(pool))
+    packed=[]
+    for key,rows in records.items():
+        stations=list(dict.fromkeys(ref(r['station']) for r in rows))
+        parts=list(dict.fromkeys(ref(pair[0]) for r in rows for pair in r.get('m',[])))
+        packed.append([ref(key),stations,parts,len(rows)])
     source=(HERE/'recipe-reader.js').read_text('utf-8')
-    return source.replace('/*ATLAS_DATA*/',dump([meta,index,station,materials,tiles]),1)
-
+    target='WZQuickCraft' if guide is not None else 'WZ_CRAFT'
+    return source.replace('WZ_CRAFT',target,1).replace('/*ATLAS_DATA*/',dump([meta,index,list(pool),packed,tiles]),1)

@@ -711,6 +711,7 @@ def compile_site(root):
                 digest.update(asset.name.encode()+hashlib.sha256(asset.read_bytes()).digest())
     for name,obj in db.items():
         put('JS/data/'+name+'.js',render_craft(obj,tiles) if name=='craft' else heads[name]+dump(obj)+';')
+    put('JS/data/quick-craft.js',render_craft(db['craft'],tiles,db['guides']))
     put('HTML/枪械数据表.html',gun_table(root,db))
     put('JS/data/vehicle-build.js',vehicle_data(root,db,items,docs,ids,vehicles,audit))
     app=read(root/'JS/app.js')

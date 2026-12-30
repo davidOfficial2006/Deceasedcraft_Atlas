@@ -117,6 +117,15 @@ def pack(root,dest):
                         if name=='HTML/index.html':
                             data=entry.replace('<script src="./js/app.js">','<script src="./js/asset-loader.js"></script>\n  <script src="./js/app.js">')
                         if './images/' in data:data=banks.inline(data)
+                        if out=='data/vehicle-build.js':data=banks.vehicle_icons(data)
+                        if out=='data/craft.js':
+                            # Preserve the standalone cookbook for recursive planning.
+                            # Individual detail pages only need one group of outputs.
+                            rows=json.JSONDecoder().raw_decode(data.split('packed,tiles]=',1)[1])[0][1]
+                            keys=list(rows)
+                            for offset in range(0,len(keys),256):
+                                chunk={key:rows[key] for key in keys[offset:offset+256]}
+                                put(f'data/recipe-parts/{offset//256}.js','window.WZQuickCraft.install('+dump(chunk)+');')
                         if out=='data/guides.js':
                             gun_icons={g['id']:g.get('image') for g in json.loads(data.split('=',1)[1].strip().rstrip(';'))['guns']}
                         if out=='data/gunsmith.js':

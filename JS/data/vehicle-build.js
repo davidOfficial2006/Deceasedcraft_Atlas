@@ -7,6 +7,7 @@ window.VehicleBuild=(()=>{
  const n=id=>e(names[id]||id),tool=key=>'mts:mts.'+key;
  function picture(path,label=''){
   if(!path)return '';
+  if(path.startsWith('vc/'))return '<img alt="'+e(label)+'" class="vc-item" loading="lazy" data-atlas-img="'+e(path)+'">';
   const url=path.startsWith('data:')?path:window.wzResolve?.(path)??(typeof asset==='function'?asset(path):path);
   return '<img alt="'+e(label)+'" class="'+(path.endsWith('.webp')?'vc-model':'vc-item')+'" src="'+url+'">';
  }

@@ -38,17 +38,20 @@
     const m=/(?:\/|^)(lab|control)\/([\w.-]+)\.(mp3|m4a)$/.exec(url);
     return m?'data:audio/'+(m[3]==='mp3'?'mpeg':'mp4')+';base64,'+await read(m[1]+'/'+m[2]):url
   }
+  function register(pages){
+    for(const [name,keys] of Object.entries(pages))for(const key of keys)index[key]=name
+  }
   function manual(pages){
+    register(pages);
     const icons=Object.create(null);
     for(const [name,keys] of Object.entries(pages)){
       for(const key of keys){
-        index[key]=name;
         icons[key.slice('art/md/'.length)]=key.slice('art/'.length)
       }
     }
     return icons
   }
-  window.AtlasBanks={receive,read,sound,manual};
+  window.AtlasBanks={receive,read,sound,manual,register};
   const waiting=new WeakSet();
   function show(img){
     if(!img.isConnected||waiting.has(img)||!img.dataset.atlasImg)return;
@@ -56,7 +59,7 @@
     waiting.add(img);
     read('art/'+key).then(bytes=>{
       if(img.dataset.atlasImg===key){
-        img.src='data:image/webp;base64,'+bytes;
+        img.src=(key.startsWith('vc/')?'data:image/png;base64,':'data:image/webp;base64,')+bytes;
         delete img.dataset.atlasImg
       }
     }).catch(()=>{img.alt=img.parentElement?.getAttribute('aria-label')||''}).finally(()=>waiting.delete(img))

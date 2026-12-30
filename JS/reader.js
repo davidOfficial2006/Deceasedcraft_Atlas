@@ -43,17 +43,18 @@
  }
  // Delay raw recipes, drive parts and attack keyframes until they can be used.
  const documents={
+   quick:['data/quick-craft','WZQuickCraft'],
    supply:['data/supply-models','WZSupplyArt'],craft:['data/craft','WZ_CRAFT'],manual:['manual/art','WZItemArt'],cars:['data/vehicle-build','VehicleBuild'],
    strikes:['data/lab-strikes','WZ_STRIKES'],voices:['data/lab-audio','WZ_VOICE_EVENTS'],
    art:['data/beta-art','WZ_ART']
  };
- const mounted=key=>!!window[documents[key][1]];
+ const mounted=key=>!!window[documents[key][1]]||(key==='quick'&&!!window.WZ_CRAFT);
  async function readData(k){
     await load(documents[k][0]);
     if(!mounted(k)){loads.delete(documents[k][0]);throw Error('无法读取 '+documents[k][0])}
  }
  function requireData(keys){
-    if(keys.includes('craft')&&!keys.includes('manual'))keys=[...keys,'manual'];
+    if((keys.includes('craft')||keys.includes('quick'))&&!keys.includes('manual'))keys=[...keys,'manual'];
     const missing=keys.filter(k=>!mounted(k));
     if(!missing.length)return null;
     return Promise.all(missing.map(readData))
@@ -66,8 +67,27 @@
    'world','world/vehicles','world/vehicle','world/vehicle-audit','world/changelog','world/difficulty',
    'settings','community','me/radio','me/faq'
  ]);
+ function recipeDetail(id){
+   const required=requireData(['quick','cars']);
+   if(required)return required;
+   const guide=window.WZQuickCraft;
+   if(!id||window.WZ_CRAFT||!guide.has(id)||Object.hasOwn(guide.recipes,id))return null;
+   if(!window.AtlasBanks)return requireData(['craft']);
+   const key='data/recipe-parts/'+guide.part(id);
+   return load(key).then(()=>{
+     if(!Object.hasOwn(guide.recipes,id)){
+       loads.delete(key);throw Error('Recipe missing: '+id)
+     }
+   })
+ }
  function page(hash,favorites){
    const p=hash.split('?')[0].replace(/^#\/?/,'').replace(/\/$/,'');
+   const detail=/^(?:me\/(?:recipes|materials|attachment)|item)(?:\/([^/]+))?$/.exec(p);
+   if(detail){
+     let id=detail[1];
+     try{id=decodeURIComponent(id||'')}catch{/* Match the router's raw ID fallback. */}
+     return recipeDetail(id)
+   }
    if(p==='gear/enchantments')return window.WZEnchantments?null:load('enchantments');
    if(instant.has(p)||/^(?:loot\/tier|blackroom|world\/vehicles?\/group|world\/(?:factions|story|garage|parkour|machines|tech|build|security|defense))(?:\/|$)/.test(p))return null;
    if(/^(?:monster\/|creatures\/lab(?:\/|$))/.test(p))return requireData(['strikes','voices']);
@@ -76,6 +96,7 @@
    if(p==='me/textures')return requireData(['art']);
    if(/^loot\/(?:region|building|search)(?:\/|$)/.test(p)||
       /^gear\/(?:armor|trinkets?|melee|melee\/[^/]+|melee\/cat\/[^/]+)$/.test(p))return requireData(['manual']);
+   if(/^(?:gear\/(?:gun|guns|ammo|armor|trinkets?)\/[^/]+|creatures\/(?:npcs|npc\/[^/]+)|world\/vehicles?\/[^/]+)$/.test(p))return requireData(['quick','cars']);
    if(p==='me'||/^me\/favorites(?:\/|$)/.test(p)){
      const has=k=>favorites?.[k]?.length;
      if(!['items','materials','trades'].some(has)){

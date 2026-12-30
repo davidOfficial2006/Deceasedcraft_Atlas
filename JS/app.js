@@ -223,7 +223,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     if(type==='vehicles'&&!x.id.startsWith('immersive_aircraft:'))return 'mts:'+x.id.replace(':','.');
     return x.iconItem||x.id;
   }
-  const BOOK=new Proxy(Object.create(null),{get:(_,prop)=>window.WZ_CRAFT[prop]});
+  const bookData=()=>window.WZ_CRAFT||window.WZQuickCraft;
+  const BOOK=new Proxy(Object.create(null),{get:(_,prop)=>bookData()[prop]});
   const armorParts=new Map();
   let materialIndex;
   function materialID(m){return m.tag ? "#"+m.tag : m.id||m.iconItem||m.name}
@@ -426,7 +427,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   function texIcon(id, name, nbt, cls, size, partKey) {
     const refs=stockRefs(id,nbt,partKey);
     if(refs.length)return stockPicture(refs[0],name,cls,size);
-    const manualArt=window.WZItemArt?.[id]||window.WZItemArt?.[window.WZ_CRAFT?.aliases?.[id]];
+    const manualArt=window.WZItemArt?.[id]||window.WZItemArt?.[bookData()?.aliases?.[id]];
     if(manualArt&&!nbt){
       const attr=manualArt.startsWith('md/')?'data-atlas-img':'src';
       return '<img class="'+cls+'" width="'+size+'" height="'+size+'" '+attr+'="'+esc(manualArt)+'" loading="lazy" decoding="async" alt="'+esc(name||'')+'">';
@@ -440,7 +441,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       if(kind)nativeStock='../Images/web/stock/tacz_'+kind+'_ammo_box.png'
     }
     const old=GUIDE.legacyImages?.[id], direct=nativeStock||fromLoot||GUIDE.betaIcons?.[id]||old;
-    const tile=window.WZ_CRAFT?.tile?.(id);
+    const tile=bookData()?.tile?.(id);
     if(tile&&!nativeStock&&!fromLoot&&!old&&!nbt)return links.tilePreview(tile,name,cls,size);
     if(typeof direct==="string" && direct.startsWith("../Images/web/")){
       return '<div class="'+cls+' beta-icon'+(old?' legacy-sprite':'')+'" style="width:'+size+'px;height:'+size+'px;background-image:url(\''+esc(direct)+'\')" role="img" aria-label="'+esc(name)+'" title="'+esc(old?"贴图沿用 CB 5.11.19":name)+'"></div>';
@@ -1858,7 +1859,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       return mat
     })};
   }
-  function craftHref(id){return "#/me/recipes/"+encodeURIComponent(window.WZ_CRAFT?.aliases?.[id]||id)}
+  function craftHref(id){return "#/me/recipes/"+encodeURIComponent(bookData()?.aliases?.[id]||id)}
   function getCraftName(id){return links.formulaName(id)}
   function craftIcon(id,name,size){
     if(window.WZItemArt?.[id])return itemIcon(id,name,null,size);
@@ -1870,6 +1871,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     const marker=window.WZ_CONTACTS?.icons?.[id]||(id==='immersiveengineering:cloche'&&window.WZBookIndex?.thumbs?.ie_cloche);
     if(marker)return '<img class="craft-img" alt="" width="'+size+'" height="'+size+'" src="'+esc(marker)+'">';
     if(VehicleBuild.unavailable[id])return '<span class="craft-empty" aria-hidden="true"></span>';
+    if(VehicleBuild.icons[id]?.startsWith('vc/'))return '<img class="craft-img" loading="lazy" alt="" width="'+size+'" height="'+size+'" data-atlas-img="'+esc(VehicleBuild.icons[id])+'">';
     if(VehicleBuild.icons[id])return '<img class="craft-img" alt="" width="'+size+'" height="'+size+'" src="'+VehicleBuild.icons[id]+'">';
     const att=window.WZ_GUNSMITH?.attachments?.[id]||GUIDE.guns.find(g=>g.id===id)||GUIDE.ammo.find(a=>a.id===id);
     if(att?.image?.startsWith("../Images/web/"))return '<img src="'+esc(att.image)+'" alt="" width="'+size+'" height="'+size+'" loading="lazy" class="craft-img">';
@@ -1878,8 +1880,8 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   function craftPath(m){
     const key=materialID(m);
     if(BOOK.groups?.[key]?.length&&catalogRecipes().has(key))return "#/me/materials/"+encodeURIComponent(key);
-    if(BOOK.recipes[key])return craftHref(key);
-    if(m.tag&&BOOK.recipes[m.iconItem])return craftHref(m.iconItem);
+    if(links.hasRecipe(key))return craftHref(key);
+    if(m.tag&&links.hasRecipe(m.iconItem))return craftHref(m.iconItem);
     if(itemIndex.has(key))return "#/item/"+encodeURIComponent(key);
     return "";
   }
@@ -1990,7 +1992,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       const pages=Math.max(1,Math.ceil(ids.length/per));
       state.page=Math.min(state.page,pages-1);
       q("craft-results").innerHTML='<div class="section-head"><div class="section-title">'+links.show(ids.length.toLocaleString()+" 种成品",ids.length.toLocaleString("en-US")+(ids.length===1?" result":" results"))+'</div><span class="section-note">'+(state.page+1)+' / '+pages+'</span></div>'+
-       '<div class="craft-index">'+ids.slice(state.page*per,(state.page+1)*per).map(k=>'<button data-go="'+craftHref(k)+'">'+craftIcon(k,getCraftName(k),34)+'<span><b>'+esc(getCraftName(k))+'</b><small>'+esc(state.station||BOOK.recipes[k][0].station)+' · '+BOOK.recipes[k].length+' 种做法</small></span>'+icon("chevron",16)+'</button>').join('')+'</div>'+
+       '<div class="craft-index">'+ids.slice(state.page*per,(state.page+1)*per).map(k=>'<button data-go="'+craftHref(k)+'">'+craftIcon(k,getCraftName(k),34)+'<span><b>'+esc(getCraftName(k))+'</b><small>'+esc(state.station||BOOK.first(k))+' · '+BOOK.count(k)+' 种做法</small></span>'+icon("chevron",16)+'</button>').join('')+'</div>'+
        (ids.length?'':'<div class="base-tip">没找到对应配方，请更换关键词或工作站。</div>')+
        (pages>1?'<div class="craft-tabs paged"><button id="craft-prev" '+(!state.page?'disabled':'')+'>上一页</button><span>'+(state.page+1)+' / '+pages+'</span><button id="craft-next" '+(state.page===pages-1?'disabled':'')+'>下一页</button></div>':'');
       if(pages>1)for(const [dir,d] of [["prev",-1],["next",1]])q("craft-"+dir).onclick=()=>{state.page+=d;paint();q("craft-results").scrollIntoView({block:"start",behavior:"instant"})};
@@ -2358,7 +2360,6 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   }
 
   function openGlobalSearch(saved={}) {
-    window.WZModules.requireData(['craft','cars'])?.catch(()=>{});
     openSheet({
       title: "全站搜索",
       body: '<div class="finder"><label class="find-field">'+icon("search",20)+'<input id="global-search" type="search" aria-label="搜索图鉴" placeholder="搜索名称、物品 ID 或关键词" autocomplete="off" enterkeyhint="go"></label><div id="global-hot" class="hot-chips global-hot">'+searchHotChips("data-global-hot",true)+'</div><div id="find-facets" hidden></div><div id="find-info" role="status"></div><div id="global-results" class="global-results"></div><div id="find-pager" hidden></div></div>',
@@ -2434,7 +2435,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         const query=input.value.trim();
         if(query===last)return;
         if(query){
-          const data=window.WZModules.requireData(['craft','cars']);
+          const data=window.WZModules.requireData(['quick','cars']);
           if(data){
              info.textContent=window.WZText.lang==='en'?'Loading recipes…':'正在读取配方…';
              data.then(()=>{if(input.isConnected&&input.value.trim()===query)run()},()=>{
@@ -2556,7 +2557,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   // cookbook and vehicle icons. A late response must not update the next weapon.
   async function fillMeleeRecipe(item,slot,related) {
     const label=window.WZText.label;
-    const pending=window.WZModules.requireData(['craft','cars']);
+    const pending=window.WZModules.requireData(['quick','cars']);
     if(pending){
       slot.textContent=label('正在读取配方…','Loading recipes…');
       try { await pending; }
@@ -2622,7 +2623,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       }
       applySkin(skin);
       VehicleBuild.mount(q("vc-detail"),model,skin,{
-        link:id=>BOOK.recipes[id]?craftHref(id):"",
+        link:id=>links.hasRecipe(id)?craftHref(id):"",
         art:i=>paintArt(car,i,80),
         paint:i=>applySkin(i,true)
       })

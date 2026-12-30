@@ -51,22 +51,39 @@ class Banks:
         self.put('js/banks/'+name+'.js','window.AtlasBanks.receive("'+name+'",'+data+');')
         return name
 
-    def manual(self,art,image):
-        # Keep the icon index in manual/art.js, not the guide's boot bundle.
-        # Nearby IDs usually belong to the same mod and appear together.
+    def image_pages(self,rows):
+        # Page the index too: these ID lists should not affect initial page load.
         pages={}
-        rows={}
+        chunk={}
         size=0
-        for ident,path in sorted(art.items()):
-            value=image(path.removeprefix('../')).split(',',1)[1]
-            if rows and size+len(value)>64*1024:
-                pages[self.write_page(rows)]=list(rows)
-                rows={}
+        for key,value in rows:
+            if chunk and size+len(value)>64*1024:
+                pages[self.write_page(chunk)]=list(chunk)
+                chunk={}
                 size=0
-            rows['art/md/'+ident]=value
+            chunk[key]=value
             size+=len(value)
-        if rows:pages[self.write_page(rows)]=list(rows)
+        if chunk:pages[self.write_page(chunk)]=list(chunk)
         return pages
+
+    def manual(self,art,image):
+        return self.image_pages(('art/md/'+ident,image(path.removeprefix('../')).split(',',1)[1])
+                                for ident,path in sorted(art.items()))
+
+    def vehicle_icons(self,body):
+        # Keep normal garage URLs intact. Inline PNGs become lazy image handles.
+        prefix='icons,links,unavailable}='
+        start=body.index(prefix)+len(prefix)
+        data,end=json.JSONDecoder().raw_decode(body,start)
+        images={}
+        for ident,url in sorted(data['icons'].items()):
+            if not url.startswith('data:image/png;base64,'):continue
+            token='vc/'+str(len(images))
+            images['art/'+token]=url.split(',',1)[1]
+            data['icons'][ident]=token
+        pages=self.image_pages(images.items())
+        register='window.AtlasBanks.register('+json.dumps(pages,separators=(',',':'))+');'
+        return register+'\n'+body[:start]+json.dumps(data,ensure_ascii=False,separators=(',',':'))+body[end:]
 
     def flush(self):
         if not self.rows:return
