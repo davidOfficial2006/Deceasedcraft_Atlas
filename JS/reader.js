@@ -55,6 +55,7 @@
  ]);
  function page(hash,favorites){
    const p=hash.split('?')[0].replace(/^#\/?/,'').replace(/\/$/,'');
+   if(p==='gear/enchantments')return window.WZEnchantments?null:load('enchantments');
    if(instant.has(p)||/^(?:loot\/tier|blackroom|world\/vehicles?\/group|world\/(?:factions|story|garage|parkour|machines|tech|build|security|defense))(?:\/|$)/.test(p))return null;
    if(/^(?:monster\/|creatures\/lab(?:\/|$))/.test(p))return requireData(['strikes','voices']);
    if(/^world\/supplies\//.test(p))return requireData(['craft']);

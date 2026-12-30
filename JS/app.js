@@ -878,6 +878,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       chapter("生存装备与合成","kits",
         hubCard({ href: "#/gear/armor", image: bannerFor("armor"), icon: "shield", title: "护甲套装", sub: "护甲部件与套装效果", count: GUIDE_TYPES.armor.data.length, unit: "套", accent: "#e0a94a" }) +
         hubCard({ href: "#/gear/melee", image: bannerFor("melee"), icon: "sword", title: "近战兵器库", sub: "棒球棒 / 斧 / 刀 / 特殊武器", count: GUIDE_TYPES.melee.data.length, unit: "件", accent: "#e07a5f" }) +
+        hubCard({ href: "#/gear/enchantments", image: "../Images/web/workshop/course.webp", icon: "book", title: window.WZText.label("附魔图鉴","Enchantments"), sub: window.WZText.label("升级组件 / 效果 / 获取方式","Upgrade parts / Effects / Sources"), count: 4, unit: window.WZText.label("类","categories"), accent: "#bca5ff" }) +
         hubCard({ href: "#/gear/trinkets", image: "../Images/web/covers/hotel.webp", icon: "gem", title: "饰品收藏", sub: "饰品、徽章与收藏", count: GUIDE_TYPES.trinkets.data.length, unit: "件", accent: "#b09acb" }) +
         hubCard({ href: "#/me/recipes", image: "../Images/web/workshop/formula.webp", icon: "recipe", title: "合成配方库", sub: "按成品或工作站查配方", count: GUIDE.meta.recipeCount, unit: "种", accent: "#e0a94a" })) +
       '<div class="section"><div class="guide-note">' + icon("info", 18) + "<div>装好配件后可直接进入靶场试枪。用 WZG2- 分享码，可以在改枪台导入相同配置。</div></div></div>";
@@ -2501,6 +2502,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         WorldFiles.search(query,(name,url)=>out.push(row(name,ui.lang==='en'?'World factions':'世界势力',url,()=>icon('users',29))));
         for(const t of GUIDE.story)if(searchHit(query,[t.en,t.alias,t.author,t.authorEn,t.code].join(' ')))out.push(row(t.name,'剧情 · '+t.region,guideDetailHref('story',t.id),()=>guideThumb(t,44,'story')));
         for(const [key,data]of Object.entries(window.WZ_PEOPLE))for(const [index,quest]of data.quests.entries())if(searchHit(query,links.questSearch(quest)))out.push(row(quest.title[0],'人物委托 · '+GUIDE.npcs.find(n=>n.id===key).name,guideDetailHref('npcs',key)+'?tab=brief&stage='+index));
+        if(searchHit(query,"附魔图鉴 附魔组件 升级组件 附魔书 enchantments enchanted book upgrade parts"))out.unshift(row("附魔图鉴","装备","#/gear/enchantments",()=>icon("book",29)));
         if(searchHit(query,"交易 交易清单 购物 商店 幸存者交易 market trade offers shop"))out.push(row("NPC 交易清单","人物","#/creatures/npcs?market=1"));
         if(searchHit(query,"显示 字体 字号 像素字体 画质 语言 设置 Display settings Font size Quality Language"))out.push(row("显示与语言","基地","#/settings"));
         if(searchHit(query,"5.11.23 更新 版本 日志 更新日志 Changelog Patch notes"))out.push(row("更新日志","5.11.23","#/world/changelog"));
@@ -2898,7 +2900,14 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
       else if (p[1] === "npc" && p[2]) renderGuideDetail("npcs", p[2]);
       else renderCreaturesHub();
     } else if (root === "gear") {
-      if (p[1] === "gunsmith") {
+      if (p[1] === "enchantments") {
+        const L=window.WZText.label,title=L('附魔图鉴','Enchantments');
+        renderTopbar({back:'#/gear',title});
+        document.title=title+' · '+L('亡者世界','DeceasedCraft');
+        const header=fieldHeader('../Images/web/workshop/course.webp',L('装备图鉴','Gear guide'),title,
+          '<p>'+L('升级组件 · 展开查看可获取的等级和地点','Upgrade parts · Expand to see obtainable levels and sources')+'</p>');
+        window.WZEnchantments({view:q('view'),guide:GUIDE,books:itemIndex.get('minecraft:enchanted_book'),esc,icon,detail:guideDetailHref,dest:supplyDest,header,query:parsed.query});
+      } else if (p[1] === "gunsmith") {
         if (window.WZ_GUNSMITH_UI) {
           if (p[2]) window.WZ_GUNSMITH_UI.renderWorkspace(p[2]);
           else window.WZ_GUNSMITH_UI.renderHub();
