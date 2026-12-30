@@ -3436,13 +3436,21 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
     }
     return prev[b.length];
   }
+  // One query is compared with thousands of candidates. Keep only the last one.
+  let preparedQuery;
+  function prepareSearch(query){
+    if(preparedQuery&&preparedQuery.query===query)return preparedQuery;
+    const q=searchNorm(query),qc=q.replace(/\s/g,'');
+    return preparedQuery={query,q,qc,latin:qc.length>1&&/[a-z]/.test(q),pinyin:/^[a-z0-9]+$/.test(qc)}
+  }
   function searchScore(query, text) {
-    const q = searchNorm(query); const t = searchNorm(text);
-    if (!q || !t) return 0;
-    const qc = q.replace(/\s/g, ""); const tc = t.replace(/\s/g, "");
+    const {q,qc,latin,pinyin}=prepareSearch(query);
+    const t=searchNorm(text);
+    if(!q||!t)return 0;
+    const tc=t.replace(/\s/g,"");
     if (t === q) return 100;
     if (tc === qc) return 98;
-    if(qc.length>1&&/[a-z]/.test(q)&&window.WZText.loaded&&/[\u3400-\u9fff]/.test(t)){
+    if(latin&&window.WZText.loaded&&/[\u3400-\u9fff]/.test(t)){
       const first=String(text).split(' ',1)[0],alias=(window.WZText.lookup(text)||window.WZText.lookup(first)).toLowerCase();
       if(alias===q)return 98;
       if(alias.includes(q))return 84;
@@ -3451,21 +3459,22 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
         if(en.includes(q)||en.replace(/[\s_-]+/g,'').includes(qc))return 79
       }
     }
-    const meta = /^[a-z0-9]+$/.test(qc) ? searchPinyin(text) : {};
-    if (/^[a-z0-9]+$/.test(qc) && meta.py) {
+    const meta = pinyin ? searchPinyin(text) : {};
+    if (pinyin && meta.py) {
       if (meta.ini === qc) return 95;
       if (meta.py === qc) return 94;
     }
     if (t.indexOf(q) === 0) return 90;
     if (t.indexOf(q) >= 0) return 75;
-    if (/^[a-z0-9]+$/.test(qc) && meta.py) {
+    if (pinyin && meta.py) {
       if (meta.py.indexOf(qc) === 0) return 86;
       if (meta.py.indexOf(qc) >= 0) return 72;
       if (meta.ini.indexOf(qc) === 0) return 66;
     }
     if (qc.length >= 2 && tc.length >= 2 && Math.abs(tc.length-qc.length)<=2) {
-      if (Math.abs(tc.length - qc.length) <= 2 && searchLev(tc, qc) === 1) return 45;
-      if (qc.length >= 3 && searchLev(tc, qc) <= 2) return 30;
+      const distance=searchLev(tc,qc);
+      if(distance===1)return 45;
+      if (qc.length >= 3 && distance <= 2) return 30;
     }
     return 0;
   }
@@ -6001,6 +6010,7 @@ const wzExcluded=new Set(["ammo:bf1:medkit","ammo:rebel:105ac","ammo:rebel:37aph
   window.WZ_VARIANT_HELPERS = { label: nbtLabel, open: openVariantLocations, currentRec: function () { return ui.currentItemRec; } };
   route();
   q('wz-boot-retry')?.remove();
+  window.dispatchEvent(new Event('wz-ready'));
 })();
 
   document.addEventListener('click', function (e) {

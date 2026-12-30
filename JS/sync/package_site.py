@@ -19,6 +19,31 @@ def convert(src,css=False):
     return src
 
 
+INDEX_BLOCKS=4
+
+
+def recipe_blocks(source):
+    prefix, payload=source.split('packed,tiles]=',1)
+    data,end=json.JSONDecoder().raw_decode(payload)
+    meta,_,pool,_,tiles=data
+    ids=set(pool)
+    # Align lookup-only maps to the existing item pool. Null means absent,
+    # preserving cell zero, unavailable (-1) and empty display names.
+    for obj,key in ((meta,'names'),(tiles,'cells')):
+        table=obj[key]
+        if None in table.values():raise ValueError('Unexpected null in '+key)
+        obj[key]=[[table.get(k) for k in pool],{k:v for k,v in table.items() if k not in ids}]
+    # Build a single factory from the generated reader. JSON stays inert and
+    # each block can be downloaded, retried and cached independently.
+    factory=prefix.split('window.WZQuickCraft=',1)[1].replace('(()=>{','(input)=>{',1)
+    factory+='packed,tiles]=input'+payload[end:].rstrip().removesuffix(')();')
+    payload=dump(data)
+    width=(len(payload)+INDEX_BLOCKS-1)//INDEX_BLOCKS
+    for i in range(INDEX_BLOCKS):
+        text=payload[i*width:(i+1)*width]
+        yield f'window.WZModules.recipeBlock({i},'+dump(text)+(','+factory if not i else '')+');'
+
+
 def pack(root,dest):
     dest=Path(dest)
     if dest.suffix.lower()!='.zip' or dest.resolve()==Path(__file__).with_name('original.zip').resolve():
@@ -33,6 +58,8 @@ def pack(root,dest):
     # Preserve importer-managed data tags and scripts whose location is significant.
     # Keep standalone files available to the host and embedded readers.
     entry=convert((root/'HTML/index.html').read_text(encoding='utf-8-sig'))
+    guard=(Path(__file__).with_name('boot-guard.js')).read_text(encoding='utf8')
+    entry=entry.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<script>'+guard+'</script>',1)
     bundles={}
     def group(target,pattern,start=None,end=None):
         nonlocal entry
@@ -118,6 +145,14 @@ def pack(root,dest):
                             data=entry.replace('<script src="./js/app.js">','<script src="./js/asset-loader.js"></script>\n  <script src="./js/app.js">')
                         if './images/' in data:data=banks.inline(data)
                         if out=='data/vehicle-build.js':data=banks.vehicle_icons(data)
+                        if out=='js/reader.js':
+                            assert data.count('const blockCount=0;')==1
+                            data=data.replace('const blockCount=0;',f'const blockCount={INDEX_BLOCKS};')
+                        if out=='data/quick-craft.js':
+                            blocks=recipe_blocks(data)
+                            data=next(blocks)
+                            for n,chunk in enumerate(blocks,1):
+                                put(f'data/recipe-parts/index-{n}.js',chunk)
                         if out=='data/craft.js':
                             # Preserve the standalone cookbook for recursive planning.
                             # Individual detail pages only need one group of outputs.

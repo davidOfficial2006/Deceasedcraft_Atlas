@@ -2,24 +2,55 @@
 (()=>{
  'use strict';
  const loads=new Map();
- // One retry only after a definitive error. Never race two copies of a script.
  const network=/^https?:$/.test(location.protocol);
+ // This edition serves static data with CORS even inside the opaque guide frame.
+ // Abort stalled transfers before executing anything. Never race two script tags.
+ async function download(url){
+   const controller=new AbortController();
+   const stop=()=>controller.abort();
+   const deadline=setTimeout(stop,25000);
+   let idle=setTimeout(stop,6500);
+   try{
+     const response=await fetch(url,{signal:controller.signal,redirect:'error'});
+     if(!response.ok||!response.body||!/(?:java|ecma)script/i.test(response.headers.get('content-type')||'')){
+       stop();throw Error('Invalid data '+url.pathname)
+     }
+     const reader=response.body.getReader(),chunks=[];
+     for(;;){
+       clearTimeout(idle);idle=setTimeout(stop,5000);
+       const {done,value}=await reader.read();
+       if(done)break;
+       chunks.push(value)
+     }
+     if(!chunks.length)throw Error('Empty data '+url.pathname);
+     return URL.createObjectURL(new Blob(chunks,{type:'text/javascript'}))
+   }finally{clearTimeout(deadline);clearTimeout(idle)}
+ }
  async function requestScript(src){
   const url=new URL(src,document.baseURI);
   const retry=network&&url.origin===location.origin&&/^https?:$/.test(url.protocol);
+  // Only immutable data scripts that do not resolve paths via currentScript.
+  const managed=retry&&window.AtlasBanks&&typeof AbortController!=='undefined'&&
+    /\/(?:data\/(?:quick-craft|craft|vehicle-build|recipe-parts\/[\w-]+)|manual\/art|js\/banks\/[\w-]+)\.js$/.test(url.pathname);
   for(let attempt=0;;attempt++){
    const tag=document.createElement('script');
+   let blob;
    try{
+    if(managed)blob=await download(url);
     await new Promise((ok,no)=>{
      tag.onload=ok;tag.onerror=()=>no(new Error('无法加载 '+url.pathname));
-     tag.src=url.href;document.head.appendChild(tag);
+     tag.src=blob||url.href;document.head.appendChild(tag);
     });
     return
    }catch(e){
-    if(!retry||attempt||navigator.onLine===false)throw e;
-    await new Promise(resolve=>setTimeout(resolve,350));
-    url.searchParams.set('wzretry','1')
-   }finally{tag.remove();tag.onload=tag.onerror=null}
+    if(!retry||attempt>=(managed?2:1)||navigator.onLine===false)throw e;
+    await new Promise(resolve=>setTimeout(resolve,attempt?900:350));
+    // Reuse the immutable CDN key first. Bypass a bad cache on the last try.
+    if(!managed||attempt)url.searchParams.set('wzretry','1')
+   }finally{
+     tag.remove();tag.onload=tag.onerror=null;
+     if(blob)URL.revokeObjectURL(blob)
+   }
   }
  }
  function scriptPath(key){
@@ -49,8 +80,40 @@
    art:['data/beta-art','WZ_ART']
  };
  const mounted=key=>!!window[documents[key][1]]||(key==='quick'&&!!window.WZ_CRAFT);
+ // The packager splits the JSON payload, never executable source. Keep
+ // successful blocks across retries and publish only a complete index.
+ const blockCount=0; // replaced by package_site
+ const blocks=new Map();
+ let makeBook;
+ function recipeBlock(n,text,factory){
+   if(window.WZQuickCraft)return;
+   blocks.set(n,text);
+   if(factory)makeBook=factory
+ }
+ async function quickIndex(){
+   const keys=Array.from({length:blockCount},(_,n)=>n?'data/recipe-parts/index-'+n:'data/quick-craft');
+   await Promise.all(keys.map(async(key,n)=>{
+     if(blocks.has(n))return;
+     await load(key);
+     if(!blocks.has(n)&&!window.WZQuickCraft){loads.delete(key);throw Error('Missing '+key)}
+   }));
+   if(window.WZQuickCraft)return;
+   try{
+     const data=JSON.parse(keys.map((_,n)=>blocks.get(n)).join(''));
+     const [meta,,pool,,tiles]=data;
+     function expand([values,extra]){
+       values.forEach((value,i)=>{if(value!==null)extra[pool[i]]=value});
+       return extra
+     }
+     meta.names=expand(meta.names);
+     tiles.cells=expand(tiles.cells);
+     window.WZQuickCraft=makeBook(data)
+   }catch(e){keys.forEach(key=>loads.delete(key));throw e}
+   finally{blocks.clear();makeBook=null}
+ }
  async function readData(k){
-    await load(documents[k][0]);
+    if(k==='quick'&&blockCount)await quickIndex();
+    else await load(documents[k][0]);
     if(!mounted(k)){loads.delete(documents[k][0]);throw Error('无法读取 '+documents[k][0])}
  }
  function requireData(keys){
@@ -441,5 +504,5 @@
   }finally{events.abort()}
  }
  window.addEventListener('load',warmDetails,{once:true});
- window.WZModules={requestScript,observe,leave,load,requireData,after,beginScene};
+ window.WZModules={recipeBlock,requestScript,observe,leave,load,requireData,after,beginScene};
 })();
