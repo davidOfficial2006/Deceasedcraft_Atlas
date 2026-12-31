@@ -3,7 +3,17 @@
  'use strict';
  const loads=new Map();
  const network=/^https?:$/.test(location.protocol);
- // This edition serves static data with CORS even inside the opaque guide frame.
+ // The host gives this frame an opaque origin. WebKit blocks fetch under
+ // connect-src 'self' there, even with CORS. Its native same-site script
+ // loader is allowed by script-src and also works in iOS browser shells.
+ const opaque=network&&window.origin==='null';
+ const ua=navigator.userAgent;
+ let nativeData=opaque&&/AppleWebKit\//.test(ua)&&
+   (/iPhone|iPad|iPod/.test(ua)||!/(?:Chrome|Chromium)\//.test(ua));
+ if(opaque)document.addEventListener('securitypolicyviolation',event=>{
+   if(event.disposition==='enforce'&&event.effectiveDirective==='connect-src'&&
+      event.blockedURI?.startsWith(location.origin+'/'))nativeData=true
+ });
  // Abort stalled transfers before executing anything. Never race two script tags.
  async function download(url){
    const controller=new AbortController();
@@ -36,7 +46,7 @@
    const tag=document.createElement('script');
    let blob;
    try{
-    if(managed)blob=await download(url);
+    if(managed&&!nativeData)blob=await download(url);
     await new Promise((ok,no)=>{
      tag.onload=ok;tag.onerror=()=>no(new Error('无法加载 '+url.pathname));
      tag.src=blob||url.href;document.head.appendChild(tag);
